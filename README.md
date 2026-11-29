@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-11-29 16:45 UTC
+Last Updated: 2026-11-29 22:56 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,16 +49,16 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-11-29 | How to Safely Add a Charge Port to Your Human | Hackaday | [link](https://hackaday.com/2026/11/29/how-to-safely-add-a-charge-port-to-your-human/) |
+| 2026-11-29 | Z2RAM: a Layered, Twin Take on Single-Transistor DRAM | Hackaday | [link](https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/) |
 | 2026-11-29 | 3DCarParts.org May Have STLs For Your Next Auto Repair | Hackaday | [link](https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/) |
 | 2026-11-29 | 3D Printed Pocket Watch For People With Big Pockets | Hackaday | [link](https://hackaday.com/2026/11/29/3d-printed-pocket-watch-for-people-with-big-pockets/) |
 | 2026-11-29 | Building an Interferometer with a Single Laser Diode | Hackaday | [link](https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/) |
 | 2026-11-29 | ESP32 DevKit Becomes Retro-Style Desk Gadget | Hackaday | [link](https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/) |
 | 2026-11-29 | Copilot Runs on Raspberry Pi, And This Time It’s Local | Hackaday | [link](https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/) |
-| 2026-11-29 | Exploring the Nuts and Bolts of Pinball Machines | Hackaday | [link](https://hackaday.com/2026/11/28/exploring-the-nuts-and-bolts-of-pinball-machines/) |
 | 2026-11-29 | The return of the Xenon flash bug – Radxa Dragon Q8B edition | CNX Software | [link](https://www.cnx-software.com/2026/11/29/the-return-of-the-xenon-flash-bug-radxa-dragon-q8b-edition/) |
+| 2026-11-29 | Adafruit Weekly Editorial Round-Up: Control WLED with an Xbox Controller, USB Host Microphone Recorder for Metro ESP32-P4 and more! | Adafruit | [link](https://blog.adafruit.com/2026/11/29/adafruit-weekly-editorial-round-up-control-wled-with-an-xbox-controller-usb-host-microphone-recorder-for-metro-esp32-p4-and-more/) |
 | 2026-11-29 | The Python on Microcontrollers Newsletter: subscribe for free | Adafruit | [link](https://blog.adafruit.com/2026/11/29/the-python-on-microcontrollers-newsletter-subscribe-for-free-11-29/) |
-| 2026-11-28 | FARTing Packets Over the Mountains with LinHT SDR | Hackaday | [link](https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/) |
-| 2026-11-28 | VZMORE iX9 Max mini PC review – Part 3: Ubuntu 26.04 Linux | CNX Software | [link](https://www.cnx-software.com/2026/11/28/vzmore-ix9-max-mini-pc-review-part-3-ubuntu-26-04-linux/) |
 
 ## New Research Papers
 | Published | Title | PDF |
@@ -77,6 +77,8 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Hugging Face Models
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
+| 2026-11-29 | LiberalMind/robot-learn | 0 | 0 | [link](https://huggingface.co/LiberalMind/robot-learn) |
+| 2026-11-29 | RoboHarness-RL/RoboHarness-RL-Qwen3.5-9B-RoboTwin | 0 | 0 | [link](https://huggingface.co/RoboHarness-RL/RoboHarness-RL-Qwen3.5-9B-RoboTwin) |
 | 2026-11-29 | RobotisSW/Task905-943-GR00T-VisionKL-TTG-20261125 | 0 | 0 | [link](https://huggingface.co/RobotisSW/Task905-943-GR00T-VisionKL-TTG-20261125) |
 | 2026-11-29 | shambhuraje/Llama-3.2-1B-no-robots-GGUF | 978 | 2 | [link](https://huggingface.co/shambhuraje/Llama-3.2-1B-no-robots-GGUF) |
 | 2026-11-29 | LiberalMind/robot-policy | 14 | 1 | [link](https://huggingface.co/LiberalMind/robot-policy) |
@@ -84,37 +86,35 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-11-29 | malh-otra/reading-robotics-vision-language | 0 | 0 | [link](https://huggingface.co/malh-otra/reading-robotics-vision-language) |
 | 2026-11-29 | bayazidhs04/semi-autonomous-weeding-robot-models | 0 | 1 | [link](https://huggingface.co/bayazidhs04/semi-autonomous-weeding-robot-models) |
 | 2026-11-29 | bofang1227/Pi05-RoboTwin-2.0-SFT | 0 | 0 | [link](https://huggingface.co/bofang1227/Pi05-RoboTwin-2.0-SFT) |
-| 2026-11-29 | vpraise00/vla-ft-ckpt-archive | 0 | 0 | [link](https://huggingface.co/vpraise00/vla-ft-ckpt-archive) |
-| 2026-11-29 | Kaizhen111/blueflow-vla-pi05-20261129 | 0 | 0 | [link](https://huggingface.co/Kaizhen111/blueflow-vla-pi05-20261129) |
-| 2026-11-29 | Kong27/KSC2026_VLA_position_tracking | 0 | 0 | [link](https://huggingface.co/Kong27/KSC2026_VLA_position_tracking) |
+| 2026-11-29 | siliconperception/vla | 0 | 0 | [link](https://huggingface.co/siliconperception/vla) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
-| harvard-edge/cs249r_book | 30330 | Python | 12132.1 | [link](https://github.com/harvard-edge/cs249r_book) |
+| harvard-edge/cs249r_book | 30331 | Python | 12132.5 | [link](https://github.com/harvard-edge/cs249r_book) |
 | copper-project/copper-rs | 1559 | Rust | 623.7 | [link](https://github.com/copper-project/copper-rs) |
 | mosaico-labs/mosaico | 1174 | Python | 469.7 | [link](https://github.com/mosaico-labs/mosaico) |
-| commaai/openpilot | 64260 | Python | 25704.1 | [link](https://github.com/commaai/openpilot) |
-| earthtojake/text-to-cad | 27770 | Python | 11108.1 | [link](https://github.com/earthtojake/text-to-cad) |
-| google-deepmind/mujoco | 18581 | C++ | 7432.5 | [link](https://github.com/google-deepmind/mujoco) |
-| questdb/questdb | 17558 | Java | 7023.3 | [link](https://github.com/questdb/questdb) |
+| commaai/openpilot | 64261 | Python | 25704.5 | [link](https://github.com/commaai/openpilot) |
+| earthtojake/text-to-cad | 27801 | Python | 11120.5 | [link](https://github.com/earthtojake/text-to-cad) |
+| google-deepmind/mujoco | 18585 | C++ | 7434.1 | [link](https://github.com/google-deepmind/mujoco) |
+| questdb/questdb | 17559 | Java | 7023.7 | [link](https://github.com/questdb/questdb) |
+| ArduPilot/ardupilot | 16449 | C++ | 6579.7 | [link](https://github.com/ArduPilot/ardupilot) |
 | RLinf/RLinf | 5743 | Python | 2297.3 | [link](https://github.com/RLinf/RLinf) |
 | dora-rs/dora | 4113 | Rust | 1645.3 | [link](https://github.com/dora-rs/dora) |
-| RoboTwin-Platform/RoboTwin | 3087 | Python | 1234.9 | [link](https://github.com/RoboTwin-Platform/RoboTwin) |
 
 ## Startup Funding
 | Date | Company | Round | Amount | Source |
 | --- | --- | --- | --- | --- |
-| 2026-11-28 | Unitree |  |  | [link](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZTFTU0Q2azY0RFdXUFdkVVAyQjVRdzlYMXZPQmFNUExsSTlfLUFmaWtyODVoeE1oRzdmUWtsLXZnQjZhQ3AweFBEMWtVZXRQVFNWV1ZUcTVPWUJxbDRRejJSUHZNSEN2eWpaVUtsY3VIc3dfUWY1eUtpZlB6endtQUwxc01yYWYw?oc=5) |
 | 2026-11-28 | Unitree |  |  | [link](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcmtOUmhUTU1ucFZvSG83QlR3ZjR4SDdRbTA3YjR0SFd4Y01DSnRyV3dDeDZNUEVxQzNzSU1iODRydklzZ1lISl9LUmtRRy0xeDJoNHZaX2dUbW82MVg1MDVpelVLbFpEUTkyTTdCV0xxVTdkWmhqeDUtMGhnU21vZTNtUnVVQXZqWnc?oc=5) |
 | 2026-11-27 | Unitree |  |  | [link](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcWdpanFoVFN2OHRWaTBqRjdvNUFFUFdha0tLajhrYWlORlRIRzd4cWhSNGVqbDJGMEhsYmEwM3lSV0FRbmFKaFpRQmEtUUpaQ1ZiVTBrU1dMRkRSRldpNEkxRXMwcGVVRnJ2Y1YtNmlzTTIwYXdhRF9nb3lPMTI1OThMS3pPZmFxS1ZkYWFyS0dOTkVVR3Y1bklGVUEwN201NWtIRVBDOFNDb09YT2x4cExabjZ4X0xCRmtFSk8wOWV1Z9IBwgFBVV95cUxQcWdpanFoVFN2OHRWaTBqRjdvNUFFUFdha0tLajhrYWlORlRIRzd4cWhSNGVqbDJGMEhsYmEwM3lSV0FRbmFKaFpRQmEtUUpaQ1ZiVTBrU1dMRkRSRldpNEkxRXMwcGVVRnJ2Y1YtNmlzTTIwYXdhRF9nb3lPMTI1OThMS3pPZmFxS1ZkYWFyS0dOTkVVR3Y1bklGVUEwN201NWtIRVBDOFNDb09YT2x4cExabjZ4X0xCRmtFSk8wOWV1Zw?oc=5) |
 | 2026-11-27 | Unitree |  |  | [link](https://news.google.com/rss/articles/CBMiZEFVX3lxTE10cGdKSkhqa2xnSGR4TkFuR3A4TnNXSUFkMExfZHVkUTZsWEt0R2tsMWpsd1RiNW94RUpzSjFCemowa2dtSHZPVGR5elBxWHFqM0I5MkRlcWRnT0RKdmpaMjE5Vzc?oc=5) |
 | 2026-11-24 | NVIDIA Robotics |  |  | [link](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQzBybXIzOGw5TG4tVXJBNUQtRUR3b1c0YlRDNHZHSnZYU3VOSjMtLUR2UzlGZnlqd3p6N2JVd0NpZlMtZDJaMzRmYWRpenhpdUljOWdVcXZfQXFLTkxqU0R6WmxUczE0QmZyTUlZQ3FadEQ4c0VwUTk0NFR1aHVJT1FSQmVWU2lH?oc=5) |
-| 2026-11-22 | NVIDIA Robotics |  |  | [link](https://news.google.com/rss/articles/CBMidkFVX3lxTE1IbWJob3hvWTZuUDRrRXFpZ2phdjVSWllyTmpLN2VSMlR0MV9NaExQVjJ3cHdlVUQ0czI1Y09HM256ZWY4QVhUZ3VLbUFBSTN1RU1GLVdENTdIcmNvSzlibnluYTlHUFc3b2M1TGRWTjNTeXNNZmc?oc=5) |
-| 2026-11-19 | Agility Robotics |  |  | [link](https://news.google.com/rss/articles/CBMitAFBVV95cUxNQXVuR1R2LU9GdzNIM29heUxTZGNNZ3dNVHdiZ1Y4WFpVQ1hmQk9pbUhWbENQUjN4UTB2RVE3RnRDM05yWHdKaFlxZHZhS2RkNFpGVFFoTEVTZU9rMVpDbWZ0aDFIbmtlTjZZdG00VU82U3pLMlB3SHFGY3VyZEsxZnpjMjNsWE9JdUhGeFg2S19aYkV3X250SDRaZWN3R2xZME5WZjk4VGpjSk90Y2wzZHpVaG0?oc=5) |
 | 2026-11-12 | Figure AI |  |  | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXNIUG1VRllocjk2WS1uQWpyeTZkWW1hR05mWkVXY2p2ek5Pa2d2X3NqZ1RKaG1OLVFvNktKdWFoZE12N0l3M1dYYUQ1d0VDVXN4MDlPSWRMaGl0SXZsNnpJRU9xMHFoX0NtRm95OHJMNmpsWmlhTVBJWDd3dU5ZTXdyeF93OWpfa2Zudw?oc=5) |
 | 2026-11-12 | NVIDIA Robotics |  |  | [link](https://news.google.com/rss/articles/CBMie0FVX3lxTE1pcHI4ZEpOTlNCZWhtdk4wcjU0S1JRUkFGVG5hYkJKUldvdWM3MXVZZ1ZWSjVsVjFYWmRrclRDNXM5dGhqa0w1c1NpdnRrTHI3UEVvZ2VMUFcwUW5oWHlCVDNud0ZVcUNuUlR6clBYYURrVnN5TFMwWnNoYw?oc=5) |
+| 2026-11-11 | Agility Robotics |  |  | [link](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWFY5Z2pNTXBneGdERERGbUxuNnRIa2hOVEUwMWZHOXpyVkJlVF9HcWNQM1lteXZ3d1E3WTBpUWRqZEdueVlQSWd5eng2UGRpV0pOODZWN3kyTE9GN3ZQY0R3bVJTdzdrcjJJX2s3M0dzREFjR19FTklfWjEzRmVaNGFCM0NnMUdRMWtoaXNoMkY5YU5kNENuaDd3VEpoZnZNSFk5QTZGS1drZXFkYkFGR1M0UE85dzA0c1NjcFRuaUpiVU82X2hOT2RiU1VoNmFITkNjT2hoZkJZS1prMWtEVkpuYw?oc=5) |
 | 2026-11-08 | Agility Robotics |  |  | [link](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ2xEOEU1Q2xoZnQ0WWVwUjljRDA2QVNFQlBhUGN5ZDdqSUsyamFtZnNqX1BjMmdJdkZ3UFdQR3l4Ukd6UU5PZGxnaVY5bXdIT0VqTGVWY2EzekFfYUQ4VUhfYzlXNXZ0NTJMN1JEczNxbmVIZjVfR3Fkdk8wa2d2RXJYYmtnQVgyd2FyRFJkQzRBVTQyZmJtRWV4OFJQZGM?oc=5) |
+| 2026-11-05 | Agility Robotics |  |  | [link](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUU5SZUNqV1pBT2E3RU1QR0ExS2w1SUszaGpOckxzODVOZFJZR0xQVUhqNUViS0VTWFpGNzNQdXBBVC13Zmw0bWlfNTZRc2ZjMC1vNUtiR1A4ZUFsRDJ0OWJxaGkyMUNSWmQtbXZJUThvUlI5b3FqdHFMSnFZd2U3cC1ZRzlKbEhJZlVQNTcxRHl4WV95enRHdW8taHhFZzBmRzBiV0dqc3R5aDJEdEdLN0tsM2ljT29fRmc?oc=5) |
+| 2026-11-04 | Skild AI |  |  | [link](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcEIzYUw5N2NyLXhwcEp2QlFxa2pmVmxjLWRsUVlsUGtGaWpUenlkaTFodkdmVlY3Ulh5R0Fqb1F5UWlTQ280Y2xZS1lQRmZVTW1KZ3hpeXd2WnlObGhkd2JqVFpHTUEtSGRwN083d1BFaFNaQUs4Nm9VZTliWnJWWUh0eXNDZw?oc=5) |
 
 ## New Companies
 | Date | Signal | Category | Source |

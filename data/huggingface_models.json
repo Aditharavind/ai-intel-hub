@@ -1,5 +1,23 @@
 [
   {
+    "model": "LiberalMind/robot-learn",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/LiberalMind/robot-learn",
+    "date": "2026-11-29",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "RoboHarness-RL/RoboHarness-RL-Qwen3.5-9B-RoboTwin",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/RoboHarness-RL/RoboHarness-RL-Qwen3.5-9B-RoboTwin",
+    "date": "2026-11-29",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
     "model": "RobotisSW/Task905-943-GR00T-VisionKL-TTG-20261125",
     "downloads": 0,
     "likes": 0,
@@ -63,6 +81,15 @@
     "score": 0.1
   },
   {
+    "model": "siliconperception/vla",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/siliconperception/vla",
+    "date": "2026-11-29",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
     "model": "vpraise00/vla-ft-ckpt-archive",
     "downloads": 0,
     "likes": 0,
@@ -97,6 +124,60 @@
     "date": "2026-11-29",
     "keyword": "world model",
     "score": 9.4
+  },
+  {
+    "model": "tonifuc3m/hf_act_policy_so101-three-cams-v0-clean-50k",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/tonifuc3m/hf_act_policy_so101-three-cams-v0-clean-50k",
+    "date": "2026-11-29",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "tonifuc3m/hf_act_policy_so101-three-cams-v0",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/tonifuc3m/hf_act_policy_so101-three-cams-v0",
+    "date": "2026-11-29",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "Tamarillo/zeroshot-policy-guard-base",
+    "downloads": 68,
+    "likes": 0,
+    "url": "https://huggingface.co/Tamarillo/zeroshot-policy-guard-base",
+    "date": "2026-11-29",
+    "keyword": "policy",
+    "score": 20.5
+  },
+  {
+    "model": "Tamarillo/zeroshot-policy-guard-small",
+    "downloads": 65,
+    "likes": 0,
+    "url": "https://huggingface.co/Tamarillo/zeroshot-policy-guard-small",
+    "date": "2026-11-29",
+    "keyword": "policy",
+    "score": 19.6
+  },
+  {
+    "model": "Tamarillo/zeroshot-policy-guard-tiny-en",
+    "downloads": 79,
+    "likes": 0,
+    "url": "https://huggingface.co/Tamarillo/zeroshot-policy-guard-tiny-en",
+    "date": "2026-11-29",
+    "keyword": "policy",
+    "score": 23.8
+  },
+  {
+    "model": "trigrip/record-test_all_pickplace_act_policy_test",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/trigrip/record-test_all_pickplace_act_policy_test",
+    "date": "2026-11-29",
+    "keyword": "policy",
+    "score": 0.1
   },
   {
     "model": "kelvinzhaozg/VQActFlow-LIBERO90-Policy",
@@ -150,78 +231,6 @@
     "url": "https://huggingface.co/Chaenn/act_policy_so101_onecube_sim_drphys_high_450_real_50",
     "date": "2026-11-29",
     "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "Chaenn/act_policy_so101_onecube_sim_drphys_mid_450_real_50",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Chaenn/act_policy_so101_onecube_sim_drphys_mid_450_real_50",
-    "date": "2026-11-29",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "Chaenn/act_policy_so101_onecube_sim_drvis_low_450_real_50",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Chaenn/act_policy_so101_onecube_sim_drvis_low_450_real_50",
-    "date": "2026-11-29",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "Chaenn/act_policy_so101_onecube_sim_drvis_mid_450_real_50",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Chaenn/act_policy_so101_onecube_sim_drvis_mid_450_real_50",
-    "date": "2026-11-29",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "Chaenn/act_policy_so101_onecube_sim_drphys_low_450_real_50",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Chaenn/act_policy_so101_onecube_sim_drphys_low_450_real_50",
-    "date": "2026-11-29",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "JobSeekers/rc-policy-weights-psettle-fastempty2",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/JobSeekers/rc-policy-weights-psettle-fastempty2",
-    "date": "2026-11-29",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "JobSeekers/rc-policy-weights-psettle-fastempty",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/JobSeekers/rc-policy-weights-psettle-fastempty",
-    "date": "2026-11-29",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "resoLve111/hyvla_robotwin_umi_rand100_seed0",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/resoLve111/hyvla_robotwin_umi_rand100_seed0",
-    "date": "2026-11-28",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "resoLve111/hyvla_robotwin_umi_rand50_seed0",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/resoLve111/hyvla_robotwin_umi_rand50_seed0",
-    "date": "2026-11-28",
-    "keyword": "robot",
     "score": 0.1
   },
   {
@@ -319,15 +328,6 @@
     "downloads": 0,
     "likes": 0,
     "url": "https://huggingface.co/gmdl007/day0-vlan-access-qwen2.5-3b-private",
-    "date": "2026-11-28",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
-    "model": "vla-backdoored-models/pi05-droid-dropvla",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/vla-backdoored-models/pi05-droid-dropvla",
     "date": "2026-11-28",
     "keyword": "vla",
     "score": 0.1

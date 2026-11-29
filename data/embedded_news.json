@@ -1,5 +1,19 @@
 [
   {
+    "title": "How to Safely Add a Charge Port to Your Human",
+    "source": "Hackaday",
+    "date": "2026-11-29",
+    "url": "https://hackaday.com/2026/11/29/how-to-safely-add-a-charge-port-to-your-human/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"499\" src=\"https://hackaday.com/wp-content/uploads/2026/11/sciadv.aee9688-f1-1.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Over the decades, the number of electronic devices that are being implanted in human bodies has rapidly increased. Along with the transition away from nuclear battery-powered pacemakers and similar devices, <a class=\"read-more\" href=\"https://hackaday.com/2026/11/29/how-to-safely-add-a-charge-port-to-your-human/\">&#8230;read more</a>"
+  },
+  {
+    "title": "Z2RAM: a Layered, Twin Take on Single-Transistor DRAM",
+    "source": "Hackaday",
+    "date": "2026-11-29",
+    "url": "https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"421\" src=\"https://hackaday.com/wp-content/uploads/2026/11/z2ram_cell_nagare_labs.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>One of the annoyances in dynamic random access memory (DRAM) is the need to manufacture ever smaller capacitors for the typical one-transistor, one-capacitor (1T-1C) DRAM configuration. Over the past decades, <a class=\"read-more\" href=\"https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/\">&#8230;read more</a>"
+  },
+  {
     "title": "3DCarParts.org May Have STLs For Your Next Auto Repair",
     "source": "Hackaday",
     "date": "2026-11-29",
@@ -35,13 +49,6 @@
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"484\" src=\"https://hackaday.com/wp-content/uploads/2021/08/GithubCopilot.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>[Martin Woodward] provides a step-by-step tutorial on getting a functional coding AI model running on a Raspberry Pi 5 equipped with an official AI accelerator add-on. This setup involves no <a class=\"read-more\" href=\"https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/\">&#8230;read more</a>"
   },
   {
-    "title": "Exploring the Nuts and Bolts of Pinball Machines",
-    "source": "Hackaday",
-    "date": "2026-11-29",
-    "url": "https://hackaday.com/2026/11/28/exploring-the-nuts-and-bolts-of-pinball-machines/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/11/pinball.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>If you predate the video game craze, you might remember annoying your parents by spending money on pinball machines. These days, you can play on a computer if you like. <a class=\"read-more\" href=\"https://hackaday.com/2026/11/28/exploring-the-nuts-and-bolts-of-pinball-machines/\">&#8230;read more</a>"
-  },
-  {
     "title": "The return of the Xenon flash bug – Radxa Dragon Q8B edition",
     "source": "CNX Software",
     "date": "2026-11-29",
@@ -49,18 +56,18 @@
     "summary": "<div><img alt=\"Radxa Dragon Q8B Xenon Flash bug\" class=\"attachment-medium size-medium wp-post-image\" height=\"517\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/11/Radxa-Dragon-Q8B-Xenon-Flash-bug-720x517.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>As I&#8217;m reviewing the Radxa Dragon Q8B single board computer, I noticed the board would hang (black screen, no SSH access) every time I took a photo with my DSLR camera. Let&#8217;s investigate. After running sbc-bench.sh on the board successfully, I switched to the glmark2-es2-wayland 3D graphics benchmark. It ran well for a while, but I noticed the board would just hang after a while&#8230; I initially thought the graphics stack in the Armbian image might have an issue. I gave up and opened the CNX Software website in Chromium to take a photo for the review, and the board hung again right when I took a photo. I thought to myself there must definitely be an issue with the graphics stack, as the board was even unstable while browsing. But then, my brain finally woke up, and I had a &#8220;wait a minute!&#8221; moment. So I power-cycled the board [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/11/29/the-return-of-the-xenon-flash-bug-radxa-dragon-q8b-edition/\">The return of the Xenon flash bug &#8211; Radxa Dragon Q8B edition</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
+    "title": "Adafruit Weekly Editorial Round-Up: Control WLED with an Xbox Controller, USB Host Microphone Recorder for Metro ESP32-P4 and more!",
+    "source": "Adafruit",
+    "date": "2026-11-29",
+    "url": "https://blog.adafruit.com/2026/11/29/adafruit-weekly-editorial-round-up-control-wled-with-an-xbox-controller-usb-host-microphone-recorder-for-metro-esp32-p4-and-more/",
+    "summary": "Catch up with us on the blog, in the Adafruit Learning System, and on YouTube. BLOG ⌨️ Happy Thanksgiving 2026! LEARN 🤖 Control WLED with an Xbox Controller YOUTUBE ▶️ USB Host Microphone Recorder for Metro ESP32-P4 New nEw NEWs From Adafruit is an email newsletter sent out once a week to subscribers only. It [&#8230;]"
+  },
+  {
     "title": "The Python on Microcontrollers Newsletter: subscribe for free",
     "source": "Adafruit",
     "date": "2026-11-29",
     "url": "https://blog.adafruit.com/2026/11/29/the-python-on-microcontrollers-newsletter-subscribe-for-free-11-29/",
     "summary": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no [&#8230;]"
-  },
-  {
-    "title": "FARTing Packets Over the Mountains with LinHT SDR",
-    "source": "Hackaday",
-    "date": "2026-11-28",
-    "url": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/11/fart-mokra-yagi-1536x864-1.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Sometimes, you just have to play Quake over a handheld Linux software-defined radio &#8212; the LinHT, in the case of [Vlastimil Slinták]. That SDR isn&#8217;t set up for WiFi, so <a class=\"read-more\" href=\"https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/\">&#8230;read more</a>"
   },
   {
     "title": "VZMORE iX9 Max mini PC review – Part 3: Ubuntu 26.04 Linux",
@@ -320,13 +327,6 @@
     "date": "2026-11-25",
     "url": "https://blog.adafruit.com/2026/11/25/from-the-adafruit-learn-system-thanksgiving-robotic-turkey-hand/",
     "summary": "This project expands upon the well-worn technique of using a hand tracing to make a turkey, but adapts it to create a moving, talking, interactive piece of Thanksgiving art. Check out the learn guide and make your own before guests arrive!"
-  },
-  {
-    "title": "New Learn Guide: USB Microphone Recorder on Metro ESP32-P4 #LCDs & Displays #AdafruitLearningSystem",
-    "source": "Adafruit",
-    "date": "2026-11-25",
-    "url": "https://blog.adafruit.com/2026/11/25/new-learn-guide-usb-microphone-recorder-on-metro-esp32-p4-lcds-displays-adafruitlearningsystem/",
-    "summary": "CircuitPython gained support for USB host microphones with the usb_host_audio module added in PR #11547. This guide documents the basic code and setup necessary to record, visualize, and save audio from USB mics. It also features a Metro ESP32-P4 recorder project with a graphical user interface (UI) on a 5&#8243; Raspberry Pi Touch Display 2. [&#8230;]"
   },
   {
     "title": "Indium Corporation Showcases Next-Gen AI Power Electronics Solutions at EPTC 2026",
