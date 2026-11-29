@@ -1,5 +1,26 @@
 [
   {
+    "title": "3DCarParts.org May Have STLs For Your Next Auto Repair",
+    "source": "Hackaday",
+    "date": "2026-11-29",
+    "url": "https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/",
+    "summary": "<div><img alt=\"The library at 3DCarParts, no filters applied.\" class=\"attachment-large size-large wp-post-image\" height=\"451\" src=\"https://hackaday.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-15-48-33-3D-Printed-Car-Parts-Library-—-Order-or-Free-Download-3DCarParts.org_.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Statistically speaking, you&#8217;re likely to own an automobile. If you don&#8217;t, feel free to skip reading and be smug in the comments, but those of us who do require two-tonne <a class=\"read-more\" href=\"https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/\">&#8230;read more</a>"
+  },
+  {
+    "title": "3D Printed Pocket Watch For People With Big Pockets",
+    "source": "Hackaday",
+    "date": "2026-11-29",
+    "url": "https://hackaday.com/2026/11/29/3d-printed-pocket-watch-for-people-with-big-pockets/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/11/Nerd3D-printed-pocketwatch2.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>In this case, we mean &#8220;big pockets&#8221; quite literally &#8212; it wouldn&#8217;t cost much to print all the parts for [Nerd3D]&#8217;s 3D-printed pocket watch, but at the size of an <a class=\"read-more\" href=\"https://hackaday.com/2026/11/29/3d-printed-pocket-watch-for-people-with-big-pockets/\">&#8230;read more</a>"
+  },
+  {
+    "title": "Building an Interferometer with a Single Laser Diode",
+    "source": "Hackaday",
+    "date": "2026-11-29",
+    "url": "https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/",
+    "summary": "<div><img alt=\"A powered, red laser diode is mounted in a grey 3D-printed housing. Another plastic mount is mounted on a linear rail in front of the diode. Electronic components, including two breadboards, surround the setup.\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/11/single_diode_interferometer.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>For measuring extremely small displacements, there’s no substitute for an interferometer: these instruments use interference between two beams of light to track shifts in optical path length, reaching resolutions measured <a class=\"read-more\" href=\"https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/\">&#8230;read more</a>"
+  },
+  {
     "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
     "source": "Hackaday",
     "date": "2026-11-29",
@@ -28,32 +49,18 @@
     "summary": "<div><img alt=\"Radxa Dragon Q8B Xenon Flash bug\" class=\"attachment-medium size-medium wp-post-image\" height=\"517\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/11/Radxa-Dragon-Q8B-Xenon-Flash-bug-720x517.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>As I&#8217;m reviewing the Radxa Dragon Q8B single board computer, I noticed the board would hang (black screen, no SSH access) every time I took a photo with my DSLR camera. Let&#8217;s investigate. After running sbc-bench.sh on the board successfully, I switched to the glmark2-es2-wayland 3D graphics benchmark. It ran well for a while, but I noticed the board would just hang after a while&#8230; I initially thought the graphics stack in the Armbian image might have an issue. I gave up and opened the CNX Software website in Chromium to take a photo for the review, and the board hung again right when I took a photo. I thought to myself there must definitely be an issue with the graphics stack, as the board was even unstable while browsing. But then, my brain finally woke up, and I had a &#8220;wait a minute!&#8221; moment. So I power-cycled the board [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/11/29/the-return-of-the-xenon-flash-bug-radxa-dragon-q8b-edition/\">The return of the Xenon flash bug &#8211; Radxa Dragon Q8B edition</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
+    "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+    "source": "Adafruit",
+    "date": "2026-11-29",
+    "url": "https://blog.adafruit.com/2026/11/29/the-python-on-microcontrollers-newsletter-subscribe-for-free-11-29/",
+    "summary": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no [&#8230;]"
+  },
+  {
     "title": "FARTing Packets Over the Mountains with LinHT SDR",
     "source": "Hackaday",
     "date": "2026-11-28",
     "url": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/",
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/11/fart-mokra-yagi-1536x864-1.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Sometimes, you just have to play Quake over a handheld Linux software-defined radio &#8212; the LinHT, in the case of [Vlastimil Slinták]. That SDR isn&#8217;t set up for WiFi, so <a class=\"read-more\" href=\"https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Solid-State Thruster has High Hopes and No Moving Parts",
-    "source": "Hackaday",
-    "date": "2026-11-28",
-    "url": "https://hackaday.com/2026/11/28/solid-state-thruster-has-high-hopes-and-no-moving-parts/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/11/I-Built-A-Bladeless-Turbine-For-Silent-Flight-15-43-screenshot-banner.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Ionic thrusters use high voltage to move air, creating thrust without any moving parts. [Plasma Channel] has been on a mission to make an ionic thruster effective enough to enable <a class=\"read-more\" href=\"https://hackaday.com/2026/11/28/solid-state-thruster-has-high-hopes-and-no-moving-parts/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Happy Hacksgiving!*",
-    "source": "Hackaday",
-    "date": "2026-11-28",
-    "url": "https://hackaday.com/2026/11/28/happy-hacksgiving/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"464\" src=\"https://hackaday.com/wp-content/uploads/2025/09/CRT.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>It’s that time of year again where we count our blessings, and it’s absolutely the case that the global Hackaday community is one of them for me. How amazing is <a class=\"read-more\" href=\"https://hackaday.com/2026/11/28/happy-hacksgiving/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Robot Jellyfish Swims On Solar Power",
-    "source": "Hackaday",
-    "date": "2026-11-28",
-    "url": "https://hackaday.com/2026/11/28/robot-jellyfish-swims-on-solar-power/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/11/I-Built-a-Robotic-Jellyfish-26-40-screenshot-1.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Jellyfish are fun, gloopy creatures that have a unique swimming style very much of their own. [Robert Skinner] has managed to emulate the vibes of these unique creatures with a <a class=\"read-more\" href=\"https://hackaday.com/2026/11/28/robot-jellyfish-swims-on-solar-power/\">&#8230;read more</a>"
   },
   {
     "title": "VZMORE iX9 Max mini PC review – Part 3: Ubuntu 26.04 Linux",
@@ -320,13 +327,6 @@
     "date": "2026-11-25",
     "url": "https://blog.adafruit.com/2026/11/25/new-learn-guide-usb-microphone-recorder-on-metro-esp32-p4-lcds-displays-adafruitlearningsystem/",
     "summary": "CircuitPython gained support for USB host microphones with the usb_host_audio module added in PR #11547. This guide documents the basic code and setup necessary to record, visualize, and save audio from USB mics. It also features a Metro ESP32-P4 recorder project with a graphical user interface (UI) on a 5&#8243; Raspberry Pi Touch Display 2. [&#8230;]"
-  },
-  {
-    "title": "Control WLED with an Xbox Controller #Hacks #AdafruitLearningSystem @Adafruit",
-    "source": "Adafruit",
-    "date": "2026-11-25",
-    "url": "https://blog.adafruit.com/2026/11/25/control-wled-with-an-xbox-controller-hacks-adafruitlearningsystem-adafruit/",
-    "summary": "What if you could control all the lights in your house like you&#8217;re playing a video game? Erin St Blaine&#8217;s latest project turns an Xbox Wireless Controller into a remote for WLED lighting installations. Switch between projects with the D-pad, change effects and colors with the joysticks, and synchronize multiple WLED projects at once. The [&#8230;]"
   },
   {
     "title": "Indium Corporation Showcases Next-Gen AI Power Electronics Solutions at EPTC 2026",

@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-11-29 08:00 UTC
+Last Updated: 2026-11-29 16:45 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,16 +49,16 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-11-29 | 3DCarParts.org May Have STLs For Your Next Auto Repair | Hackaday | [link](https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/) |
+| 2026-11-29 | 3D Printed Pocket Watch For People With Big Pockets | Hackaday | [link](https://hackaday.com/2026/11/29/3d-printed-pocket-watch-for-people-with-big-pockets/) |
+| 2026-11-29 | Building an Interferometer with a Single Laser Diode | Hackaday | [link](https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/) |
 | 2026-11-29 | ESP32 DevKit Becomes Retro-Style Desk Gadget | Hackaday | [link](https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/) |
 | 2026-11-29 | Copilot Runs on Raspberry Pi, And This Time It’s Local | Hackaday | [link](https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/) |
 | 2026-11-29 | Exploring the Nuts and Bolts of Pinball Machines | Hackaday | [link](https://hackaday.com/2026/11/28/exploring-the-nuts-and-bolts-of-pinball-machines/) |
 | 2026-11-29 | The return of the Xenon flash bug – Radxa Dragon Q8B edition | CNX Software | [link](https://www.cnx-software.com/2026/11/29/the-return-of-the-xenon-flash-bug-radxa-dragon-q8b-edition/) |
+| 2026-11-29 | The Python on Microcontrollers Newsletter: subscribe for free | Adafruit | [link](https://blog.adafruit.com/2026/11/29/the-python-on-microcontrollers-newsletter-subscribe-for-free-11-29/) |
 | 2026-11-28 | FARTing Packets Over the Mountains with LinHT SDR | Hackaday | [link](https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/) |
-| 2026-11-28 | Solid-State Thruster has High Hopes and No Moving Parts | Hackaday | [link](https://hackaday.com/2026/11/28/solid-state-thruster-has-high-hopes-and-no-moving-parts/) |
-| 2026-11-28 | Happy Hacksgiving!* | Hackaday | [link](https://hackaday.com/2026/11/28/happy-hacksgiving/) |
-| 2026-11-28 | Robot Jellyfish Swims On Solar Power | Hackaday | [link](https://hackaday.com/2026/11/28/robot-jellyfish-swims-on-solar-power/) |
 | 2026-11-28 | VZMORE iX9 Max mini PC review – Part 3: Ubuntu 26.04 Linux | CNX Software | [link](https://www.cnx-software.com/2026/11/28/vzmore-ix9-max-mini-pc-review-part-3-ubuntu-26-04-linux/) |
-| 2026-11-28 | Meet The Rockefeller Center Christmas Tree | Adafruit | [link](https://blog.adafruit.com/2026/11/28/meet-the-rockefeller-center-christmas-tree/) |
 
 ## New Research Papers
 | Published | Title | PDF |
@@ -77,58 +77,58 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Hugging Face Models
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
+| 2026-11-29 | RobotisSW/Task905-943-GR00T-VisionKL-TTG-20261125 | 0 | 0 | [link](https://huggingface.co/RobotisSW/Task905-943-GR00T-VisionKL-TTG-20261125) |
+| 2026-11-29 | shambhuraje/Llama-3.2-1B-no-robots-GGUF | 978 | 2 | [link](https://huggingface.co/shambhuraje/Llama-3.2-1B-no-robots-GGUF) |
+| 2026-11-29 | LiberalMind/robot-policy | 14 | 1 | [link](https://huggingface.co/LiberalMind/robot-policy) |
 | 2026-11-29 | bofang1227/LoopEngine-Pi05-RoboTwin-2.0-Round-10 | 0 | 0 | [link](https://huggingface.co/bofang1227/LoopEngine-Pi05-RoboTwin-2.0-Round-10) |
 | 2026-11-29 | malh-otra/reading-robotics-vision-language | 0 | 0 | [link](https://huggingface.co/malh-otra/reading-robotics-vision-language) |
 | 2026-11-29 | bayazidhs04/semi-autonomous-weeding-robot-models | 0 | 1 | [link](https://huggingface.co/bayazidhs04/semi-autonomous-weeding-robot-models) |
 | 2026-11-29 | bofang1227/Pi05-RoboTwin-2.0-SFT | 0 | 0 | [link](https://huggingface.co/bofang1227/Pi05-RoboTwin-2.0-SFT) |
-| 2026-11-29 | RobotisSW/Task905-943-GR00T-VisionKL-TTG-20261125 | 0 | 0 | [link](https://huggingface.co/RobotisSW/Task905-943-GR00T-VisionKL-TTG-20261125) |
-| 2026-11-29 | Kong27/KSC2026_VLA_position_tracking | 0 | 0 | [link](https://huggingface.co/Kong27/KSC2026_VLA_position_tracking) |
 | 2026-11-29 | vpraise00/vla-ft-ckpt-archive | 0 | 0 | [link](https://huggingface.co/vpraise00/vla-ft-ckpt-archive) |
-| 2026-11-29 | BurnyCoder/atlas-mountaincar-world-model | 13 | 0 | [link](https://huggingface.co/BurnyCoder/atlas-mountaincar-world-model) |
-| 2026-11-29 | JobSeekers/rc-policy-weights-psettleprec | 0 | 0 | [link](https://huggingface.co/JobSeekers/rc-policy-weights-psettleprec) |
-| 2026-11-29 | JobSeekers/rc-policy-weights-inhand | 0 | 0 | [link](https://huggingface.co/JobSeekers/rc-policy-weights-inhand) |
+| 2026-11-29 | Kaizhen111/blueflow-vla-pi05-20261129 | 0 | 0 | [link](https://huggingface.co/Kaizhen111/blueflow-vla-pi05-20261129) |
+| 2026-11-29 | Kong27/KSC2026_VLA_position_tracking | 0 | 0 | [link](https://huggingface.co/Kong27/KSC2026_VLA_position_tracking) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
-| harvard-edge/cs249r_book | 30329 | Python | 12131.7 | [link](https://github.com/harvard-edge/cs249r_book) |
+| harvard-edge/cs249r_book | 30330 | Python | 12132.1 | [link](https://github.com/harvard-edge/cs249r_book) |
 | copper-project/copper-rs | 1559 | Rust | 623.7 | [link](https://github.com/copper-project/copper-rs) |
-| commaai/openpilot | 64257 | Python | 25702.9 | [link](https://github.com/commaai/openpilot) |
-| earthtojake/text-to-cad | 27727 | Python | 11090.9 | [link](https://github.com/earthtojake/text-to-cad) |
+| mosaico-labs/mosaico | 1174 | Python | 469.7 | [link](https://github.com/mosaico-labs/mosaico) |
+| commaai/openpilot | 64260 | Python | 25704.1 | [link](https://github.com/commaai/openpilot) |
+| earthtojake/text-to-cad | 27770 | Python | 11108.1 | [link](https://github.com/earthtojake/text-to-cad) |
+| google-deepmind/mujoco | 18581 | C++ | 7432.5 | [link](https://github.com/google-deepmind/mujoco) |
 | questdb/questdb | 17558 | Java | 7023.3 | [link](https://github.com/questdb/questdb) |
-| RLinf/RLinf | 5742 | Python | 2296.9 | [link](https://github.com/RLinf/RLinf) |
-| dora-rs/dora | 4112 | Rust | 1644.9 | [link](https://github.com/dora-rs/dora) |
-| sou350121/VLA-Handbook | 799 | HTML | 319.7 | [link](https://github.com/sou350121/VLA-Handbook) |
-| deeplethe/utopia | 8822 | Rust | 3528.9 | [link](https://github.com/deeplethe/utopia) |
-| vllm-project/vllm-omni | 8013 | Python | 3205.3 | [link](https://github.com/vllm-project/vllm-omni) |
+| RLinf/RLinf | 5743 | Python | 2297.3 | [link](https://github.com/RLinf/RLinf) |
+| dora-rs/dora | 4113 | Rust | 1645.3 | [link](https://github.com/dora-rs/dora) |
+| RoboTwin-Platform/RoboTwin | 3087 | Python | 1234.9 | [link](https://github.com/RoboTwin-Platform/RoboTwin) |
 
 ## Startup Funding
 | Date | Company | Round | Amount | Source |
 | --- | --- | --- | --- | --- |
 | 2026-11-28 | Unitree |  |  | [link](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZTFTU0Q2azY0RFdXUFdkVVAyQjVRdzlYMXZPQmFNUExsSTlfLUFmaWtyODVoeE1oRzdmUWtsLXZnQjZhQ3AweFBEMWtVZXRQVFNWV1ZUcTVPWUJxbDRRejJSUHZNSEN2eWpaVUtsY3VIc3dfUWY1eUtpZlB6endtQUwxc01yYWYw?oc=5) |
 | 2026-11-28 | Unitree |  |  | [link](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcmtOUmhUTU1ucFZvSG83QlR3ZjR4SDdRbTA3YjR0SFd4Y01DSnRyV3dDeDZNUEVxQzNzSU1iODRydklzZ1lISl9LUmtRRy0xeDJoNHZaX2dUbW82MVg1MDVpelVLbFpEUTkyTTdCV0xxVTdkWmhqeDUtMGhnU21vZTNtUnVVQXZqWnc?oc=5) |
-| 2026-11-25 | Unitree |  |  | [link](https://news.google.com/rss/articles/CBMitAFBVV95cUxPam05YVNJekQxT09lVTJJY2VRMERxV3BPcGNFbUNCUjlGMEwyY2s3RmtjM1RDVHVOUWt4eTNhb3pPZDF6aHFRcnI1Y0Q5Wi1hTjNIRDZoWVVxaC1jZXgxanpGUE53Yk9JbkpHTFJUZm15SThBYjlEV3ZsT3BrSi1mdWhWRlpnVW11YWtEQUdpM0VPaW9NYWlSenBtaFoxX0g5Y0NWNWZlbzQ3N1NicloyWldkT0I?oc=5) |
+| 2026-11-27 | Unitree |  |  | [link](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcWdpanFoVFN2OHRWaTBqRjdvNUFFUFdha0tLajhrYWlORlRIRzd4cWhSNGVqbDJGMEhsYmEwM3lSV0FRbmFKaFpRQmEtUUpaQ1ZiVTBrU1dMRkRSRldpNEkxRXMwcGVVRnJ2Y1YtNmlzTTIwYXdhRF9nb3lPMTI1OThMS3pPZmFxS1ZkYWFyS0dOTkVVR3Y1bklGVUEwN201NWtIRVBDOFNDb09YT2x4cExabjZ4X0xCRmtFSk8wOWV1Z9IBwgFBVV95cUxQcWdpanFoVFN2OHRWaTBqRjdvNUFFUFdha0tLajhrYWlORlRIRzd4cWhSNGVqbDJGMEhsYmEwM3lSV0FRbmFKaFpRQmEtUUpaQ1ZiVTBrU1dMRkRSRldpNEkxRXMwcGVVRnJ2Y1YtNmlzTTIwYXdhRF9nb3lPMTI1OThMS3pPZmFxS1ZkYWFyS0dOTkVVR3Y1bklGVUEwN201NWtIRVBDOFNDb09YT2x4cExabjZ4X0xCRmtFSk8wOWV1Zw?oc=5) |
+| 2026-11-27 | Unitree |  |  | [link](https://news.google.com/rss/articles/CBMiZEFVX3lxTE10cGdKSkhqa2xnSGR4TkFuR3A4TnNXSUFkMExfZHVkUTZsWEt0R2tsMWpsd1RiNW94RUpzSjFCemowa2dtSHZPVGR5elBxWHFqM0I5MkRlcWRnT0RKdmpaMjE5Vzc?oc=5) |
 | 2026-11-24 | NVIDIA Robotics |  |  | [link](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQzBybXIzOGw5TG4tVXJBNUQtRUR3b1c0YlRDNHZHSnZYU3VOSjMtLUR2UzlGZnlqd3p6N2JVd0NpZlMtZDJaMzRmYWRpenhpdUljOWdVcXZfQXFLTkxqU0R6WmxUczE0QmZyTUlZQ3FadEQ4c0VwUTk0NFR1aHVJT1FSQmVWU2lH?oc=5) |
 | 2026-11-22 | NVIDIA Robotics |  |  | [link](https://news.google.com/rss/articles/CBMidkFVX3lxTE1IbWJob3hvWTZuUDRrRXFpZ2phdjVSWllyTmpLN2VSMlR0MV9NaExQVjJ3cHdlVUQ0czI1Y09HM256ZWY4QVhUZ3VLbUFBSTN1RU1GLVdENTdIcmNvSzlibnluYTlHUFc3b2M1TGRWTjNTeXNNZmc?oc=5) |
+| 2026-11-19 | Agility Robotics |  |  | [link](https://news.google.com/rss/articles/CBMitAFBVV95cUxNQXVuR1R2LU9GdzNIM29heUxTZGNNZ3dNVHdiZ1Y4WFpVQ1hmQk9pbUhWbENQUjN4UTB2RVE3RnRDM05yWHdKaFlxZHZhS2RkNFpGVFFoTEVTZU9rMVpDbWZ0aDFIbmtlTjZZdG00VU82U3pLMlB3SHFGY3VyZEsxZnpjMjNsWE9JdUhGeFg2S19aYkV3X250SDRaZWN3R2xZME5WZjk4VGpjSk90Y2wzZHpVaG0?oc=5) |
 | 2026-11-12 | Figure AI |  |  | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXNIUG1VRllocjk2WS1uQWpyeTZkWW1hR05mWkVXY2p2ek5Pa2d2X3NqZ1RKaG1OLVFvNktKdWFoZE12N0l3M1dYYUQ1d0VDVXN4MDlPSWRMaGl0SXZsNnpJRU9xMHFoX0NtRm95OHJMNmpsWmlhTVBJWDd3dU5ZTXdyeF93OWpfa2Zudw?oc=5) |
 | 2026-11-12 | NVIDIA Robotics |  |  | [link](https://news.google.com/rss/articles/CBMie0FVX3lxTE1pcHI4ZEpOTlNCZWhtdk4wcjU0S1JRUkFGVG5hYkJKUldvdWM3MXVZZ1ZWSjVsVjFYWmRrclRDNXM5dGhqa0w1c1NpdnRrTHI3UEVvZ2VMUFcwUW5oWHlCVDNud0ZVcUNuUlR6clBYYURrVnN5TFMwWnNoYw?oc=5) |
-| 2026-11-11 | Agility Robotics |  |  | [link](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWFY5Z2pNTXBneGdERERGbUxuNnRIa2hOVEUwMWZHOXpyVkJlVF9HcWNQM1lteXZ3d1E3WTBpUWRqZEdueVlQSWd5eng2UGRpV0pOODZWN3kyTE9GN3ZQY0R3bVJTdzdrcjJJX2s3M0dzREFjR19FTklfWjEzRmVaNGFCM0NnMUdRMWtoaXNoMkY5YU5kNENuaDd3VEpoZnZNSFk5QTZGS1drZXFkYkFGR1M0UE85dzA0c1NjcFRuaUpiVU82X2hOT2RiU1VoNmFITkNjT2hoZkJZS1prMWtEVkpuYw?oc=5) |
 | 2026-11-08 | Agility Robotics |  |  | [link](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ2xEOEU1Q2xoZnQ0WWVwUjljRDA2QVNFQlBhUGN5ZDdqSUsyamFtZnNqX1BjMmdJdkZ3UFdQR3l4Ukd6UU5PZGxnaVY5bXdIT0VqTGVWY2EzekFfYUQ4VUhfYzlXNXZ0NTJMN1JEczNxbmVIZjVfR3Fkdk8wa2d2RXJYYmtnQVgyd2FyRFJkQzRBVTQyZmJtRWV4OFJQZGM?oc=5) |
-| 2026-11-05 | Agility Robotics |  |  | [link](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUU5SZUNqV1pBT2E3RU1QR0ExS2w1SUszaGpOckxzODVOZFJZR0xQVUhqNUViS0VTWFpGNzNQdXBBVC13Zmw0bWlfNTZRc2ZjMC1vNUtiR1A4ZUFsRDJ0OWJxaGkyMUNSWmQtbXZJUThvUlI5b3FqdHFMSnFZd2U3cC1ZRzlKbEhJZlVQNTcxRHl4WV95enRHdW8taHhFZzBmRzBiV0dqc3R5aDJEdEdLN0tsM2ljT29fRmc?oc=5) |
 
 ## New Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
+| 2026-11-29 | Warsaw startup Lute raises $20 million to teach robots by touch - MLQ.ai | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXVpalpQRTBEWmNCVExwOE95QVRVX1NaTWxFX2lTb21jOVJNMWxrU1VQLWtBaDctTTY2UDl3eXcyWnhDdjhTLUhFMXBEQWZCdmc0Q1c2TGtydDZaaEgtQ1ZlMGhPRE1nU1owUGFkNFM4TWtCZnRuZWR6THlsckFGTS1HZDdZWWFKc2Ew?oc=5) |
 | 2026-11-28 | Embo comes out of stealth with a $110 million seed for robot world models - MLQ.ai | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWVVVdjJPNmlMMWdkZzBKNDhVU2RVTzROTF9sTXBZdm94SFN5VVQ1QU8xZTlEbFZTeFA0NE4xZVd4ZGUzWC1QaEw0YzRidXBid0xMRE54MGJXbHNESmdJUlZNX2c4ZFR0cUREZ2Z3ZE8wNTExZ0ZWNnpZN29mQzd3bDVWNllmb1YxSFBzVWFDZWJXd0ZkWVdKaw?oc=5) |
 | 2026-11-27 | Lute Raises $20M in Funding to Develop Touch-Based AI Models for Robots - AI Insider | physical ai startup | [link](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYlBsT2xtb3BNaHFsaHBKSkRRNVBmQldzbl9QR0NGdDUxWkV4dTY3MnNnQzJBYzRaRVpTZ2g3MDhPNFl2ZHdITldNZGlueHZiRW9ZYTVjbGlCWmliYkljX3ZvMVdTX2JnY25IdENNa2RPeWdBekY2VTIydkc1NE10RXo4NGRIcDFWN3lBSnZleFRPSE9Ja3BQcHlZM3FqVUxwa2paUlNZR0NFVG1E?oc=5) |
 | 2026-11-27 | Lute’s CEO calls touch ‘the missing signal’ as it raises $20M - The Next Web | physical ai startup | [link](https://news.google.com/rss/articles/CBMidEFVX3lxTE9EZ0VkdzdvSzFiU2xsZm9sWGRGRlFJR1dScHptakItRGF6cjltcEp4MlBnWFFjUmRxbVlOZnZKS282MVFMaWdsRkgxZk9oUlh2U0NneldZM2RNVTFBWU1BWnV0VU5RR29DM2I2dE9XcGw4NW00?oc=5) |
-| 2026-11-27 | He Built a Robot at 12! Now He Runs an AI Startup - The Better India | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMilgFBVV95cUxQd1FTNTUyeWtOOTNzVk02ZEV1aWd1ZGxhbkZoNllwRk1yeXlSbUs2WU9UOFNqOFR6NUZHM2FnTWFLR3BwRzA2em1iT1dzRnF3U0pwY3hmeHdoWjF5M3hvS2VjY1p5SUxzQjludWswZXJfYmNYM3d5R0RJMFhXNXNCZ1liOUppdTVhVkwxLUxWZGJGcnBPN2fSAZsBQVVfeXFMT3FIWXcwMHNJZTRCYzZZWTdVNTJKaFhySkMyX29iTnItQkZsWkxGNVd0UTNvM0dQTVV3RWQ2US1JbWxSbnIxeUNxcHNtdzM2WHlMZWJ1ekFwYkdEeGxadUhWWF9oQk1iN1g4MkUyWWlrelBqbzhqaTJJUTItZEpkRGtvNklzRHhGYi00T3hpVHd1akdlZVl3V1RBS0E?oc=5) |
-| 2026-11-27 | Eric Trump-Backed Robot Startup’s Employees Lose Health Insurance After Weeks Without Pay as Company Scrambles for $150 Million Lifeline: Report - Yahoo Finance | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMilwFBVV95cUxQT01vZUc4LUtVcGZSNTd4d3VnZTRVdFRVVkZmSkwtdjh4TXJVVVNPZFhlbHNOYlBrQ1JxV01UeUQwdUpHaTg2RHhLZjVCeWZ1ZGlvMHVtRXdSV1Nhd3dZMzFuV3Z2RlhrTHlRWHV6azg1VV83cXd1bWQwZWlYbkVhTV8tWFVRSmlSYmoxYlZTMmt1a2xBaEpB?oc=5) |
 | 2026-11-26 | Lute Raises $20M to Build Touch-Based AI for Robots - The Recursive | physical ai startup | [link](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUltYUdhWDRYMWtMTjZYUjdKa3ZpdnJNckF1ZU5lSjdVaENvZFBmRVZZWEkwVU1GV0NfMzlLZnJGcTJRSTE3TGhDYWN5RVRBM2FOUHNSYXdnWnJCSktzYWdCMVpMV0Y4X1ZLRjNxRVBaVVlEYm0yMGFNaWZGcVROZnVQUWdsUEx1aHlrSXFhT1U4aW1HRWEwbE93ZzZIbFRVSVR1ZGhNbXg0UGlaT2M4TUJyN001T1FmOXc?oc=5) |
 | 2026-11-26 | Lute raises $20 million to give robots a sense of touch - Robotics & Automation News | physical ai startup | [link](https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUhLQnYxQkluZmdRM0NrMTJCX3Fja3VnUVZ4dXo4ejhBckg1V3FJbVRVSElIUFZqUXo4VVRkYWFQQ3E0NThxMW9jR2JZMlVoTzUzOFZHb0FjVFNzTG1vUFRsQ2hIT3Q4cVdfRjBKUkZoWFdMcnhqNjRyOUFIRDNGU0J4WU1JRlBpcC12Zk5XOU5PbGFKVkp2cl9mUE1RNzBFc091X3BLX0NOU3V5TUwtNQ?oc=5) |
 | 2026-11-26 | XPeng Sets a 2027 Release for Its IRON Humanoid Robot but Names No Price - Startup Fortune | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2Q4MTg1dWVOZWxEM3VWS3dFakZTVlBzamJRMHdTTkJaUHUwVlRzeUZfRmFnN250NHVDTHRFNzZxWjRfTWctRDBTSEdzeS1rbF9yV2lKTlRUTERZcmRseHhCWXNNSDI1MzZuc2haLWJfWFZ2bC0xMm93bUNJbkE1WURBelpKbFhaTjlUWnBBTzJJRVAtSDBMLThzWWlTeTJWbVE?oc=5) |
 | 2026-11-25 | Lute Raises $20M Across Pre-Seed and Seed to Scale Physical AI - Unite.AI | physical ai startup | [link](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmUtM2xCNVhDYnptWkliZWhwdUNIZGQtbTF4cW1PLWlXcENYUjBSRWh2Mjg4b2ozZWJBa24zLVh1Z0JreHpxSDNwMGFWT3B5ZklKUXZkSVNwbU5rUXRiTWN3VTlwX24xYzVVRW15cmxWc21kcndOeTl0bDNZVWU0WEVsN3RJQV9zRGgw?oc=5) |
 | 2026-11-25 | Lakshya Aerotech Raises ₹2.5 Crore Seed for Physical AI - shattered.io | physical ai startup | [link](https://news.google.com/rss/articles/CBMihAFBVV95cUxOOWlTN3YwbUpWM2Z5clA3cHVaSmtsV2o5bW9PNWNGcXhRaG81ZHM1QVNUeElYQnA0ZzR0OVBVWHZHdHM4R3NLU2xYelVKRlBnZk1Ud1dqdEQ5SXl5LS1CUHFEVDktWU5yMHFobW1FRlA2QmdmazgtMmtqRVJkcmJXVnRmMWk?oc=5) |
+| 2026-11-25 | Robotics startup hits $1.6 billion valuation amid China funding slowdown - TechTarget | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMirwFBVV95cUxOeUtua1lWYnV5UVdKcHFTQWRvMThVZlhpVnJrS1BiSE9IVk9KY3NkR2VIUEdHS29tZEVVTURPbUpjTnp5WnUtMmpYY2RxWm1QaXZENmpTT2RldEJNM2tkNGF4NjdVM2E2WktEM1kxSUN1ZWY1SW9GTVZtTkJqeHNGUEpHTTFwUXVFVHZVMUlyVS16U0hSTXYzWm9xVFZjOE5JaDBGal9KWVNkYlNveS1F?oc=5) |
 
 ## Jobs
 | Posted | Title | Company | Location | URL |
