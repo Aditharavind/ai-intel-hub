@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-11-28 18:37 UTC
+Generated: 2026-11-29 00:06 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,11 +14,11 @@ Generated: 2026-11-28 18:37 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85069 | 34027.7 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 64254 | 25701.7 | [link](https://github.com/commaai/openpilot) |
+| Developer-Y/cs-video-courses | 85085 | 34034.1 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 64257 | 25702.9 | [link](https://github.com/commaai/openpilot) |
 | NaiboWang/EasySpider | 44810 | 17924.1 | [link](https://github.com/NaiboWang/EasySpider) |
 | AtsushiSakai/PythonRobotics | 30993 | 12397.3 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30326 | 12130.5 | [link](https://github.com/harvard-edge/cs249r_book) |
+| harvard-edge/cs249r_book | 30328 | 12131.3 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
@@ -41,8 +41,8 @@ Generated: 2026-11-28 18:37 UTC
 ## Most Active Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
-| 2026-11-28 | Embo comes out of stealth with a $110 million seed for robot world models - MLQ.ai | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWVVVdjJPNmlMMWdkZzBKNDhVU2RVTzROTF9sTXBZdm94SFN5VVQ1QU8xZTlEbFZTeFA0NE4xZVd4ZGUzWC1QaEw0YzRidXBid0xMRE54MGJXbHNESmdJUlZNX2c4ZFR0cUREZ2Z3ZE8wNTExZ0ZWNnpZN29mQzd3bDVWNllmb1YxSFBzVWFDZWJXd0ZkWVdKaw?oc=5) |
 | 2026-11-27 | Lute Raises $20M in Funding to Develop Touch-Based AI Models for Robots - AI Insider | physical ai startup | [link](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYlBsT2xtb3BNaHFsaHBKSkRRNVBmQldzbl9QR0NGdDUxWkV4dTY3MnNnQzJBYzRaRVpTZ2g3MDhPNFl2ZHdITldNZGlueHZiRW9ZYTVjbGlCWmliYkljX3ZvMVdTX2JnY25IdENNa2RPeWdBekY2VTIydkc1NE10RXo4NGRIcDFWN3lBSnZleFRPSE9Ja3BQcHlZM3FqVUxwa2paUlNZR0NFVG1E?oc=5) |
 | 2026-11-27 | Lute’s CEO calls touch ‘the missing signal’ as it raises $20M - The Next Web | physical ai startup | [link](https://news.google.com/rss/articles/CBMidEFVX3lxTE9EZ0VkdzdvSzFiU2xsZm9sWGRGRlFJR1dScHptakItRGF6cjltcEp4MlBnWFFjUmRxbVlOZnZKS282MVFMaWdsRkgxZk9oUlh2U0NneldZM2RNVTFBWU1BWnV0VU5RR29DM2I2dE9XcGw4NW00?oc=5) |
 | 2026-11-27 | Eric Trump-Backed Robot Startup’s Employees Lose Health Insurance After Weeks Without Pay as Company Scrambles for $150 Million Lifeline: Report - Yahoo Finance | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMilwFBVV95cUxQT01vZUc4LUtVcGZSNTd4d3VnZTRVdFRVVkZmSkwtdjh4TXJVVVNPZFhlbHNOYlBrQ1JxV01UeUQwdUpHaTg2RHhLZjVCeWZ1ZGlvMHVtRXdSV1Nhd3dZMzFuV3Z2RlhrTHlRWHV6azg1VV83cXd1bWQwZWlYbkVhTV8tWFVRSmlSYmoxYlZTMmt1a2xBaEpB?oc=5) |
 | 2026-11-26 | Lute Raises $20M to Build Touch-Based AI for Robots - The Recursive | physical ai startup | [link](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUltYUdhWDRYMWtMTjZYUjdKa3ZpdnJNckF1ZU5lSjdVaENvZFBmRVZZWEkwVU1GV0NfMzlLZnJGcTJRSTE3TGhDYWN5RVRBM2FOUHNSYXdnWnJCSktzYWdCMVpMV0Y4X1ZLRjNxRVBaVVlEYm0yMGFNaWZGcVROZnVQUWdsUEx1aHlrSXFhT1U4aW1HRWEwbE93ZzZIbFRVSVR1ZGhNbXg0UGlaT2M4TUJyN001T1FmOXc?oc=5) |
+| 2026-11-26 | Lute raises $20 million to give robots a sense of touch - Robotics & Automation News | physical ai startup | [link](https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUhLQnYxQkluZmdRM0NrMTJCX3Fja3VnUVZ4dXo4ejhBckg1V3FJbVRVSElIUFZqUXo4VVRkYWFQQ3E0NThxMW9jR2JZMlVoTzUzOFZHb0FjVFNzTG1vUFRsQ2hIT3Q4cVdfRjBKUkZoWFdMcnhqNjRyOUFIRDNGU0J4WU1JRlBpcC12Zk5XOU5PbGFKVkp2cl9mUE1RNzBFc091X3BLX0NOU3V5TUwtNQ?oc=5) |

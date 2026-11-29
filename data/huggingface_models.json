@@ -1,5 +1,23 @@
 [
   {
+    "model": "resoLve111/hyvla_robotwin_umi_rand100_seed0",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/resoLve111/hyvla_robotwin_umi_rand100_seed0",
+    "date": "2026-11-28",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "resoLve111/hyvla_robotwin_umi_rand50_seed0",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/resoLve111/hyvla_robotwin_umi_rand50_seed0",
+    "date": "2026-11-28",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
     "model": "brendawest/work-robotics-vision-language",
     "downloads": 0,
     "likes": 0,
@@ -54,15 +72,6 @@
     "score": 0.1
   },
   {
-    "model": "resoLve111/hyvla_robotwin_umi_rand100_seed0",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/resoLve111/hyvla_robotwin_umi_rand100_seed0",
-    "date": "2026-11-28",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
     "model": "zimplex/roboturn-pear-rl-lr1e6-b32-20261119",
     "downloads": 38,
     "likes": 0,
@@ -99,6 +108,51 @@
     "score": 277.1
   },
   {
+    "model": "Nagi-ovo/rc-vla-pi05",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Nagi-ovo/rc-vla-pi05",
+    "date": "2026-11-28",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "SamerAyyad/VLA_Samer_26.11.2026_100eps_policy_Pi05",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/SamerAyyad/VLA_Samer_26.11.2026_100eps_policy_Pi05",
+    "date": "2026-11-28",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "vikkash27/reality-check-learned-vla",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/vikkash27/reality-check-learned-vla",
+    "date": "2026-11-28",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "Yingxu12/vla-ckpt-single",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Yingxu12/vla-ckpt-single",
+    "date": "2026-11-28",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "SamerAyyad/VLA_Samer_26.11.2026_100eps_policy_Pi0",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/SamerAyyad/VLA_Samer_26.11.2026_100eps_policy_Pi0",
+    "date": "2026-11-28",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
     "model": "Yingxu12/vla-ckpt-atomic10",
     "downloads": 0,
     "likes": 0,
@@ -113,7 +167,7 @@
     "likes": 0,
     "url": "https://huggingface.co/SamerAyyad/VLA_Samer_26.11.2026_100eps_policy_GR00T",
     "date": "2026-11-28",
-    "keyword": "policy",
+    "keyword": "vla",
     "score": 0.1
   },
   {
@@ -162,15 +216,6 @@
     "score": 0.1
   },
   {
-    "model": "xiangxin0923/t2-vla-realworld-all-vrplus-step20000",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/xiangxin0923/t2-vla-realworld-all-vrplus-step20000",
-    "date": "2026-11-28",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
     "model": "BurnyCoder/atlas-mountaincar-world-model",
     "downloads": 13,
     "likes": 0,
@@ -178,15 +223,6 @@
     "date": "2026-11-28",
     "keyword": "world model",
     "score": 4.0
-  },
-  {
-    "model": "JobSeekers/rc-policy-weights",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/JobSeekers/rc-policy-weights",
-    "date": "2026-11-28",
-    "keyword": "policy",
-    "score": 0.1
   },
   {
     "model": "nfc22/realitycheck-policy",
@@ -198,19 +234,55 @@
     "score": 0.1
   },
   {
-    "model": "Zakee47/rc-devin-visionik-policy",
+    "model": "akbarjuraev/sim2real-squad-policy",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/Zakee47/rc-devin-visionik-policy",
+    "url": "https://huggingface.co/akbarjuraev/sim2real-squad-policy",
     "date": "2026-11-28",
     "keyword": "policy",
     "score": 0.1
   },
   {
-    "model": "akbarjuraev/sim2real-squad-policy",
+    "model": "JobSeekers/rc-policy-weights",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/akbarjuraev/sim2real-squad-policy",
+    "url": "https://huggingface.co/JobSeekers/rc-policy-weights",
+    "date": "2026-11-28",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "vikkash27/reality-check-adaptive-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/vikkash27/reality-check-adaptive-policy",
+    "date": "2026-11-28",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "keanucz/realitycheck-joon-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/keanucz/realitycheck-joon-policy",
+    "date": "2026-11-28",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "Shawn404/realitycheck-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Shawn404/realitycheck-policy",
+    "date": "2026-11-28",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "Zakee47/rc-devin-visionik-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Zakee47/rc-devin-visionik-policy",
     "date": "2026-11-28",
     "keyword": "policy",
     "score": 0.1
@@ -241,87 +313,6 @@
     "date": "2026-11-28",
     "keyword": "policy",
     "score": 0.1
-  },
-  {
-    "model": "Emily-Hui-123/Cosmos-Edge-Policy-Task2",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Emily-Hui-123/Cosmos-Edge-Policy-Task2",
-    "date": "2026-11-28",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "Emily-Hui-123/Cosmos-Edge-Policy-Task1",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Emily-Hui-123/Cosmos-Edge-Policy-Task1",
-    "date": "2026-11-28",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "Emily-Hui-123/Cosmos-Edge-Policy-Init",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Emily-Hui-123/Cosmos-Edge-Policy-Init",
-    "date": "2026-11-28",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "Krishnan231/reality-check-policy",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Krishnan231/reality-check-policy",
-    "date": "2026-11-28",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "schaefersch/robotics-vision-language-medium",
-    "downloads": 16,
-    "likes": 0,
-    "url": "https://huggingface.co/schaefersch/robotics-vision-language-medium",
-    "date": "2026-11-27",
-    "keyword": "robotics",
-    "score": 4.9
-  },
-  {
-    "model": "adi2440/kinematic-residual-vla-checkpoints",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/adi2440/kinematic-residual-vla-checkpoints",
-    "date": "2026-11-27",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
-    "model": "SamerAyyad/VLA_Samer_26.11.2026_100eps_policy_XVLA",
-    "downloads": 17,
-    "likes": 0,
-    "url": "https://huggingface.co/SamerAyyad/VLA_Samer_26.11.2026_100eps_policy_XVLA",
-    "date": "2026-11-27",
-    "keyword": "vla",
-    "score": 5.2
-  },
-  {
-    "model": "SamerAyyad/VLA_Samer_22.11.2026_200eps_policy_GR00T",
-    "downloads": 21,
-    "likes": 0,
-    "url": "https://huggingface.co/SamerAyyad/VLA_Samer_22.11.2026_200eps_policy_GR00T",
-    "date": "2026-11-27",
-    "keyword": "vla",
-    "score": 6.4
-  },
-  {
-    "model": "SamerAyyad/VLA_Samer_26.11.2026_100eps_policy_ACT_500k",
-    "downloads": 20,
-    "likes": 0,
-    "url": "https://huggingface.co/SamerAyyad/VLA_Samer_26.11.2026_100eps_policy_ACT_500k",
-    "date": "2026-11-27",
-    "keyword": "vla",
-    "score": 6.1
   },
   {
     "model": "ketiyohannes/robot-harness-world-models",
@@ -358,6 +349,15 @@
     "date": "2026-11-27",
     "keyword": "physical ai",
     "score": 0.1
+  },
+  {
+    "model": "schaefersch/robotics-vision-language-medium",
+    "downloads": 16,
+    "likes": 0,
+    "url": "https://huggingface.co/schaefersch/robotics-vision-language-medium",
+    "date": "2026-11-27",
+    "keyword": "robotics",
+    "score": 4.9
   },
   {
     "model": "bryantil/reading-robotics-vision-language",
