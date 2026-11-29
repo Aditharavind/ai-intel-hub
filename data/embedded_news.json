@@ -1,10 +1,31 @@
 [
   {
+    "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
+    "source": "Hackaday",
+    "date": "2026-11-29",
+    "url": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/11/phosphor-board-3d.webp?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Some days you want to break out KiCAD and go an an epic journey of hardware hacking. Other days, you look at the myriad dev kits on the market, and <a class=\"read-more\" href=\"https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/\">&#8230;read more</a>"
+  },
+  {
+    "title": "Copilot Runs on Raspberry Pi, And This Time It’s Local",
+    "source": "Hackaday",
+    "date": "2026-11-29",
+    "url": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"484\" src=\"https://hackaday.com/wp-content/uploads/2021/08/GithubCopilot.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>[Martin Woodward] provides a step-by-step tutorial on getting a functional coding AI model running on a Raspberry Pi 5 equipped with an official AI accelerator add-on. This setup involves no <a class=\"read-more\" href=\"https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/\">&#8230;read more</a>"
+  },
+  {
     "title": "Exploring the Nuts and Bolts of Pinball Machines",
     "source": "Hackaday",
     "date": "2026-11-29",
     "url": "https://hackaday.com/2026/11/28/exploring-the-nuts-and-bolts-of-pinball-machines/",
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/11/pinball.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>If you predate the video game craze, you might remember annoying your parents by spending money on pinball machines. These days, you can play on a computer if you like. <a class=\"read-more\" href=\"https://hackaday.com/2026/11/28/exploring-the-nuts-and-bolts-of-pinball-machines/\">&#8230;read more</a>"
+  },
+  {
+    "title": "The return of the Xenon flash bug – Radxa Dragon Q8B edition",
+    "source": "CNX Software",
+    "date": "2026-11-29",
+    "url": "https://www.cnx-software.com/2026/11/29/the-return-of-the-xenon-flash-bug-radxa-dragon-q8b-edition/",
+    "summary": "<div><img alt=\"Radxa Dragon Q8B Xenon Flash bug\" class=\"attachment-medium size-medium wp-post-image\" height=\"517\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/11/Radxa-Dragon-Q8B-Xenon-Flash-bug-720x517.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>As I&#8217;m reviewing the Radxa Dragon Q8B single board computer, I noticed the board would hang (black screen, no SSH access) every time I took a photo with my DSLR camera. Let&#8217;s investigate. After running sbc-bench.sh on the board successfully, I switched to the glmark2-es2-wayland 3D graphics benchmark. It ran well for a while, but I noticed the board would just hang after a while&#8230; I initially thought the graphics stack in the Armbian image might have an issue. I gave up and opened the CNX Software website in Chromium to take a photo for the review, and the board hung again right when I took a photo. I thought to myself there must definitely be an issue with the graphics stack, as the board was even unstable while browsing. But then, my brain finally woke up, and I had a &#8220;wait a minute!&#8221; moment. So I power-cycled the board [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/11/29/the-return-of-the-xenon-flash-bug-radxa-dragon-q8b-edition/\">The return of the Xenon flash bug &#8211; Radxa Dragon Q8B edition</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "FARTing Packets Over the Mountains with LinHT SDR",
@@ -33,20 +54,6 @@
     "date": "2026-11-28",
     "url": "https://hackaday.com/2026/11/28/robot-jellyfish-swims-on-solar-power/",
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/11/I-Built-a-Robotic-Jellyfish-26-40-screenshot-1.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Jellyfish are fun, gloopy creatures that have a unique swimming style very much of their own. [Robert Skinner] has managed to emulate the vibes of these unique creatures with a <a class=\"read-more\" href=\"https://hackaday.com/2026/11/28/robot-jellyfish-swims-on-solar-power/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Who Resurrected the Electric Car?",
-    "source": "Hackaday",
-    "date": "2026-11-28",
-    "url": "https://hackaday.com/2026/11/28/who-resurrected-the-electric-car/",
-    "summary": "<div><img alt=\"A dark green two door coupe sits in the center of an auto garage with its hood open. Two men stand on either side of it while another sits inside testing the vehicle. A pair of shoes sit on the floor next to the door.\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/11/EV1-V212.jpeg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>There are a few cars that serve as touchstones of the state-of-the-art, even if they weren&#8217;t necessarily a commercial success. Some only survive as memories, but a restored EV1 has <a class=\"read-more\" href=\"https://hackaday.com/2026/11/28/who-resurrected-the-electric-car/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Repurposing Lava Lamps To Cook Dinner",
-    "source": "Hackaday",
-    "date": "2026-11-28",
-    "url": "https://hackaday.com/2026/11/27/repurposing-lava-lamps-to-cook-dinner/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/11/Can-I-cook-Thanksgiving-dinner-with-lava-lamps_-9-10-screenshot.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Should you cook anything with a lava lamp? Probably not. Can you? Well, [Nate Scovill] seemed to think he could, and he set out to demonstrate just that. From the <a class=\"read-more\" href=\"https://hackaday.com/2026/11/27/repurposing-lava-lamps-to-cook-dinner/\">&#8230;read more</a>"
   },
   {
     "title": "VZMORE iX9 Max mini PC review – Part 3: Ubuntu 26.04 Linux",
@@ -369,13 +376,6 @@
     "date": "2026-11-24",
     "url": "https://www.cnx-software.com/2026/11/24/st-vl53lb-is-the-smallest-flightsense-tof-ranging-sensor-at-just-4-0-x-1-8-x-1-0-mm/",
     "summary": "<div><img alt=\"ST VL53LB smallest ToF sensor\" class=\"attachment-medium size-medium wp-post-image\" height=\"524\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/11/ST-VL53LB-smallest-ToF-sensor-720x524.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>STMicroelectronics has just introduced the VL53LB (VL53LBCA), its smallest Time-of-Flight (ToF) ranging sensor, part of the FlightSense portfolio, with a size of just 4.0 × 1.8 × 1.0 mm. Like the earlier VL53L0X and VL53L1X models, it&#8217;s a single-zone ToF sensor featuring a 940 nm invisible vertical-cavity surface-emitting laser (VCSEL), but it offers a longer range of up to 8 meters and supports multi-object detection. It&#8217;s 30% smaller than the previous generation (VL53L3) and consumes just 50 µW in ULP mode, which makes it ideal for smartphones and space-constrained robotics and industrial systems. ST VL53LB key features and specifications: Low-power microcontroller running digital firmware Emitter &#8211; 940 nm invisible vertical-cavity surface-emitting laser (VCSEL) and its analog driver Distance ranging Histogram-based technology, with the possibility to output distance and raw histograms from the chip Detection Range 5mm up to 8+ m with up to 1% accuracy Longer range in dark room [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/11/24/st-vl53lb-is-the-smallest-flightsense-tof-ranging-sensor-at-just-4-0-x-1-8-x-1-0-mm/\">ST VL53LB is the smallest FlightSense ToF ranging sensor at just 4.0 × 1.8 × 1.0 mm</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
-  },
-  {
-    "title": "TinyWifiDongle Arduino library turns ESP32-S3 and Raspberry Pi Pico 2 W boards into USB WiFi adapters",
-    "source": "CNX Software",
-    "date": "2026-11-24",
-    "url": "https://www.cnx-software.com/2026/11/24/tinywifidongle-arduino-library-turns-esp32-s3-and-raspberry-pi-pico-2-w-boards-into-usb-wifi-adapters/",
-    "summary": "<div><img alt=\"TinyWifiDongle Arduino library turns ESP32 S3 and Raspberry Pi Pico 2 W boards into USB WiFi adapters\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/11/TinyWifiDongle-Arduino-library-turns-ESP32-S3-and-Raspberry-Pi-Pico-2-W-boards-into-USB-WiFi-adapters-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>TinyWifiDongle open-source Arduino library turns ESP32-S2/S3 and Raspberry Pi Pico W/2 W boards into USB WiFi adapters. The library uses USB CDC-NCM (Network Control Model) to provide network connectivity to Linux, macOS, and Windows 11 computers without installing additional drivers. The library implements a transparent Layer-2 bridge between the MCU&#8217;s WiFi and USB interfaces, allowing the connected computer to get an IP address directly from the router via DHCP, without NAT or a separate network. It supports hard-coded WiFi credentials or browser-based configuration and achieves approximately 5 Mbps on the ESP32-S3 and 2 Mbps on the Pico 2 W in the developer&#8217;s tests. TinyWifiDongle overview: Supported hardware ESP32-S3 and ESP32-S2 with native USB-OTG support; tested on ESP32-S3 Raspberry Pi Pico 2 W (RP2350) and Pico W (RP2040); tested on Pico 2 W ESP32-P4 (+ESP32-C6) support is experimental, with USB networking not yet tested USB networking – USB CDC-NCM using TinyUSB [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/11/24/tinywifidongle-arduino-library-turns-esp32-s3-and-raspberry-pi-pico-2-w-boards-into-usb-wifi-adapters/\">TinyWifiDongle Arduino library turns ESP32-S3 and Raspberry Pi Pico 2 W boards into USB WiFi adapters</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "Arrow and Seco Expand Partnership to Accelerate Industrial Edge AI Adoption",
