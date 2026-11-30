@@ -1,5 +1,33 @@
 [
   {
+    "title": "ESP32-Powered Alarm Clock Gets A Comprehensive 2.0 Upgrade",
+    "source": "Hackaday",
+    "date": "2026-11-30",
+    "url": "https://hackaday.com/2026/11/29/esp32-powered-alarm-clock-gets-a-comprehensive-2-0-upgrade/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"449\" src=\"https://hackaday.com/wp-content/uploads/2026/11/2086151793988155039-e1795676494595.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>[Mike Gassman] had an alarm clock, but his wife didn&#8217;t like the brightness or the sound. Thus, he set about building a more suitable replacement to fit his needs. The <a class=\"read-more\" href=\"https://hackaday.com/2026/11/29/esp32-powered-alarm-clock-gets-a-comprehensive-2-0-upgrade/\">&#8230;read more</a>"
+  },
+  {
+    "title": "Hackaday Links: November 29, 2026",
+    "source": "Hackaday",
+    "date": "2026-11-30",
+    "url": "https://hackaday.com/2026/11/29/hackaday-links-november-29-2026/",
+    "summary": "<div><img alt=\"Hackaday Links Column Banner\" class=\"attachment-large size-large wp-post-image\" height=\"430\" src=\"https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Back in 2022, NASA put the Double Asteroid Redirection Test (DART) spacecraft on a collision course with Dimorphos to determine if humanity had the ability to redirect the trajectory of <a class=\"read-more\" href=\"https://hackaday.com/2026/11/29/hackaday-links-november-29-2026/\">&#8230;read more</a>"
+  },
+  {
+    "title": "pico6502 board replaces MOS 6502 DIP processor with RP2350B MCU, adds virtual storage and networking via ESP32-S3",
+    "source": "CNX Software",
+    "date": "2026-11-30",
+    "url": "https://www.cnx-software.com/2026/11/30/pico6502-board-replaces-mos-6502-dip-processor-with-rp2350b-mcu-adds-virtual-storage-and-networking-via-esp32-s3/",
+    "summary": "<div><img alt=\"pico6502 v2.3a board (top and bottom view)\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/11/pico6502-v2.3a-board-top-and-bottom-view-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>The pico6502 is a Raspberry Pi RP2350B and ESP32-S3-based emulator board that plugs directly into a 40-pin CPU socket of vintage computers like the BBC Micro and Apple I and emulates the original 6502 DIP-40 processor. The RP2350B uses its PIO state machines to replicate the timing and behavior of the original processor&#8217;s bus signals, while the ESP32-S3 handles networking, storage, and web-based configuration. The board also adds other features like virtual floppy and hard disk drives, cassette emulation, banked ROM/RAM, Econet networking over IP, and a browser-based management interface accessible over USB or WiFi. The developer reports that the board achieves 97% of the performance of an original 2 MHz 6502 in physical mode and over three times its performance in virtual mode on a BBC Model B. pico6502 v2.3b specifications: MCU – Raspberry Pi RP2350B CPU – Dual-core Arm Cortex-M33 CPU @ 150 MHz (overclocked up to 340 MHz [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/11/30/pico6502-board-replaces-mos-6502-dip-processor-with-rp2350b-mcu-adds-virtual-storage-and-networking-via-esp32-s3/\">pico6502 board replaces MOS 6502 DIP processor with RP2350B MCU, adds virtual storage and networking via ESP32-S3</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "Ed Looks For Wriggle-Room",
+    "source": "Electronics Weekly",
+    "date": "2026-11-30",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-looks-for-wriggle-room-2026-11/",
+    "summary": "<p>The Prime Minister puts me on the spot at this week’s Cabinet, looking across  the table at me saying “Secretary of State for Commerce, what benefits would there be for [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-looks-for-wriggle-room-2026-11/\">Ed Looks For Wriggle-Room</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
     "title": "How to Safely Add a Charge Port to Your Human",
     "source": "Hackaday",
     "date": "2026-11-29",
@@ -35,20 +63,6 @@
     "summary": "<div><img alt=\"A powered, red laser diode is mounted in a grey 3D-printed housing. Another plastic mount is mounted on a linear rail in front of the diode. Electronic components, including two breadboards, surround the setup.\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/11/single_diode_interferometer.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>For measuring extremely small displacements, there’s no substitute for an interferometer: these instruments use interference between two beams of light to track shifts in optical path length, reaching resolutions measured <a class=\"read-more\" href=\"https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/\">&#8230;read more</a>"
   },
   {
-    "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
-    "source": "Hackaday",
-    "date": "2026-11-29",
-    "url": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/11/phosphor-board-3d.webp?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Some days you want to break out KiCAD and go an an epic journey of hardware hacking. Other days, you look at the myriad dev kits on the market, and <a class=\"read-more\" href=\"https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Copilot Runs on Raspberry Pi, And This Time It’s Local",
-    "source": "Hackaday",
-    "date": "2026-11-29",
-    "url": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"484\" src=\"https://hackaday.com/wp-content/uploads/2021/08/GithubCopilot.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>[Martin Woodward] provides a step-by-step tutorial on getting a functional coding AI model running on a Raspberry Pi 5 equipped with an official AI accelerator add-on. This setup involves no <a class=\"read-more\" href=\"https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/\">&#8230;read more</a>"
-  },
-  {
     "title": "The return of the Xenon flash bug – Radxa Dragon Q8B edition",
     "source": "CNX Software",
     "date": "2026-11-29",
@@ -61,6 +75,13 @@
     "date": "2026-11-29",
     "url": "https://blog.adafruit.com/2026/11/29/adafruit-weekly-editorial-round-up-control-wled-with-an-xbox-controller-usb-host-microphone-recorder-for-metro-esp32-p4-and-more/",
     "summary": "Catch up with us on the blog, in the Adafruit Learning System, and on YouTube. BLOG ⌨️ Happy Thanksgiving 2026! LEARN 🤖 Control WLED with an Xbox Controller YOUTUBE ▶️ USB Host Microphone Recorder for Metro ESP32-P4 New nEw NEWs From Adafruit is an email newsletter sent out once a week to subscribers only. It [&#8230;]"
+  },
+  {
+    "title": "LED Snowboard with Motion-Reactive Animation #AdafruitLearnSystem",
+    "source": "Adafruit",
+    "date": "2026-11-29",
+    "url": "https://blog.adafruit.com/2026/11/29/led-snowboard-with-motion-reactive-animation-adafruitlearnsystem/",
+    "summary": "Build a weather-proof LED snowboard with animated lights and motion reactive modes and ride the slopes in style this winter! This guide from the Adafruit learn system will have you shredding down the slopes this season with your own custom motion-reactive LED snowboard. This tutorial includes CircuitPython sample code with 8 different layered LED animation [&#8230;]"
   },
   {
     "title": "The Python on Microcontrollers Newsletter: subscribe for free",
@@ -189,13 +210,6 @@
     "summary": "<p>UK Quantum Computing funding has raised $621M raised  so far this year,  says Tracxn Technologies, 4.8x the $129M raised in 2025. Two Late Stage rounds contributed $510M in 2026 YTD, [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/uk-quantum-conpanies-have-raised-621m-this-year-2026-11/\">UK quantum companies have raised $621m this year</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
-    "title": "Smartphone units will not regain last year’s level until 2030",
-    "source": "Electronics Weekly",
-    "date": "2026-11-27",
-    "url": "https://www.electronicsweekly.com/news/business/smart-phone-market-to-fall-14-this-year-6-next-year-2026-11/",
-    "summary": "<p>The smartphone market is forecast to decline 13.9% ToT in 2026 and 6% in 2027,  says Counterpoint Research. The rise in component costs, reduced availability of economically viable lower-priced devices [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/smart-phone-market-to-fall-14-this-year-6-next-year-2026-11/\">Smartphone units will not regain last year’s level until 2030</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
     "title": "Play GTA VI Remotely with Raspberry Pi? #piday #raspberrypi",
     "source": "Adafruit",
     "date": "2026-11-27",
@@ -322,13 +336,6 @@
     "summary": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no [&#8230;]"
   },
   {
-    "title": "From the Adafruit Learn System: Thanksgiving Robotic Turkey Hand",
-    "source": "Adafruit",
-    "date": "2026-11-25",
-    "url": "https://blog.adafruit.com/2026/11/25/from-the-adafruit-learn-system-thanksgiving-robotic-turkey-hand/",
-    "summary": "This project expands upon the well-worn technique of using a hand tracing to make a turkey, but adapts it to create a moving, talking, interactive piece of Thanksgiving art. Check out the learn guide and make your own before guests arrive!"
-  },
-  {
     "title": "Indium Corporation Showcases Next-Gen AI Power Electronics Solutions at EPTC 2026",
     "source": "EE Journal",
     "date": "2026-11-25",
@@ -369,13 +376,6 @@
     "date": "2026-11-25",
     "url": "https://www.eejournal.com/article/it-had-to-happen-agentic-ai-for-analog-design/",
     "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"150\" src=\"https://www.eejournal.com/wp-content/uploads/2026/11/max-0535-image-for-home-page-chipnexus-300x150.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"300\" />I’m sorry, but before we hurl ourselves into the fray with gusto and abandon, I feel a wave of reminiscence wending its way towards us. This will be nostalgia at its finest, so make sure you’re appropriately attired. Way back in the mists of time, during the 1940s, 1950s, and 1960s, much of the electronics [&#8230;]"
-  },
-  {
-    "title": "ST VL53LB is the smallest FlightSense ToF ranging sensor at just 4.0 × 1.8 × 1.0 mm",
-    "source": "CNX Software",
-    "date": "2026-11-24",
-    "url": "https://www.cnx-software.com/2026/11/24/st-vl53lb-is-the-smallest-flightsense-tof-ranging-sensor-at-just-4-0-x-1-8-x-1-0-mm/",
-    "summary": "<div><img alt=\"ST VL53LB smallest ToF sensor\" class=\"attachment-medium size-medium wp-post-image\" height=\"524\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/11/ST-VL53LB-smallest-ToF-sensor-720x524.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>STMicroelectronics has just introduced the VL53LB (VL53LBCA), its smallest Time-of-Flight (ToF) ranging sensor, part of the FlightSense portfolio, with a size of just 4.0 × 1.8 × 1.0 mm. Like the earlier VL53L0X and VL53L1X models, it&#8217;s a single-zone ToF sensor featuring a 940 nm invisible vertical-cavity surface-emitting laser (VCSEL), but it offers a longer range of up to 8 meters and supports multi-object detection. It&#8217;s 30% smaller than the previous generation (VL53L3) and consumes just 50 µW in ULP mode, which makes it ideal for smartphones and space-constrained robotics and industrial systems. ST VL53LB key features and specifications: Low-power microcontroller running digital firmware Emitter &#8211; 940 nm invisible vertical-cavity surface-emitting laser (VCSEL) and its analog driver Distance ranging Histogram-based technology, with the possibility to output distance and raw histograms from the chip Detection Range 5mm up to 8+ m with up to 1% accuracy Longer range in dark room [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/11/24/st-vl53lb-is-the-smallest-flightsense-tof-ranging-sensor-at-just-4-0-x-1-8-x-1-0-mm/\">ST VL53LB is the smallest FlightSense ToF ranging sensor at just 4.0 × 1.8 × 1.0 mm</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "Arrow and Seco Expand Partnership to Accelerate Industrial Edge AI Adoption",
