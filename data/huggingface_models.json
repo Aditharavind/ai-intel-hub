@@ -1,20 +1,20 @@
 [
   {
-    "model": "resoLve111/hyvla_robotwin_umi_rand100_seed0",
+    "model": "Mengmouxu/JAM-RoboTwin-Base",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/resoLve111/hyvla_robotwin_umi_rand100_seed0",
+    "url": "https://huggingface.co/Mengmouxu/JAM-RoboTwin-Base",
     "date": "2026-11-30",
     "keyword": "robot",
     "score": 0.1
   },
   {
-    "model": "resoLve111/hyvla_robotwin_umi_rand50_seed0",
+    "model": "pollen-robotics/microduck-person-detector",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/resoLve111/hyvla_robotwin_umi_rand50_seed0",
+    "url": "https://huggingface.co/pollen-robotics/microduck-person-detector",
     "date": "2026-11-30",
-    "keyword": "robot",
+    "keyword": "robotics",
     "score": 0.1
   },
   {
@@ -45,28 +45,55 @@
     "score": 0.1
   },
   {
-    "model": "GensPI/Motubrain2.0-RoboTwin2.0",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/GensPI/Motubrain2.0-RoboTwin2.0",
-    "date": "2026-11-30",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "RoboHarness-RL/RoboHarness-RL-Qwen3.5-9B-RoboTwin",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/RoboHarness-RL/RoboHarness-RL-Qwen3.5-9B-RoboTwin",
-    "date": "2026-11-30",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
     "model": "resoLve111/robotwin_dataeff_gr00t_vlln_rand50_seed0_h100",
     "downloads": 0,
     "likes": 0,
     "url": "https://huggingface.co/resoLve111/robotwin_dataeff_gr00t_vlln_rand50_seed0_h100",
+    "date": "2026-11-30",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "ellisjosh/intern-robotics-vision-language",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/ellisjosh/intern-robotics-vision-language",
+    "date": "2026-11-30",
+    "keyword": "robotics",
+    "score": 0.1
+  },
+  {
+    "model": "pollen-robotics/microduck-duck-detector",
+    "downloads": 49,
+    "likes": 1,
+    "url": "https://huggingface.co/pollen-robotics/microduck-duck-detector",
+    "date": "2026-11-30",
+    "keyword": "robotics",
+    "score": 15.0
+  },
+  {
+    "model": "shambhuraje/qwen2.5-0.5b-instruct-no-robots",
+    "downloads": 84,
+    "likes": 2,
+    "url": "https://huggingface.co/shambhuraje/qwen2.5-0.5b-instruct-no-robots",
+    "date": "2026-11-30",
+    "keyword": "robot",
+    "score": 25.7
+  },
+  {
+    "model": "shambhuraje/Llama-3.2-1B-no-robots-GGUF",
+    "downloads": 1185,
+    "likes": 2,
+    "url": "https://huggingface.co/shambhuraje/Llama-3.2-1B-no-robots-GGUF",
+    "date": "2026-11-30",
+    "keyword": "robot",
+    "score": 356.0
+  },
+  {
+    "model": "Noctis12138/pi05-ego16retarget-robot32-v2-30k",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Noctis12138/pi05-ego16retarget-robot32-v2-30k",
     "date": "2026-11-30",
     "keyword": "robot",
     "score": 0.1
@@ -81,21 +108,246 @@
     "score": 0.1
   },
   {
-    "model": "roboterax/Era0-5B-Preview-RoboDojo",
-    "downloads": 252,
-    "likes": 1,
-    "url": "https://huggingface.co/roboterax/Era0-5B-Preview-RoboDojo",
-    "date": "2026-11-30",
-    "keyword": "robot",
-    "score": 75.9
-  },
-  {
-    "model": "isthathuman/RoboTwin-DIF-checkpoints-5000",
+    "model": "DeepCybo/PhysBrain-1.5-VLA-3B-RoboDojo",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/isthathuman/RoboTwin-DIF-checkpoints-5000",
+    "url": "https://huggingface.co/DeepCybo/PhysBrain-1.5-VLA-3B-RoboDojo",
     "date": "2026-11-30",
-    "keyword": "robot",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "Koichi3333/vla-maker-from-cbd",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Koichi3333/vla-maker-from-cbd",
+    "date": "2026-11-30",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "jiankimr/ac-refusal-vla-frozenB-score-crossfit",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/jiankimr/ac-refusal-vla-frozenB-score-crossfit",
+    "date": "2026-11-30",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "jiankimr/ac-refusal-vla-frozenB-score",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/jiankimr/ac-refusal-vla-frozenB-score",
+    "date": "2026-11-30",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "cmrn-vla/rail_loader",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/cmrn-vla/rail_loader",
+    "date": "2026-11-30",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "cmrn-vla/p19f_specimen_scale",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/cmrn-vla/p19f_specimen_scale",
+    "date": "2026-11-30",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "cmrn-vla/rail_shipment",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/cmrn-vla/rail_shipment",
+    "date": "2026-11-30",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "vladshup/drama3-apex-gguf",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/vladshup/drama3-apex-gguf",
+    "date": "2026-11-30",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "Julian2002/ARISE-T5-VLA-PI05",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Julian2002/ARISE-T5-VLA-PI05",
+    "date": "2026-11-30",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "cmrn-vla/cloth_locator_r1",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/cmrn-vla/cloth_locator_r1",
+    "date": "2026-11-30",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "cmrn-vla/loom_vessel_r1",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/cmrn-vla/loom_vessel_r1",
+    "date": "2026-11-30",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "qued02/lingbot-vla-v2-so101-red-pen-2000",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/qued02/lingbot-vla-v2-so101-red-pen-2000",
+    "date": "2026-11-30",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "EmbodiedCity/SAWMAN",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/EmbodiedCity/SAWMAN",
+    "date": "2026-11-30",
+    "keyword": "embodied",
+    "score": 0.1
+  },
+  {
+    "model": "Patriciapat/study-embodied-ai",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Patriciapat/study-embodied-ai",
+    "date": "2026-11-30",
+    "keyword": "embodied",
+    "score": 0.1
+  },
+  {
+    "model": "mws-physical-ai/gr00t-n16-real-synth-checkpoints",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/mws-physical-ai/gr00t-n16-real-synth-checkpoints",
+    "date": "2026-11-30",
+    "keyword": "physical ai",
+    "score": 0.1
+  },
+  {
+    "model": "tonifuc3m/hf_act_policy_so101-three-cams-v0-clean-50k",
+    "downloads": 10,
+    "likes": 0,
+    "url": "https://huggingface.co/tonifuc3m/hf_act_policy_so101-three-cams-v0-clean-50k",
+    "date": "2026-11-30",
+    "keyword": "policy",
+    "score": 3.1
+  },
+  {
+    "model": "open-gigaai/Giga-World-Policy-0.6",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/open-gigaai/Giga-World-Policy-0.6",
+    "date": "2026-11-30",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "k030705/record-test_all_pickplace_act_policy_v2",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/k030705/record-test_all_pickplace_act_policy_v2",
+    "date": "2026-11-30",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "winston-junjie-feng/orange-stressball_20261127_173200_policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/winston-junjie-feng/orange-stressball_20261127_173200_policy",
+    "date": "2026-11-30",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "TommasoL/my_pi05_policy_pick_place",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/TommasoL/my_pi05_policy_pick_place",
+    "date": "2026-11-30",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "BreadTopo/jumper-trace-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/BreadTopo/jumper-trace-policy",
+    "date": "2026-11-30",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "lizuju/r1_icecream_dex1_policy",
+    "downloads": 0,
+    "likes": 1,
+    "url": "https://huggingface.co/lizuju/r1_icecream_dex1_policy",
+    "date": "2026-11-30",
+    "keyword": "policy",
+    "score": 0.3
+  },
+  {
+    "model": "escapebirdy/franka_peg_cam01_zero_state_mtdit_baseframe_policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/escapebirdy/franka_peg_cam01_zero_state_mtdit_baseframe_policy",
+    "date": "2026-11-30",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "escapebirdy/franka_peg_cam0_zero_state_mtdit_baseframe_policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/escapebirdy/franka_peg_cam0_zero_state_mtdit_baseframe_policy",
+    "date": "2026-11-30",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "escapebirdy/dvrk_peg_cam0_zero_state_mtdit_baseframe_policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/escapebirdy/dvrk_peg_cam0_zero_state_mtdit_baseframe_policy",
+    "date": "2026-11-30",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "victorcommonlabs/ecm042-sim-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/victorcommonlabs/ecm042-sim-policy",
+    "date": "2026-11-30",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "escapebirdy/franka_peg_cam1_zero_state_mtdit_baseframe_policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/escapebirdy/franka_peg_cam1_zero_state_mtdit_baseframe_policy",
+    "date": "2026-11-30",
+    "keyword": "policy",
     "score": 0.1
   },
   {
@@ -108,256 +360,40 @@
     "score": 4.7
   },
   {
-    "model": "GensPI/Motubrain2.0-VLABench",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/GensPI/Motubrain2.0-VLABench",
-    "date": "2026-11-30",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
-    "model": "vladfi/phillip-models",
-    "downloads": 0,
-    "likes": 1,
-    "url": "https://huggingface.co/vladfi/phillip-models",
-    "date": "2026-11-30",
-    "keyword": "vla",
-    "score": 0.3
-  },
-  {
-    "model": "Yuyang-z/rwm-robodojo-policy",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Yuyang-z/rwm-robodojo-policy",
-    "date": "2026-11-30",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "tanaysingh1/click-policy-v5",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/tanaysingh1/click-policy-v5",
-    "date": "2026-11-30",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "tanaysingh1/click-policy-v3",
-    "downloads": 41,
-    "likes": 0,
-    "url": "https://huggingface.co/tanaysingh1/click-policy-v3",
-    "date": "2026-11-30",
-    "keyword": "policy",
-    "score": 12.4
-  },
-  {
-    "model": "siliconperception/vla",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/siliconperception/vla",
-    "date": "2026-11-29",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
-    "model": "vpraise00/vla-ft-ckpt-archive",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/vpraise00/vla-ft-ckpt-archive",
-    "date": "2026-11-29",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
-    "model": "Kaizhen111/blueflow-vla-pi05-20261129",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Kaizhen111/blueflow-vla-pi05-20261129",
-    "date": "2026-11-29",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
-    "model": "Kong27/KSC2026_VLA_position_tracking",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Kong27/KSC2026_VLA_position_tracking",
-    "date": "2026-11-29",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
     "model": "BurnyCoder/atlas-mountaincar-world-model",
-    "downloads": 31,
+    "downloads": 38,
     "likes": 0,
     "url": "https://huggingface.co/BurnyCoder/atlas-mountaincar-world-model",
     "date": "2026-11-29",
     "keyword": "world model",
-    "score": 9.4
-  },
-  {
-    "model": "MubitLabs/Mubit-Qwen3-8B-Policy-Router",
-    "downloads": 258,
-    "likes": 0,
-    "url": "https://huggingface.co/MubitLabs/Mubit-Qwen3-8B-Policy-Router",
-    "date": "2026-11-29",
-    "keyword": "policy",
-    "score": 77.5
-  },
-  {
-    "model": "tonifuc3m/hf_act_policy_so101-three-cams-v0-clean-50k",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/tonifuc3m/hf_act_policy_so101-three-cams-v0-clean-50k",
-    "date": "2026-11-29",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "tonifuc3m/hf_act_policy_so101-three-cams-v0",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/tonifuc3m/hf_act_policy_so101-three-cams-v0",
-    "date": "2026-11-29",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "Tamarillo/zeroshot-policy-guard-base",
-    "downloads": 68,
-    "likes": 0,
-    "url": "https://huggingface.co/Tamarillo/zeroshot-policy-guard-base",
-    "date": "2026-11-29",
-    "keyword": "policy",
-    "score": 20.5
-  },
-  {
-    "model": "Tamarillo/zeroshot-policy-guard-small",
-    "downloads": 65,
-    "likes": 0,
-    "url": "https://huggingface.co/Tamarillo/zeroshot-policy-guard-small",
-    "date": "2026-11-29",
-    "keyword": "policy",
-    "score": 19.6
-  },
-  {
-    "model": "Tamarillo/zeroshot-policy-guard-tiny-en",
-    "downloads": 79,
-    "likes": 0,
-    "url": "https://huggingface.co/Tamarillo/zeroshot-policy-guard-tiny-en",
-    "date": "2026-11-29",
-    "keyword": "policy",
-    "score": 23.8
-  },
-  {
-    "model": "trigrip/record-test_all_pickplace_act_policy_test",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/trigrip/record-test_all_pickplace_act_policy_test",
-    "date": "2026-11-29",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "kelvinzhaozg/VQActFlow-LIBERO90-Policy",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/kelvinzhaozg/VQActFlow-LIBERO90-Policy",
-    "date": "2026-11-29",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "termvato/DAVE-policy",
-    "downloads": 6,
-    "likes": 0,
-    "url": "https://huggingface.co/termvato/DAVE-policy",
-    "date": "2026-11-29",
-    "keyword": "policy",
-    "score": 1.9
+    "score": 11.5
   },
   {
     "model": "malh-otra/reading-robotics-vision-language",
-    "downloads": 0,
+    "downloads": 21,
     "likes": 0,
     "url": "https://huggingface.co/malh-otra/reading-robotics-vision-language",
     "date": "2026-11-29",
     "keyword": "robotics",
-    "score": 0.1
-  },
-  {
-    "model": "Nagi-ovo/rc-vla-pi05",
-    "downloads": 14,
-    "likes": 0,
-    "url": "https://huggingface.co/Nagi-ovo/rc-vla-pi05",
-    "date": "2026-11-28",
-    "keyword": "vla",
-    "score": 4.3
-  },
-  {
-    "model": "SamerAyyad/VLA_Samer_26.11.2026_100eps_policy_Pi05",
-    "downloads": 17,
-    "likes": 0,
-    "url": "https://huggingface.co/SamerAyyad/VLA_Samer_26.11.2026_100eps_policy_Pi05",
-    "date": "2026-11-28",
-    "keyword": "vla",
-    "score": 5.2
-  },
-  {
-    "model": "vikkash27/reality-check-learned-vla",
-    "downloads": 1,
-    "likes": 0,
-    "url": "https://huggingface.co/vikkash27/reality-check-learned-vla",
-    "date": "2026-11-28",
-    "keyword": "vla",
-    "score": 0.4
-  },
-  {
-    "model": "Yingxu12/vla-ckpt-single",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Yingxu12/vla-ckpt-single",
-    "date": "2026-11-28",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
-    "model": "SamerAyyad/VLA_Samer_26.11.2026_100eps_policy_Pi0",
-    "downloads": 15,
-    "likes": 0,
-    "url": "https://huggingface.co/SamerAyyad/VLA_Samer_26.11.2026_100eps_policy_Pi0",
-    "date": "2026-11-28",
-    "keyword": "vla",
-    "score": 4.6
-  },
-  {
-    "model": "Yingxu12/vla-ckpt-atomic10",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Yingxu12/vla-ckpt-atomic10",
-    "date": "2026-11-28",
-    "keyword": "vla",
-    "score": 0.1
+    "score": 6.4
   },
   {
     "model": "brendawest/work-robotics-vision-language",
-    "downloads": 13,
+    "downloads": 16,
     "likes": 0,
     "url": "https://huggingface.co/brendawest/work-robotics-vision-language",
     "date": "2026-11-28",
     "keyword": "robotics",
-    "score": 4.0
+    "score": 4.9
   },
   {
     "model": "yanshi-robotics/so101-smolvla-snack-sorting-v1",
-    "downloads": 20,
+    "downloads": 22,
     "likes": 0,
     "url": "https://huggingface.co/yanshi-robotics/so101-smolvla-snack-sorting-v1",
     "date": "2026-11-28",
     "keyword": "robotics",
-    "score": 6.1
+    "score": 6.7
   },
   {
     "model": "ketiyohannes/robot-harness-world-models",
@@ -370,12 +406,12 @@
   },
   {
     "model": "Krzysztofnowak/embodied-ai-2024",
-    "downloads": 25,
+    "downloads": 27,
     "likes": 0,
     "url": "https://huggingface.co/Krzysztofnowak/embodied-ai-2024",
     "date": "2026-11-27",
     "keyword": "embodied",
-    "score": 7.6
+    "score": 8.2
   },
   {
     "model": "tencent/Hy-Embodied-Apexio-1.0",
@@ -387,40 +423,31 @@
     "score": 0.1
   },
   {
-    "model": "mws-physical-ai/gr00t-n16-real-synth-checkpoints",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/mws-physical-ai/gr00t-n16-real-synth-checkpoints",
-    "date": "2026-11-27",
-    "keyword": "physical ai",
-    "score": 0.1
-  },
-  {
     "model": "schaefersch/robotics-vision-language-medium",
-    "downloads": 25,
+    "downloads": 27,
     "likes": 0,
     "url": "https://huggingface.co/schaefersch/robotics-vision-language-medium",
     "date": "2026-11-27",
     "keyword": "robotics",
-    "score": 7.6
+    "score": 8.2
   },
   {
     "model": "bryantil/reading-robotics-vision-language",
-    "downloads": 29,
+    "downloads": 32,
     "likes": 0,
     "url": "https://huggingface.co/bryantil/reading-robotics-vision-language",
     "date": "2026-11-27",
     "keyword": "robotics",
-    "score": 8.8
+    "score": 9.7
   },
   {
     "model": "IncMac/PolyVu-Robotics-v0",
-    "downloads": 60,
+    "downloads": 61,
     "likes": 0,
     "url": "https://huggingface.co/IncMac/PolyVu-Robotics-v0",
     "date": "2026-11-27",
     "keyword": "robotics",
-    "score": 18.1
+    "score": 18.4
   },
   {
     "model": "NU-World-Model-Embodied-AI/phyjudge-9B",
@@ -433,12 +460,12 @@
   },
   {
     "model": "AmberHeart/Uni-MOPD-Teacher-Embodied",
-    "downloads": 97,
+    "downloads": 100,
     "likes": 0,
     "url": "https://huggingface.co/AmberHeart/Uni-MOPD-Teacher-Embodied",
     "date": "2026-11-26",
     "keyword": "embodied",
-    "score": 29.2
+    "score": 30.1
   },
   {
     "model": "Tahary/mundus-world-model-3b",
@@ -451,12 +478,12 @@
   },
   {
     "model": "joshua-perez/embodied-ai29-2023",
-    "downloads": 27,
+    "downloads": 32,
     "likes": 0,
     "url": "https://huggingface.co/joshua-perez/embodied-ai29-2023",
     "date": "2026-11-25",
     "keyword": "embodied",
-    "score": 8.2
+    "score": 9.7
   },
   {
     "model": "KAIST-PhysicalAI-AP/5tasks",
@@ -469,21 +496,21 @@
   },
   {
     "model": "mesa-wm/mesa-world-model-flow-sharp-v1.1",
-    "downloads": 30,
+    "downloads": 31,
     "likes": 0,
     "url": "https://huggingface.co/mesa-wm/mesa-world-model-flow-sharp-v1.1",
     "date": "2026-11-24",
     "keyword": "world model",
-    "score": 9.1
+    "score": 9.4
   },
   {
     "model": "jaydenmillervav/embodied-ai",
-    "downloads": 25,
+    "downloads": 28,
     "likes": 0,
     "url": "https://huggingface.co/jaydenmillervav/embodied-ai",
     "date": "2026-11-24",
     "keyword": "embodied",
-    "score": 7.6
+    "score": 8.5
   },
   {
     "model": "EmbodiedCity/MAWAM",
@@ -514,39 +541,39 @@
   },
   {
     "model": "fusion-world-model/linear-ridge_1m_c-shots",
-    "downloads": 17,
+    "downloads": 18,
     "likes": 0,
     "url": "https://huggingface.co/fusion-world-model/linear-ridge_1m_c-shots",
     "date": "2026-11-23",
     "keyword": "world model",
-    "score": 5.2
+    "score": 5.5
   },
   {
     "model": "fusion-world-model/gru_10m_g-residual",
-    "downloads": 14,
+    "downloads": 15,
     "likes": 0,
     "url": "https://huggingface.co/fusion-world-model/gru_10m_g-residual",
     "date": "2026-11-23",
     "keyword": "world model",
-    "score": 4.3
+    "score": 4.6
   },
   {
     "model": "hnusrat1/water-radiolysis-world-models",
-    "downloads": 5,
+    "downloads": 6,
     "likes": 0,
     "url": "https://huggingface.co/hnusrat1/water-radiolysis-world-models",
     "date": "2026-11-23",
     "keyword": "world model",
-    "score": 1.6
+    "score": 1.9
   },
   {
     "model": "naver-ai/seoul-world-model",
-    "downloads": 1582,
+    "downloads": 1825,
     "likes": 6,
     "url": "https://huggingface.co/naver-ai/seoul-world-model",
     "date": "2026-11-23",
     "keyword": "world model",
-    "score": 475.9
+    "score": 548.8
   },
   {
     "model": "Tahary/mundus-0.1-world-model",
@@ -577,12 +604,12 @@
   },
   {
     "model": "alexandermikhailov/embodied-ai6",
-    "downloads": 30,
+    "downloads": 35,
     "likes": 0,
     "url": "https://huggingface.co/alexandermikhailov/embodied-ai6",
     "date": "2026-11-22",
     "keyword": "embodied",
-    "score": 9.1
+    "score": 10.6
   },
   {
     "model": "Rico123789/evy-lfm3-embodied-sft",
@@ -595,12 +622,12 @@
   },
   {
     "model": "Tortuganeitor/SO-101_Training_For_Stockfish_Robotics_Arm",
-    "downloads": 51,
+    "downloads": 52,
     "likes": 0,
     "url": "https://huggingface.co/Tortuganeitor/SO-101_Training_For_Stockfish_Robotics_Arm",
     "date": "2026-11-22",
     "keyword": "robotics",
-    "score": 15.4
+    "score": 15.7
   },
   {
     "model": "xjtulmx/q38-embodied-xfer",
@@ -628,51 +655,6 @@
     "date": "2026-11-21",
     "keyword": "robotics",
     "score": 0.1
-  },
-  {
-    "model": "vincentsaputra/research-embodied-ai99",
-    "downloads": 28,
-    "likes": 0,
-    "url": "https://huggingface.co/vincentsaputra/research-embodied-ai99",
-    "date": "2026-11-20",
-    "keyword": "embodied",
-    "score": 8.5
-  },
-  {
-    "model": "ycjian/embodied-bootcamp-ckpts",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/ycjian/embodied-bootcamp-ckpts",
-    "date": "2026-11-20",
-    "keyword": "embodied",
-    "score": 0.1
-  },
-  {
-    "model": "pawanpaudel93/xiaomi-robotics-1-robocasa365-fp16-ov",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/pawanpaudel93/xiaomi-robotics-1-robocasa365-fp16-ov",
-    "date": "2026-11-20",
-    "keyword": "robotics",
-    "score": 0.1
-  },
-  {
-    "model": "khaledalqahtani/robotics-vision-language",
-    "downloads": 49,
-    "likes": 0,
-    "url": "https://huggingface.co/khaledalqahtani/robotics-vision-language",
-    "date": "2026-11-20",
-    "keyword": "robotics",
-    "score": 14.8
-  },
-  {
-    "model": "MeituanRobotics/Meituan-Robotics-0-RoboTwin",
-    "downloads": 30,
-    "likes": 0,
-    "url": "https://huggingface.co/MeituanRobotics/Meituan-Robotics-0-RoboTwin",
-    "date": "2026-11-19",
-    "keyword": "robotics",
-    "score": 9.1
   },
   {
     "model": "edoardochiavazza/drone-navigation-models",
@@ -784,12 +766,12 @@
   },
   {
     "model": "zxyty/physicalai-depth-anything-v2-small",
-    "downloads": 18,
+    "downloads": 16,
     "likes": 0,
     "url": "https://huggingface.co/zxyty/physicalai-depth-anything-v2-small",
     "date": "2026-10-27",
     "keyword": "physical ai",
-    "score": 5.5
+    "score": 4.9
   },
   {
     "model": "zxyty/physicalai-ltx-2.3-ic-lora-union-control",
@@ -802,21 +784,21 @@
   },
   {
     "model": "zxyty/physicalai-birefnet",
-    "downloads": 36,
+    "downloads": 32,
     "likes": 0,
     "url": "https://huggingface.co/zxyty/physicalai-birefnet",
     "date": "2026-10-27",
     "keyword": "physical ai",
-    "score": 10.9
+    "score": 9.7
   },
   {
     "model": "lindafei001/sft391-agenticA-v2-navigation-think-ep2",
-    "downloads": 26,
+    "downloads": 25,
     "likes": 0,
     "url": "https://huggingface.co/lindafei001/sft391-agenticA-v2-navigation-think-ep2",
     "date": "2026-10-25",
     "keyword": "navigation",
-    "score": 7.9
+    "score": 7.6
   },
   {
     "model": "lindafei001/sft391-agenticA-navigation-think-ep2",
@@ -829,20 +811,20 @@
   },
   {
     "model": "lindafei001/sft391-agenticA-navigation-ep2",
-    "downloads": 22,
+    "downloads": 21,
     "likes": 0,
     "url": "https://huggingface.co/lindafei001/sft391-agenticA-navigation-ep2",
     "date": "2026-10-25",
     "keyword": "navigation",
-    "score": 6.7
+    "score": 6.4
   },
   {
     "model": "StrongUzumaki/rover-navigation-stack-yolov8n",
-    "downloads": 17,
+    "downloads": 16,
     "likes": 0,
     "url": "https://huggingface.co/StrongUzumaki/rover-navigation-stack-yolov8n",
     "date": "2026-10-17",
     "keyword": "navigation",
-    "score": 5.2
+    "score": 4.9
   }
 ]
