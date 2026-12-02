@@ -1,48 +1,42 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-01 05:16 UTC
+Generated: 2026-12-02 00:30 UTC
 
 ## Top Papers
-| Published | Title | PDF |
-| --- | --- | --- |
-| 2026-11-30 | Slow-Feature Goal Scoring for Planning and Steering Manipulation Policies with World Models | [link](https://arxiv.org/pdf/2611.40497v1) |
-| 2026-11-30 | X-Box: Hierarchical Cross-Embodiment Boxing for Humanoid Robots | [link](https://arxiv.org/pdf/2611.40488v1) |
-| 2026-11-30 | Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration | [link](https://arxiv.org/pdf/2611.40473v1) |
-| 2026-11-30 | SVA-WAM: Learning Future Representations for World Action Models via Subgoals and Visual-Action | [link](https://arxiv.org/pdf/2611.40464v1) |
-| 2026-11-30 | PruneCheck: Closed-Loop Selection for Safe Pruning of Vision-Language-Action Policies | [link](https://arxiv.org/pdf/2611.40453v1) |
+_No items collected yet._
 
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85108 | 34043.3 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 64272 | 25708.9 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44813 | 17925.3 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31002 | 12400.9 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30354 | 12141.7 | [link](https://github.com/harvard-edge/cs249r_book) |
+| Developer-Y/cs-video-courses | 85109 | 34043.7 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 64279 | 25711.7 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44818 | 17927.3 | [link](https://github.com/NaiboWang/EasySpider) |
+| AtsushiSakai/PythonRobotics | 31010 | 12404.1 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30370 | 12148.1 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
-| naver-ai/seoul-world-model | 1825 | 548.8 | [link](https://huggingface.co/naver-ai/seoul-world-model) |
+| naver-ai/seoul-world-model | 1829 | 550.0 | [link](https://huggingface.co/naver-ai/seoul-world-model) |
 | edoardochiavazza/drone-navigation-models | 244 | 73.3 | [link](https://huggingface.co/edoardochiavazza/drone-navigation-models) |
-| mradermacher/Llama-2-13b-chat-PolicyPro-GGUF | 217 | 65.2 | [link](https://huggingface.co/mradermacher/Llama-2-13b-chat-PolicyPro-GGUF) |
-| AmberHeart/Uni-MOPD-Teacher-Embodied | 100 | 30.1 | [link](https://huggingface.co/AmberHeart/Uni-MOPD-Teacher-Embodied) |
-| kenantabak/yolo26s-traffic-sign-navigation-tr | 87 | 26.2 | [link](https://huggingface.co/kenantabak/yolo26s-traffic-sign-navigation-tr) |
+| AI-Robotic-Automations/llama-3-trader-mini-1b-GGUF | 165 | 49.6 | [link](https://huggingface.co/AI-Robotic-Automations/llama-3-trader-mini-1b-GGUF) |
+| AI-Robotic-Automations/Qwen3-8B-cryptotrader-Q4_K_M | 115 | 34.6 | [link](https://huggingface.co/AI-Robotic-Automations/Qwen3-8B-cryptotrader-Q4_K_M) |
+| pollen-robotics/microduck-duck-detector | 106 | 32.1 | [link](https://huggingface.co/pollen-robotics/microduck-duck-detector) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |
 | --- | --- | --- | --- |
-| 2026-11-30 | NVIDIA Robotics |  | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxOLV8tek1QeDhNWkxwY3VaZGd6NEE4bC01WENsQVlKdGpoNTBLVVYxVXVjZ21pbWNyb19Oekh3aXdtY3cxLWx4U3dZeGdORG02VnQxY0U1cldOY2tlNmZ3bTJKN05rS0psT2szOU96V0o1bjJJa2xIX1lHeWYzZ1NxeUNyeGpaaGx3MFZWOQ?oc=5) |
-| 2026-11-29 | Physical Intelligence |  | [link](https://news.google.com/rss/articles/CBMihwFBVV95cUxQSjdiSnJBZnpyN0pwb2xYRXR1SVRNQXRlN2Q1YUZyODJwMEpTa01LRWZNMHNqYi1EbUszZVU1OURjUE9tOHhvTzlaSURnN2VWZGxGU3p0Vk9McXNMenNYdW95Y084WGpkaG5NVzJoZERfSjRJRjdocGVBU29rZ2pQSk5UaDFnLUE?oc=5) |
+| 2026-12-01 | Boston Dynamics |  | [link](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZWZlZGQyRUJ6dGxpeGhBU0tTdjZEd2NIR1UzWkNsMkFpMTZxNHZRU2Y0MTAydE1BT2pWc2MyRmlVZzI3dTVWQ3kwYl9ac00wcC1FSkxSMmliWklOSmhRZzFwUXhCTXppdG1UWjJoN3cwZ0FXbzNWZXBURC1MNDZ6RWExVXlOYVo5Z3hKX0tyaUhSTWhCMnU0QkJ3MElzTVZHN0tqS0VwUi1QWjM3amRWdlVBYzFrVHFzaUtQVjdVRlhRR29kUlFqQWxxdEdUYm9VVGZ2dUhR?oc=5) |
 | 2026-11-28 | Unitree |  | [link](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcmtOUmhUTU1ucFZvSG83QlR3ZjR4SDdRbTA3YjR0SFd4Y01DSnRyV3dDeDZNUEVxQzNzSU1iODRydklzZ1lISl9LUmtRRy0xeDJoNHZaX2dUbW82MVg1MDVpelVLbFpEUTkyTTdCV0xxVTdkWmhqeDUtMGhnU21vZTNtUnVVQXZqWnc?oc=5) |
 | 2026-11-27 | Unitree |  | [link](https://news.google.com/rss/articles/CBMiZEFVX3lxTE10cGdKSkhqa2xnSGR4TkFuR3A4TnNXSUFkMExfZHVkUTZsWEt0R2tsMWpsd1RiNW94RUpzSjFCemowa2dtSHZPVGR5elBxWHFqM0I5MkRlcWRnT0RKdmpaMjE5Vzc?oc=5) |
-| 2026-11-24 | NVIDIA Robotics |  | [link](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQzBybXIzOGw5TG4tVXJBNUQtRUR3b1c0YlRDNHZHSnZYU3VOSjMtLUR2UzlGZnlqd3p6N2JVd0NpZlMtZDJaMzRmYWRpenhpdUljOWdVcXZfQXFLTkxqU0R6WmxUczE0QmZyTUlZQ3FadEQ4c0VwUTk0NFR1aHVJT1FSQmVWU2lH?oc=5) |
+| 2026-11-19 | Agility Robotics |  | [link](https://news.google.com/rss/articles/CBMitgFBVV95cUxOSXM0U2NHTDBqdHN3dDVDUFM2dDdtdDVrWlZjTEJOam1fTjMwaVF3aEV4ajV6X0VScC1VVnJYSEpUZ1NxNFVXQjdMOXN0Z0VHM1RISnA1NFU1cWdCSExsc3FEMjFWUlRSQ3Q5d2pxWjZESXFHeVdaWHE3djlRcENTXzFQclp2cjBXTHh5QXU1NVEyYkZPWlg3MVpJMGxfelpSZVMzUlNLMWRlVU1JYUtaMlB4dGpCZw?oc=5) |
+| 2026-11-16 | NVIDIA Robotics |  | [link](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbmhZZTk1REMxb1VFYlAzSHJPMWlHNUNtZUZwZjR4aUpWZl95ZG1qYmJHU0NyNHk0REhyZUczNGVNZnVTcTZQenlrOEEtMHRJek9fZmUtcHFZeXNWWmRreUpPUzlGUllIdERVWVJ2Sm5oV3c5NXVYdjdLS1VIMUx6VC1RLWFVdUJj?oc=5) |
 
 ## Most Active Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
-| 2026-12-01 | Unmanned Trucks Plan Emergencies Every 0.1 Seconds as Safety Key to Physical AI - 조선일보 | physical ai startup | [link](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOU9qYVRPZDhOLXVIcXRvQkpyLXZSV0VLNC1JaldOdVVadU1wa2RaLUp0QWFGb3pZcnBqUUhsNDg5UWtQTkNBbGxkcnl1REpTQ1dPRVh1c2NjUG1QZi1CUXFhR3pDSXo2ejl2UmQxNGVLdFV5QVNOUmhwdWdadUh6aHVhY3ZsYndx?oc=5) |
-| 2026-11-30 | MassRobotics, AWS, NVIDIA seeking physical AI startups - The Robot Report | physical ai startup | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxOLV8tek1QeDhNWkxwY3VaZGd6NEE4bC01WENsQVlKdGpoNTBLVVYxVXVjZ21pbWNyb19Oekh3aXdtY3cxLWx4U3dZeGdORG02VnQxY0U1cldOY2tlNmZ3bTJKN05rS0psT2szOU96V0o1bjJJa2xIX1lHeWYzZ1NxeUNyeGpaaGx3MFZWOQ?oc=5) |
-| 2026-11-30 | Chemistry's $500 million fund puts drug discovery labs alongside robots - MarketScale | physical ai startup | [link](https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2N3Z2ZReXg5aWdRajN3em84SDR2aDV3alN5NXNUckdEaTNnWkRmMWFaREl6SzVqajk5U19DSVpDVWhkdWgycXpXcFF1Vl9MWFJWRmhpVmh5c19lRGlnc2FXaDBuY1Rad25DaGZGVXhVSU5ER1UtMFlrU2p0eG9wR1I1aXhiZ2lFYkQ4Z1JRZHdWbDZlb1FiS2R5eWoxZXM0V1ctOG5CMWFMdDJiU0s2XzN6b05rQTdlMjhEeHpxNjVyWHdyZDB1U213anc?oc=5) |
-| 2026-11-30 | Ripik.ai raises $14 million in a Series B led by Gaja Capital - YourStory.com | physical ai startup | [link](https://news.google.com/rss/articles/CBMimwFBVV95cUxPenZqRWxLLU54d19uS2g1ZGx1Sngxb2tOWDhzZVBBdFBTZXNGYlIxdEFwWHd2RTh5UWkybHNMV19oZ01EX1JkLW1WRy1ieXJuOS1aWkdWeTUtUDNUVmpXc3BzNVcxVFZhN1Z6RUxmTkdnY01lN3hXV015S0hfYTJ1NmZMUEZwbGJQa1ppc1FLc3JXQ1lSd1ctSGUwQQ?oc=5) |
-| 2026-11-27 | Lute Raises $20M in Funding to Develop Touch-Based AI Models for Robots - AI Insider | physical ai startup | [link](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYlBsT2xtb3BNaHFsaHBKSkRRNVBmQldzbl9QR0NGdDUxWkV4dTY3MnNnQzJBYzRaRVpTZ2g3MDhPNFl2ZHdITldNZGlueHZiRW9ZYTVjbGlCWmliYkljX3ZvMVdTX2JnY25IdENNa2RPeWdBekY2VTIydkc1NE10RXo4NGRIcDFWN3lBSnZleFRPSE9Ja3BQcHlZM3FqVUxwa2paUlNZR0NFVG1E?oc=5) |
+| 2026-12-01 | Physical AI Underwriting Platform Cenotian Raises $48 Million - Forbes | physical ai startup | [link](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTXM4aUdzLUVoOF9Pdl91U2JNNkFrbGFWelpTUUVZOHpybjliQkMwOTFQTk5rcGRnMm85N2Y5dWFhVDh3Um9mV01iRmVXNHhlY0tFc1ZMbFQ2UEptMHJQOW9yZjlueVFuYXBpV19ZVFdZdjNnamtXN3VvUUZZYlFvVGhLX3VvUVJSbnl6ZHBGY1dLZFEyNGR1eV92djJUWVR1a2hZajBiOXFGNVlXNTBz?oc=5) |
+| 2026-12-01 | Chemistry Closes $500M Second Fund to Back Physical AI, Biology and Compute - AI Insider | physical ai startup | [link](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXo4TGpSR1RCUFhnSTdQaWd4Unk3bWdtY1VSNjl5RGQ5Y2p3cUpUSXItMW1NVThRWTRkZ0tLR3JHekdJTlVjb0k3QVY5b1AweGlLTlBZX3FCMGxTcDl1WlE5MERlSDVNTlRfQW4zak1HMDEyTEljZVVTVlZiU1Vhb2JyYWRXQXJZd3hPNlpoYVhHN2JfSEpmTXBHYjZ6d1VzeGdCVmhDN3dKMUVUZW1zTg?oc=5) |
+| 2026-12-01 | Italy’s Newtwen raises €7.5 million to make its Twin Fabrica platform the go-to solution for on-chip Physical AI - EU-Startups | physical ai startup | [link](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSTVvN0t3R3ZKOTBaaU83cWNDd0tzQXRDLXhNbVRPZHdodF8xekUtRmFRQkFnX0pFTEFUWWNtVmwyZTRGWUpZQU8wWnd6ZDkzWXlaMU9HSGpUVTZEZXpvV3BDMTVfOU5uZ25vY1V5dEF1UzM4eGZ3SUk0SVNjclJHNjBIZ0twZXBPWEYwTGIwaEtVRmZNemREMzJNQVhaUFZvNGotTEpTeDlHSi1FcGZ2Vl8tcWdRRnA5YkIzS0F1bnZIaFRPZ2JjU3pET0ZER0M1TmVPUVpDR0ZreXRYT3k5cDdn?oc=5) |
+| 2026-12-01 | Unmanned Trucks Formulate Emergency Plans Every 0.1 Seconds as Safety Key to Physical AI - 조선일보 | physical ai startup | [link](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOU9qYVRPZDhOLXVIcXRvQkpyLXZSV0VLNC1JaldOdVVadU1wa2RaLUp0QWFGb3pZcnBqUUhsNDg5UWtQTkNBbGxkcnl1REpTQ1dPRVh1c2NjUG1QZi1CUXFhR3pDSXo2ejl2UmQxNGVLdFV5QVNOUmhwdWdadUh6aHVhY3ZsYndx?oc=5) |
+| 2026-12-01 | China’s robotics startup AgiBot completes new round of funding, valuation topping 60 billion yuan: source - Global Times | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpQmQwRlRvbFZIckpJRldOSUw1MHdYdmdiWWNzTWN2ZFFRX0RDQjF5Rk5zM3M2dWpmU0t3MTRaUGp0Vkh6V2FGRmhoUU0yMHFsMmFPOU5QNFZjUnQxWHR1a1Zn?oc=5) |
