@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-06 01:18 UTC
+Generated: 2026-12-06 09:31 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,29 +14,29 @@ Generated: 2026-12-06 01:18 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85132 | 34052.9 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 64321 | 25728.5 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44822 | 17928.9 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31027 | 12410.9 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30394 | 12157.7 | [link](https://github.com/harvard-edge/cs249r_book) |
+| Developer-Y/cs-video-courses | 85133 | 34053.3 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 64324 | 25729.7 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44819 | 17927.7 | [link](https://github.com/NaiboWang/EasySpider) |
+| AtsushiSakai/PythonRobotics | 31031 | 12412.5 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30399 | 12159.7 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
+| MubitLabs/Mubit-Qwen3-8B-Policy-Router | 675 | 202.6 | [link](https://huggingface.co/MubitLabs/Mubit-Qwen3-8B-Policy-Router) |
 | 0xemkey/smollm2-360m-robotics-dapt | 405 | 121.8 | [link](https://huggingface.co/0xemkey/smollm2-360m-robotics-dapt) |
 | yanshi-robotics/alice-sys2-qwen3vl-4b-instruct-v1 | 392 | 117.7 | [link](https://huggingface.co/yanshi-robotics/alice-sys2-qwen3vl-4b-instruct-v1) |
 | edoardochiavazza/drone-navigation-models | 254 | 76.3 | [link](https://huggingface.co/edoardochiavazza/drone-navigation-models) |
 | kenantabak/yolo26s-traffic-sign-navigation-tr | 121 | 36.4 | [link](https://huggingface.co/kenantabak/yolo26s-traffic-sign-navigation-tr) |
-| insync-robotics/robolab-qwen35-insync-planner-pi05 | 83 | 25.0 | [link](https://huggingface.co/insync-robotics/robolab-qwen35-insync-planner-pi05) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |
 | --- | --- | --- | --- |
-| 2026-12-01 | Boston Dynamics |  | [link](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZWZlZGQyRUJ6dGxpeGhBU0tTdjZEd2NIR1UzWkNsMkFpMTZxNHZRU2Y0MTAydE1BT2pWc2MyRmlVZzI3dTVWQ3kwYl9ac00wcC1FSkxSMmliWklOSmhRZzFwUXhCTXppdG1UWjJoN3cwZ0FXbzNWZXBURC1MNDZ6RWExVXlOYVo5Z3hKX0tyaUhSTWhCMnU0QkJ3MElzTVZHN0tqS0VwUi1QWjM3amRWdlVBYzFrVHFzaUtQVjdVRlhRR29kUlFqQWxxdEdUYm9VVGZ2dUhR0gHbAUFVX3lxTFBVY0JlbFdhWFhvcWdrRF9fRkV0VC13MjAyVUZhbEdmbzhYbzhHSlAwcTk1VFBWbFhxUDB3dS12eEIxZ2luNktZajJMQ09iRERpOHFKZkZkUGNoZ195Yy1OeUMyaTJyVUFjU25fR1BCQk92N3F4MERZY3lMV1E5TFpaMmlIai1idmFrc1JFY3o4ME03QnBNM1MxLXpXbWt4YUpfOXB0OHczRlFHQ3RxVHh1b091cktHRnhYREJZYmhmbXBiVl96N2pubHlXYnlCT3ZlMWRic1pUSEx0NA?oc=5) |
 | 2026-11-30 | NVIDIA Robotics |  | [link](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTnI1WVNkWVROcDlHMzdQQ1ZMamR3S0pFdnprRzhQblRyYTQ2OXN2QUo1eVNHNnhNZ2Jva3FqSnBaaXk5RTUxczVETlo1Rzh5Vkh4SWQ1NnZ1RGNPbnZjb3BXeV9vNG5sSG1VczhQOEtlY182YWE5VUdhbGROU2ZvRExFNEZWWWJ2Slk5U0JBcWtOLUcwSVBMSzBUbFJiaEQ0VjhOOUIweTZ4T3QtS0xESWJYVUZuOF9NV0ZSU2wzak5iTkhmdU51NE9rRjVjUm5mX1pZeTVMamlIRnVsN2hKdi1ROA?oc=5) |
 | 2026-11-29 | Physical Intelligence |  | [link](https://news.google.com/rss/articles/CBMihwFBVV95cUxQSjdiSnJBZnpyN0pwb2xYRXR1SVRNQXRlN2Q1YUZyODJwMEpTa01LRWZNMHNqYi1EbUszZVU1OURjUE9tOHhvTzlaSURnN2VWZGxGU3p0Vk9McXNMenNYdW95Y084WGpkaG5NVzJoZERfSjRJRjdocGVBU29rZ2pQSk5UaDFnLUE?oc=5) |
 | 2026-11-25 | Apptronik |  | [link](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFN6OWhpOTlBNWtvOVcyZmR2YjM1RlA5OHdZaXJLeVlMd1QwVzdqUGZLTG9QR0hUTkJQRFFNLTJET3F6NG50enp2aUtKaEtaZ1dRYWhLd1BFRTFaaDZuMjZnV3hYNVZROHNoWWJMSEpDTFMxRFlaNlZ4UUhQSHNaTk5jd09TVnZPUzJGbWdib2VrakFkS3VSMkVoSkVyQlBnR0k1TEJGSjJTMThm?oc=5) |
 | 2026-11-22 | NVIDIA Robotics |  | [link](https://news.google.com/rss/articles/CBMidkFVX3lxTE1IbWJob3hvWTZuUDRrRXFpZ2phdjVSWllyTmpLN2VSMlR0MV9NaExQVjJ3cHdlVUQ0czI1Y09HM256ZWY4QVhUZ3VLbUFBSTN1RU1GLVdENTdIcmNvSzlibnluYTlHUFc3b2M1TGRWTjNTeXNNZmc?oc=5) |
+| 2026-11-19 | Agility Robotics |  | [link](https://news.google.com/rss/articles/CBMitgFBVV95cUxOSXM0U2NHTDBqdHN3dDVDUFM2dDdtdDVrWlZjTEJOam1fTjMwaVF3aEV4ajV6X0VScC1VVnJYSEpUZ1NxNFVXQjdMOXN0Z0VHM1RISnA1NFU1cWdCSExsc3FEMjFWUlRSQ3Q5d2pxWjZESXFHeVdaWHE3djlRcENTXzFQclp2cjBXTHh5QXU1NVEyYkZPWlg3MVpJMGxfelpSZVMzUlNLMWRlVU1JYUtaMlB4dGpCZw?oc=5) |
 
 ## Most Active Companies
 | Date | Signal | Category | Source |
