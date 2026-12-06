@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-12-06 09:31 UTC
+Last Updated: 2026-12-06 18:19 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,16 +49,16 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-06 | Open Firmware for Miniware Soldering Gear | Hackaday | [link](https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/) |
+| 2026-12-06 | 3D Puzzle Game for C64 Uses Every Optimization There Is | Hackaday | [link](https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/) |
+| 2026-12-06 | Stop Motion and Modern 3D Printing | Hackaday | [link](https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/) |
 | 2026-12-06 | Freaking Metal Bending Lasers | Hackaday | [link](https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/) |
 | 2026-12-06 | Fixing a Memory Bug in Linux, for Faster Networking | Hackaday | [link](https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/) |
 | 2026-12-06 | Flying an RC Plane Controlled by an Old Smartphone Mainboard | Hackaday | [link](https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/) |
 | 2026-12-06 | You Need Nitrous Oxide, But All You Have Is Urine | Hackaday | [link](https://hackaday.com/2026/12/05/you-need-nitrous-oxide-but-all-you-have-is-urine/) |
 | 2026-12-06 | Radxa CM-A7 – An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards | CNX Software | [link](https://www.cnx-software.com/2026/12/06/radxa-cm-a7-an-allwinner-a733-compute-module-compatible-with-raspberry-pi-cm5-carrier-boards/) |
-| 2026-12-06 | Adafruit New Products 12/4/2026 – Adafruit Newxie & more! | Adafruit | [link](https://blog.adafruit.com/2026/12/05/adafruit-new-products-12-4-2026-adafruit-newxie-more/) |
-| 2026-12-05 | Homemade Turbopump Keeps Itself from Melting | Hackaday | [link](https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/) |
-| 2026-12-05 | That’s Not My Forearm, It’s My Trackpad | Hackaday | [link](https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/) |
-| 2026-12-05 | Don’t Forget the Test Points | Hackaday | [link](https://hackaday.com/2026/12/05/dont-forget-the-test-points/) |
-| 2026-12-05 | Can you wash electronics? | Electronics Weekly | [link](https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/) |
+| 2026-12-06 | If amateur radio was a Neo Geo video game… | Adafruit | [link](https://blog.adafruit.com/2026/12/06/if-amateur-radio-was-a-neo-geo-video-game/) |
+| 2026-12-06 | 3D Print a Glowing 12-Point Star | Adafruit | [link](https://blog.adafruit.com/2026/12/06/3d-print-a-glowing-12-point-star/) |
 
 ## New Research Papers
 | Published | Title | PDF |
@@ -77,36 +77,36 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Hugging Face Models
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
-| 2026-12-06 | Hidemitsu-Nishioka/KATA-robotics-weights | 0 | 0 | [link](https://huggingface.co/Hidemitsu-Nishioka/KATA-robotics-weights) |
-| 2026-12-06 | Symbiosis-Robotics/HUMANO-models | 0 | 0 | [link](https://huggingface.co/Symbiosis-Robotics/HUMANO-models) |
-| 2026-12-06 | zimplex/roboturn-pear-rl-task512-curriculum-lr1e6-b32-20261129 | 103 | 0 | [link](https://huggingface.co/zimplex/roboturn-pear-rl-task512-curriculum-lr1e6-b32-20261129) |
-| 2026-12-06 | siliconperception/vla | 0 | 0 | [link](https://huggingface.co/siliconperception/vla) |
-| 2026-12-06 | vladkens/gigaam-vad-gguf | 0 | 0 | [link](https://huggingface.co/vladkens/gigaam-vad-gguf) |
-| 2026-12-06 | vla-liberoplus/smolvla-liberoplus | 0 | 0 | [link](https://huggingface.co/vla-liberoplus/smolvla-liberoplus) |
-| 2026-12-06 | bhanuprakashg/agent-policy-judge-lora | 0 | 0 | [link](https://huggingface.co/bhanuprakashg/agent-policy-judge-lora) |
-| 2026-12-06 | bhanuprakashg/qwen3-1.7b-banking-policy-judge-GGUF | 0 | 1 | [link](https://huggingface.co/bhanuprakashg/qwen3-1.7b-banking-policy-judge-GGUF) |
-| 2026-12-06 | bhanuprakashg/granite-4.0-1b-banking-policy-judge | 0 | 1 | [link](https://huggingface.co/bhanuprakashg/granite-4.0-1b-banking-policy-judge) |
-| 2026-12-06 | bhanuprakashg/qwen3-1.7b-banking-policy-judge | 0 | 0 | [link](https://huggingface.co/bhanuprakashg/qwen3-1.7b-banking-policy-judge) |
+| 2026-12-06 | 0xemkey/qwen3-0.6b-robotics-code-sft-v1 | 4 | 0 | [link](https://huggingface.co/0xemkey/qwen3-0.6b-robotics-code-sft-v1) |
+| 2026-12-06 | 0xemkey/smollm2-360m-robotics-dapt | 416 | 1 | [link](https://huggingface.co/0xemkey/smollm2-360m-robotics-dapt) |
+| 2026-12-06 | 0xemkey/qwen3-0.6b-robotics-dapt | 36 | 0 | [link](https://huggingface.co/0xemkey/qwen3-0.6b-robotics-dapt) |
+| 2026-12-06 | 0xemkey/robotics-llama-46m-from-scratch | 12 | 0 | [link](https://huggingface.co/0xemkey/robotics-llama-46m-from-scratch) |
+| 2026-12-06 | Irzah/agentic-robotics-ex2 | 0 | 0 | [link](https://huggingface.co/Irzah/agentic-robotics-ex2) |
+| 2026-12-06 | s1ghhh/robotwin-corrective-pi05-default-round4-long | 0 | 0 | [link](https://huggingface.co/s1ghhh/robotwin-corrective-pi05-default-round4-long) |
+| 2026-12-06 | CypherChen/robotwin-act-place-object-basket-curriculum-v2 | 0 | 0 | [link](https://huggingface.co/CypherChen/robotwin-act-place-object-basket-curriculum-v2) |
+| 2026-12-06 | CypherChen/robotwin-smolvla-p0-d5-3000 | 0 | 0 | [link](https://huggingface.co/CypherChen/robotwin-smolvla-p0-d5-3000) |
+| 2026-12-06 | CypherChen/robotwin-smolvla-d4-base-l0-30k | 0 | 0 | [link](https://huggingface.co/CypherChen/robotwin-smolvla-d4-base-l0-30k) |
+| 2026-12-06 | CypherChen/robotwin-smolvla-d2-base-r30k-l0-30k | 0 | 0 | [link](https://huggingface.co/CypherChen/robotwin-smolvla-d2-base-r30k-l0-30k) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
-| harvard-edge/cs249r_book | 30399 | Python | 12159.7 | [link](https://github.com/harvard-edge/cs249r_book) |
-| copper-project/copper-rs | 1565 | Rust | 626.1 | [link](https://github.com/copper-project/copper-rs) |
-| commaai/openpilot | 64324 | Python | 25729.7 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44819 | JavaScript | 17927.7 | [link](https://github.com/NaiboWang/EasySpider) |
-| google-deepmind/mujoco | 18755 | C++ | 7502.1 | [link](https://github.com/google-deepmind/mujoco) |
+| harvard-edge/cs249r_book | 30400 | Python | 12160.1 | [link](https://github.com/harvard-edge/cs249r_book) |
+| copper-project/copper-rs | 1566 | Rust | 626.5 | [link](https://github.com/copper-project/copper-rs) |
+| RobotecAI/rai | 627 | Python | 250.9 | [link](https://github.com/RobotecAI/rai) |
+| commaai/openpilot | 64330 | Python | 25732.1 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44822 | JavaScript | 17928.9 | [link](https://github.com/NaiboWang/EasySpider) |
+| earthtojake/text-to-cad | 28215 | Python | 11286.1 | [link](https://github.com/earthtojake/text-to-cad) |
+| google-deepmind/mujoco | 18759 | C++ | 7503.7 | [link](https://github.com/google-deepmind/mujoco) |
 | questdb/questdb | 17577 | Java | 7030.9 | [link](https://github.com/questdb/questdb) |
-| ArduPilot/ardupilot | 16496 | C++ | 6598.5 | [link](https://github.com/ArduPilot/ardupilot) |
-| dora-rs/dora | 4124 | Rust | 1649.7 | [link](https://github.com/dora-rs/dora) |
-| Octoday-Hub/Embodied-AI | 3313 |  | 1325.3 | [link](https://github.com/Octoday-Hub/Embodied-AI) |
-| sou350121/VLA-Handbook | 812 | HTML | 324.9 | [link](https://github.com/sou350121/VLA-Handbook) |
+| ArduPilot/ardupilot | 16495 | C++ | 6598.1 | [link](https://github.com/ArduPilot/ardupilot) |
+| RLinf/RLinf | 5792 | Python | 2316.9 | [link](https://github.com/RLinf/RLinf) |
 
 ## Startup Funding
 | Date | Company | Round | Amount | Source |
 | --- | --- | --- | --- | --- |
+| 2026-12-01 | Boston Dynamics |  |  | [link](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZWZlZGQyRUJ6dGxpeGhBU0tTdjZEd2NIR1UzWkNsMkFpMTZxNHZRU2Y0MTAydE1BT2pWc2MyRmlVZzI3dTVWQ3kwYl9ac00wcC1FSkxSMmliWklOSmhRZzFwUXhCTXppdG1UWjJoN3cwZ0FXbzNWZXBURC1MNDZ6RWExVXlOYVo5Z3hKX0tyaUhSTWhCMnU0QkJ3MElzTVZHN0tqS0VwUi1QWjM3amRWdlVBYzFrVHFzaUtQVjdVRlhRR29kUlFqQWxxdEdUYm9VVGZ2dUhR0gHbAUFVX3lxTFBVY0JlbFdhWFhvcWdrRF9fRkV0VC13MjAyVUZhbEdmbzhYbzhHSlAwcTk1VFBWbFhxUDB3dS12eEIxZ2luNktZajJMQ09iRERpOHFKZkZkUGNoZ195Yy1OeUMyaTJyVUFjU25fR1BCQk92N3F4MERZY3lMV1E5TFpaMmlIai1idmFrc1JFY3o4ME03QnBNM1MxLXpXbWt4YUpfOXB0OHczRlFHQ3RxVHh1b091cktHRnhYREJZYmhmbXBiVl96N2pubHlXYnlCT3ZlMWRic1pUSEx0NA?oc=5) |
 | 2026-11-30 | NVIDIA Robotics |  |  | [link](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTnI1WVNkWVROcDlHMzdQQ1ZMamR3S0pFdnprRzhQblRyYTQ2OXN2QUo1eVNHNnhNZ2Jva3FqSnBaaXk5RTUxczVETlo1Rzh5Vkh4SWQ1NnZ1RGNPbnZjb3BXeV9vNG5sSG1VczhQOEtlY182YWE5VUdhbGROU2ZvRExFNEZWWWJ2Slk5U0JBcWtOLUcwSVBMSzBUbFJiaEQ0VjhOOUIweTZ4T3QtS0xESWJYVUZuOF9NV0ZSU2wzak5iTkhmdU51NE9rRjVjUm5mX1pZeTVMamlIRnVsN2hKdi1ROA?oc=5) |
-| 2026-11-29 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMihwFBVV95cUxQSjdiSnJBZnpyN0pwb2xYRXR1SVRNQXRlN2Q1YUZyODJwMEpTa01LRWZNMHNqYi1EbUszZVU1OURjUE9tOHhvTzlaSURnN2VWZGxGU3p0Vk9McXNMenNYdW95Y084WGpkaG5NVzJoZERfSjRJRjdocGVBU29rZ2pQSk5UaDFnLUE?oc=5) |
 | 2026-11-25 | Apptronik |  |  | [link](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFN6OWhpOTlBNWtvOVcyZmR2YjM1RlA5OHdZaXJLeVlMd1QwVzdqUGZLTG9QR0hUTkJQRFFNLTJET3F6NG50enp2aUtKaEtaZ1dRYWhLd1BFRTFaaDZuMjZnV3hYNVZROHNoWWJMSEpDTFMxRFlaNlZ4UUhQSHNaTk5jd09TVnZPUzJGbWdib2VrakFkS3VSMkVoSkVyQlBnR0k1TEJGSjJTMThm?oc=5) |
 | 2026-11-22 | NVIDIA Robotics |  |  | [link](https://news.google.com/rss/articles/CBMidkFVX3lxTE1IbWJob3hvWTZuUDRrRXFpZ2phdjVSWllyTmpLN2VSMlR0MV9NaExQVjJ3cHdlVUQ0czI1Y09HM256ZWY4QVhUZ3VLbUFBSTN1RU1GLVdENTdIcmNvSzlibnluYTlHUFc3b2M1TGRWTjNTeXNNZmc?oc=5) |
 | 2026-11-19 | Agility Robotics |  |  | [link](https://news.google.com/rss/articles/CBMitgFBVV95cUxOSXM0U2NHTDBqdHN3dDVDUFM2dDdtdDVrWlZjTEJOam1fTjMwaVF3aEV4ajV6X0VScC1VVnJYSEpUZ1NxNFVXQjdMOXN0Z0VHM1RISnA1NFU1cWdCSExsc3FEMjFWUlRSQ3Q5d2pxWjZESXFHeVdaWHE3djlRcENTXzFQclp2cjBXTHh5QXU1NVEyYkZPWlg3MVpJMGxfelpSZVMzUlNLMWRlVU1JYUtaMlB4dGpCZw?oc=5) |
@@ -119,6 +119,7 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
+| 2026-12-05 | AWS re:Invent 2026 Opens: Physical AI Moves Beyond Chatbots into Factories, Delivery and Broadcasting - BigGo Finance | physical ai startup | [link](https://news.google.com/rss/articles/CBMidkFVX3lxTE9SeFYyanJLQm9sWC0tR2Q1N056WXF3aWdTa2ZKRGRVclpUbWoteEdFRnc2M1p3THNnQjVfT1daTDVqM0g3UzllWnJRQ0dWT1kxYl9CYmpabHVTcHFuMFFvMWxPSXJEMEdYRGw4eThQSDZ5QlpvQnc?oc=5) |
 | 2026-12-04 | Physical AI startup xup lands $1.22M pre-Series A as peer Testipie hits $4.3M in sales - Dealroom | physical ai startup | [link](https://news.google.com/rss/articles/CBMiugFBVV95cUxOUkpSQ2F5VHpyWDhvN09WbFFXSlJ2ZzgwNTRjaHJraUZNQzEzbjBSMFJHZjRoRHdDeWFXdk56ZkJ6QUtRZktQU19XdGtQaVBxZEhhaEJYVDluOUQxdjR2LWx1VFZQcTFnQ2haX1BWNGJqQURkOFZxWEpFenBfb0IzLUpLUGhBNmhucVFIaGVKenR2OFlzZjc4OWp5WUMtajNpeWZpWldoOVdDVXRMdDEzcWo4eW1na04yN1E?oc=5) |
 | 2026-12-04 | Robo-soldier startup imploding after co-founder firing, missed payrolls - Ars Technica | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVENkYk5ybU5SdXg2bWFkX0lZaFlwWkJjUkU4VVI3Wno4ak1OZHl3OTlncWVmUTFLdi0wRVpVczdLRFdKT0hhQ3UtNWdyZVNNbGctakpibHhqWENhQllVS2dzcVU1ZjBhZTZLY2t3Zlk2eVJsbzFURXpWVTJYRVZSdkdyNkdueWhxcUdrMGlHX3gxNkN2ZUx1SURycE82ZjlFdDBUV0lsTzFqUQ?oc=5) |
 | 2026-12-03 | Are Automobiles Physical AI? - Semiconductor Engineering | physical ai startup | [link](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wSVdjRzBXX1VLLTlNdWQ4MlBWVlFJVElfQzYyOHRxcGhGQjFGMDd6X2cyMEhDdHlqdGx3T2QtVlRlQ3NhWk1ET09YYU1kS2swZEEwVWpCcVpWb0lKRXNKbE5RNFcxSEU?oc=5) |
@@ -126,7 +127,6 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-12-03 | Kookmin University startup secures $1.9 mil. investment for humanoid robot development - The Korea Times | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSm5qUTBmT2xYWGpaOHo3QVlsRE1kaFpmUDNMV1dMZjVlLUNTalJxR0JNb25UeFE0V3NDLUFYYmRzcXN4akRmTk1qaFVTYlljM2xNd2xDVDRTUTVMVXV6bk1WUTJ2RC1oVi1JVzFvcEF6ZnI2T2Eyb3JTaGtGcXMwWWhfeWdGWGxmWDA5R3dYbHhvSWkzdFppRlVadDVSY2tTbGtQalhTN3EyclhCWEl6V193cUdGcEM3dkRNenViQ0djZ1RWMFh1M09kaGZOcUVyRmRtaXBYc1NyUdIB3wFBVV95cUxPQWk2eEtPTDJfY1pOcDFnUGJKVUQzRkJVVEFBYjl4cmxLUjFJZ2ZSaTUySS13QXBKOFMxdnI3TEVNZUJiWXdGbWRkWm1FSlBGanJuNkExenVaMGtLdEc1ZGMzdzFPMFFLa3ZFVzZhaFcwR3cwdXkxY3YxY3dEVnN2MWtrZC0yeVVYVTZkZnhBMzRJUXJVUmd2MnF0N1RUUnlTUmYwZkRtTXlxYWZvNU5QZ1AxRzVZRkI0dC1fdFpLNFlVNXRkbzJsa0RaV1U0NVZ5ZzBLbWpSbzladXM1YS0w?oc=5) |
 | 2026-12-03 | Chinese startup Robotera eyes mass robot deployment by 2027 - Tech in Asia | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbWo4ODE0a2E4dXlNSHloUV9qLUZuYVNJcE9mUDJPQXl3VjFRbW9CZFFDdmNuRFJfX0VxX1U4QVVkaUF6WkFVUmtPS0hpbTdvdWNsRGV5cGVQbXRKNXBmMzdveHJNSmdIY0tFWHZwclc1TGwwLTA0eWZWRVJjMl9rTU1LNEhULXFXNC1tTlF0eFhhUQ?oc=5) |
 | 2026-12-02 | Physical AI Fellowship: $200K AWS Credits, Jan. 29 - shattered.io | physical ai startup | [link](https://news.google.com/rss/articles/CBMinAFBVV95cUxOa1lERmJnZGs3ZFJkbGVka0tPZGtXaEtNejJFbE8tTUdoZHJHbmRxUDRkY3JGX29WLXRHOGVkVmJUeVVfVjJBZVNycmF5eWd1OG4tRktSWi0wZnpmWkZ2MktyekJfR2hWWTdVUzY5RFZZMnpmR2JqLWdGMXAxVjdvLVNmejNIenRzWkJKZmJIZG9mY2N6dXFNQVVHWnY?oc=5) |
-| 2026-12-02 | Humanoid Robot Startup Swan Robotics, Founded by a Kookmin University Professor, Raises USD 1.9M - Wowtale | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1keDhqajY4SDFxNU1OOU9jOWZTbVN5eTFBUy00N2FMY2NubExfajA3WUY3NW5zdXdaRzVxUlU1cVNvb1VKOTVtZDhpX0IzQnJTT0Iw?oc=5) |
 | 2026-12-01 | Physical AI Underwriting Platform Cenotian Raises $48 Million - Forbes | physical ai startup | [link](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTXM4aUdzLUVoOF9Pdl91U2JNNkFrbGFWelpTUUVZOHpybjliQkMwOTFQTk5rcGRnMm85N2Y5dWFhVDh3Um9mV01iRmVXNHhlY0tFc1ZMbFQ2UEptMHJQOW9yZjlueVFuYXBpV19ZVFdZdjNnamtXN3VvUUZZYlFvVGhLX3VvUVJSbnl6ZHBGY1dLZFEyNGR1eV92djJUWVR1a2hZajBiOXFGNVlXNTBz?oc=5) |
 | 2026-12-01 | China’s robotics startup AgiBot completes new round of funding, valuation topping 60 billion yuan: source - Global Times | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpQmQwRlRvbFZIckpJRldOSUw1MHdYdmdiWWNzTWN2ZFFRX0RDQjF5Rk5zM3M2dWpmU0t3MTRaUGp0Vkh6V2FGRmhoUU0yMHFsMmFPOU5QNFZjUnQxWHR1a1Zn?oc=5) |
 
