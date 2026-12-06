@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-05 19:35 UTC
+Generated: 2026-12-06 01:18 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,8 +14,8 @@ Generated: 2026-12-05 19:35 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85131 | 34052.5 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 64319 | 25727.7 | [link](https://github.com/commaai/openpilot) |
+| Developer-Y/cs-video-courses | 85132 | 34052.9 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 64321 | 25728.5 | [link](https://github.com/commaai/openpilot) |
 | NaiboWang/EasySpider | 44822 | 17928.9 | [link](https://github.com/NaiboWang/EasySpider) |
 | AtsushiSakai/PythonRobotics | 31027 | 12410.9 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
 | harvard-edge/cs249r_book | 30394 | 12157.7 | [link](https://github.com/harvard-edge/cs249r_book) |

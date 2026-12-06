@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-12-05 19:35 UTC
+Last Updated: 2026-12-06 01:18 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,16 +49,16 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-06 | You Need Nitrous Oxide, But All You Have Is Urine | Hackaday | [link](https://hackaday.com/2026/12/05/you-need-nitrous-oxide-but-all-you-have-is-urine/) |
+| 2026-12-06 | Adafruit New Products 12/4/2026 – Adafruit Newxie & more! | Adafruit | [link](https://blog.adafruit.com/2026/12/05/adafruit-new-products-12-4-2026-adafruit-newxie-more/) |
+| 2026-12-05 | Homemade Turbopump Keeps Itself from Melting | Hackaday | [link](https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/) |
 | 2026-12-05 | That’s Not My Forearm, It’s My Trackpad | Hackaday | [link](https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/) |
 | 2026-12-05 | Don’t Forget the Test Points | Hackaday | [link](https://hackaday.com/2026/12/05/dont-forget-the-test-points/) |
 | 2026-12-05 | FreeBSD Removes i386. Will Anyone Notice? | Hackaday | [link](https://hackaday.com/2026/12/05/freebsd-removes-i386-will-anyone-notice/) |
 | 2026-12-05 | It’s a Loom! It’s a Knitting Machine! It’s a Braider! No, it’s Kneadix! | Hackaday | [link](https://hackaday.com/2026/12/05/its-a-loom-its-a-knitting-machine-its-a-braider-no-its-kneadix/) |
 | 2026-12-05 | Magnetic Core Memory as a USB Drive | Hackaday | [link](https://hackaday.com/2026/12/04/magnetic-core-memory-as-a-usb-drive/) |
-| 2026-12-05 | Matrix LiDAR Sensor and 6 DoF IMU, on a Single PCB | Hackaday | [link](https://hackaday.com/2026/12/04/matrix-lidar-sensor-and-6-dof-imu-on-a-single-pcb/) |
-| 2026-12-05 | A Better Spice | Hackaday | [link](https://hackaday.com/2026/12/04/a-better-spice/) |
 | 2026-12-05 | Can you wash electronics? | Electronics Weekly | [link](https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/) |
-| 2026-12-05 | Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB on new systems: adds NVMe, USB4, Thunderbolt, Intel HD Audio, and Blu-ray UDF support | Adafruit | [link](https://blog.adafruit.com/2026/12/05/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support/) |
-| 2026-12-05 | Audio Prank Gift Box #AdafruitLearnSystem | Adafruit | [link](https://blog.adafruit.com/2026/12/05/audio-prank-gift-box-adafruitlearnsystem-2/) |
+| 2026-12-05 | Artport: A History of Internet Art at The Whitney | Adafruit | [link](https://blog.adafruit.com/2026/12/05/artport-a-history-of-internet-art-at-the-whitney/) |
 
 ## New Research Papers
 | Published | Title | PDF |
@@ -79,28 +79,28 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | --- | --- | --- | --- | --- |
 | 2026-12-05 | muacha/robotum-act-so101-stack-cubes | 0 | 0 | [link](https://huggingface.co/muacha/robotum-act-so101-stack-cubes) |
 | 2026-12-05 | muacha/robotum-act-so101-peg-insertion | 0 | 0 | [link](https://huggingface.co/muacha/robotum-act-so101-peg-insertion) |
-| 2026-12-05 | muacha/robotum-act-so101-bar-lift | 0 | 0 | [link](https://huggingface.co/muacha/robotum-act-so101-bar-lift) |
 | 2026-12-05 | muacha/robotum-act-dk1-stack-cubes | 0 | 1 | [link](https://huggingface.co/muacha/robotum-act-dk1-stack-cubes) |
 | 2026-12-05 | muacha/robotum-act-dk1-peg-insertion | 0 | 0 | [link](https://huggingface.co/muacha/robotum-act-dk1-peg-insertion) |
+| 2026-12-05 | muacha/robotum-act-so101-bar-lift | 0 | 0 | [link](https://huggingface.co/muacha/robotum-act-so101-bar-lift) |
 | 2026-12-05 | muacha/robotum-act-dk1-bar-lift | 0 | 0 | [link](https://huggingface.co/muacha/robotum-act-dk1-bar-lift) |
 | 2026-12-05 | 0xemkey/smollm2-360m-robotics-dapt | 405 | 1 | [link](https://huggingface.co/0xemkey/smollm2-360m-robotics-dapt) |
 | 2026-12-05 | 0xemkey/qwen3-0.6b-robotics-dapt | 27 | 0 | [link](https://huggingface.co/0xemkey/qwen3-0.6b-robotics-dapt) |
-| 2026-12-05 | 0xemkey/robotics-llama-46m-from-scratch | 0 | 0 | [link](https://huggingface.co/0xemkey/robotics-llama-46m-from-scratch) |
 | 2026-12-05 | agentic-robotics-group35/ex2-imitation-learning | 0 | 1 | [link](https://huggingface.co/agentic-robotics-group35/ex2-imitation-learning) |
+| 2026-12-05 | yanshi-robotics/so101-ppo-cn2-direct-grasp-v2-20261203 | 0 | 0 | [link](https://huggingface.co/yanshi-robotics/so101-ppo-cn2-direct-grasp-v2-20261203) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
 | harvard-edge/cs249r_book | 30394 | Python | 12157.7 | [link](https://github.com/harvard-edge/cs249r_book) |
-| NVIDIA/skills | 4348 | Python | 1739.3 | [link](https://github.com/NVIDIA/skills) |
+| google-deepmind/mujoco | 18743 | C++ | 7497.3 | [link](https://github.com/google-deepmind/mujoco) |
+| deeplethe/utopia | 9024 | Rust | 3609.7 | [link](https://github.com/deeplethe/utopia) |
+| vllm-project/vllm-omni | 8138 | Python | 3255.3 | [link](https://github.com/vllm-project/vllm-omni) |
+| embodied-ai-nexus/Eden | 381 | Python | 152.5 | [link](https://github.com/embodied-ai-nexus/Eden) |
+| NVIDIA/skills | 4351 | Python | 1740.5 | [link](https://github.com/NVIDIA/skills) |
 | copper-project/copper-rs | 1565 | Rust | 626.1 | [link](https://github.com/copper-project/copper-rs) |
 | pnoker/iot-dc3 | 1268 | Java | 507.3 | [link](https://github.com/pnoker/iot-dc3) |
 | mosaico-labs/mosaico | 1196 | Python | 478.5 | [link](https://github.com/mosaico-labs/mosaico) |
-| commaai/openpilot | 64319 | Python | 25727.7 | [link](https://github.com/commaai/openpilot) |
-| earthtojake/text-to-cad | 28172 | Python | 11268.9 | [link](https://github.com/earthtojake/text-to-cad) |
-| google-deepmind/mujoco | 18741 | C++ | 7496.5 | [link](https://github.com/google-deepmind/mujoco) |
-| questdb/questdb | 17576 | Java | 7030.5 | [link](https://github.com/questdb/questdb) |
-| ArduPilot/ardupilot | 16490 | C++ | 6596.1 | [link](https://github.com/ArduPilot/ardupilot) |
+| commaai/openpilot | 64321 | Python | 25728.5 | [link](https://github.com/commaai/openpilot) |
 
 ## Startup Funding
 | Date | Company | Round | Amount | Source |
