@@ -1,5 +1,32 @@
 [
   {
+    "model": "mws-physical-ai/gr00t-n16-real-synth-checkpoints",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/mws-physical-ai/gr00t-n16-real-synth-checkpoints",
+    "date": "2026-12-07",
+    "keyword": "physical ai",
+    "score": 0.1
+  },
+  {
+    "model": "Mayfull/softdex-policy-ckpts-public",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Mayfull/softdex-policy-ckpts-public",
+    "date": "2026-12-07",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "Irzah/agentic-robotics-ex2",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Irzah/agentic-robotics-ex2",
+    "date": "2026-12-06",
+    "keyword": "robotics",
+    "score": 0.1
+  },
+  {
     "model": "0xemkey/qwen3-0.6b-robotics-code-sft-v1",
     "downloads": 4,
     "likes": 0,
@@ -34,15 +61,6 @@
     "date": "2026-12-06",
     "keyword": "robotics",
     "score": 3.7
-  },
-  {
-    "model": "Irzah/agentic-robotics-ex2",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Irzah/agentic-robotics-ex2",
-    "date": "2026-12-06",
-    "keyword": "robotics",
-    "score": 0.1
   },
   {
     "model": "s1ghhh/robotwin-corrective-pi05-default-round4-long",
@@ -105,6 +123,33 @@
     "url": "https://huggingface.co/Hidemitsu-Nishioka/KATA-robotics-weights",
     "date": "2026-12-06",
     "keyword": "robotics",
+    "score": 0.1
+  },
+  {
+    "model": "LiberalMind/echo-gemma-vla-e2b",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/LiberalMind/echo-gemma-vla-e2b",
+    "date": "2026-12-06",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "mzxuan/x-vla-robopro-100k",
+    "downloads": 11,
+    "likes": 0,
+    "url": "https://huggingface.co/mzxuan/x-vla-robopro-100k",
+    "date": "2026-12-06",
+    "keyword": "vla",
+    "score": 3.4
+  },
+  {
+    "model": "nerako/pi05-spatial-reasoning-vla-sft-25k",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/nerako/pi05-spatial-reasoning-vla-sft-25k",
+    "date": "2026-12-06",
+    "keyword": "vla",
     "score": 0.1
   },
   {
@@ -189,37 +234,64 @@
     "score": 0.3
   },
   {
-    "model": "lyl010221-pku/deepvision-vla-qwenvla-oft-h16",
+    "model": "nhatcm/EmbodiedSlotSSM",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/lyl010221-pku/deepvision-vla-qwenvla-oft-h16",
+    "url": "https://huggingface.co/nhatcm/EmbodiedSlotSSM",
     "date": "2026-12-06",
-    "keyword": "vla",
+    "keyword": "embodied",
     "score": 0.1
   },
   {
-    "model": "lyl010221-pku/deepvision-vla-rlbench10",
+    "model": "joonyeongs/cosmos3-edge-policy-droid-base-aligned-code-diverse-25-fixed-full-ft-1k",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/lyl010221-pku/deepvision-vla-rlbench10",
+    "url": "https://huggingface.co/joonyeongs/cosmos3-edge-policy-droid-base-aligned-code-diverse-25-fixed-full-ft-1k",
     "date": "2026-12-06",
-    "keyword": "vla",
+    "keyword": "policy",
     "score": 0.1
   },
   {
-    "model": "ahad-j/nat-vla-1.6b",
+    "model": "LiberalMind/echo-policy",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/ahad-j/nat-vla-1.6b",
+    "url": "https://huggingface.co/LiberalMind/echo-policy",
     "date": "2026-12-06",
-    "keyword": "vla",
+    "keyword": "policy",
     "score": 0.1
   },
   {
-    "model": "Mayfull/softdex-policy-ckpts-public",
+    "model": "mktk93/org-policy-judge-qwen3-4b",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/Mayfull/softdex-policy-ckpts-public",
+    "url": "https://huggingface.co/mktk93/org-policy-judge-qwen3-4b",
+    "date": "2026-12-06",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "lorn666/grpo_inkling2mini_search_r1_bs128_policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/lorn666/grpo_inkling2mini_search_r1_bs128_policy",
+    "date": "2026-12-06",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "joonyeongs/cosmos3-edge-policy-droid-pyrua-sol-collected-demo-random-25-full-ft-1k",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/joonyeongs/cosmos3-edge-policy-droid-pyrua-sol-collected-demo-random-25-full-ft-1k",
+    "date": "2026-12-06",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "joonyeongs/cosmos3-edge-policy-droid-pyrua-sol-collected-demo-ft-rollout-random-25-full-ft-1k",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/joonyeongs/cosmos3-edge-policy-droid-pyrua-sol-collected-demo-ft-rollout-random-25-full-ft-1k",
     "date": "2026-12-06",
     "keyword": "policy",
     "score": 0.1
@@ -270,60 +342,6 @@
     "score": 0.1
   },
   {
-    "model": "Mayfull/mimicgen-policy-ckpts-public",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Mayfull/mimicgen-policy-ckpts-public",
-    "date": "2026-12-06",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "Microck/gemma-dated-api-policy-v2",
-    "downloads": 9,
-    "likes": 0,
-    "url": "https://huggingface.co/Microck/gemma-dated-api-policy-v2",
-    "date": "2026-12-06",
-    "keyword": "policy",
-    "score": 2.8
-  },
-  {
-    "model": "bhanuprakashg/agent-policy-judge-lora",
-    "downloads": 15,
-    "likes": 0,
-    "url": "https://huggingface.co/bhanuprakashg/agent-policy-judge-lora",
-    "date": "2026-12-06",
-    "keyword": "policy",
-    "score": 4.6
-  },
-  {
-    "model": "bhanuprakashg/qwen3-1.7b-banking-policy-judge-GGUF",
-    "downloads": 255,
-    "likes": 1,
-    "url": "https://huggingface.co/bhanuprakashg/qwen3-1.7b-banking-policy-judge-GGUF",
-    "date": "2026-12-06",
-    "keyword": "policy",
-    "score": 76.8
-  },
-  {
-    "model": "bhanuprakashg/granite-4.0-1b-banking-policy-judge",
-    "downloads": 15,
-    "likes": 1,
-    "url": "https://huggingface.co/bhanuprakashg/granite-4.0-1b-banking-policy-judge",
-    "date": "2026-12-06",
-    "keyword": "policy",
-    "score": 4.8
-  },
-  {
-    "model": "bhanuprakashg/qwen3-1.7b-banking-policy-judge",
-    "downloads": 16,
-    "likes": 0,
-    "url": "https://huggingface.co/bhanuprakashg/qwen3-1.7b-banking-policy-judge",
-    "date": "2026-12-06",
-    "keyword": "policy",
-    "score": 4.9
-  },
-  {
     "model": "Symbiosis-Robotics/HUMANO-models",
     "downloads": 0,
     "likes": 0,
@@ -362,11 +380,11 @@
   {
     "model": "agentic-robotics-group35/ex2-imitation-learning",
     "downloads": 0,
-    "likes": 5,
+    "likes": 7,
     "url": "https://huggingface.co/agentic-robotics-group35/ex2-imitation-learning",
     "date": "2026-12-05",
     "keyword": "robotics",
-    "score": 1.1
+    "score": 1.5
   },
   {
     "model": "yanshi-robotics/so101-ppo-cn2-direct-grasp-v2-20261203",
@@ -412,15 +430,6 @@
     "date": "2026-12-04",
     "keyword": "embodied",
     "score": 24.4
-  },
-  {
-    "model": "mws-physical-ai/gr00t-n16-real-synth-checkpoints",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/mws-physical-ai/gr00t-n16-real-synth-checkpoints",
-    "date": "2026-12-04",
-    "keyword": "physical ai",
-    "score": 0.1
   },
   {
     "model": "kantipTH/physical-ai26-cup-broader-trajectory",
@@ -583,15 +592,6 @@
     "date": "2026-12-01",
     "keyword": "navigation",
     "score": 0.1
-  },
-  {
-    "model": "Patriciapat/study-embodied-ai",
-    "downloads": 27,
-    "likes": 0,
-    "url": "https://huggingface.co/Patriciapat/study-embodied-ai",
-    "date": "2026-11-30",
-    "keyword": "embodied",
-    "score": 8.2
   },
   {
     "model": "ketiyohannes/robot-harness-world-models",

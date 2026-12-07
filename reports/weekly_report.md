@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-06 18:19 UTC
+Generated: 2026-12-07 00:43 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,10 +14,10 @@ Generated: 2026-12-06 18:19 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85137 | 34054.9 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| Developer-Y/cs-video-courses | 85134 | 34053.7 | [link](https://github.com/Developer-Y/cs-video-courses) |
 | commaai/openpilot | 64330 | 25732.1 | [link](https://github.com/commaai/openpilot) |
 | NaiboWang/EasySpider | 44822 | 17928.9 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31037 | 12414.9 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| AtsushiSakai/PythonRobotics | 31042 | 12416.9 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
 | harvard-edge/cs249r_book | 30400 | 12160.1 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
@@ -26,8 +26,8 @@ Generated: 2026-12-06 18:19 UTC
 | shambhuraje/Llama-3.2-1B-no-robots-GGUF | 1485 | 446.0 | [link](https://huggingface.co/shambhuraje/Llama-3.2-1B-no-robots-GGUF) |
 | yanshi-robotics/alice-sys2-qwen3vl-4b-instruct-v1 | 445 | 133.6 | [link](https://huggingface.co/yanshi-robotics/alice-sys2-qwen3vl-4b-instruct-v1) |
 | 0xemkey/smollm2-360m-robotics-dapt | 416 | 125.1 | [link](https://huggingface.co/0xemkey/smollm2-360m-robotics-dapt) |
-| bhanuprakashg/qwen3-1.7b-banking-policy-judge-GGUF | 255 | 76.8 | [link](https://huggingface.co/bhanuprakashg/qwen3-1.7b-banking-policy-judge-GGUF) |
 | edoardochiavazza/drone-navigation-models | 254 | 76.3 | [link](https://huggingface.co/edoardochiavazza/drone-navigation-models) |
+| kenantabak/yolo26s-traffic-sign-navigation-tr | 123 | 37.0 | [link](https://huggingface.co/kenantabak/yolo26s-traffic-sign-navigation-tr) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |

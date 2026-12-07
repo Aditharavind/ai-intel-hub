@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-12-06 18:19 UTC
+Last Updated: 2026-12-07 00:43 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,16 +49,16 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-07 | Hackaday Links: December 6, 2026 | Hackaday | [link](https://hackaday.com/2026/12/06/hackaday-links-december-6-2026/) |
+| 2026-12-06 | Running a Clock Alphabetically | Hackaday | [link](https://hackaday.com/2026/12/06/running-a-clock-alphabetically/) |
 | 2026-12-06 | Open Firmware for Miniware Soldering Gear | Hackaday | [link](https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/) |
 | 2026-12-06 | 3D Puzzle Game for C64 Uses Every Optimization There Is | Hackaday | [link](https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/) |
 | 2026-12-06 | Stop Motion and Modern 3D Printing | Hackaday | [link](https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/) |
 | 2026-12-06 | Freaking Metal Bending Lasers | Hackaday | [link](https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/) |
 | 2026-12-06 | Fixing a Memory Bug in Linux, for Faster Networking | Hackaday | [link](https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/) |
-| 2026-12-06 | Flying an RC Plane Controlled by an Old Smartphone Mainboard | Hackaday | [link](https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/) |
-| 2026-12-06 | You Need Nitrous Oxide, But All You Have Is Urine | Hackaday | [link](https://hackaday.com/2026/12/05/you-need-nitrous-oxide-but-all-you-have-is-urine/) |
 | 2026-12-06 | Radxa CM-A7 – An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards | CNX Software | [link](https://www.cnx-software.com/2026/12/06/radxa-cm-a7-an-allwinner-a733-compute-module-compatible-with-raspberry-pi-cm5-carrier-boards/) |
-| 2026-12-06 | If amateur radio was a Neo Geo video game… | Adafruit | [link](https://blog.adafruit.com/2026/12/06/if-amateur-radio-was-a-neo-geo-video-game/) |
-| 2026-12-06 | 3D Print a Glowing 12-Point Star | Adafruit | [link](https://blog.adafruit.com/2026/12/06/3d-print-a-glowing-12-point-star/) |
+| 2026-12-06 | FAA is Ditching the Floppy Disk | Adafruit | [link](https://blog.adafruit.com/2026/12/06/faa-is-ditching-the-floppy-disk/) |
+| 2026-12-06 | Adafruit Weekly Editorial Round-Up: Metro ESP32-P4 Winamp Music Player & more! | Adafruit | [link](https://blog.adafruit.com/2026/12/06/672685/) |
 
 ## New Research Papers
 | Published | Title | PDF |
@@ -77,30 +77,30 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Hugging Face Models
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
+| 2026-12-07 | mws-physical-ai/gr00t-n16-real-synth-checkpoints | 0 | 0 | [link](https://huggingface.co/mws-physical-ai/gr00t-n16-real-synth-checkpoints) |
+| 2026-12-07 | Mayfull/softdex-policy-ckpts-public | 0 | 0 | [link](https://huggingface.co/Mayfull/softdex-policy-ckpts-public) |
+| 2026-12-06 | Irzah/agentic-robotics-ex2 | 0 | 0 | [link](https://huggingface.co/Irzah/agentic-robotics-ex2) |
 | 2026-12-06 | 0xemkey/qwen3-0.6b-robotics-code-sft-v1 | 4 | 0 | [link](https://huggingface.co/0xemkey/qwen3-0.6b-robotics-code-sft-v1) |
 | 2026-12-06 | 0xemkey/smollm2-360m-robotics-dapt | 416 | 1 | [link](https://huggingface.co/0xemkey/smollm2-360m-robotics-dapt) |
 | 2026-12-06 | 0xemkey/qwen3-0.6b-robotics-dapt | 36 | 0 | [link](https://huggingface.co/0xemkey/qwen3-0.6b-robotics-dapt) |
 | 2026-12-06 | 0xemkey/robotics-llama-46m-from-scratch | 12 | 0 | [link](https://huggingface.co/0xemkey/robotics-llama-46m-from-scratch) |
-| 2026-12-06 | Irzah/agentic-robotics-ex2 | 0 | 0 | [link](https://huggingface.co/Irzah/agentic-robotics-ex2) |
 | 2026-12-06 | s1ghhh/robotwin-corrective-pi05-default-round4-long | 0 | 0 | [link](https://huggingface.co/s1ghhh/robotwin-corrective-pi05-default-round4-long) |
 | 2026-12-06 | CypherChen/robotwin-act-place-object-basket-curriculum-v2 | 0 | 0 | [link](https://huggingface.co/CypherChen/robotwin-act-place-object-basket-curriculum-v2) |
 | 2026-12-06 | CypherChen/robotwin-smolvla-p0-d5-3000 | 0 | 0 | [link](https://huggingface.co/CypherChen/robotwin-smolvla-p0-d5-3000) |
-| 2026-12-06 | CypherChen/robotwin-smolvla-d4-base-l0-30k | 0 | 0 | [link](https://huggingface.co/CypherChen/robotwin-smolvla-d4-base-l0-30k) |
-| 2026-12-06 | CypherChen/robotwin-smolvla-d2-base-r30k-l0-30k | 0 | 0 | [link](https://huggingface.co/CypherChen/robotwin-smolvla-d2-base-r30k-l0-30k) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
+| RobotecAI/rai | 629 | Python | 251.7 | [link](https://github.com/RobotecAI/rai) |
+| google-deepmind/mujoco | 18764 | C++ | 7505.7 | [link](https://github.com/google-deepmind/mujoco) |
+| questdb/questdb | 17578 | Java | 7031.3 | [link](https://github.com/questdb/questdb) |
+| deeplethe/utopia | 9032 | Rust | 3612.9 | [link](https://github.com/deeplethe/utopia) |
 | harvard-edge/cs249r_book | 30400 | Python | 12160.1 | [link](https://github.com/harvard-edge/cs249r_book) |
 | copper-project/copper-rs | 1566 | Rust | 626.5 | [link](https://github.com/copper-project/copper-rs) |
-| RobotecAI/rai | 627 | Python | 250.9 | [link](https://github.com/RobotecAI/rai) |
+| pnoker/iot-dc3 | 1268 | Java | 507.3 | [link](https://github.com/pnoker/iot-dc3) |
 | commaai/openpilot | 64330 | Python | 25732.1 | [link](https://github.com/commaai/openpilot) |
 | NaiboWang/EasySpider | 44822 | JavaScript | 17928.9 | [link](https://github.com/NaiboWang/EasySpider) |
-| earthtojake/text-to-cad | 28215 | Python | 11286.1 | [link](https://github.com/earthtojake/text-to-cad) |
-| google-deepmind/mujoco | 18759 | C++ | 7503.7 | [link](https://github.com/google-deepmind/mujoco) |
-| questdb/questdb | 17577 | Java | 7030.9 | [link](https://github.com/questdb/questdb) |
-| ArduPilot/ardupilot | 16495 | C++ | 6598.1 | [link](https://github.com/ArduPilot/ardupilot) |
-| RLinf/RLinf | 5792 | Python | 2316.9 | [link](https://github.com/RLinf/RLinf) |
+| earthtojake/text-to-cad | 28225 | Python | 11290.1 | [link](https://github.com/earthtojake/text-to-cad) |
 
 ## Startup Funding
 | Date | Company | Round | Amount | Source |
@@ -114,7 +114,7 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-11-13 | NVIDIA Robotics |  |  | [link](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ05ELV9RY2VJRV9HWi1YVGU0LWRicXlFTjI1REt0Zm9GR1Nfb2NmNzRJMzVXQ0lJMG5kZ1dYcl91YmpucFRGRmloM0sycGZyZDNlX2U2eXdHV1NKR3pQRGY2VGU5TllET3lMYWFla3pHemVyR1dSMG5hZGRrdE43QV82eDlNaXRQM0hYczJKN215b0ZpWDd4dWptTElTcXZVa05TWFhIX2UyWVZXbUJBQ1hiUzVuR3dWMGdEVWVEX0NZaXBUVlQ0d3ZZclNhaTZqUGk4Vm5aOA?oc=5) |
 | 2026-11-12 | Figure AI |  |  | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXNIUG1VRllocjk2WS1uQWpyeTZkWW1hR05mWkVXY2p2ek5Pa2d2X3NqZ1RKaG1OLVFvNktKdWFoZE12N0l3M1dYYUQ1d0VDVXN4MDlPSWRMaGl0SXZsNnpJRU9xMHFoX0NtRm95OHJMNmpsWmlhTVBJWDd3dU5ZTXdyeF93OWpfa2Zudw?oc=5) |
 | 2026-11-12 | NVIDIA Robotics |  |  | [link](https://news.google.com/rss/articles/CBMie0FVX3lxTE1pcHI4ZEpOTlNCZWhtdk4wcjU0S1JRUkFGVG5hYkJKUldvdWM3MXVZZ1ZWSjVsVjFYWmRrclRDNXM5dGhqa0w1c1NpdnRrTHI3UEVvZ2VMUFcwUW5oWHlCVDNud0ZVcUNuUlR6clBYYURrVnN5TFMwWnNoYw?oc=5) |
-| 2026-11-11 | NVIDIA Robotics |  |  | [link](https://news.google.com/rss/articles/CBMidkFVX3lxTE1SODdjaWh3SG5RRl9vM2NUOU0ydlowX1I0cGtVOVVEclM1WG8zNVNDdUNQYVF6eUx5ZEMxbEhnQ1l3dUV1eUVncTlnemNTQV92VUxqc0pndTdmZm53Vm40aHo2a01yWUVRdVFiR1E5NHJ3alBUcVE?oc=5) |
+| 2026-11-11 | NVIDIA Robotics |  |  | [link](https://news.google.com/rss/articles/CBMikgFBVV95cUxQR0tKcS1UZnUyRXM3b0VFYm5BdUtEMkFRcHZlcnJrc2p1eEEyZEs0MEQtY1Z0Rm8wRmltMzlJVmw2SzA0R2hKdmlaVHM3LW5lYXJYWGxWb1p0MWpZeV83WkYzc2hjakVReE9Ua2FGelkwb2RiZURwcG4tZi15ODM3TlJGbEp6dU51ZkpvcVBtWFE2UQ?oc=5) |
 
 ## New Companies
 | Date | Signal | Category | Source |
