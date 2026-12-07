@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-12-07 00:43 UTC
+Last Updated: 2026-12-07 09:07 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,58 +49,58 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-07 | SDR Software Running On A Microcontroller | Hackaday | [link](https://hackaday.com/2026/12/06/sdr-software-running-on-a-microcontroller/) |
+| 2026-12-07 | Making Thermal Optics from Sulfur in the Home Lab | Hackaday | [link](https://hackaday.com/2026/12/06/making-thermal-optics-from-sulfur-in-the-home-lab/) |
 | 2026-12-07 | Hackaday Links: December 6, 2026 | Hackaday | [link](https://hackaday.com/2026/12/06/hackaday-links-december-6-2026/) |
-| 2026-12-06 | Running a Clock Alphabetically | Hackaday | [link](https://hackaday.com/2026/12/06/running-a-clock-alphabetically/) |
-| 2026-12-06 | Open Firmware for Miniware Soldering Gear | Hackaday | [link](https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/) |
-| 2026-12-06 | 3D Puzzle Game for C64 Uses Every Optimization There Is | Hackaday | [link](https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/) |
-| 2026-12-06 | Stop Motion and Modern 3D Printing | Hackaday | [link](https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/) |
-| 2026-12-06 | Freaking Metal Bending Lasers | Hackaday | [link](https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/) |
-| 2026-12-06 | Fixing a Memory Bug in Linux, for Faster Networking | Hackaday | [link](https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/) |
-| 2026-12-06 | Radxa CM-A7 – An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards | CNX Software | [link](https://www.cnx-software.com/2026/12/06/radxa-cm-a7-an-allwinner-a733-compute-module-compatible-with-raspberry-pi-cm5-carrier-boards/) |
-| 2026-12-06 | FAA is Ditching the Floppy Disk | Adafruit | [link](https://blog.adafruit.com/2026/12/06/faa-is-ditching-the-floppy-disk/) |
-| 2026-12-06 | Adafruit Weekly Editorial Round-Up: Metro ESP32-P4 Winamp Music Player & more! | Adafruit | [link](https://blog.adafruit.com/2026/12/06/672685/) |
+| 2026-12-07 | Purism Librem 5 v2 RISC-V Linux smartphone features RVA23-compliant SpacemiT K3 SoC (Crowdfunding) | CNX Software | [link](https://www.cnx-software.com/2026/12/07/purism-librem-5-v2-risc-v-linux-smartphone-features-rva23-compliant-spacemit-k3-soc/) |
+| 2026-12-07 | IonQ gets £12.9m contract to build 256qubit quantum computer | Electronics Weekly | [link](https://www.electronicsweekly.com/news/business/iona-gets-12-9m-contract-to-build-256qubit-quantum-computer-2026-12/) |
+| 2026-12-07 | Trump breaks ground on TSMC fab in Phoenix | Electronics Weekly | [link](https://www.electronicsweekly.com/news/tsmc-to-invest-another-100bn-in-us-2026-12/) |
+| 2026-12-07 | Aegiq wins £14m quantum contract | Electronics Weekly | [link](https://www.electronicsweekly.com/news/aegik-wins-14m-quantum-contract-2026-12/) |
+| 2026-12-07 | Nscale postpones IPO to Q1 2027 | Electronics Weekly | [link](https://www.electronicsweekly.com/news/business/nscale-postpones-ipo-to-q1-2027-2026-12/) |
+| 2026-12-07 | Hynix abandons $45bn New York fab plan | Electronics Weekly | [link](https://www.electronicsweekly.com/news/business/hynix-abandons-45bn-new-york-fab-plan-2026-12/) |
+| 2026-12-07 | Ed Spots The Tech Sovereignty Angle | Electronics Weekly | [link](https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-spots-the-tech-sovereignty-angle-2026-12/) |
 
 ## New Research Papers
 | Published | Title | PDF |
 | --- | --- | --- |
-| 2026-12-03 | LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers | [link](https://arxiv.org/pdf/2612.06316v1) |
-| 2026-12-03 | Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours | [link](https://arxiv.org/pdf/2612.06312v1) |
-| 2026-12-03 | Introspective Features for Failure Prediction in Vision-Language-Action Models | [link](https://arxiv.org/pdf/2612.06308v1) |
-| 2026-12-03 | DexNDF: Object-Aware Geometric Dexterous Hand Priors | [link](https://arxiv.org/pdf/2612.06306v1) |
-| 2026-12-03 | MINDI: The Missing Instance Dimension in Visual Foundation Models | [link](https://arxiv.org/pdf/2612.06304v1) |
-| 2026-12-03 | Agentic Policies: A Tutorial | [link](https://arxiv.org/pdf/2612.06301v1) |
-| 2026-12-03 | RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos | [link](https://arxiv.org/pdf/2612.06297v1) |
-| 2026-12-03 | SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning | [link](https://arxiv.org/pdf/2612.06289v1) |
-| 2026-12-03 | Gait Synthesis for Bioinspired Soft Slender Robotic Locomotion | [link](https://arxiv.org/pdf/2612.06272v1) |
-| 2026-12-03 | Language to Co-Design (L2D): Towards Self Evolving Robots | [link](https://arxiv.org/pdf/2612.06259v1) |
+| 2026-12-04 | StereoViT: Stereo Vision Transformer for Robust Robot Manipulation | [link](https://arxiv.org/pdf/2612.07985v1) |
+| 2026-12-04 | AOPSI: Assisted On-Policy Self-Improvement for World Action Models | [link](https://arxiv.org/pdf/2612.07980v1) |
+| 2026-12-04 | Re-Aim: Correcting Trajectory Drift in Frozen Video World Models | [link](https://arxiv.org/pdf/2612.07976v1) |
+| 2026-12-04 | A Simple World Action Model | [link](https://arxiv.org/pdf/2612.07966v1) |
+| 2026-12-04 | Denoising Predictive Coding: End-to-End Generative World Models | [link](https://arxiv.org/pdf/2612.07941v1) |
+| 2026-12-04 | Kinematically Constrained Marching for Optimal Reeds-Shepp Nonholonomic Path Planning on 2-D Cartesian Grids | [link](https://arxiv.org/pdf/2612.07939v1) |
+| 2026-12-04 | Cléo: From Robot-Use To Robot-Dev Agents | [link](https://arxiv.org/pdf/2612.07934v1) |
+| 2026-12-04 | An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision | [link](https://arxiv.org/pdf/2612.07933v1) |
+| 2026-12-04 | FruitPoseFormer: Multi-Instance Fruit Pose Estimation with Support-Conditioned Spatial Readout | [link](https://arxiv.org/pdf/2612.07931v1) |
+| 2026-12-04 | Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains | [link](https://arxiv.org/pdf/2612.07930v1) |
 
 ## New Hugging Face Models
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
+| 2026-12-07 | Spirit-AI-robotics/Spirit-v1.8-Franka | 0 | 0 | [link](https://huggingface.co/Spirit-AI-robotics/Spirit-v1.8-Franka) |
+| 2026-12-07 | Spirit-AI-robotics/Spirit-v1.8-Moz1 | 0 | 0 | [link](https://huggingface.co/Spirit-AI-robotics/Spirit-v1.8-Moz1) |
+| 2026-12-07 | agentic-robotics-group-15/magni-il-ex2 | 0 | 0 | [link](https://huggingface.co/agentic-robotics-group-15/magni-il-ex2) |
+| 2026-12-07 | XiaomiRobotics/Xiaomi-Robotics-U1-ScanAR | 377 | 2 | [link](https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U1-ScanAR) |
+| 2026-12-07 | XiaomiRobotics/Xiaomi-Robotics-U1 | 352 | 3 | [link](https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U1) |
+| 2026-12-07 | cmrn-vla/filter-spindle-fit | 0 | 0 | [link](https://huggingface.co/cmrn-vla/filter-spindle-fit) |
+| 2026-12-07 | yuanzhang/GEAR-VLA | 59 | 1 | [link](https://huggingface.co/yuanzhang/GEAR-VLA) |
+| 2026-12-07 | rbs-worldmodel/WorldFlow | 0 | 0 | [link](https://huggingface.co/rbs-worldmodel/WorldFlow) |
 | 2026-12-07 | mws-physical-ai/gr00t-n16-real-synth-checkpoints | 0 | 0 | [link](https://huggingface.co/mws-physical-ai/gr00t-n16-real-synth-checkpoints) |
-| 2026-12-07 | Mayfull/softdex-policy-ckpts-public | 0 | 0 | [link](https://huggingface.co/Mayfull/softdex-policy-ckpts-public) |
-| 2026-12-06 | Irzah/agentic-robotics-ex2 | 0 | 0 | [link](https://huggingface.co/Irzah/agentic-robotics-ex2) |
-| 2026-12-06 | 0xemkey/qwen3-0.6b-robotics-code-sft-v1 | 4 | 0 | [link](https://huggingface.co/0xemkey/qwen3-0.6b-robotics-code-sft-v1) |
-| 2026-12-06 | 0xemkey/smollm2-360m-robotics-dapt | 416 | 1 | [link](https://huggingface.co/0xemkey/smollm2-360m-robotics-dapt) |
-| 2026-12-06 | 0xemkey/qwen3-0.6b-robotics-dapt | 36 | 0 | [link](https://huggingface.co/0xemkey/qwen3-0.6b-robotics-dapt) |
-| 2026-12-06 | 0xemkey/robotics-llama-46m-from-scratch | 12 | 0 | [link](https://huggingface.co/0xemkey/robotics-llama-46m-from-scratch) |
-| 2026-12-06 | s1ghhh/robotwin-corrective-pi05-default-round4-long | 0 | 0 | [link](https://huggingface.co/s1ghhh/robotwin-corrective-pi05-default-round4-long) |
-| 2026-12-06 | CypherChen/robotwin-act-place-object-basket-curriculum-v2 | 0 | 0 | [link](https://huggingface.co/CypherChen/robotwin-act-place-object-basket-curriculum-v2) |
-| 2026-12-06 | CypherChen/robotwin-smolvla-p0-d5-3000 | 0 | 0 | [link](https://huggingface.co/CypherChen/robotwin-smolvla-p0-d5-3000) |
+| 2026-12-07 | atlas-of-agents/navigation-action-policy | 0 | 8 | [link](https://huggingface.co/atlas-of-agents/navigation-action-policy) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
+| harvard-edge/cs249r_book | 30407 | Python | 12162.9 | [link](https://github.com/harvard-edge/cs249r_book) |
+| Edgenesis/shifu | 1435 | Go | 574.1 | [link](https://github.com/Edgenesis/shifu) |
+| mosaico-labs/mosaico | 1197 | Python | 478.9 | [link](https://github.com/mosaico-labs/mosaico) |
+| robocurve/inspect-robots | 793 | Python | 317.3 | [link](https://github.com/robocurve/inspect-robots) |
 | RobotecAI/rai | 629 | Python | 251.7 | [link](https://github.com/RobotecAI/rai) |
-| google-deepmind/mujoco | 18764 | C++ | 7505.7 | [link](https://github.com/google-deepmind/mujoco) |
-| questdb/questdb | 17578 | Java | 7031.3 | [link](https://github.com/questdb/questdb) |
-| deeplethe/utopia | 9032 | Rust | 3612.9 | [link](https://github.com/deeplethe/utopia) |
-| harvard-edge/cs249r_book | 30400 | Python | 12160.1 | [link](https://github.com/harvard-edge/cs249r_book) |
-| copper-project/copper-rs | 1566 | Rust | 626.5 | [link](https://github.com/copper-project/copper-rs) |
-| pnoker/iot-dc3 | 1268 | Java | 507.3 | [link](https://github.com/pnoker/iot-dc3) |
-| commaai/openpilot | 64330 | Python | 25732.1 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44822 | JavaScript | 17928.9 | [link](https://github.com/NaiboWang/EasySpider) |
-| earthtojake/text-to-cad | 28225 | Python | 11290.1 | [link](https://github.com/earthtojake/text-to-cad) |
+| Developer-Y/cs-video-courses | 85136 |  | 34054.5 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 64339 | Python | 25735.7 | [link](https://github.com/commaai/openpilot) |
+| earthtojake/text-to-cad | 28244 | Python | 11297.7 | [link](https://github.com/earthtojake/text-to-cad) |
+| google-deepmind/mujoco | 18775 | C++ | 7510.1 | [link](https://github.com/google-deepmind/mujoco) |
+| questdb/questdb | 17579 | Java | 7031.7 | [link](https://github.com/questdb/questdb) |
 
 ## Startup Funding
 | Date | Company | Round | Amount | Source |
@@ -114,7 +114,7 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-11-13 | NVIDIA Robotics |  |  | [link](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ05ELV9RY2VJRV9HWi1YVGU0LWRicXlFTjI1REt0Zm9GR1Nfb2NmNzRJMzVXQ0lJMG5kZ1dYcl91YmpucFRGRmloM0sycGZyZDNlX2U2eXdHV1NKR3pQRGY2VGU5TllET3lMYWFla3pHemVyR1dSMG5hZGRrdE43QV82eDlNaXRQM0hYczJKN215b0ZpWDd4dWptTElTcXZVa05TWFhIX2UyWVZXbUJBQ1hiUzVuR3dWMGdEVWVEX0NZaXBUVlQ0d3ZZclNhaTZqUGk4Vm5aOA?oc=5) |
 | 2026-11-12 | Figure AI |  |  | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXNIUG1VRllocjk2WS1uQWpyeTZkWW1hR05mWkVXY2p2ek5Pa2d2X3NqZ1RKaG1OLVFvNktKdWFoZE12N0l3M1dYYUQ1d0VDVXN4MDlPSWRMaGl0SXZsNnpJRU9xMHFoX0NtRm95OHJMNmpsWmlhTVBJWDd3dU5ZTXdyeF93OWpfa2Zudw?oc=5) |
 | 2026-11-12 | NVIDIA Robotics |  |  | [link](https://news.google.com/rss/articles/CBMie0FVX3lxTE1pcHI4ZEpOTlNCZWhtdk4wcjU0S1JRUkFGVG5hYkJKUldvdWM3MXVZZ1ZWSjVsVjFYWmRrclRDNXM5dGhqa0w1c1NpdnRrTHI3UEVvZ2VMUFcwUW5oWHlCVDNud0ZVcUNuUlR6clBYYURrVnN5TFMwWnNoYw?oc=5) |
-| 2026-11-11 | NVIDIA Robotics |  |  | [link](https://news.google.com/rss/articles/CBMikgFBVV95cUxQR0tKcS1UZnUyRXM3b0VFYm5BdUtEMkFRcHZlcnJrc2p1eEEyZEs0MEQtY1Z0Rm8wRmltMzlJVmw2SzA0R2hKdmlaVHM3LW5lYXJYWGxWb1p0MWpZeV83WkYzc2hjakVReE9Ua2FGelkwb2RiZURwcG4tZi15ODM3TlJGbEp6dU51ZkpvcVBtWFE2UQ?oc=5) |
+| 2026-11-11 | NVIDIA Robotics |  |  | [link](https://news.google.com/rss/articles/CBMidkFVX3lxTE1SODdjaWh3SG5RRl9vM2NUOU0ydlowX1I0cGtVOVVEclM1WG8zNVNDdUNQYVF6eUx5ZEMxbEhnQ1l3dUV1eUVncTlnemNTQV92VUxqc0pndTdmZm53Vm40aHo2a01yWUVRdVFiR1E5NHJ3alBUcVE?oc=5) |
 
 ## New Companies
 | Date | Signal | Category | Source |
@@ -126,7 +126,7 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-12-03 | MassRobotics opens applications for 2027 Physical AI Fellowship - Robotics & Automation News | physical ai startup | [link](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOUFOdFF6VXpUTWZWazl3bWMzWTU3aEwwY2poMHNpQWNUVWtfdUxUWWFsY3hJM0xYNzg0VEdqTzI3SnRDMm1acjRRQWpSaGJfREFPN21CTlgxMG9yS1VrWFlHMkNZV1l6UFhvQkZYbEl4aEg3YlJiZ2tlWXNHYlc4R1pHQkRfUjIxeWRFMzVBZGNIVExOY2RiZWJfWmhxNVp5YmlKV0dYaWRhYzdQdksxdk9FMnpCaUF4akMwbw?oc=5) |
 | 2026-12-03 | Kookmin University startup secures $1.9 mil. investment for humanoid robot development - The Korea Times | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSm5qUTBmT2xYWGpaOHo3QVlsRE1kaFpmUDNMV1dMZjVlLUNTalJxR0JNb25UeFE0V3NDLUFYYmRzcXN4akRmTk1qaFVTYlljM2xNd2xDVDRTUTVMVXV6bk1WUTJ2RC1oVi1JVzFvcEF6ZnI2T2Eyb3JTaGtGcXMwWWhfeWdGWGxmWDA5R3dYbHhvSWkzdFppRlVadDVSY2tTbGtQalhTN3EyclhCWEl6V193cUdGcEM3dkRNenViQ0djZ1RWMFh1M09kaGZOcUVyRmRtaXBYc1NyUdIB3wFBVV95cUxPQWk2eEtPTDJfY1pOcDFnUGJKVUQzRkJVVEFBYjl4cmxLUjFJZ2ZSaTUySS13QXBKOFMxdnI3TEVNZUJiWXdGbWRkWm1FSlBGanJuNkExenVaMGtLdEc1ZGMzdzFPMFFLa3ZFVzZhaFcwR3cwdXkxY3YxY3dEVnN2MWtrZC0yeVVYVTZkZnhBMzRJUXJVUmd2MnF0N1RUUnlTUmYwZkRtTXlxYWZvNU5QZ1AxRzVZRkI0dC1fdFpLNFlVNXRkbzJsa0RaV1U0NVZ5ZzBLbWpSbzladXM1YS0w?oc=5) |
 | 2026-12-03 | Chinese startup Robotera eyes mass robot deployment by 2027 - Tech in Asia | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbWo4ODE0a2E4dXlNSHloUV9qLUZuYVNJcE9mUDJPQXl3VjFRbW9CZFFDdmNuRFJfX0VxX1U4QVVkaUF6WkFVUmtPS0hpbTdvdWNsRGV5cGVQbXRKNXBmMzdveHJNSmdIY0tFWHZwclc1TGwwLTA0eWZWRVJjMl9rTU1LNEhULXFXNC1tTlF0eFhhUQ?oc=5) |
-| 2026-12-02 | Physical AI Fellowship: $200K AWS Credits, Jan. 29 - shattered.io | physical ai startup | [link](https://news.google.com/rss/articles/CBMinAFBVV95cUxOa1lERmJnZGs3ZFJkbGVka0tPZGtXaEtNejJFbE8tTUdoZHJHbmRxUDRkY3JGX29WLXRHOGVkVmJUeVVfVjJBZVNycmF5eWd1OG4tRktSWi0wZnpmWkZ2MktyekJfR2hWWTdVUzY5RFZZMnpmR2JqLWdGMXAxVjdvLVNmejNIenRzWkJKZmJIZG9mY2N6dXFNQVVHWnY?oc=5) |
+| 2026-12-02 | MassRobotics Physical AI Fellowship: $200K, Jan. 29 - shattered.io | physical ai startup | [link](https://news.google.com/rss/articles/CBMinAFBVV95cUxOa1lERmJnZGs3ZFJkbGVka0tPZGtXaEtNejJFbE8tTUdoZHJHbmRxUDRkY3JGX29WLXRHOGVkVmJUeVVfVjJBZVNycmF5eWd1OG4tRktSWi0wZnpmWkZ2MktyekJfR2hWWTdVUzY5RFZZMnpmR2JqLWdGMXAxVjdvLVNmejNIenRzWkJKZmJIZG9mY2N6dXFNQVVHWnY?oc=5) |
 | 2026-12-01 | Physical AI Underwriting Platform Cenotian Raises $48 Million - Forbes | physical ai startup | [link](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTXM4aUdzLUVoOF9Pdl91U2JNNkFrbGFWelpTUUVZOHpybjliQkMwOTFQTk5rcGRnMm85N2Y5dWFhVDh3Um9mV01iRmVXNHhlY0tFc1ZMbFQ2UEptMHJQOW9yZjlueVFuYXBpV19ZVFdZdjNnamtXN3VvUUZZYlFvVGhLX3VvUVJSbnl6ZHBGY1dLZFEyNGR1eV92djJUWVR1a2hZajBiOXFGNVlXNTBz?oc=5) |
 | 2026-12-01 | China’s robotics startup AgiBot completes new round of funding, valuation topping 60 billion yuan: source - Global Times | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpQmQwRlRvbFZIckpJRldOSUw1MHdYdmdiWWNzTWN2ZFFRX0RDQjF5Rk5zM3M2dWpmU0t3MTRaUGp0Vkh6V2FGRmhoUU0yMHFsMmFPOU5QNFZjUnQxWHR1a1Zn?oc=5) |
 

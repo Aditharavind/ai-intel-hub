@@ -1,31 +1,31 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-07 00:43 UTC
+Generated: 2026-12-07 09:07 UTC
 
 ## Top Papers
 | Published | Title | PDF |
 | --- | --- | --- |
-| 2026-12-03 | LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers | [link](https://arxiv.org/pdf/2612.06316v1) |
-| 2026-12-03 | Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours | [link](https://arxiv.org/pdf/2612.06312v1) |
-| 2026-12-03 | Introspective Features for Failure Prediction in Vision-Language-Action Models | [link](https://arxiv.org/pdf/2612.06308v1) |
-| 2026-12-03 | DexNDF: Object-Aware Geometric Dexterous Hand Priors | [link](https://arxiv.org/pdf/2612.06306v1) |
-| 2026-12-03 | MINDI: The Missing Instance Dimension in Visual Foundation Models | [link](https://arxiv.org/pdf/2612.06304v1) |
+| 2026-12-04 | StereoViT: Stereo Vision Transformer for Robust Robot Manipulation | [link](https://arxiv.org/pdf/2612.07985v1) |
+| 2026-12-04 | AOPSI: Assisted On-Policy Self-Improvement for World Action Models | [link](https://arxiv.org/pdf/2612.07980v1) |
+| 2026-12-04 | Re-Aim: Correcting Trajectory Drift in Frozen Video World Models | [link](https://arxiv.org/pdf/2612.07976v1) |
+| 2026-12-04 | A Simple World Action Model | [link](https://arxiv.org/pdf/2612.07966v1) |
+| 2026-12-04 | Denoising Predictive Coding: End-to-End Generative World Models | [link](https://arxiv.org/pdf/2612.07941v1) |
 
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85134 | 34053.7 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 64330 | 25732.1 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44822 | 17928.9 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31042 | 12416.9 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30400 | 12160.1 | [link](https://github.com/harvard-edge/cs249r_book) |
+| Developer-Y/cs-video-courses | 85136 | 34054.5 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 64339 | 25735.7 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44826 | 17930.5 | [link](https://github.com/NaiboWang/EasySpider) |
+| AtsushiSakai/PythonRobotics | 31046 | 12418.5 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30407 | 12162.9 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
-| shambhuraje/Llama-3.2-1B-no-robots-GGUF | 1485 | 446.0 | [link](https://huggingface.co/shambhuraje/Llama-3.2-1B-no-robots-GGUF) |
-| yanshi-robotics/alice-sys2-qwen3vl-4b-instruct-v1 | 445 | 133.6 | [link](https://huggingface.co/yanshi-robotics/alice-sys2-qwen3vl-4b-instruct-v1) |
 | 0xemkey/smollm2-360m-robotics-dapt | 416 | 125.1 | [link](https://huggingface.co/0xemkey/smollm2-360m-robotics-dapt) |
+| XiaomiRobotics/Xiaomi-Robotics-U1-ScanAR | 377 | 113.6 | [link](https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U1-ScanAR) |
+| XiaomiRobotics/Xiaomi-Robotics-U1 | 352 | 106.3 | [link](https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U1) |
 | edoardochiavazza/drone-navigation-models | 254 | 76.3 | [link](https://huggingface.co/edoardochiavazza/drone-navigation-models) |
 | kenantabak/yolo26s-traffic-sign-navigation-tr | 123 | 37.0 | [link](https://huggingface.co/kenantabak/yolo26s-traffic-sign-navigation-tr) |
 
