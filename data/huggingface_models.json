@@ -1,11 +1,119 @@
 [
   {
+    "model": "naver-connect/naver-connect-robotics-cup-policies",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/naver-connect/naver-connect-robotics-cup-policies",
+    "date": "2026-12-09",
+    "keyword": "robotics",
+    "score": 0.1
+  },
+  {
+    "model": "locht131/pi05_t50_cortex_lora_robotwin50_10ep",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/locht131/pi05_t50_cortex_lora_robotwin50_10ep",
+    "date": "2026-12-09",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "locht131/pi05_t50_lora_robotwin50_10ep",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/locht131/pi05_t50_lora_robotwin50_10ep",
+    "date": "2026-12-09",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "RobotisSW/cyclo-2026-10-checkpoints-archive",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/RobotisSW/cyclo-2026-10-checkpoints-archive",
+    "date": "2026-12-09",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "AlphaBrain2/AlphaBrain2_0-RoboTwin-preview1209",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/AlphaBrain2/AlphaBrain2_0-RoboTwin-preview1209",
+    "date": "2026-12-09",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "napalna/coarse-vla-pi05-nist-v0",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/napalna/coarse-vla-pi05-nist-v0",
+    "date": "2026-12-09",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "Vladdddd23437/MamayLM-4B-PoT-SFT-Ukrainian-Math",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Vladdddd23437/MamayLM-4B-PoT-SFT-Ukrainian-Math",
+    "date": "2026-12-09",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "cmrn-vla/pellet-gate-dosing",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/cmrn-vla/pellet-gate-dosing",
+    "date": "2026-12-09",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "therarelab/diffusion_policy_medication_kitting_602",
+    "downloads": 18,
+    "likes": 0,
+    "url": "https://huggingface.co/therarelab/diffusion_policy_medication_kitting_602",
+    "date": "2026-12-09",
+    "keyword": "policy",
+    "score": 5.5
+  },
+  {
+    "model": "ishitag925/displayport-rl-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/ishitag925/displayport-rl-policy",
+    "date": "2026-12-09",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "allenai/RobotDLSS",
+    "downloads": 4,
+    "likes": 1,
+    "url": "https://huggingface.co/allenai/RobotDLSS",
+    "date": "2026-12-08",
+    "keyword": "robot",
+    "score": 1.5
+  },
+  {
     "model": "Mimic-Robotics/mimic-dream-arena",
     "downloads": 0,
     "likes": 0,
     "url": "https://huggingface.co/Mimic-Robotics/mimic-dream-arena",
     "date": "2026-12-08",
     "keyword": "robotics",
+    "score": 0.1
+  },
+  {
+    "model": "roboturnproject/Roboturn-Qwen3.8-27B-sft-emb-step50",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/roboturnproject/Roboturn-Qwen3.8-27B-sft-emb-step50",
+    "date": "2026-12-08",
+    "keyword": "robot",
     "score": 0.1
   },
   {
@@ -43,24 +151,6 @@
     "date": "2026-12-08",
     "keyword": "robot",
     "score": 8.8
-  },
-  {
-    "model": "rjustus/robot-car-metric-depth",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/rjustus/robot-car-metric-depth",
-    "date": "2026-12-08",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "sharmaayaaneli/robotics-vision-language",
-    "downloads": 14,
-    "likes": 0,
-    "url": "https://huggingface.co/sharmaayaaneli/robotics-vision-language",
-    "date": "2026-12-08",
-    "keyword": "robotics",
-    "score": 4.3
   },
   {
     "model": "anatolicvs/nemotron-vla-so101-metaworld",
@@ -110,11 +200,11 @@
   {
     "model": "sunnypilot/worldmodel-4B-4step",
     "downloads": 0,
-    "likes": 0,
+    "likes": 1,
     "url": "https://huggingface.co/sunnypilot/worldmodel-4B-4step",
     "date": "2026-12-08",
     "keyword": "world model",
-    "score": 0.1
+    "score": 0.3
   },
   {
     "model": "kantipTH/physical-ai26-cup-broader-50-trajectory",
@@ -135,6 +225,15 @@
     "score": 0.1
   },
   {
+    "model": "Mayfull/softdex-policy-ckpts-public",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Mayfull/softdex-policy-ckpts-public",
+    "date": "2026-12-08",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
     "model": "HIMANSHUKUMARJHA/halo-inkling-2-mini-policy-firewall-lora",
     "downloads": 0,
     "likes": 0,
@@ -148,15 +247,6 @@
     "downloads": 0,
     "likes": 0,
     "url": "https://huggingface.co/lorn666/sft_grpo_forward_inkling2mini_search_r1_policy",
-    "date": "2026-12-08",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "Mayfull/softdex-policy-ckpts-public",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Mayfull/softdex-policy-ckpts-public",
     "date": "2026-12-08",
     "keyword": "policy",
     "score": 0.1
@@ -216,49 +306,13 @@
     "score": 0.1
   },
   {
-    "model": "luobai/robot-calib-toolkit",
-    "downloads": 0,
+    "model": "sharmaayaaneli/robotics-vision-language",
+    "downloads": 14,
     "likes": 0,
-    "url": "https://huggingface.co/luobai/robot-calib-toolkit",
-    "date": "2026-12-07",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "peter-schaefer-robotics/brickd-s4-sim2real",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/peter-schaefer-robotics/brickd-s4-sim2real",
-    "date": "2026-12-07",
+    "url": "https://huggingface.co/sharmaayaaneli/robotics-vision-language",
+    "date": "2026-12-08",
     "keyword": "robotics",
-    "score": 0.1
-  },
-  {
-    "model": "peter-schaefer-robotics/brickd-grabplus",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/peter-schaefer-robotics/brickd-grabplus",
-    "date": "2026-12-07",
-    "keyword": "robotics",
-    "score": 0.1
-  },
-  {
-    "model": "peter-schaefer-robotics/brickd-brick-detector",
-    "downloads": 20,
-    "likes": 0,
-    "url": "https://huggingface.co/peter-schaefer-robotics/brickd-brick-detector",
-    "date": "2026-12-07",
-    "keyword": "robotics",
-    "score": 6.1
-  },
-  {
-    "model": "peter-schaefer-robotics/brickd-inspection",
-    "downloads": 38,
-    "likes": 0,
-    "url": "https://huggingface.co/peter-schaefer-robotics/brickd-inspection",
-    "date": "2026-12-07",
-    "keyword": "robotics",
-    "score": 11.5
+    "score": 4.3
   },
   {
     "model": "cmrn-vla/bench-jack-lift",
@@ -295,33 +349,6 @@
     "date": "2026-12-07",
     "keyword": "vla",
     "score": 0.1
-  },
-  {
-    "model": "KyrieDai/cage-vla-experiment-weights",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/KyrieDai/cage-vla-experiment-weights",
-    "date": "2026-12-07",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
-    "model": "cmrn-vla/filter-spindle-fit",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/cmrn-vla/filter-spindle-fit",
-    "date": "2026-12-07",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
-    "model": "yuanzhang/GEAR-VLA",
-    "downloads": 79,
-    "likes": 1,
-    "url": "https://huggingface.co/yuanzhang/GEAR-VLA",
-    "date": "2026-12-07",
-    "keyword": "vla",
-    "score": 24.0
   },
   {
     "model": "shun1968/roller-kiln-world-model",
@@ -378,22 +405,40 @@
     "score": 100.9
   },
   {
-    "model": "gangmini/wrench_act_policy_test10",
+    "model": "peter-schaefer-robotics/brickd-s4-sim2real",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/peter-schaefer-robotics/brickd-s4-sim2real",
+    "date": "2026-12-07",
+    "keyword": "robotics",
+    "score": 0.1
+  },
+  {
+    "model": "peter-schaefer-robotics/brickd-grabplus",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/peter-schaefer-robotics/brickd-grabplus",
+    "date": "2026-12-07",
+    "keyword": "robotics",
+    "score": 0.1
+  },
+  {
+    "model": "peter-schaefer-robotics/brickd-brick-detector",
     "downloads": 20,
     "likes": 0,
-    "url": "https://huggingface.co/gangmini/wrench_act_policy_test10",
+    "url": "https://huggingface.co/peter-schaefer-robotics/brickd-brick-detector",
     "date": "2026-12-07",
-    "keyword": "policy",
+    "keyword": "robotics",
     "score": 6.1
   },
   {
-    "model": "nvidia/Cosmos3-Nano-Policy-DROID",
-    "downloads": 7729,
-    "likes": 36,
-    "url": "https://huggingface.co/nvidia/Cosmos3-Nano-Policy-DROID",
+    "model": "peter-schaefer-robotics/brickd-inspection",
+    "downloads": 38,
+    "likes": 0,
+    "url": "https://huggingface.co/peter-schaefer-robotics/brickd-inspection",
     "date": "2026-12-07",
-    "keyword": "policy",
-    "score": 2326.0
+    "keyword": "robotics",
+    "score": 11.5
   },
   {
     "model": "gardenbruce/robotics-vision-language-review",
@@ -430,15 +475,6 @@
     "date": "2026-12-07",
     "keyword": "robotics",
     "score": 4.0
-  },
-  {
-    "model": "Irzah/agentic-robotics-ex2",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Irzah/agentic-robotics-ex2",
-    "date": "2026-12-07",
-    "keyword": "robotics",
-    "score": 0.1
   },
   {
     "model": "nhatcm/EmbodiedSlotSSM",
