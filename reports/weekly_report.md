@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-09 05:15 UTC
+Generated: 2026-12-09 19:29 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,20 +14,20 @@ Generated: 2026-12-09 05:15 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85148 | 34059.3 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 64348 | 25739.3 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44826 | 17930.5 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31061 | 12424.5 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30428 | 12171.3 | [link](https://github.com/harvard-edge/cs249r_book) |
+| Developer-Y/cs-video-courses | 85156 | 34062.5 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 64359 | 25743.7 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44828 | 17931.3 | [link](https://github.com/NaiboWang/EasySpider) |
+| AtsushiSakai/PythonRobotics | 31076 | 12430.5 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30432 | 12172.9 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
-| escapebirdy/franka_peg_cam01_zero_state_mtdit_baseframe_policy | 336 | 100.9 | [link](https://huggingface.co/escapebirdy/franka_peg_cam01_zero_state_mtdit_baseframe_policy) |
-| edoardochiavazza/drone-navigation-models | 259 | 77.8 | [link](https://huggingface.co/edoardochiavazza/drone-navigation-models) |
+| mradermacher/VLAA-Thinker-Qwen2VL-7B-GGUF | 257 | 77.2 | [link](https://huggingface.co/mradermacher/VLAA-Thinker-Qwen2VL-7B-GGUF) |
+| edoardochiavazza/drone-navigation-models | 224 | 67.3 | [link](https://huggingface.co/edoardochiavazza/drone-navigation-models) |
 | kenantabak/yolo26s-traffic-sign-navigation-tr | 133 | 40.0 | [link](https://huggingface.co/kenantabak/yolo26s-traffic-sign-navigation-tr) |
-| EmbodiedCity/WAP | 93 | 28.0 | [link](https://huggingface.co/EmbodiedCity/WAP) |
-| BurnyCoder/atlas-mountaincar-world-model | 53 | 16.0 | [link](https://huggingface.co/BurnyCoder/atlas-mountaincar-world-model) |
+| EmbodiedCity/WAP | 99 | 29.8 | [link](https://huggingface.co/EmbodiedCity/WAP) |
+| peter-schaefer-robotics/brickd-inspection | 61 | 18.4 | [link](https://huggingface.co/peter-schaefer-robotics/brickd-inspection) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |
@@ -41,8 +41,8 @@ Generated: 2026-12-09 05:15 UTC
 ## Most Active Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
-| 2026-12-08 | AMD buys robot testing startup Robotec.ai to push further into physical AI - SiliconANGLE | physical ai startup | [link](https://news.google.com/rss/articles/CBMisAFBVV95cUxQcmRPSzdvbzZuaTE4bl9reVFwbUVDNnNxOFMySmJLQ0x1QUtvZzliV0Vxalp3WTgyaHRiZkRla3FSZjBlUFJfZTJSWjNaZzkyRFRHaFFQYS01Zk5JM085OUM1Y2ZWN0xET3NlRlVBdHRyLWMxYldVNkhwZ0VzeGpHZVNLN3NMejRuX0tlMzZjQ1RHOGdESXpPSkE0cEdSNjh6MmktR1ZLUExVQ0xGYWt0bg?oc=5) |
-| 2026-12-08 | Transfer Technology Raises $30 Million To Scale Industrial Physical AI Agent - Ventureburn | physical ai startup | [link](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeUhvaFVYanl4T29JZWhibWY4RFVhM3cza0w3cmhfS1RablpYZW1EdFNBRk5tQnpRTGI3blNXNFE0OWpKYnhxd3FSallsYXpYdzlONDExbGRzallWVU9pRWNQcm5yeTlaYUtzMHUwUVRPUUVxX2lNZThDblFDWDlxZGt2WGhET190MVVJ0gGLAUFVX3lxTFB5SG9oVVhqeXhPb0llaGJtZjhEVWEzdzNrTDdyaF9LVFpuWlhlbUR0U0FGTm1CelFMYjduU1c0UTQ5akpieHF3cVJqWWxhelh3OU40MTFsZHNqWVZVT2lFY1BybnJ5OVphS3MwdTBRVE9RRXFfaU1lOENuUUNYOXFka3ZYaERPX3QxVUk?oc=5) |
-| 2026-12-08 | Seeds | Former Dreame Embodied AI Head Launches Startup, Raises Hundreds of Millions in A+ Round - Gasgoo | embodied ai startup | [link](https://news.google.com/rss/articles/CBMi6gFBVV95cUxORm82OU9jekZHTjJLMVpFX0V3OWctMzVSSlN5Um9JNlp6WlZ3R3M3ZjBOQlVhNGlINUk3b1NfeUM1X21CUUNrNnZ5WHM2LXhnR2ZsMTZrdnV3UVRmVHlRYl9MSm1UX2NYRy1jMW5veXlaSnV1WWhuTFZvbWxZQllQbVRfOHQxYTBrS2hOY2hLSHVYSkZnVGFfUjNwV2xBdno0VVRIajFVN2JxUEp0VHlOZnB2MXh6UnRTUUdreGVTa2xUdGw0TE93aDdjX19TY2dHTXZpRF9CUzZmTHpHZEsweTlocm5jZ3ZLOGc?oc=5) |
-| 2026-12-08 | Spirit AI Launches Spirit v1.8 to Make Every Hour of Robot Training Data Count - The Malaysian Reserve | embodied ai startup | [link](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcjF5NVotTVhfWTRZSDkzSTRwaUJSUHVINkVsQlVLYzhocUFzZl9DZk9JVElhVmNwdUdsRmt2UTA2bm5RMWs3QmZ0NUFyeUFrM2dodjFDanE1cnl2YkszQkx1UVNUcmJzR0hKX0pJNE9rUk9NQ2M0LTZ5OGdUa2dNN2xaWkQ2N2t4akFmSm5GVXpTOU5TdVYwcmpzSXdQS2xjSWtxdGlBbVdKSFJqcy1uZEJvSFFlWjgzaElaNzIzWQ?oc=5) |
-| 2026-12-07 | Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup - Manufacturing Dive | physical ai startup | [link](https://news.google.com/rss/articles/CBMipAFBVV95cUxPWENpYjVOUVRLcnZPaS1wbzY4MEItdDVsVzl2QWxQYS01RUl6RndOemZ0LTFsVTE1S01INXhILU1fbUlveHNJaEtfbW5LTXRadlViMmM0eDh3NTd5MmR5N2hqcDd5d2NTalUxdmNaSm52SGJkRVZCdzEtT3JYbkxVOTcwbHR0Wjl6N29MWnQ0ME9oWGVIUWFRNmlvVXNnTnRJQ1ZzUA?oc=5) |
+| 2026-12-09 | Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026 - Crunchbase News | physical ai startup | [link](https://news.google.com/rss/articles/CBMiywFBVV95cUxPeFVSdFA2Zi1KTjV5T19PWnFiOTJ1RzZtTDhRYVN1bS1JcVBES1h3VE1TYmNnQnZISnhydDZuZnBuaGFzUktXVXZONWYyaXZaUzlwMFI1bnV3dU1oZTBHRklUN0RVd0hRR2NsT0E1dmd2MkkyeTJpdE5UTE8zNWlVdFFEMF9hMHJ6WnlSdTh4U00wLXFfaUliUGNGa1dwTUNpamhIWjlrczUyMTVVaERnN3kwcGJ3eVBsVjcyYmpxN0xfakcwcGppaUxtQQ?oc=5) |
+| 2026-12-09 | LatentWorlds Secures $31M Seed to Expand Physical AI Data Tools - Unite.AI | physical ai startup | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxNeks0TDhEaGFTQXVhTEtKTER6MmVIZEs5dEo3UHpSbnhyWExyajdYMHdsemlnblFCOXBCZnFMa1ZyeXRHaW5wR18xeXQya3JYcEZmVlI1ZE5UT1ZxbnZCVDE4dGI5TUlDWl8xX3lyemlyTHJCVnBlM3NPSnJjdzI2Nm4tNTNINWpsTDhydA?oc=5) |
+| 2026-12-09 | Dutch startup LatentWorlds raises €28 million for the global deployment of physical AI - EU-Startups | physical ai startup | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcVhkeEpaMzgtRkg0Y3ZfbF9RT3VJOTVKTFJBZU1DYlZxWDdTODY4dkJySkZVQlRPeU1nakNsajJrOHBRdGNidzVHYzdhMjh4NlVTQ0txUWFNX3ZIZXJCV0lrOElpdTY3c2hsTlM4bVJ0WEVxb29pdGRwa3l0NXFwcHhfcnJRR1BDdEdNUWVEajdyajZoX2J5ZTk3YnFETW5PbzdtVkxaU0NiYnM1OTFRVzB6bnVoQ0luSXZvVUpxZ2M?oc=5) |
+| 2026-12-09 | LatentWorlds raises $31M to power physical AI data infrastructure - IO+ | physical ai startup | [link](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQUhOOGdDQ1BweVI2WWlKd1ZMT0xEeTFLM0NWNHZmemlJWk9feS1NOXhPNzJTNGhGcHFwTjhxV2dxTXl1czdWMTVQSDZ4M2Z2U2FkSmxXYV85dUM5NWNKeGlGV0tLSUNCUzQtYTQ4UVRYeGc1NUpZVHIyUDFRcTBRVFpURVp3Q1JScmJxeVFjZGd6TG5oWHc?oc=5) |
+| 2026-12-09 | Swiss-Dutch startup LatentWorlds lands $31M from Northzone for physical AI data - Tech Funding News | physical ai startup | [link](https://news.google.com/rss/articles/CBMifkFVX3lxTFByQUxMVDgtdWhWWG50cmMxRUxHVDVOZnU4SXdmZ0EyUEpETnROZXlhd1AxVlF6eXRaRkxiSy00Zy1Vck0zOTJYbWJ4VlBWTVRXLS1KVXFSZUdDcjFES3BWVmZ5SVNfMlVpWXc1STlkS2dsRXVkZ0VsbGFCY3pSUQ?oc=5) |
