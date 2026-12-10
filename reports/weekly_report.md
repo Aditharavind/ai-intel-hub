@@ -1,33 +1,33 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-09 19:29 UTC
+Generated: 2026-12-10 08:37 UTC
 
 ## Top Papers
 | Published | Title | PDF |
 | --- | --- | --- |
-| 2026-12-08 | Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models | [link](https://arxiv.org/pdf/2612.13701v1) |
-| 2026-12-08 | OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents | [link](https://arxiv.org/pdf/2612.13675v1) |
-| 2026-12-08 | Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders | [link](https://arxiv.org/pdf/2612.13657v1) |
-| 2026-12-08 | Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models | [link](https://arxiv.org/pdf/2612.13645v1) |
-| 2026-12-08 | FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning | [link](https://arxiv.org/pdf/2612.13625v1) |
+| 2026-12-09 | CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction | [link](https://arxiv.org/pdf/2612.15486v1) |
+| 2026-12-09 | DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion | [link](https://arxiv.org/pdf/2612.15485v1) |
+| 2026-12-09 | RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring | [link](https://arxiv.org/pdf/2612.15479v1) |
+| 2026-12-09 | Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use | [link](https://arxiv.org/pdf/2612.15470v1) |
+| 2026-12-09 | OmniSyntax: Code as a Unified Multimodal Representation for Agents | [link](https://arxiv.org/pdf/2612.15424v1) |
 
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85156 | 34062.5 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 64359 | 25743.7 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44828 | 17931.3 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31076 | 12430.5 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30432 | 12172.9 | [link](https://github.com/harvard-edge/cs249r_book) |
+| Developer-Y/cs-video-courses | 85159 | 34063.7 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 64367 | 25746.9 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44834 | 17933.7 | [link](https://github.com/NaiboWang/EasySpider) |
+| AtsushiSakai/PythonRobotics | 31082 | 12432.9 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30436 | 12174.5 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
+| UCSC-VLAA/OpenEmbed-0.8B | 460 | 139.3 | [link](https://huggingface.co/UCSC-VLAA/OpenEmbed-0.8B) |
+| UCSC-VLAA/OpenEmbed-2B | 309 | 94.2 | [link](https://huggingface.co/UCSC-VLAA/OpenEmbed-2B) |
 | mradermacher/VLAA-Thinker-Qwen2VL-7B-GGUF | 257 | 77.2 | [link](https://huggingface.co/mradermacher/VLAA-Thinker-Qwen2VL-7B-GGUF) |
 | edoardochiavazza/drone-navigation-models | 224 | 67.3 | [link](https://huggingface.co/edoardochiavazza/drone-navigation-models) |
-| kenantabak/yolo26s-traffic-sign-navigation-tr | 133 | 40.0 | [link](https://huggingface.co/kenantabak/yolo26s-traffic-sign-navigation-tr) |
-| EmbodiedCity/WAP | 99 | 29.8 | [link](https://huggingface.co/EmbodiedCity/WAP) |
-| peter-schaefer-robotics/brickd-inspection | 61 | 18.4 | [link](https://huggingface.co/peter-schaefer-robotics/brickd-inspection) |
+| UCSC-VLAA/OpenEmbed-9B | 219 | 67.2 | [link](https://huggingface.co/UCSC-VLAA/OpenEmbed-9B) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |
@@ -42,7 +42,7 @@ Generated: 2026-12-09 19:29 UTC
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
 | 2026-12-09 | Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026 - Crunchbase News | physical ai startup | [link](https://news.google.com/rss/articles/CBMiywFBVV95cUxPeFVSdFA2Zi1KTjV5T19PWnFiOTJ1RzZtTDhRYVN1bS1JcVBES1h3VE1TYmNnQnZISnhydDZuZnBuaGFzUktXVXZONWYyaXZaUzlwMFI1bnV3dU1oZTBHRklUN0RVd0hRR2NsT0E1dmd2MkkyeTJpdE5UTE8zNWlVdFFEMF9hMHJ6WnlSdTh4U00wLXFfaUliUGNGa1dwTUNpamhIWjlrczUyMTVVaERnN3kwcGJ3eVBsVjcyYmpxN0xfakcwcGppaUxtQQ?oc=5) |
-| 2026-12-09 | LatentWorlds Secures $31M Seed to Expand Physical AI Data Tools - Unite.AI | physical ai startup | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxNeks0TDhEaGFTQXVhTEtKTER6MmVIZEs5dEo3UHpSbnhyWExyajdYMHdsemlnblFCOXBCZnFMa1ZyeXRHaW5wR18xeXQya3JYcEZmVlI1ZE5UT1ZxbnZCVDE4dGI5TUlDWl8xX3lyemlyTHJCVnBlM3NPSnJjdzI2Nm4tNTNINWpsTDhydA?oc=5) |
 | 2026-12-09 | Dutch startup LatentWorlds raises €28 million for the global deployment of physical AI - EU-Startups | physical ai startup | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcVhkeEpaMzgtRkg0Y3ZfbF9RT3VJOTVKTFJBZU1DYlZxWDdTODY4dkJySkZVQlRPeU1nakNsajJrOHBRdGNidzVHYzdhMjh4NlVTQ0txUWFNX3ZIZXJCV0lrOElpdTY3c2hsTlM4bVJ0WEVxb29pdGRwa3l0NXFwcHhfcnJRR1BDdEdNUWVEajdyajZoX2J5ZTk3YnFETW5PbzdtVkxaU0NiYnM1OTFRVzB6bnVoQ0luSXZvVUpxZ2M?oc=5) |
-| 2026-12-09 | LatentWorlds raises $31M to power physical AI data infrastructure - IO+ | physical ai startup | [link](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQUhOOGdDQ1BweVI2WWlKd1ZMT0xEeTFLM0NWNHZmemlJWk9feS1NOXhPNzJTNGhGcHFwTjhxV2dxTXl1czdWMTVQSDZ4M2Z2U2FkSmxXYV85dUM5NWNKeGlGV0tLSUNCUzQtYTQ4UVRYeGc1NUpZVHIyUDFRcTBRVFpURVp3Q1JScmJxeVFjZGd6TG5oWHc?oc=5) |
 | 2026-12-09 | Swiss-Dutch startup LatentWorlds lands $31M from Northzone for physical AI data - Tech Funding News | physical ai startup | [link](https://news.google.com/rss/articles/CBMifkFVX3lxTFByQUxMVDgtdWhWWG50cmMxRUxHVDVOZnU4SXdmZ0EyUEpETnROZXlhd1AxVlF6eXRaRkxiSy00Zy1Vck0zOTJYbWJ4VlBWTVRXLS1KVXFSZUdDcjFES3BWVmZ5SVNfMlVpWXc1STlkS2dsRXVkZ0VsbGFCY3pSUQ?oc=5) |
+| 2026-12-09 | Physical AI unicorn Mecka raises Series C round, adds research expertise with Taso Labs - BetaKit | physical ai startup | [link](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlRYdmhOQjFmZ0t1SUFGRi0xTVhUU0lsWjVURnhjZzh6WjhDdEhEWm9MRGR2RF9DVEh4OVk4eHlsbG5qZWlFaXRsVl9mWmJKX2pNVEN6TjJPdUxRTUNZM3I5ZC1IYkFmN2VtcFE4VVdYZWJkbURRb041aFZ5RVc0YWlfeFRxcmFKNzdyR2daUWVLM3VLWFh1NHdkNkZZZ05VMWdKSlZtaGRseTQ?oc=5) |
+| 2026-12-09 | LatentWorlds Secures $31M Seed to Expand Physical AI Data Tools - Unite.AI | physical ai startup | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxNeks0TDhEaGFTQXVhTEtKTER6MmVIZEs5dEo3UHpSbnhyWExyajdYMHdsemlnblFCOXBCZnFMa1ZyeXRHaW5wR18xeXQya3JYcEZmVlI1ZE5UT1ZxbnZCVDE4dGI5TUlDWl8xX3lyemlyTHJCVnBlM3NPSnJjdzI2Nm4tNTNINWpsTDhydA?oc=5) |
