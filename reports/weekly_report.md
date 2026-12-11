@@ -1,33 +1,27 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-11 02:04 UTC
+Generated: 2026-12-11 18:45 UTC
 
 ## Top Papers
-| Published | Title | PDF |
-| --- | --- | --- |
-| 2026-12-10 | Live Imitation: Robot Learning in Minutes | [link](https://arxiv.org/pdf/2612.16126v1) |
-| 2026-12-10 | How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies | [link](https://arxiv.org/pdf/2612.16123v1) |
-| 2026-12-10 | Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images | [link](https://arxiv.org/pdf/2612.16118v1) |
-| 2026-12-10 | DebrisBench: Evaluating and Improving Robotic Grasping and Sorting of Construction and Demolition Waste | [link](https://arxiv.org/pdf/2612.16100v1) |
-| 2026-12-10 | ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models | [link](https://arxiv.org/pdf/2612.16079v1) |
+_No items collected yet._
 
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
 | Developer-Y/cs-video-courses | 85158 | 34063.3 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 64373 | 25749.3 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44836 | 17934.5 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31088 | 12435.3 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30443 | 12177.3 | [link](https://github.com/harvard-edge/cs249r_book) |
+| commaai/openpilot | 64377 | 25750.9 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44837 | 17934.9 | [link](https://github.com/NaiboWang/EasySpider) |
+| AtsushiSakai/PythonRobotics | 31090 | 12436.1 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30450 | 12180.1 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
-| UCSC-VLAA/OpenEmbed-0.8B | 512 | 154.9 | [link](https://huggingface.co/UCSC-VLAA/OpenEmbed-0.8B) |
-| UCSC-VLAA/OpenEmbed-2B | 357 | 108.8 | [link](https://huggingface.co/UCSC-VLAA/OpenEmbed-2B) |
-| UCSC-VLAA/OpenEmbed-9B | 243 | 74.4 | [link](https://huggingface.co/UCSC-VLAA/OpenEmbed-9B) |
-| UCSC-VLAA/OpenEmbed-4B | 229 | 69.8 | [link](https://huggingface.co/UCSC-VLAA/OpenEmbed-4B) |
-| edoardochiavazza/drone-navigation-models | 200 | 60.1 | [link](https://huggingface.co/edoardochiavazza/drone-navigation-models) |
+| edoardochiavazza/drone-navigation-models | 199 | 59.8 | [link](https://huggingface.co/edoardochiavazza/drone-navigation-models) |
+| kenantabak/yolo26s-traffic-sign-navigation-tr | 133 | 40.0 | [link](https://huggingface.co/kenantabak/yolo26s-traffic-sign-navigation-tr) |
+| NetworkIsLife/eu-policy-embedder | 95 | 28.8 | [link](https://huggingface.co/NetworkIsLife/eu-policy-embedder) |
+| BurnyCoder/atlas-mountaincar-world-model | 54 | 16.3 | [link](https://huggingface.co/BurnyCoder/atlas-mountaincar-world-model) |
+| tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin | 51 | 15.4 | [link](https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |
@@ -43,6 +37,6 @@ Generated: 2026-12-11 02:04 UTC
 | --- | --- | --- | --- |
 | 2026-12-10 | Physical AI perception startup Lyte launches reality-to-simulation solution to assist robotic training - SiliconANGLE | physical ai startup | [link](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNDNFcmxDdlVsbGVCNUhiLXFUUUpneTBxOG1pMERETWtNVmlLSDhRaFB3QnlOZVJEU0tjdDh6VE44SmFaQWJKdE1tZGplSTNGa193UkdGSW91MW0zem55YWg5RFloSXFtb3ljRGdDX0h6WjFIY3ZMeFhhWXhIdWVweEZhenRoa3d4WmtfeFJZZWJTZmhvVVJjOG50emktanV5RF9BSG56X01INEVkTjIxa0ZaaEgxa1I1b0hwSHZHVy1EMUlLQmM0ZXVRdEt3Sk9oaEJ4amJR?oc=5) |
 | 2026-12-10 | Exclusive: Physical AI startup ZaiNar raises at $3.5B valuation - Axios | physical ai startup | [link](https://news.google.com/rss/articles/CBMikwFBVV95cUxOQWFQRzBOXzY5NU5GdU9BT0FEVVV3VlNTb2tnRUh4YXNBcXpxZkM4dVZuM04zZHBpVklnWVZ3bVlZTU9IaDhjNGVSbzNOSkplOGptcXJtZDQyOHdlUTViTm9sajhVWVdfOFhib09nLWJnQkN3UnY0T092NFgyRlk4dndRaWlnb0FFT2RtYlRDT1RWNVE?oc=5) |
-| 2026-12-10 | Black Forest Labs Acquires Zurich Robotics Startup Mimic, Entering Physical AI - BigGo Finance | physical ai startup | [link](https://news.google.com/rss/articles/CBMidkFVX3lxTE9UM3llVHU3blY3RS0xRFB2NlJYVk9QUk11MDh3N29FWlNmM1pJVkxLb2ZvQk5vWnI4RnpRdlA3QWpPWHFFeWU0ZmhGd1pNZDVnTGdrVVFCN2hLNzRscTJ2N0NDcE1aak0yOUJ1T2tGeDFkRWlRUEE?oc=5) |
-| 2026-12-10 | LogicOrigin Raises $15 Million to Build Physical AI - Ventureburn | embodied ai startup | [link](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jR3RmcVdTcWU0X2RXdzhGVGtQMlByMGx0dUppbEhfenVsOHN4YWpLU2FPcWpERU1YcEdQeVRqa3NOWHRic0lYXzBiLU1kcE1nbkMxLU5LUXFBVDZOb1NTVm1TUU7SAWRBVV95cUxNY0d0ZnFXU3FlNF9kV3c4RlRrUDJQcjBsdHVKaWxIX3p1bDhzeGFqS1NhT3FqREVNWHBHUHlUamtzTlh0YnNJWF8wYi1NZHBNZ25DMS1OS1FxQVQ2Tm9TU1ZtU1FO?oc=5) |
-| 2026-12-10 | Galbot's Wang He sets 2028 for embodied AI's ChatGPT moment and shows a new humanoid - Startup Fortune | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnFsYXIwa3FsejhxQVE5REtNd2tNQXh4VWVMTEVOOG9adU5WNkR0VE0zY2E3bjVTUU0tOFQ3WmZ2MU5CcEpST0lERUhzUVBVc19nMmwwaUV6d1lYYm1oTVJGeVNwLW1lQnEtWVpfZU5SUWZWM1BKMUI1T1JaTnNEVGdIMXF3T0xMZTYyS0JLZUtiNldiakRDYjN5V1pES1l0ZlViaDJTMEd4X1dDcngw?oc=5) |
+| 2026-12-10 | Galbot's Wang He sets 2028 for embodied AI's ChatGPT moment and shows a new humanoid - Startup Fortune | embodied ai startup | [link](https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnFsYXIwa3FsejhxQVE5REtNd2tNQXh4VWVMTEVOOG9adU5WNkR0VE0zY2E3bjVTUU0tOFQ3WmZ2MU5CcEpST0lERUhzUVBVc19nMmwwaUV6d1lYYm1oTVJGeVNwLW1lQnEtWVpfZU5SUWZWM1BKMUI1T1JaTnNEVGdIMXF3T0xMZTYyS0JLZUtiNldiakRDYjN5V1pES1l0ZlViaDJTMEd4X1dDcngw?oc=5) |
+| 2026-12-10 | Galbot embodied AI ChatGPT moment 2028 - Startup Fortune | embodied ai startup | [link](https://news.google.com/rss/articles/CBMiekFVX3lxTFBPa3c5WVNjWTNoRWdUakFxcmNjaU85d0NNZGZRcXpXdUpqcE9vNmg4OVQzU09qc2VEYnlQOVlEbUNnbzNLT2VHZDRRUDVRZ2JyRkZIcXlSVlpOQ1JIemd1aU5vdlNGQ0QxTnRjYnprb2VSR3VhY05sQUF3?oc=5) |
+| 2026-12-10 | Panasonic fund backs US humanoid startup Noble Machines - Dealroom | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSFdmOW9wUHl6Z2ZRbS1kVFlPZlNtYXAzOXR3emRVZWs0M1FuWll3SXc0UmtoQnlWaml5LWxmYWUyYUUtR3RybFdObl9VSVFwSDZOdE51a3hXSXNodThza3Ryc3NVWF9aNFNmMDRRSWtLQzZqb1pGOUwtM1FOWGJ0ZDU4cXVQZGwzc2MyWUJweGd4aWM?oc=5) |
