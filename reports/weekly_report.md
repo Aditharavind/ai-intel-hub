@@ -1,27 +1,33 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-11 18:45 UTC
+Generated: 2026-12-12 09:57 UTC
 
 ## Top Papers
-_No items collected yet._
+| Published | Title | PDF |
+| --- | --- | --- |
+| 2026-12-10 | Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations | [link](https://arxiv.org/pdf/2612.17334v1) |
+| 2026-12-10 | DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering | [link](https://arxiv.org/pdf/2612.17331v1) |
+| 2026-12-10 | PhysHow: Grounding Procedural Knowledge into Physical Experience | [link](https://arxiv.org/pdf/2612.17324v1) |
+| 2026-12-10 | Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse | [link](https://arxiv.org/pdf/2612.17322v1) |
+| 2026-12-10 | A reliable AI-powered Kaplan-Meier estimator | [link](https://arxiv.org/pdf/2612.17321v1) |
 
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85158 | 34063.3 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 64377 | 25750.9 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44837 | 17934.9 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31090 | 12436.1 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30450 | 12180.1 | [link](https://github.com/harvard-edge/cs249r_book) |
+| Developer-Y/cs-video-courses | 85164 | 34065.7 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 64382 | 25752.9 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44839 | 17935.7 | [link](https://github.com/NaiboWang/EasySpider) |
+| AtsushiSakai/PythonRobotics | 31097 | 12438.9 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30456 | 12182.5 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
+| MubitLabs/Mubit-Qwen3-8B-Policy-Router | 793 | 238.0 | [link](https://huggingface.co/MubitLabs/Mubit-Qwen3-8B-Policy-Router) |
+| MubitLabs/Mubit-Qwen4-35B-A3B-Instant-121ms-Policy | 363 | 109.2 | [link](https://huggingface.co/MubitLabs/Mubit-Qwen4-35B-A3B-Instant-121ms-Policy) |
 | edoardochiavazza/drone-navigation-models | 199 | 59.8 | [link](https://huggingface.co/edoardochiavazza/drone-navigation-models) |
 | kenantabak/yolo26s-traffic-sign-navigation-tr | 133 | 40.0 | [link](https://huggingface.co/kenantabak/yolo26s-traffic-sign-navigation-tr) |
-| NetworkIsLife/eu-policy-embedder | 95 | 28.8 | [link](https://huggingface.co/NetworkIsLife/eu-policy-embedder) |
 | BurnyCoder/atlas-mountaincar-world-model | 54 | 16.3 | [link](https://huggingface.co/BurnyCoder/atlas-mountaincar-world-model) |
-| tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin | 51 | 15.4 | [link](https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |
@@ -35,8 +41,8 @@ _No items collected yet._
 ## Most Active Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
+| 2026-12-11 | Eric Trump-backed startup explores sending humanoid robots to Gaza - Audacy | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeWxwV0tUYnJob1ExdjNoaWJ3bTM1UkowaXFxdDRZNzBMb3cxUFNNcTd1b3Q1NDY5VC13TmRjQTZYZDNvbFBiS1gtMHhlT3g1OGtLZWs4VWtSdnlob2ttSTVqTkFTUUhiY0F6V1hVcHVTT0xWVFNMcDZJOTR2cTlQU2N4S09oVmw4Q3FhQ2RGNHhaNzZ3ZjlfZEd6MVpEWF9QYW9CNWNGbHU?oc=5) |
 | 2026-12-10 | Physical AI perception startup Lyte launches reality-to-simulation solution to assist robotic training - SiliconANGLE | physical ai startup | [link](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNDNFcmxDdlVsbGVCNUhiLXFUUUpneTBxOG1pMERETWtNVmlLSDhRaFB3QnlOZVJEU0tjdDh6VE44SmFaQWJKdE1tZGplSTNGa193UkdGSW91MW0zem55YWg5RFloSXFtb3ljRGdDX0h6WjFIY3ZMeFhhWXhIdWVweEZhenRoa3d4WmtfeFJZZWJTZmhvVVJjOG50emktanV5RF9BSG56X01INEVkTjIxa0ZaaEgxa1I1b0hwSHZHVy1EMUlLQmM0ZXVRdEt3Sk9oaEJ4amJR?oc=5) |
 | 2026-12-10 | Exclusive: Physical AI startup ZaiNar raises at $3.5B valuation - Axios | physical ai startup | [link](https://news.google.com/rss/articles/CBMikwFBVV95cUxOQWFQRzBOXzY5NU5GdU9BT0FEVVV3VlNTb2tnRUh4YXNBcXpxZkM4dVZuM04zZHBpVklnWVZ3bVlZTU9IaDhjNGVSbzNOSkplOGptcXJtZDQyOHdlUTViTm9sajhVWVdfOFhib09nLWJnQkN3UnY0T092NFgyRlk4dndRaWlnb0FFT2RtYlRDT1RWNVE?oc=5) |
-| 2026-12-10 | Galbot's Wang He sets 2028 for embodied AI's ChatGPT moment and shows a new humanoid - Startup Fortune | embodied ai startup | [link](https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnFsYXIwa3FsejhxQVE5REtNd2tNQXh4VWVMTEVOOG9adU5WNkR0VE0zY2E3bjVTUU0tOFQ3WmZ2MU5CcEpST0lERUhzUVBVc19nMmwwaUV6d1lYYm1oTVJGeVNwLW1lQnEtWVpfZU5SUWZWM1BKMUI1T1JaTnNEVGdIMXF3T0xMZTYyS0JLZUtiNldiakRDYjN5V1pES1l0ZlViaDJTMEd4X1dDcngw?oc=5) |
-| 2026-12-10 | Galbot embodied AI ChatGPT moment 2028 - Startup Fortune | embodied ai startup | [link](https://news.google.com/rss/articles/CBMiekFVX3lxTFBPa3c5WVNjWTNoRWdUakFxcmNjaU85d0NNZGZRcXpXdUpqcE9vNmg4OVQzU09qc2VEYnlQOVlEbUNnbzNLT2VHZDRRUDVRZ2JyRkZIcXlSVlpOQ1JIemd1aU5vdlNGQ0QxTnRjYnprb2VSR3VhY05sQUF3?oc=5) |
+| 2026-12-10 | Galbot's Wang He sets 2028 for embodied AI's ChatGPT moment and shows a new humanoid - Startup Fortune | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnFsYXIwa3FsejhxQVE5REtNd2tNQXh4VWVMTEVOOG9adU5WNkR0VE0zY2E3bjVTUU0tOFQ3WmZ2MU5CcEpST0lERUhzUVBVc19nMmwwaUV6d1lYYm1oTVJGeVNwLW1lQnEtWVpfZU5SUWZWM1BKMUI1T1JaTnNEVGdIMXF3T0xMZTYyS0JLZUtiNldiakRDYjN5V1pES1l0ZlViaDJTMEd4X1dDcngw?oc=5) |
 | 2026-12-10 | Panasonic fund backs US humanoid startup Noble Machines - Dealroom | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSFdmOW9wUHl6Z2ZRbS1kVFlPZlNtYXAzOXR3emRVZWs0M1FuWll3SXc0UmtoQnlWaml5LWxmYWUyYUUtR3RybFdObl9VSVFwSDZOdE51a3hXSXNodThza3Ryc3NVWF9aNFNmMDRRSWtLQzZqb1pGOUwtM1FOWGJ0ZDU4cXVQZGwzc2MyWUJweGd4aWM?oc=5) |
