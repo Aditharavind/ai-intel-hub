@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-13 01:42 UTC
+Generated: 2026-12-13 15:05 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,20 +14,20 @@ Generated: 2026-12-13 01:42 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85166 | 34066.5 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 64388 | 25755.3 | [link](https://github.com/commaai/openpilot) |
+| Developer-Y/cs-video-courses | 85165 | 34066.1 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 64393 | 25757.3 | [link](https://github.com/commaai/openpilot) |
 | NaiboWang/EasySpider | 44840 | 17936.1 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31103 | 12441.3 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30458 | 12183.3 | [link](https://github.com/harvard-edge/cs249r_book) |
+| AtsushiSakai/PythonRobotics | 31102 | 12440.9 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30463 | 12185.3 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
-| lecuong25/HEF-EmbodiedDirector-Qwen3.5-4B-GGUF | 983 | 295.2 | [link](https://huggingface.co/lecuong25/HEF-EmbodiedDirector-Qwen3.5-4B-GGUF) |
-| lecuong25/HEF-EmbodiedDirector-Gemma4-E2B-GGUF | 803 | 241.2 | [link](https://huggingface.co/lecuong25/HEF-EmbodiedDirector-Gemma4-E2B-GGUF) |
-| lecuong25/HEF-EmbodiedDirector-Qwen3.5-2B-GGUF | 707 | 212.4 | [link](https://huggingface.co/lecuong25/HEF-EmbodiedDirector-Qwen3.5-2B-GGUF) |
-| lecuong25/HEF-EmbodiedDirector-Qwen3.5-0.8B-GGUF | 650 | 195.3 | [link](https://huggingface.co/lecuong25/HEF-EmbodiedDirector-Qwen3.5-0.8B-GGUF) |
-| escapebirdy/franka_peg_cam01_zero_state_mtdit_baseframe_policy | 425 | 127.6 | [link](https://huggingface.co/escapebirdy/franka_peg_cam01_zero_state_mtdit_baseframe_policy) |
+| lecuong25/HEF-EmbodiedDirector-Qwen3.5-4B-GGUF | 1059 | 318.0 | [link](https://huggingface.co/lecuong25/HEF-EmbodiedDirector-Qwen3.5-4B-GGUF) |
+| lecuong25/HEF-EmbodiedDirector-Qwen3.5-2B-GGUF | 861 | 258.8 | [link](https://huggingface.co/lecuong25/HEF-EmbodiedDirector-Qwen3.5-2B-GGUF) |
+| lecuong25/HEF-EmbodiedDirector-Gemma4-E2B-GGUF | 833 | 250.2 | [link](https://huggingface.co/lecuong25/HEF-EmbodiedDirector-Gemma4-E2B-GGUF) |
+| lecuong25/HEF-EmbodiedDirector-Qwen3.5-0.8B-GGUF | 688 | 206.7 | [link](https://huggingface.co/lecuong25/HEF-EmbodiedDirector-Qwen3.5-0.8B-GGUF) |
+| VladoK0000/qwen3-27b-cognitive-v1 | 351 | 105.4 | [link](https://huggingface.co/VladoK0000/qwen3-27b-cognitive-v1) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |
@@ -41,8 +41,8 @@ Generated: 2026-12-13 01:42 UTC
 ## Most Active Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
-| 2026-12-12 | us-robotics-startup-develops-35-billion-parameter-ai-system-cortex-for-household-humanoid-robots Archives - TV ONE USA | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVl4cWZpTTJBM0d1MGhXWlhoQXNhWHFPQ053bzNheU8yUTVHOFNuaFVjcnFnd1hoZUktcGVUS1NjV3RsOVh6dTZnMkhzZnFjR2FCMlR3d0ZOWkVqNUQ3QTZuZVVXQ1JMbFZrT2RiMkczQWF4cmtpY0tDMWQ4d21EcnpHbEVneEtUZURtWTdRR3J0YW5MRWRHOGh5WVRnVndoc085RmNNc19ua2VKMjVMZmlsWmI2V1c4ZjNyNDNSWQ?oc=5) |
-| 2026-12-10 | Exclusive: Physical AI startup ZaiNar raises at $3.5B valuation - Axios | physical ai startup | [link](https://news.google.com/rss/articles/CBMikwFBVV95cUxOQWFQRzBOXzY5NU5GdU9BT0FEVVV3VlNTb2tnRUh4YXNBcXpxZkM4dVZuM04zZHBpVklnWVZ3bVlZTU9IaDhjNGVSbzNOSkplOGptcXJtZDQyOHdlUTViTm9sajhVWVdfOFhib09nLWJnQkN3UnY0T092NFgyRlk4dndRaWlnb0FFT2RtYlRDT1RWNVE?oc=5) |
+| 2026-12-12 | What Is Mecka? How a Startup Is Teaching Robots to Learn from Humans - Convergence Now | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM0FKZ2JfQWFqV2JUSFZLcUwtbmw3dTBSWVAwQmZxTXl5MmhEbGJBbkMzVlVfNGZoTlFYZVJMSUhaNVBiX2VZU2wxRmEwMThHTUxFajRKcmYzLUFPQ3JSMkJNUGx0Z194M0lrN3p6eFl1czhhMl8tdUFuUk42RDZ6QlNSX2VhWkc5ekZBbldjNkJCVFRlbnVOdTFKbG1raEJoRV9WOHlzVktoQTZ3cEhVaW5rWVdzTVl3U3NBRGJlamNxdw?oc=5) |
+| 2026-12-11 | Eric Trump-backed startup explores sending humanoid robots to Gaza - Audacy | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeWxwV0tUYnJob1ExdjNoaWJ3bTM1UkowaXFxdDRZNzBMb3cxUFNNcTd1b3Q1NDY5VC13TmRjQTZYZDNvbFBiS1gtMHhlT3g1OGtLZWs4VWtSdnlob2ttSTVqTkFTUUhiY0F6V1hVcHVTT0xWVFNMcDZJOTR2cTlQU2N4S09oVmw4Q3FhQ2RGNHhaNzZ3ZjlfZEd6MVpEWF9QYW9CNWNGbHU?oc=5) |
 | 2026-12-10 | Physical AI perception startup Lyte launches reality-to-simulation solution to assist robotic training - SiliconANGLE | physical ai startup | [link](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNDNFcmxDdlVsbGVCNUhiLXFUUUpneTBxOG1pMERETWtNVmlLSDhRaFB3QnlOZVJEU0tjdDh6VE44SmFaQWJKdE1tZGplSTNGa193UkdGSW91MW0zem55YWg5RFloSXFtb3ljRGdDX0h6WjFIY3ZMeFhhWXhIdWVweEZhenRoa3d4WmtfeFJZZWJTZmhvVVJjOG50emktanV5RF9BSG56X01INEVkTjIxa0ZaaEgxa1I1b0hwSHZHVy1EMUlLQmM0ZXVRdEt3Sk9oaEJ4amJR?oc=5) |
+| 2026-12-10 | Exclusive: Physical AI startup ZaiNar raises at $3.5B valuation - Axios | physical ai startup | [link](https://news.google.com/rss/articles/CBMikwFBVV95cUxOQWFQRzBOXzY5NU5GdU9BT0FEVVV3VlNTb2tnRUh4YXNBcXpxZkM4dVZuM04zZHBpVklnWVZ3bVlZTU9IaDhjNGVSbzNOSkplOGptcXJtZDQyOHdlUTViTm9sajhVWVdfOFhib09nLWJnQkN3UnY0T092NFgyRlk4dndRaWlnb0FFT2RtYlRDT1RWNVE?oc=5) |
 | 2026-12-10 | An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing - WIRED | physical ai startup | [link](https://news.google.com/rss/articles/CBMiekFVX3lxTFB5LTBKTmdOVnNURjcyM1JYOVdCbnZNV2RuaUV4TEY1dHQzNUVEbUd6bGR5U0JvOUZvcVR5UTZrWVNKRkNZaW9PejJpRlp4TXBYeUt3MVZ4TnFjRVVGSkktOVhiSXVsbTU3cnlXeTZZT1pfa3RKRTBKSTdB?oc=5) |
-| 2026-12-10 | Galbot's Wang He sets 2028 for embodied AI's ChatGPT moment and shows a new humanoid - Startup Fortune | embodied ai startup | [link](https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnFsYXIwa3FsejhxQVE5REtNd2tNQXh4VWVMTEVOOG9adU5WNkR0VE0zY2E3bjVTUU0tOFQ3WmZ2MU5CcEpST0lERUhzUVBVc19nMmwwaUV6d1lYYm1oTVJGeVNwLW1lQnEtWVpfZU5SUWZWM1BKMUI1T1JaTnNEVGdIMXF3T0xMZTYyS0JLZUtiNldiakRDYjN5V1pES1l0ZlViaDJTMEd4X1dDcngw?oc=5) |
