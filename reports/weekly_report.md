@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-14 05:56 UTC
+Generated: 2026-12-14 23:51 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,35 +14,35 @@ Generated: 2026-12-14 05:56 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85171 | 34068.5 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 64393 | 25757.3 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44844 | 17937.7 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31107 | 12442.9 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30471 | 12188.5 | [link](https://github.com/harvard-edge/cs249r_book) |
+| Developer-Y/cs-video-courses | 85179 | 34071.7 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 64396 | 25758.5 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44847 | 17938.9 | [link](https://github.com/NaiboWang/EasySpider) |
+| AtsushiSakai/PythonRobotics | 31116 | 12446.5 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30479 | 12191.7 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
-| lecuong25/HEF-EmbodiedDirector-Qwen3.5-4B-GGUF | 1059 | 318.0 | [link](https://huggingface.co/lecuong25/HEF-EmbodiedDirector-Qwen3.5-4B-GGUF) |
-| lecuong25/HEF-EmbodiedDirector-Qwen3.5-2B-GGUF | 861 | 258.8 | [link](https://huggingface.co/lecuong25/HEF-EmbodiedDirector-Qwen3.5-2B-GGUF) |
-| lecuong25/HEF-EmbodiedDirector-Gemma4-E2B-GGUF | 833 | 250.2 | [link](https://huggingface.co/lecuong25/HEF-EmbodiedDirector-Gemma4-E2B-GGUF) |
-| lecuong25/HEF-EmbodiedDirector-Qwen3.5-0.8B-GGUF | 688 | 206.7 | [link](https://huggingface.co/lecuong25/HEF-EmbodiedDirector-Qwen3.5-0.8B-GGUF) |
-| edoardochiavazza/drone-navigation-models | 145 | 43.6 | [link](https://huggingface.co/edoardochiavazza/drone-navigation-models) |
+| lecuong25/HEF-EmbodiedDirector-Qwen3.5-2B-GGUF | 880 | 264.7 | [link](https://huggingface.co/lecuong25/HEF-EmbodiedDirector-Qwen3.5-2B-GGUF) |
+| lecuong25/HEF-EmbodiedDirector-Qwen3.5-0.8B-GGUF | 694 | 208.5 | [link](https://huggingface.co/lecuong25/HEF-EmbodiedDirector-Qwen3.5-0.8B-GGUF) |
+| kenantabak/yolo26s-traffic-sign-navigation-tr | 133 | 40.0 | [link](https://huggingface.co/kenantabak/yolo26s-traffic-sign-navigation-tr) |
+| Tamarillo/zeroshot-policy-guard-small | 129 | 38.8 | [link](https://huggingface.co/Tamarillo/zeroshot-policy-guard-small) |
+| edoardochiavazza/drone-navigation-models | 126 | 37.9 | [link](https://huggingface.co/edoardochiavazza/drone-navigation-models) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |
 | --- | --- | --- | --- |
+| 2026-12-14 | Agility Robotics |  | [link](https://news.google.com/rss/articles/CBMiogFBVV95cUxQcEdVRlVsdXBIUW50YWx0YW1sQTJvMWJvQWNMS0tYZ1JPb2ZScnJiVEVOeWN2b1FWV09fd1JiYXlRVkxNNVJaejRiWnZDZUIxZGZmVlJ6RzhUcFFmNDI4dU1NVkF4ZWN3U2dOUGVuNXUwVW4ybVFDQXJZdzR4SHRyWHpTYktMRW9pOTQ3X3pJQ1BxRGlNQndHMFA1UDZqQzFVc3c?oc=5) |
+| 2026-12-14 | Agility Robotics |  | [link](https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEpHYWdoTTN2amhCQkZDSkctUzZxM2h3WHZqeVRuUUI1cVlIanZCN0ZZNnJWR2VIV2szR29kbkJwOHpTazhsc24yX1JQNHB6M1p2SVZ5RTlXNVZrN18wZUMwRThyMXJ3b1kxQlFVbG9wV3ZodWNnOFJieVB5QXRnWktoVll6OUpuTXptZVhFcWFPVWNmVWNZeThkbkZnZDVKdGc?oc=5) |
 | 2026-12-11 | NVIDIA Robotics |  | [link](https://news.google.com/rss/articles/CBMiygFBVV95cUxPOVE1Tkd3akZnUVEwZWFQZFkyaGFiN0RpeUxiMHFuYXNVWi1ha0t6Q0sxNl95S3FmMTZzYWVTQUR0M0FxeG8wUWFYQ1hVRmlTdUFDb00yZGdVamg5NVpUQVBuSzNEVWptWUZhWTBqUnJIa3F2ZHFabmZZbFlTQzVUdE5QOEtLR2Y0TzR3YzN0RV9FeW9jWU5OSGZpcDltZENwenNsdy1lYXhwdUtnTFdPMVhEeElXYjA4Y3hXa25qd09kcHB5ejJXUVNn?oc=5) |
 | 2026-12-10 | Agility Robotics |  | [link](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV1JSNlhsbWVkZnlHSFRMX1JTeFZ6VVBjRXlRWUR6T0F2WnJHdjE2Mk5HZ1B0NFBSZExRZy1VWjA3TU5NNnBDQW5rek5IdDlBak5UeTlDZ0gxTVo4dHJOUVlaLTNtYm9MNHd3S19fSkpvdUVoTEZhZlJZVzB1SUlCblBtTC13cEJBRzNCajAtaW1tdUJQWEJOT0VzV3JTdXFjNGRhSFF0RWdoY0NmS2ZzWXZ6V2VmZ09pUl9GcGM1TGVNWWY0NVJLZHladzhzVmFaUUtGNA?oc=5) |
 | 2026-12-09 | Physical Intelligence |  | [link](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUXQ2R2NnNU1WWTQxMzRhNTY1Z29HR19YUUJEVFdQRjFzakFDM0p0bVVWMENpN08zTExIeFBOZXRtUmRLdld5M25jcFZoXzUwRlROeVNpTmZDeXh5dHdENzd1VE1ENGV6WHJXQUtZZ2JFTEJaRGFMaXlzUkMyVm8tc09RbDU3T0RTbGZXb1Vwd1NYTzVlRjZrbFRXWnF2dGoxRV9jZDdsUXZhX1F1?oc=5) |
-| 2026-12-07 | Boston Dynamics |  | [link](https://news.google.com/rss/articles/CBMipAFBVV95cUxPWENpYjVOUVRLcnZPaS1wbzY4MEItdDVsVzl2QWxQYS01RUl6RndOemZ0LTFsVTE1S01INXhILU1fbUlveHNJaEtfbW5LTXRadlViMmM0eDh3NTd5MmR5N2hqcDd5d2NTalUxdmNaSm52SGJkRVZCdzEtT3JYbkxVOTcwbHR0Wjl6N29MWnQ0ME9oWGVIUWFRNmlvVXNnTnRJQ1ZzUA?oc=5) |
-| 2026-12-04 | Unitree |  | [link](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaG5ldkNVSEhQaGxMeE9ya3hQeDQwRjJBMUVxOEcya19nOWUwM2NCbU1pUi13ZDgyZEFZYkxyaGJmbUZkWU1jNGhLcjJVQ1ViSlNraV8ycFVXQVlEaXFNaUlvZzJ1dFlpVkhxT3MyLU1VVTBaQUxoYzl2VkRNNVJydlhWYVNVX0pzT29wNXlOSWFhb2NHaWxfNFFYWGU4VkZkTGxQbWxOZUpOaDhEcjRJQ2l1QUhhUE14MVhPZnh4WjEwLWlva2d1eA?oc=5) |
 
 ## Most Active Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
-| 2026-12-14 | Euler Robotics Uses Lower-Cost Physical AI to Automate Unstructured Logistics - 동아일보 | physical ai startup | [link](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhYnNJV0FrS0FNa2JyN19JT2M4Z1lUWjZBVER6SVNJYkd5dFUyLTQzZG9wa1VvdktuWHdpVlZEdlNaZkJMUG0wcUVSOHlERlA3amdFYWF6M1JmejdJMk8tVk5xUW4wUQ?oc=5) |
-| 2026-12-13 | Chasing Physical AI's 'Nirvana' - The AI Economy | Ken Yeung | physical ai startup | [link](https://news.google.com/rss/articles/CBMid0FVX3lxTFBCSGtBUTVSSTJUNnRHRW5jSUdZSURNalZuQVJ4WFYyWXd2VlVIZmNjTi1YbUNHeVlWZGx5TzNUaU5qN0swZFhRTEpQa196ZFBiamZ4RU9JWGZBVkVteF8wZVMyaWFPeGRMZjZ2dnhOU21lcVY2ZENv?oc=5) |
-| 2026-12-13 | LatentWorlds Raises $31M Seed to Build Data Infrastructure for Physical AI - Wowtale | physical ai startup | [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBldjd6ZVNIVGgwUXdFRWh0SUgtYk04bnlWMWhyZjQtREhRSlhJbjBvLUV0QVlSN25aRExEN291ekJKSjdRVmtoQS1PNjhaeWx1VGxR?oc=5) |
-| 2026-12-11 | Eric Trump-backed startup explores sending humanoid robots to Gaza - Audacy | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeWxwV0tUYnJob1ExdjNoaWJ3bTM1UkowaXFxdDRZNzBMb3cxUFNNcTd1b3Q1NDY5VC13TmRjQTZYZDNvbFBiS1gtMHhlT3g1OGtLZWs4VWtSdnlob2ttSTVqTkFTUUhiY0F6V1hVcHVTT0xWVFNMcDZJOTR2cTlQU2N4S09oVmw4Q3FhQ2RGNHhaNzZ3ZjlfZEd6MVpEWF9QYW9CNWNGbHU?oc=5) |
-| 2026-12-10 | Physical AI perception startup Lyte launches reality-to-simulation solution to assist robotic training - SiliconANGLE | physical ai startup | [link](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNDNFcmxDdlVsbGVCNUhiLXFUUUpneTBxOG1pMERETWtNVmlLSDhRaFB3QnlOZVJEU0tjdDh6VE44SmFaQWJKdE1tZGplSTNGa193UkdGSW91MW0zem55YWg5RFloSXFtb3ljRGdDX0h6WjFIY3ZMeFhhWXhIdWVweEZhenRoa3d4WmtfeFJZZWJTZmhvVVJjOG50emktanV5RF9BSG56X01INEVkTjIxa0ZaaEgxa1I1b0hwSHZHVy1EMUlLQmM0ZXVRdEt3Sk9oaEJ4amJR?oc=5) |
+| 2026-12-14 | OPINION: The 4 developments which will shape physical AI - EU-Startups | physical ai startup | [link](https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1RsUzNleUNyZnR5OExRUXJ4b0RCR3JkVC1SNDNQVDk1bHhtQXNsNGcweVR5M3AyUmNSaWJPcEgteXAybmQxWUtxNHlwVVYxcVVvSVM5cnFoSzl4RkhwQUhGeVZ6LWFodjBjbmxfTHA0VjliX01BUEotQzMtNkFmdFhWSXlETVQxZjNrN05PT1hYSC03bkRr?oc=5) |
+| 2026-12-14 | Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027 - Crunchbase News | physical ai startup | [link](https://news.google.com/rss/articles/CBMigAFBVV95cUxOdDAwempjdGFKcE9sZWJmNk01bGFmZ1pBMkhJYWs4UG9DUktKaDRuSC1RcWFWQTgxNlNtOEllZHl4bUZ3VEdkUXdhQWp4ODNQTm4xVkdWOWl3UjV6S1BwYkl4NmM3a1ExWHEtV1E4NjBubjNWVXNGR01Beld6ekZWSg?oc=5) |
+| 2026-12-14 | Style3D sees simulation as key to scaling Physical AI - Technology Org | physical ai startup | [link](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbGRjRWJpVkhVcVVzWk50OEUwRHJhc3VVV2VHTWlFa3dnZ1gzdEZBLWtDbnlUQzhtYUhmY1BPRG5GX0hoYzU0VHRGbkxFUExRQ0diM0lEVnFCMW5SZ1FLYTQ2U21fY0VmRzdOUjdVRGJnMU5EVTl3TGxXVmx5VTVJMDd4MkNlVVExZFlEems1eV9DM2ZKeDNF?oc=5) |
+| 2026-12-14 | Atom, Dai Nippon Printing Partner to Develop Humanoid Robots in Japan - AI Insider | physical ai startup | [link](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTzJvV3dTc0Q1Q2R4NzFKUklJcU1VQm1hRDVVVzNZc2JmNzNMZ2VIcGlnR2YxRTEtWFhuRU9fZWZ6TUJ3SVZ1SjdnLVZ2aXEwSm5mZzlfaGotU1pHTWd4MjhhS2NNVFZ6SDM1S1lnNi1qdjlCMXpHUnRyWFZ2WFhGcWxLR0JYejhETGRXallqQThRekFVdXY5b3dMaDAyYkdqUUtZSFdBYmsxQQ?oc=5) |
+| 2026-12-14 | Japan's DNP Partners with Startup Atom on Domestically Made Humanoid Robots, Focusing on Exterior Components and Physical AI Data - BigGo Finance | physical ai startup | [link](https://news.google.com/rss/articles/CBMidkFVX3lxTE5aNEllME5GZHUzVU1wSTJQV2VyR1paRkNNNExMLTJKYnZZM3RRdjFXZTZyZlBqdGJSSE1qTzdjYzNlU2hwdFJ5RTAxUTVDcEVtME1Icml2TDBtOWlMRDVQeU12OHowcEI3a2JYMFZPY19XeTJuV1E?oc=5) |
