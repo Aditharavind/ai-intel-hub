@@ -1,5 +1,96 @@
 [
   {
+    "title": "Take a Sip Coaster Gently Reminds You to Hydrate",
+    "source": "Hackaday",
+    "date": "2026-12-16",
+    "url": "https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>One of the fun things about great hardware and components being available is the ability to solve specific problems for oneself, while building something enjoyable in the process. In that <a class=\"read-more\" href=\"https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/\">&#8230;read more</a>"
+  },
+  {
+    "title": "RNGesus Takes The Wheel In A Surprising Number of Papers",
+    "source": "Hackaday",
+    "date": "2026-12-16",
+    "url": "https://hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"324\" src=\"https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-17-19-37-Hundreds-of-papers-report-randomly-generated-numbers-as-data-·-Blacklight.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The vast majority of random number generators, or RNGs, are not truly random&#8211; whatever version of rand() you&#8217;re calling, it&#8217;s guaranteed you&#8217;re going to get a pseudorandom output with a <a class=\"read-more\" href=\"https://hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers/\">&#8230;read more</a>"
+  },
+  {
+    "title": "Tiny BASIC For Arduino Goes To ‘Hello World’ in a Flash",
+    "source": "Hackaday",
+    "date": "2026-12-16",
+    "url": "https://hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"360\" src=\"https://hackaday.com/wp-content/uploads/2026/12/tiny-basic-sample-code-banner.png?w=640\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"640\" /></div>[Dilshan] had a vision of letting students and hobbyists have a taste of what it felt like to sit at a vintage personal computer by making it as simple as <a class=\"read-more\" href=\"https://hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash/\">&#8230;read more</a>"
+  },
+  {
+    "title": "OnLogic fanless Wildcat Lake hardware: Helix HX430 industrial PC, Tacton TC300 panel PC",
+    "source": "CNX Software",
+    "date": "2026-12-16",
+    "url": "https://www.cnx-software.com/2026/12/16/onlogic-fanless-wildcat-lake-hardware-helix-hx430-industrial-pc-tacton-tc300-panel-pc/",
+    "summary": "<div><img alt=\"OnLogic Helix HX430 fanless industrial computer and Tacton TC300 industrial touchscreen panel PC\" class=\"attachment-medium size-medium wp-post-image\" height=\"479\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/OnLogic-Helix-HX430-fanless-industrial-computer-and-Tacton-TC300-industrial-touchscreen-panel-PC-e1797400959396-720x479.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>OnLogic has introduced the Helix HX430 fanless industrial PC and the Tacton TC300 fanless all-in-one industrial panel PC, both of which are built around Intel Core Series 3 &#8220;Wildcat Lake&#8221; processors and can be configured with the penta-core Core 3 304 up to the hexa-core Core 7 350, with up to 40 TOPS of combined AI performance and up to 32GB of LPDDR5X memory. Both systems feature M.2 NVMe SSD storage, three 2.5GbE ports with Time-Sensitive Networking (TSN), two USB4 ports, HDMI video output, optional WiFi and 4G/5G cellular connectivity, RS232/RS422/RS485 interfaces, and optically isolated digital I/Os. The Helix HX430 comes in a 33mm-thick fanless enclosure, while the Tacton TC300 features touchscreen displays configurable from 12.1 to 23.8 inches for industrial automation, machine vision, and human-machine interface (HMI) applications. OnLogic Helix HX430 and Tacton TC300 specifications: SoC – Intel Core Series 3 Wildcat Lake processor (one or the other) Intel [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/16/onlogic-fanless-wildcat-lake-hardware-helix-hx430-industrial-pc-tacton-tc300-panel-pc/\">OnLogic fanless Wildcat Lake hardware: Helix HX430 industrial PC, Tacton TC300 panel PC</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "RPINOW implements the ESP-NOW protocol on Raspberry Pi SBCs (with a Wi-Fi module)",
+    "source": "CNX Software",
+    "date": "2026-12-16",
+    "url": "https://www.cnx-software.com/2026/12/16/rpinow-esp-now-raspberry-pi/",
+    "summary": "<div><img alt=\"Raspberry Pi ESP-NOW\" class=\"attachment-medium size-medium wp-post-image\" height=\"580\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Raspberry-Pi-ESP-NOW-720x580.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>ESP-NOW is a proprietary, low-power protocol developed by Espressif Systems that supports unicast (P2P) and broadcast communication over the Wi-Fi radio of ESP32 and ESP8266 wireless microcontrollers. However, chrmlinux found that because it relies on the Wi-Fi radio, it could work on other hardware platforms, and implemented ESP-NOW support on Raspberry Pi SBCs with a Wi-Fi (and Bluetooth) module such as BCM43438 or CYW43455. The RPINOW project relies on the stock radio firmware and uses the Wi-Fi Direct (P2P) action-frame path that the patched host driver provides as normal operation, so the solution should be compliant with regulations, and chrmlinux claims &#8220;it is possible to ignore radio regulations&#8221;. It works as follows: A Python library (src/rpiNow.py) starts a P2P-Device interface over nl80211 on the Raspberry Pi, and sends/receives ESP-NOW frames on channel 1. The Raspberry Pi broadcasts packets so every ESP node receives them. The stock firmware does not pass [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/16/rpinow-esp-now-raspberry-pi/\">RPINOW implements the ESP-NOW protocol on Raspberry Pi SBCs (with a Wi-Fi module)</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "TSMC chooses Brazos, Texas for $22.6bn fab-site",
+    "source": "Electronics Weekly",
+    "date": "2026-12-16",
+    "url": "https://www.electronicsweekly.com/news/business/tsmc-chooses-brazos-texas-for-22-6bn-fab-site-2026-12/",
+    "summary": "<p>Yesterday, the Governor of Texas, Greg Abbott, announced that TSMC has selected Brazos County for a new $22.6 billion semiconductor manufacturing campus. The governor’s office says they investment will create [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/tsmc-chooses-brazos-texas-for-22-6bn-fab-site-2026-12/\">TSMC chooses Brazos, Texas for $22.6bn fab-site</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Microchip implementing NSA PQC strategy",
+    "source": "Electronics Weekly",
+    "date": "2026-12-16",
+    "url": "https://www.electronicsweekly.com/news/business/microchip-implementing-nsa-pqc-strategy-2026-12/",
+    "summary": "<p>Microchip Technology is helping customers cope with the advisory issued by the US National Security Agency (NSA) which urged an immediate acceleration of the transition to post-quantum cryptography (PQC), citing [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/microchip-implementing-nsa-pqc-strategy-2026-12/\">Microchip implementing NSA PQC strategy</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Die-To-Die Birds of a Feather Group formed",
+    "source": "Electronics Weekly",
+    "date": "2026-12-16",
+    "url": "https://www.electronicsweekly.com/news/business/die-to-die-birds-of-a-feather-group-formed-2026-12/",
+    "summary": "<p>The MIPI Alliance, which develops specifications that standardise wired interfaces for mobile and other connected ecosystems, today announced the formation of a Die-to-Die Birds of a Feather (BoF) Group to [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/die-to-die-birds-of-a-feather-group-formed-2026-12/\">Die-To-Die Birds of a Feather Group formed</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Renesas to convert old Sharp LCD plant into 300mm power semi line",
+    "source": "Electronics Weekly",
+    "date": "2026-12-16",
+    "url": "https://www.electronicsweekly.com/news/renesas-to-convert-old-sharp-lcd-plant-into-300mm-power-semi-line-2026-12/",
+    "summary": "<p>Renesas is to buy Sharp’s Kameyama Plant No. 2 (pictured) for $525 million and equip it to make power semiconductors, power MOSFETs, analogue ICs and memory interfaces on 300mm wafers. [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/renesas-to-convert-old-sharp-lcd-plant-into-300mm-power-semi-line-2026-12/\">Renesas to convert old Sharp LCD plant into 300mm power semi line</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Q3 datacentre component cost up 202% YoY",
+    "source": "Electronics Weekly",
+    "date": "2026-12-16",
+    "url": "https://www.electronicsweekly.com/news/business/q3-datacentre-component-cost-up-202-yoy-2026-12/",
+    "summary": "<p>Q3 datacentre semiconductor and component revenue rose 202% YoY. DRAM and storage drive revenues increased sixfold and fourfold, respectively, primarily driven by sharply higher prices. “While memory and storage accounted [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/q3-datacentre-component-cost-up-202-yoy-2026-12/\">Q3 datacentre component cost up 202% YoY</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Top Ten Auto IC Vendors In Q3",
+    "source": "Electronics Weekly",
+    "date": "2026-12-16",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-auto-ic-vendors-2026-12/",
+    "summary": "<p>Thanks to Mordor Intelligence for this one &#8211; the top ten IC vendors to the automotive industry in Q3 2026: Infineon NXP ST TI Renesas onsemi Bosch ADI Micron Qualcomm [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-auto-ic-vendors-2026-12/\">Top Ten Auto IC Vendors In Q3</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Better Firmware For Your Chinese Scopemeter",
+    "source": "Hackaday",
+    "date": "2026-12-15",
+    "url": "https://hackaday.com/2026/12/15/better-firmware-for-your-chinese-scopemeter/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/zoyi-featured.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The appeal of Chinese instruments generally lies in their price, but it&#8217;s fair to say that sometimes the experience can be a little compromised by a lack of refinement. The <a class=\"read-more\" href=\"https://hackaday.com/2026/12/15/better-firmware-for-your-chinese-scopemeter/\">&#8230;read more</a>"
+  },
+  {
+    "title": "How TV Manufacturers are Detecting TV Reviewers",
+    "source": "Hackaday",
+    "date": "2026-12-15",
+    "url": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"445\" src=\"https://hackaday.com/wp-content/uploads/2026/12/lg_g6_fake_test_rtings_youtube.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>It&#8217;s no surprise that manufacturers love to have their product shine in a review, but to go a step beyond merely sending so-called &#8216;golden samples&#8217; and actively cheating on the <a class=\"read-more\" href=\"https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/\">&#8230;read more</a>"
+  },
+  {
     "title": "Engine Tuning and Digital Dash on the Game Boy",
     "source": "Hackaday",
     "date": "2026-12-15",
@@ -12,41 +103,6 @@
     "date": "2026-12-15",
     "url": "https://hackaday.com/2026/12/15/farewell-christopher-curry-who-planted-the-acorn/",
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"484\" src=\"https://hackaday.com/wp-content/uploads/2026/12/ChrisCurry.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>It&#8217;s with sadness we note the death of Christopher Curry on the 10th of December, at the age of 80. His may not be a name that many of you <a class=\"read-more\" href=\"https://hackaday.com/2026/12/15/farewell-christopher-curry-who-planted-the-acorn/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Skip Waiting for Toasted Bread with a 12 kW Toaster",
-    "source": "Hackaday",
-    "date": "2026-12-15",
-    "url": "https://hackaday.com/2026/12/15/skip-waiting-for-toasted-bread-with-a-12-kw-toaster/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"487\" src=\"https://hackaday.com/wp-content/uploads/2026/12/12kw_toaster_asgeir_arnevik_youtube.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>As useful as toasters are to quickly thaw out frozen bread and to get nicely crispy brown warm toast at the breakfast table, they can take quite some time to <a class=\"read-more\" href=\"https://hackaday.com/2026/12/15/skip-waiting-for-toasted-bread-with-a-12-kw-toaster/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Graphics on a 16×2 LCD",
-    "source": "Hackaday",
-    "date": "2026-12-15",
-    "url": "https://hackaday.com/2026/12/15/graphics-on-a-16x2-lcd/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/16x2graphics_feat.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The 16&#215;2 character LCD, complete with I2C &#8220;backpack&#8221; that lets you control it with just two pins on your microcontroller of choice, is a staple of modern hobby electronics. The <a class=\"read-more\" href=\"https://hackaday.com/2026/12/15/graphics-on-a-16x2-lcd/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Telly Boy Makes Color TV On Any Microcontroller",
-    "source": "Hackaday",
-    "date": "2026-12-15",
-    "url": "https://hackaday.com/2026/12/14/telly-boy-makes-color-tv-on-any-microcontroller/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/color-tv-on-almost-any-microcontroller-tellyboy-part-one-d9kgsubcqdq-webm-shot0006.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>[Duke Dougal] has a vintage CRT problem. And having seen the work of luminary composite-video hackers [CNLohr] and [Bitluni], he knew that he had to dive into the color TV <a class=\"read-more\" href=\"https://hackaday.com/2026/12/14/telly-boy-makes-color-tv-on-any-microcontroller/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Voyager 1 Lives Once More",
-    "source": "Hackaday",
-    "date": "2026-12-15",
-    "url": "https://hackaday.com/2026/12/14/voyager-1-lives-once-more/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2022/05/voyager-featured.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>When a 49-year-old space probe more than a light day away from Earth abruptly stops sending data, observers on the ground could be forgiven for thinking that might be it <a class=\"read-more\" href=\"https://hackaday.com/2026/12/14/voyager-1-lives-once-more/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Metallurgical Microscope with Auto Stage for Gigapixel Images",
-    "source": "Hackaday",
-    "date": "2026-12-15",
-    "url": "https://hackaday.com/2026/12/14/metallurgical-microscope-with-auto-stage-for-gigapixel-images/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"438\" src=\"https://hackaday.com/wp-content/uploads/2026/12/metallurgical_microscope_auto-stage_electronupdate_youtube.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>We&#8217;ve seen quite a few IC die shots from [electronupdate], with now the exact microscope setup that he uses to create those shots covered in great detail in a new <a class=\"read-more\" href=\"https://hackaday.com/2026/12/14/metallurgical-microscope-with-auto-stage-for-gigapixel-images/\">&#8230;read more</a>"
   },
   {
     "title": "Sonocotta HiFi-ESP32-Input audio capture board turns analog audio input into a network stream for Home Assistant’s Sendspin",
@@ -70,11 +126,25 @@
     "summary": "<div><img alt=\"Orange Pi 4 Pro Network connected AI accelerator\" class=\"attachment-medium size-medium wp-post-image\" height=\"515\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Orange-Pi-4-Pro-Network-connected-AI-accelerator-720x515.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Many Arm Linux SBCs come with an SoC featuring an AI accelerator for computer vision or LLM/VLM workloads, and implementations usually work in a standalone way with all processing happening on the board itself. But Jeremy Ray had another idea and decided to leverage the 3 TOPS NPU in the Allwinner A733 SoC by transforming its Orange Pi 4 Pro SBC into a low-power, network-connected AI accelerator, offloading processing of four concurrent RTSP video feeds using the YOLOv5s model. Jeremy could have added a graphics card to a PCIe slot in his workstation and used an AI cloud service. Instead, he selected a cheap Orange Pi 4 Pro SBC with 4GB of RAM, an active cooler, and a dedicated Gigabit Ethernet connection on his local network. The workstation supplies the workload, namely four concurrent RTSP video feeds encoded and streamed on the fly at 640 × 640 input resolution, while [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/15/orange-pi-4-pro-sbc-used-as-a-5w-network-connected-ai-accelerator/\">Orange Pi 4 Pro SBC used as a ~5W network-connected AI accelerator</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
+    "title": "Seco Introduces Extended Linux Support Through Clea OS Pro",
+    "source": "Embedded.com",
+    "date": "2026-12-15",
+    "url": "https://www.embedded.com/seco-introduces-extended-linux-support-through-clea-os-pro/",
+    "summary": "<p>Seco has introduced Clea OS 3.0, a major update to its embedded Linux operating system for industrial applications. Based on Yocto Project 6 \"Wrynose\" and Linux kernel 6.18, the release combines a modular software architecture, extended lifecycle support, and hardware-accelerated AI capabilities to help industrial OEMs develop and maintain connected devices. The updated architecture separates [...]</p>\n<p>The post <a href=\"https://www.embedded.com/seco-introduces-extended-linux-support-through-clea-os-pro/\">Seco Introduces Extended Linux Support Through Clea OS Pro</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
+  },
+  {
     "title": "Mikroe Adds Integrated Firmware Trace Tool to NECTO Studio",
     "source": "Embedded.com",
     "date": "2026-12-15",
     "url": "https://www.embedded.com/mikroe-adds-integrated-firmware-trace-tool-to-necto-studio/",
     "summary": "<p>Mikroe has released NECTO Studio 7.5.3, introducing an integrated Trace Tool that brings firmware tracing and logic analysis into its multi-architecture development environment. The feature allows embedded developers to monitor peripheral communication, inspect GPIO activity, measure signal timing, and investigate firmware behavior without connecting an external logic analyzer or additional measurement equipment. The Trace Tool [...]</p>\n<p>The post <a href=\"https://www.embedded.com/mikroe-adds-integrated-firmware-trace-tool-to-necto-studio/\">Mikroe Adds Integrated Firmware Trace Tool to NECTO Studio</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
+  },
+  {
+    "title": "What has Nasa done for the USA?",
+    "source": "Electronics Weekly",
+    "date": "2026-12-15",
+    "url": "https://www.electronicsweekly.com/news/business/what-has-nasa-done-for-the-usa-2026-12/",
+    "summary": "<p>What is the economic impact of Nasa&#8217;s work for the United States? The space agency&#8217;s own report answers that question with its most recent data, from 2025, for its Economic [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/what-has-nasa-done-for-the-usa-2026-12/\">What has Nasa done for the USA?</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
     "title": "Kilmarnock Academy drone scoops first prize at 2026 RTX Quadcopter Challenge",
@@ -98,53 +168,25 @@
     "summary": "<p>In an era of next-generation warfare, the most critical investments are moving away from heavy iron and towards tactical communications, especially radios, writes Chandana Patnaik. A nation’s safety remains the [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/how-tactical-radios-allow-maintaining-command-in-the-fog-of-war-2026-12/\">How tactical radios allow maintaining command in the fog of war</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
-    "title": "Bourns resistors work up to 1,000 V with TCR options down to ±10 ppm/°C",
-    "source": "Electronics Weekly",
+    "title": "Holiday Displays at the NYPL",
+    "source": "Adafruit",
     "date": "2026-12-15",
-    "url": "https://www.electronicsweekly.com/news/products/passives/bourns-resistors-work-up-to-1000-v-with-tcr-options-down-to-%c2%b110-ppm-c-2026-12/",
-    "summary": "<p>Bourns has released CRT-HV Series high voltage thin film chip resistors for applications requiring high-voltage handling and precise resistance stability in compact surface mount packages. The series provides maximum working [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/products/passives/bourns-resistors-work-up-to-1000-v-with-tcr-options-down-to-%c2%b110-ppm-c-2026-12/\">Bourns resistors work up to 1,000 V with TCR options down to ±10 ppm/°C</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+    "url": "https://blog.adafruit.com/2026/12/15/holiday-displays-at-the-nypl/",
+    "summary": "If you&#8217;ve already visited the Rockefeller tree, the windows down Madison and 5th avenues, and Macy&#8217;s annual display, go check out the The New York Public Library&#8217;s displays throughout the Stephen A. Schwarzman Building. This holiday season, The New York Public Library invites visitors to experience two special displays from our collections: Graphic Greetings: Holiday [&#8230;]"
   },
   {
-    "title": "UK tech raises $41bn – a snapshot",
-    "source": "Electronics Weekly",
+    "title": "JP’s Product Pick of the Week —  3pm Eastern TODAY 12/15/26 @adafruit #adafruit #newproductpick",
+    "source": "Adafruit",
     "date": "2026-12-15",
-    "url": "https://www.electronicsweekly.com/news/quick-guide-to-uk-tech-funding-in-2026-2026-12/",
-    "summary": "<p>UK tech companies raised $41 billion in 2026, up 114% from last year, even as the number of funding rounds fell 21% to 1,047. Late-stage funding more than doubled to [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/quick-guide-to-uk-tech-funding-in-2026-2026-12/\">UK tech raises $41bn &#8211; a snapshot</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+    "url": "https://blog.adafruit.com/2026/12/15/jps-product-pick-of-the-week-3pm-eastern-today-12-15-26-adafruit-adafruit-newproductpick-2/",
+    "summary": "Come on by for JP&#8217;s Product Pick of The Week ! A new product pick will be revealed. The show airs at 3pm ET / 12pm PT Check out the livestream right here inside this product page you won&#8217;t want to miss it because there will be a GREAT BIG DISCOUNT during the show! Tune [&#8230;]"
   },
   {
-    "title": "Nscale merger talks end without a deal",
-    "source": "Electronics Weekly",
+    "title": "Christmascene: Quantum Physics Lights this Christmas",
+    "source": "Adafruit",
     "date": "2026-12-15",
-    "url": "https://www.electronicsweekly.com/news/business/nscale-merger-talks-end-without-a-deal-2026-12/",
-    "summary": "<p>Nscale, the London neocloud which has Nick Clegg on the board, has been talking to other AI companies about possible deals now that it’s IPO has been put back until [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/nscale-merger-talks-end-without-a-deal-2026-12/\">Nscale merger talks end without a deal</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "2026 semi market to hit $1.9trn, says Omdia",
-    "source": "Electronics Weekly",
-    "date": "2026-12-15",
-    "url": "https://www.electronicsweekly.com/news/business/2026-semi-market-to-hit-1-9trn-says-omdia-2026-12/",
-    "summary": "<p>Semiconductor revenue is forecast to reach $1.9 trillion in 2026, says Omdia. The market reached another record high in 3Q26, rising nearly 19% QoQ to hit $521.2 billion. With the [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/2026-semi-market-to-hit-1-9trn-says-omdia-2026-12/\">2026 semi market to hit $1.9trn, says Omdia</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Imec, Samsung and ASML advance curvilinear metal patterning for ångström-node technologies",
-    "source": "Electronics Weekly",
-    "date": "2026-12-15",
-    "url": "https://www.electronicsweekly.com/news/business/imec-samsung-and-asml-advance-urvilinear-metal-patterning-for-angstrom-node-technologies-2026-12/",
-    "summary": "<p>Imec, Samsung and ASML have made advances in curvilinear metal patterning for ångström-node technologies. An imec design-technology co-optimization (DTCO) study shows that curvilinear layouts in 18nm-pitch metal-0 layers enhance routing [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/imec-samsung-and-asml-advance-urvilinear-metal-patterning-for-angstrom-node-technologies-2026-12/\">Imec, Samsung and ASML advance curvilinear metal patterning for ångström-node technologies</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Phone units to fall below 1bn next year",
-    "source": "Electronics Weekly",
-    "date": "2026-12-15",
-    "url": "https://www.electronicsweekly.com/news/business/phone-units-to-fall-below-1bn-next-year-2026-12/",
-    "summary": "<p>Smartphone shipments are forecast to decline 8.4% YoYbto 982.5 million units in 2027, falling below 1 billion units for the first time since 2013, according to Omdia. The ASP of [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/phone-units-to-fall-below-1bn-next-year-2026-12/\">Phone units to fall below 1bn next year</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Silicon semiconductor device  lab at Gem Mill",
-    "source": "Electronics Weekly",
-    "date": "2026-12-15",
-    "url": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/ferranti-set-up-silicon-semiconductor-device-testing-lab-2026-12/",
-    "summary": "<p>A 3,000-SQ-FT. LABORATORY, devoted to proving the design and serviceability of silicon semiconductor devices, has been established by Ferranti Ltd., in their Gem Mill factory at Oldham, Lancashire. So, 65 [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/ferranti-set-up-silicon-semiconductor-device-testing-lab-2026-12/\">Silicon semiconductor device  lab at Gem Mill</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+    "url": "https://blog.adafruit.com/2026/12/15/christmascene-quantum-physics-lights-this-christmas/",
+    "summary": "Spreading cheer into the quantum realm, this minuscule tree is made from just 39 carbon atoms. Via The Federal Council The portal of the Swiss government: Researchers from the International Iberian Nanotechnology Laboratory (INL, Portugal), Empa (Switzerland), TU Dresden and the Max Planck Institute of Microstructure Physics (Germany) have created a tiny Christmas tree consisting [&#8230;]"
   },
   {
     "title": "New horse-sized dinosaur had silly short arms like ‘T. rex’",
@@ -194,6 +236,20 @@
     "date": "2026-12-15",
     "url": "https://blog.adafruit.com/2026/12/15/reading-unreadable-qic-backup-tapes/",
     "summary": "Dmitry Brant built a universal reader for mini QIC tape cartridges and wrote up the method on his site. A customer sent him DC2000 cartridges that his tape drives rejected. The tapes were written before the QIC-40 standard and use a flux format from a manufacturer long out of business. A tape drive checks the [&#8230;]"
+  },
+  {
+    "title": "New eBook from Mouser and Amphenol Explores the Latest Technologies Powering AI Data Centers",
+    "source": "EE Journal",
+    "date": "2026-12-15",
+    "url": "https://www.eejournal.com/industry_news/new-ebook-from-mouser-and-amphenol-explores-the-latest-technologies-powering-ai-data-centers/",
+    "summary": "December 8, 2026 – Mouser Electronics, Inc., the industry&#8217;s leading New Product Introduction (NPI) distributor with the widest selection of semiconductors and electronic components™, today announces a new eBook in collaboration with Amphenol, The Invisible Infrastructure of AI, examining the connectivity, sensing, cooling and power technologies supporting the growth of artificial intelligence (AI). As AI workloads become more demanding, data centers must support [&#8230;]"
+  },
+  {
+    "title": "Synopsys to Showcase AI-Powered Engineering Advancements at CES 2027",
+    "source": "EE Journal",
+    "date": "2026-12-15",
+    "url": "https://www.eejournal.com/industry_news/synopsys-to-showcase-ai-powered-engineering-advancements-at-ces-2027/",
+    "summary": "SUNNYVALE, Calif., Dec. 15, 2026 /PRNewswire/ &#8212; Synopsys, Inc. (NASDAQ: SNPS) will exhibit at CES 2027, January 6–9 in Las Vegas, showcasing the company&#8217;s latest silicon-to-systems engineering solutions that advance the development of software-defined, intelligent systems. The Synopsys CES booth (West Hall, Booth #6601) will include demonstrations and interactive experiences featuring the company&#8217;s latest solutions and collaborations, [&#8230;]"
   },
   {
     "title": "Samsung, imec and ASML demonstrate High NA EUV single patterning of curvilinear metal layouts at 18nm pitch",
@@ -266,27 +322,6 @@
     "summary": "ICYMI (In case you missed it) – the IoT Monthly Newsletter from AdafruitDaily.com went out this morning! If you missed it, subscribe now! – You’ll get one newsletter each month. The next newsletter will be out in a month, and being subscribed is the best way to keep up with all things Internet of Things. There is no spam, no selling lists, and [&#8230;]"
   },
   {
-    "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-    "source": "Adafruit",
-    "date": "2026-12-14",
-    "url": "https://blog.adafruit.com/2026/12/14/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-14-2/",
-    "summary": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no [&#8230;]"
-  },
-  {
-    "title": "Cyberdeck in a Polly Pocket Shell",
-    "source": "Adafruit",
-    "date": "2026-12-14",
-    "url": "https://blog.adafruit.com/2026/12/14/cyberdeck-in-a-polly-pocket-shell/",
-    "summary": "Check out this super fun build from maker heychaostheory. I used to salivate over this"
-  },
-  {
-    "title": "Sulphon’s 7 Segment Clock is Constantly Being Built",
-    "source": "Adafruit",
-    "date": "2026-12-14",
-    "url": "https://blog.adafruit.com/2026/12/14/sulphons-7-segment-clock-is-constantly-being-built/",
-    "summary": "Ok so Sulphon&#8217;s clock build is the cutest thing I&#8217;ve seen in recent memory. The little figure moving segments around to show the time? AH! Oh excuse me&#8230; there&#8217;s MORE? He also flies kites, gets visited by birds, waits out the rain under an umbrella, and follows you to every page as Buddy. The weather [&#8230;]"
-  },
-  {
     "title": "NXP Software-free Battery Pack Architecture enables Changan’s Next Generation Vehicle",
     "source": "EE Journal",
     "date": "2026-12-14",
@@ -343,20 +378,6 @@
     "summary": "<div><img alt=\"M5Stack Stamp S3 Mini\" class=\"attachment-medium size-medium wp-post-image\" height=\"370\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/M5Stack-Stamp-S3-Mini-720x370.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>M5Stack Stamp-S3 Mini module is a smaller version of the company&#8217;s Stamp-S3A that adds 8MB of PSRAM thanks to a 7x7mm ESP32-S3-PICO-1-N8R8 system-in-package. The new ESP32-S3 module still features 8MB of flash, but offers slightly fewer GPIOs (27 vs 29), doesn&#8217;t come with any button, gets an external IPEX-1 antenna instead of an onboard 3D antenna, and implements a built-in battery charger. M5Stamp-S3A specifications: System-in-Package &#8211; Espressif Systems ESP32-S3-PICO-1-N8R8 SiP CPU Dual-core 32-bit Xtensa LX7 microcontroller with AI vector instructions up to 240MHz RISC-V ULP co-processor Memory – 512KB SRAM, 8MB PSRAM Storage – 8MB flash Wireless 2.4 GHz WiFi 4, 20 MHz and 40 MHz bandwidth, IEEE 802.11 b/g/n protocol, up to 150 Mbps Bluetooth 5, Bluetooth Mesh, with support for 125 Kbps, 500 Kbps, 1 Mbps, 2 Mbps bitrates, long-range mode USB – USB Type-C port for power and programming Expansion 2.54mm and 1.27mm pitch headers and castellated [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/11/m5stack-stamp-s3-mini-module-shrinks-yet-adds-8mb-psram-thanks-to-esp32-s3-pico-1-n8r8-system-in-package/\">M5Stack Stamp-S3 Mini module shrinks, yet adds 8MB PSRAM thanks to ESP32-S3-PICO-1-N8R8 system-in-package</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
-    "title": "$2,599 AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit targets post-quantum security, industrial automation, medical equipment, and more",
-    "source": "CNX Software",
-    "date": "2026-12-11",
-    "url": "https://www.cnx-software.com/2026/12/11/2599-amd-spartan-ultrascale-fpga-scu200-evaluation-kit-targets-post-quantum-security-industrial-automation-medical-equipment-and-more/",
-    "summary": "<div><img alt=\"AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit\" class=\"attachment-medium size-medium wp-post-image\" height=\"405\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/AMD-Spartan-UltraScale-FPGA-SCU200-Evaluation-Kit-720x405.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit is now available with advanced I/Os, low-power operation, high-speed transceivers, integrated LPDDR4X/5/5X memory controllers, and hard IP (e.g., PCIe Gen4). We previously noted the existence of the development kit when covering the Kintex UltraScale+ Gen 2 mid-range FPGA family last February, but details were sparse at the time. Since it&#8217;s now for sale, AMD has released more technical details, so let&#8217;s take a closer look. AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit (EK-SCU200-G) specfications: FPGA &#8211; AMD Spartan UltraScale+ XCSU200P-2SBVA1024E 219K logic cells 100K CLB LUTs 384 DSP slices 26.79 Mbit total RAM 2x LPDDR4x/5 memory controllers 8x 16.375 Gb/s or 12.5 Gb/s transceivers PCIe Gen4 x8 or 2x Gen4 x4 Up to 572 I/O pins System Controller &#8211; AMD Kria K24 SoM MPSoC – Custom-built Zynq Ultrascale+ XCK24 Quad-core Arm Cortex-A53 processor  up to 1.3 GHz Dual-core Arm Cortex-R5F real-time processor up to [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/11/2599-amd-spartan-ultrascale-fpga-scu200-evaluation-kit-targets-post-quantum-security-industrial-automation-medical-equipment-and-more/\">$2,599 AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit targets post-quantum security, industrial automation, medical equipment, and more</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
-  },
-  {
-    "title": "The “21.5-inch HMI All-in-One Touch Display” is made for the Raspberry Pi SBCs and Compute Modules",
-    "source": "CNX Software",
-    "date": "2026-12-11",
-    "url": "https://www.cnx-software.com/2026/12/11/the-21-5-inch-hmi-all-in-one-touch-display-is-made-for-the-raspberry-pi-sbcs-and-compute-modules/",
-    "summary": "<div><img alt=\"Waveshare RPI-HMI-21.5H-ACCE All-in-One Touch Display for Raspberry Pi\" class=\"attachment-medium size-medium wp-post-image\" height=\"477\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Waveshare-RPI-HMI-21.5H-ACCE-All-in-One-Touch-Display-for-Raspberry-Pi-720x477.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Waveshare RPI-HMI-21.5H-ACCE is a 21.5-inch All-in-One touch display designed to work with Raspberry Pi SBCs, as well as Computer Modules through an adapter board. The solution features a 1920&#215;1080 IPS panel with 10-point touch support. Raspberry Pi boards can connect directly without cables, but other boards and computers can make use of the HDMI and USB-C ports on the main box. Audio is supported through built-in stereo speakers and a standard 3.5mm audio jack. Waveshare RPI-HMI-21.5H-ACCE specifications: Supported boards Raspberry Pi 3A+/4A/4B/5B and Zero 2W single board computers Raspberry Pi Compute Module 4/5 with CM4-to-Pi4 or CM5-to-Pi5 adapter Display 21.5-inch IPS display panel Resolution &#8211; 1920 × 1080 Viewing angle &#8211; 178 degrees Brightness &#8211; 500 cd/m² Colors &#8211; 16.7M Color gamut &#8211; Up to 72% NTSC Touch panel 10-point capacitive touch panel Optical bonding tempered glass, 6H hardness Inputs (when not using a Raspberry Pi) Display &#8211; HDMI port [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/11/the-21-5-inch-hmi-all-in-one-touch-display-is-made-for-the-raspberry-pi-sbcs-and-compute-modules/\">The &#8220;21.5-inch HMI All-in-One Touch Display&#8221; is made for the Raspberry Pi SBCs and Compute Modules</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
-  },
-  {
     "title": "ISO/PAS 8800 in Practice, Embedded Security Lessons, How AI Reshapes ASIC Design: Embedded Week Insights",
     "source": "Embedded.com",
     "date": "2026-12-11",
@@ -369,20 +390,6 @@
     "date": "2026-12-11",
     "url": "https://www.embedded.com/simcom-launches-sim9650w-ai-module/",
     "summary": "<p>SIMCom Wireless Solutions Ltd. has introduced the SIM9650W, an AI smart module that combines edge computing, multimedia processing, and wireless connectivity on a single platform. Based on Qualcomm's QCS6490 platform, the module supports Android and Linux operating systems and targets applications including industrial computing, smart retail, security systems, and automotive telematics. The SIM9650W integrates an [...]</p>\n<p>The post <a href=\"https://www.embedded.com/simcom-launches-sim9650w-ai-module/\">SIMCom Launches SIM9650W AI Module</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
-  },
-  {
-    "title": "Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge",
-    "source": "EE Journal",
-    "date": "2026-12-11",
-    "url": "https://www.eejournal.com/industry_news/micron-first-to-ship-automotive-grade-lpddr6-accelerating-ai-at-the-intelligent-edge/",
-    "summary": "December 10, 2026 High-bandwidth, power-efficient memory unlocks the real-time intelligence needed for physical AI from autonomous vehicles to humanoid robotsBOISE, Idaho, Dec. 10, 2026 (GLOBE NEWSWIRE) &#8212; Micron Technology, Inc. (Nasdaq: MU) today announced that it is the first to ship qualified samples of automotive-grade LPDDR6 memory, helping accelerate the development of the next generation [&#8230;]"
-  },
-  {
-    "title": "NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work",
-    "source": "EE Journal",
-    "date": "2026-12-11",
-    "url": "https://www.eejournal.com/industry_news/nsf-launches-quantumx-grand-research-challenge-a-33m-national-competition-to-put-quantum-computing-to-work/",
-    "summary": "The U.S. National Science Foundation today launched the Quantum+X Grand Research Challenge, a three-year, $33 million national prize competition designed to close the large gap between rapidly advancing quantum computing hardware and the algorithms and applications needed to make that hardware useful. Quantum computers have the potential to execute calculations and model complex systems that [&#8230;]"
   },
   {
     "title": "ISO/PAS 8800 in Practice: How Dataset Metadata Supports the ADAS AI Safety Case",
@@ -418,12 +425,5 @@
     "date": "2026-12-08",
     "url": "https://www.embedded.com/grinn-canonical-bring-ubuntu-to-mediatek-genio-sbcs/",
     "summary": "<p>Grinn, an IoT and embedded systems company, has announced a collaboration with Canonical to bring Ubuntu to its single-board computers (SBCs). The agreement enables Grinn to develop and maintain Ubuntu images for its hardware, including platform-specific customizations to the kernel, device tree blobs, and Ubuntu userspace. The first supported product is the Grinn GenioBoard, an [...]</p>\n<p>The post <a href=\"https://www.embedded.com/grinn-canonical-bring-ubuntu-to-mediatek-genio-sbcs/\">Grinn, Canonical Bring Ubuntu to MediaTek Genio SBCs</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
-  },
-  {
-    "title": "Silicon Labs Unveils Find Ecosystem Development Platform",
-    "source": "Embedded.com",
-    "date": "2026-12-08",
-    "url": "https://www.embedded.com/silicon-labs-unveils-find-ecosystem-development-platform/",
-    "summary": "<p>Silicon Labs has introduced its Find Ecosystem solutions, a development platform and suite of products that enable device makers to build secure, low-power products for leading location services ecosystems. These include any device that consumers may want to locate such as smart tags, consumer electronics, wearables, personal accessories, luggage, bicycles, headphones, and laptops. The first [...]</p>\n<p>The post <a href=\"https://www.embedded.com/silicon-labs-unveils-find-ecosystem-development-platform/\">Silicon Labs Unveils Find Ecosystem Development Platform</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   }
 ]
