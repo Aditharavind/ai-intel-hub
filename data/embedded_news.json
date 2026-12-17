@@ -1,10 +1,101 @@
 [
   {
+    "title": "WiFi Detector Uses Vintage Analog Dial",
+    "source": "Hackaday",
+    "date": "2026-12-17",
+    "url": "https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"451\" src=\"https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Have you ever wanted to detect the presence of WiFi networks in the area in an old-school, anachronistic way? Then you might like this project from [Evan Howard], [Jordan Chopski], <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/\">&#8230;read more</a>"
+  },
+  {
+    "title": "The Best Paper For Toner Transfer",
+    "source": "Hackaday",
+    "date": "2026-12-17",
+    "url": "https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>We&#8217;ve all no doubt heard of toner transfer as a means to make PCBs, in which an overprinted laser print is heated over a piece of PCB material, causing the <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/\">&#8230;read more</a>"
+  },
+  {
     "title": "Ultrasound-Based Continuous Heart-Rate Monitoring on a Wrist-Worn Device",
     "source": "Hackaday",
     "date": "2026-12-17",
     "url": "https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/",
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"441\" src=\"https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Generally heart-rate monitoring on wrist-mounted devices including smart watches is done optically, but in a 2025 paper by [Marco Giordiano] et al. they describe using ultrasound for this purpose instead. <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/\">&#8230;read more</a>"
+  },
+  {
+    "title": "KAMRUI G2 PRO (AMD Ryzen 9 270) AI mini PC review – Part 1: Specs, unboxing, teardown, and first boot",
+    "source": "CNX Software",
+    "date": "2026-12-17",
+    "url": "https://www.cnx-software.com/2026/12/17/kamrui-g2-pro-amd-ryzen-9-270-ai-mini-pc-review-part-1-specs-unboxing-teardown-and-first-boot/",
+    "summary": "<div><img alt=\"AMD Ryzen 9 270 mini PC\" class=\"attachment-medium size-medium wp-post-image\" height=\"484\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/AMD-Ryzen-9-270-mini-PC-720x484.webp\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>We&#8217;ve received a sample of the KAMRUI G2 PRO mini PC for review. It&#8217;s powered by an AMD Ryzen 9 270 featuring an 8core/16-thread Zen 4 processor, Radeon 780M graphics (RDNA 3), and a Ryzen AI Engine that delivers up to 39 TOPS of AI processing performance (combined CPU, GPU, and NPU). Our sample is equipped with 32GB of LPDDR5-6400 RAM and a 1TB NVMe PCIe 4.0 SSD. The Windows 11 Pro mini PC supports up to 4 simultaneous displays via HDMI, DisplayPort, and USB4 Type-C ports, and features an OCuLink port for connecting an external graphics card (eGPU), three USB 3.2 Gen 2 Type-A ports, one USB 2.0 Type-A port, two 2.5GbE LAN ports, Wi-Fi 6E, and Bluetooth 5.2. We&#8217;ll start the review by checking out the specifications, going through an unboxing and a teardown to examine the internal components, and quickly booting the system into Windows 11 Pro. [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/17/kamrui-g2-pro-amd-ryzen-9-270-ai-mini-pc-review-part-1-specs-unboxing-teardown-and-first-boot/\">KAMRUI G2 PRO (AMD Ryzen 9 270) AI mini PC review &#8211; Part 1: Specs, unboxing, teardown, and first boot</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "Using Bluetooth HDT for live video streaming",
+    "source": "CNX Software",
+    "date": "2026-12-17",
+    "url": "https://www.cnx-software.com/2026/12/17/bluetooth-hdt-live-video-streaming/",
+    "summary": "<div><img alt=\"Bluetooth HDT video transfer\" class=\"attachment-medium size-medium wp-post-image\" height=\"464\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Bluetooth-HDT-video-transfer-720x464.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Bluetooth has traditionally been used for audio streaming due to its limited bitrate. However, with Bluetooth HDT (High Data Throughput) introduced in Bluetooth 7.0, it&#8217;s now possible to perform live video streaming thanks to the higher 7.5 Mbps bitrate. At least that&#8217;s what Argenox has demonstrated using their custom multi-protocol Firestorm radio platform and proprietary BlueNox Bluetooth protocol stack, transmitting a 720p30 NASA video encoded with H.264 and including stereo audio over Bluetooth HDT and streaming it &#8220;live&#8221;. The demo consists of a Linux-based Bluetooth HDT transmitter sending local video or an H.264-encoded stream from a camera, and a similar Bluetooth HDT receiver connected to an HDMI monitor. The flows goes as follows: Video file/Camera →Linux Computer→ Argenox BT Radio ~~~ Bluetooth HDT ~~~&#62; Argenox BT Radio → Linux computer →Screen In more detail: Capture &#8211; A Linux SoC with a camera records video and compresses it to a standard [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/17/bluetooth-hdt-live-video-streaming/\">Using Bluetooth HDT for live video streaming</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "Samsung to invest another $100bn in Texas",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/news/business/samsung-to-invest-another-100bn-in-texas-2026-12/",
+    "summary": "<p>Samsung plans to expand its semiconductor investment in Texas to strengthen its leading-edge chip manufacturing capabilities and add advanced packaging infrastructure in the United States. Building on its decision to [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/samsung-to-invest-another-100bn-in-texas-2026-12/\">Samsung to invest another $100bn in Texas</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Anthropic, Arm pushing open sourced MHS for hardware agents",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/news/business/anthropic-arm-standardising-on-mhs-open-source-agents-for-hardware-2026-12/",
+    "summary": "<p>Anthropic, HHMI Janelia Research Campus and Arm aim to make the Model Hardware Standard (MHS) open source so anyone building hardware can connect their devices to AI agents. MHS is [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/anthropic-arm-standardising-on-mhs-open-source-agents-for-hardware-2026-12/\">Anthropic, Arm pushing open sourced MHS for hardware agents</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "JPMorgan, BofA and JBIC to fund two Globalfoundries fabs in New York",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/news/business/j-p-morgan-bofa-and-jbic-to-fund-two-globalfoundries-fabs-in-new-york-2026-12/",
+    "summary": "<p>Bank of America and JPMorgan will participate in a loan of $21 billion to fund two Globalfoundries fabs in New York, reports the Nikkei. The funding will be shared equally [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/j-p-morgan-bofa-and-jbic-to-fund-two-globalfoundries-fabs-in-new-york-2026-12/\">JPMorgan, BofA and JBIC to fund two Globalfoundries fabs in New York</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Siemens and Globalfoundries hook up to advance eMRAM",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/news/business/siemens-and-globalfoundries-hook-up-to-advance-emram-2026-12/",
+    "summary": "<p>Siemens and GlobalFoundries (GF) have joined up to advance production-ready test and repair for GF’s eMRAM. The collaboration brings together GF’s process technology and Siemens’ DFT software to support the [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/siemens-and-globalfoundries-hook-up-to-advance-emram-2026-12/\">Siemens and Globalfoundries hook up to advance eMRAM</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "TrendForce’s 2027 Trends",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/news/business/trendforces-2027-trends-2026-12/",
+    "summary": "<p>GPU-ASIC Competition Intensifies as AI Chip Liquid Cooling Penetration Set to Exceed 60% AI Memory Architectures Evolve as HBM4 Enters Large-Scale Deployment AI Server Rack Power Architectures Evolve as BESS [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/trendforces-2027-trends-2026-12/\">TrendForce’s 2027 Trends</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Intel Conundrum",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/delusions/intel-conundrum-2026-12/",
+    "summary": "<p>What on earth is going on at Intel? The headline story, I think, is that it is still trying to make headway in the foundry market by challenging TSMC in [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/delusions/intel-conundrum-2026-12/\">Intel Conundrum</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Steampunk Inspired Lantern for Tea Lights #3DThursday #3DPrinting",
+    "source": "Adafruit",
+    "date": "2026-12-17",
+    "url": "https://blog.adafruit.com/2026/12/17/steampunk-inspired-lantern-for-tea-lights-3dthursday-3dprinting-2/",
+    "summary": "cdadamoshares: A 2-piece snap-together case for a T-Deck. Modeled around internal ribbon antenna. Tested with small + medium batteries (6000mAh untested — tape to interior back panel). Uses factory power switch. No hardware required. 0.2mm layer, 2 walls, 15% infill, 1.3h, 1 plate, 35g PLA. 4.9★ from 32 ratings. Alt Meshtastic T-Deck case. By Chris [&#8230;]"
+  },
+  {
+    "title": "From the mail bag…",
+    "source": "Adafruit",
+    "date": "2026-12-17",
+    "url": "https://blog.adafruit.com/2026/12/17/from-the-mail-bag-818/",
+    "summary": "From the mail bag! This is above and beyond what I was expecting. Wow! Thank you. I hope you all have a relaxing holiday. Kind Regards, Rick"
+  },
+  {
+    "title": "Steampunk Inspired Lantern for Tea Lights #3DThursday #3DPrinting",
+    "source": "Adafruit",
+    "date": "2026-12-17",
+    "url": "https://blog.adafruit.com/2026/12/17/steampunk-inspired-lantern-for-tea-lights-3dthursday-3dprinting/",
+    "summary": "Tillidin shares: Steampunk inspired lantern for use with electric candles download the files on: https://www.printables.com/model/1949253-steampunk-lantern Every Thursday is #3dthursday here at Adafruit! The DIY 3D printing community has passion and dedication for making solid objects from digital models. Recently, we have noticed electronics projects integrated with 3D printed enclosures, brackets, and sculptures, so each Thursday [&#8230;]"
   },
   {
     "title": "RGB Matrix Traffic Lights #piday #raspberrypi",
@@ -40,20 +131,6 @@
     "date": "2026-12-16",
     "url": "https://hackaday.com/2026/12/16/usb-c-joins-the-military/",
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"484\" src=\"https://hackaday.com/wp-content/uploads/2026/12/USBCmilitary.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>USB-C has won many fans since it arrived on the scene just over a decade ago. It&#8217;s sturdier and less failure-prone than micro-USB Type-B, can support high speed transfers, and <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/usb-c-joins-the-military/\">&#8230;read more</a>"
-  },
-  {
-    "title": "A Modern Alternative to RTL-SDR",
-    "source": "Hackaday",
-    "date": "2026-12-16",
-    "url": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Some time over a decade and a half ago it was discovered that a digital TV chipset using an RTL2832U demodulator could be persuaded to act as software-defined radio (SDR) <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Pull The Chain, Stop the Train? Not So Fast",
-    "source": "Hackaday",
-    "date": "2026-12-16",
-    "url": "https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>If you were on British Rail during the right era, you may remember the slogan &#8220;Pull the Chain, Stop the Train&#8221; as it pertained to the passenger alarm system. The <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/\">&#8230;read more</a>"
   },
   {
     "title": "Tweed by Thread Group sub-GHz wireless standard targets commercial and industrial environments",
@@ -119,48 +196,6 @@
     "summary": "<p>ST today announced a further expanded strategic collaboration with Amazon Web Services (AWS) through a second multi-year, multi-billion USD commercial engagement serving AWS’s optical interconnect technology platform. ST will invest [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/st-extends-inp-supply-deal-with-aws-2026-12/\">ST extends InP supply deal with AWS</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
-    "title": "TSMC chooses Brazos, Texas for $22.6bn fab-site",
-    "source": "Electronics Weekly",
-    "date": "2026-12-16",
-    "url": "https://www.electronicsweekly.com/news/business/tsmc-chooses-brazos-texas-for-22-6bn-fab-site-2026-12/",
-    "summary": "<p>Yesterday, the Governor of Texas, Greg Abbott, announced that TSMC has selected Brazos County for a new $22.6 billion semiconductor manufacturing campus. The governor’s office says they investment will create [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/tsmc-chooses-brazos-texas-for-22-6bn-fab-site-2026-12/\">TSMC chooses Brazos, Texas for $22.6bn fab-site</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Microchip implementing NSA PQC strategy",
-    "source": "Electronics Weekly",
-    "date": "2026-12-16",
-    "url": "https://www.electronicsweekly.com/news/business/microchip-implementing-nsa-pqc-strategy-2026-12/",
-    "summary": "<p>Microchip Technology is helping customers cope with the advisory issued by the US National Security Agency (NSA) which urged an immediate acceleration of the transition to post-quantum cryptography (PQC), citing [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/microchip-implementing-nsa-pqc-strategy-2026-12/\">Microchip implementing NSA PQC strategy</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Die-To-Die Birds of a Feather Group formed",
-    "source": "Electronics Weekly",
-    "date": "2026-12-16",
-    "url": "https://www.electronicsweekly.com/news/business/die-to-die-birds-of-a-feather-group-formed-2026-12/",
-    "summary": "<p>The MIPI Alliance, which develops specifications that standardise wired interfaces for mobile and other connected ecosystems, today announced the formation of a Die-to-Die Birds of a Feather (BoF) Group to [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/die-to-die-birds-of-a-feather-group-formed-2026-12/\">Die-To-Die Birds of a Feather Group formed</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Renesas to convert old Sharp LCD plant into 300mm power semi line",
-    "source": "Electronics Weekly",
-    "date": "2026-12-16",
-    "url": "https://www.electronicsweekly.com/news/renesas-to-convert-old-sharp-lcd-plant-into-300mm-power-semi-line-2026-12/",
-    "summary": "<p>Renesas is to buy Sharp’s Kameyama Plant No. 2 (pictured) for $525 million and equip it to make power semiconductors, power MOSFETs, analogue ICs and memory interfaces on 300mm wafers. [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/renesas-to-convert-old-sharp-lcd-plant-into-300mm-power-semi-line-2026-12/\">Renesas to convert old Sharp LCD plant into 300mm power semi line</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Q3 datacentre component cost up 202% YoY",
-    "source": "Electronics Weekly",
-    "date": "2026-12-16",
-    "url": "https://www.electronicsweekly.com/news/business/q3-datacentre-component-cost-up-202-yoy-2026-12/",
-    "summary": "<p>Q3 datacentre semiconductor and component revenue rose 202% YoY. DRAM and storage drive revenues increased sixfold and fourfold, respectively, primarily driven by sharply higher prices. “While memory and storage accounted [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/q3-datacentre-component-cost-up-202-yoy-2026-12/\">Q3 datacentre component cost up 202% YoY</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Top Ten Auto IC Vendors In Q3",
-    "source": "Electronics Weekly",
-    "date": "2026-12-16",
-    "url": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-auto-ic-vendors-2026-12/",
-    "summary": "<p>Thanks to Mordor Intelligence for this one &#8211; the top ten IC vendors to the automotive industry in Q3 2026: Infineon NXP ST TI Renesas onsemi Bosch ADI Micron Qualcomm [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-auto-ic-vendors-2026-12/\">Top Ten Auto IC Vendors In Q3</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
     "title": "About Unsung: Pixel-perfect",
     "source": "Adafruit",
     "date": "2026-12-16",
@@ -215,27 +250,6 @@
     "date": "2026-12-16",
     "url": "https://blog.adafruit.com/2026/12/16/cumulative-transistors-ever-made-vs-personal-device-chips/",
     "summary": "ver made A chart on piyh.github.io compares the number of transistors ever made against the number inside a single device. It covers 51 devices, including iPhones, PCs, GPUs and supercomputers. The crossover year for a device is the year when every transistor made up to that point added up to what&#8217;s in that one machine. [&#8230;]"
-  },
-  {
-    "title": "Battery percentage of a 1-cell LiPo from voltage only",
-    "source": "Adafruit",
-    "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/battery-percentage-of-a-1-cell-lipo-from-voltage-only/",
-    "summary": "Alex Maza has released LipoGauge on GitHub, a C++11 library that estimates the charge left in a single-cell LiPo from voltage alone. Most ESP32 and Arduino boards read the battery through a voltage divider and convert the reading with a generic table. That table assumes a resting battery, so the percentage drops when the wifi [&#8230;]"
-  },
-  {
-    "title": "Merging multiple reads of an Apple II floppy by majority vote",
-    "source": "Adafruit",
-    "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/merging-multiple-reads-of-an-apple-ii-floppy-by-majority-vote/",
-    "summary": "Part 7 of the Norse Wanderer disk revival project merges multiple reads of the same Apple II floppy by majority vote. The program lines up the sectors from each re-read and counts which bytes agree. ADT Pro fills sectors it can&#8217;t read with zeros. The program treats a sector made of one repeating pattern as [&#8230;]"
-  },
-  {
-    "title": "Rob Hubbard and the sound of the Commodore 64",
-    "source": "Adafruit",
-    "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/rob-hubbard-and-the-sound-of-the-commodore-64/",
-    "summary": "Lost Retro Tapes has published a history of Commodore 64 game music and the composers who wrote it, Rob Hubbard, Martin Galway and Ben Daglish. The sound came from the MOS 6581 SID chip, designed by Bob Yannes. It has three voices and an analog filter. Hubbard trained as a musician and heard the C64 [&#8230;]"
   },
   {
     "title": "Infineon launches EiceDRIVER™ gate drivers with integrated DESAT protection for industrial power conversion",
@@ -376,20 +390,6 @@
     "date": "2026-12-14",
     "url": "https://www.embedded.com/from-code-to-compliance-ai-meets-misra/",
     "summary": "<p>AI can write embedded code in seconds. If you build safety-critical software, though, the question isn't how fast the code arrives. It's whether you can trust it, and whether you can prove it. Bridging the gap between rapid AI generation and strict standards like MISRA C requires solving a fundamental workflow problem: teaching the AI [...]</p>\n<p>The post <a href=\"https://www.embedded.com/from-code-to-compliance-ai-meets-misra/\">From Code to Compliance: AI Meets MISRA</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
-  },
-  {
-    "title": "Meta Muse Charm – A Snapdragon Wear Elite-powered pocket AI assistant with 5G RedCap cellular connectivity",
-    "source": "CNX Software",
-    "date": "2026-12-13",
-    "url": "https://www.cnx-software.com/2026/12/13/meta-muse-charm-a-snapdragon-wear-elite-powered-pocket-ai-assistant-with-5g-redcap-cellular-connectivity/",
-    "summary": "<div><img alt=\"Meta Muse Charm keychain sized AI assistant with a 2 inch OLED touchscreen and carry strap\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Meta-Muse-Charm-keychain-sized-AI-assistant-with-a-2-inch-OLED-touchscreen-and-carry-strap-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Meta Muse Charm is a keychain-sized AI assistant built around a Qualcomm Snapdragon Wear Elite SoC with 4GB RAM and 64GB of onboard storage. Designed to give access to the company&#8217;s Muse personal AI agent without needing a nearby smartphone, the device features a 2-inch OLED touchscreen, 5G RedCap, WiFi 6, Bluetooth 6.0, and GPS. The device also integrates a 9MP rear camera, a 5MP front-facing camera, a three-microphone array and a speaker for voice interaction, and a fingerprint sensor for authentication. The 72-gram device features a translucent enclosure with an IP54 rating and a rechargeable battery good for up to 24 hours on a single charge. Meta Muse Charm specifications: SoC – Qualcomm Snapdragon Wear Elite CPU – Five-core Arm processor with one Cortex-A78 core at up to 2.1 GHz and four Cortex-A55 cores GPU – Qualcomm Adreno GPU AI accelerator – Qualcomm Hexagon NPU delivering up to 12 [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/13/meta-muse-charm-a-snapdragon-wear-elite-powered-pocket-ai-assistant-with-5g-redcap-cellular-connectivity/\">Meta Muse Charm &#8211; A Snapdragon Wear Elite-powered pocket AI assistant with 5G RedCap cellular connectivity</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
-  },
-  {
-    "title": "UP WCL Review – A Wildcat Lake credit card-sized, industrial SBC tested with Ubuntu 26.04",
-    "source": "CNX Software",
-    "date": "2026-12-12",
-    "url": "https://www.cnx-software.com/2026/12/12/up-wcl-review-a-wildcat-lake-credit-card-sized-industrial-sbc-tested-with-ubuntu-26-04/",
-    "summary": "<div><img alt=\"UP WCL Ubuntu 26.04 review\" class=\"attachment-medium size-medium wp-post-image\" height=\"455\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/UP-WCL-Ubuntu-26.04-review-720x455.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>AAEON sent me a sample of the credit-card-sized UP WCL industrial Wildcat Lake SBC for review. After unboxing, I&#8217;ll check system information and run several benchmarks before testing features, including the AI Boost NPU, and measuring the power consumption. AAEON UP WCL unboxing I received two packages: a white package for a 12V/6A (72W) power adapter and the retail package for the UP WCL board itself. I specifically received the SKU with 8GB of RAM and 128GB UFS storage. The exact Intel Core Series-3 CPU is not mentioned, but the part number (UP-WCL01-A10-304-08128) makes it clear I&#8217;ve got an Intel Core 3 304 system here. The white package comes with an FJ 12V/6A power supply and a power cable with two wires and a lockable connector. The UP WCL comes with a safety manual and a small zip bag with standoffs and screws. The board features a green 2-pin terminal [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/12/up-wcl-review-a-wildcat-lake-credit-card-sized-industrial-sbc-tested-with-ubuntu-26-04/\">UP WCL Review &#8211; A Wildcat Lake credit card-sized, industrial SBC tested with Ubuntu 26.04</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "ISO/PAS 8800 in Practice, Embedded Security Lessons, How AI Reshapes ASIC Design: Embedded Week Insights",
