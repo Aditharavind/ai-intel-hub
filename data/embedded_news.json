@@ -1,5 +1,19 @@
 [
   {
+    "title": "Useful USB Knob Built In Old Industrial Housing",
+    "source": "Hackaday",
+    "date": "2026-12-17",
+    "url": "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"449\" src=\"https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>These days, our computers have mice and keyboards as interface devices, but they seldom have any knobs. [Bas op ten Berg] decided to build just such a device for his computer, using <a class=\"read-more\" href=\"https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/\">&#8230;read more</a>"
+  },
+  {
+    "title": "Heroes of Might and Magic II Ported to the ZX Evolution",
+    "source": "Hackaday",
+    "date": "2026-12-17",
+    "url": "https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"449\" src=\"https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Heroes of Might and Magic II was released in 1996 for MS-DOS, Windows, and classic MacOS. [Andrew Lazarev] has recently been working to port the classic game to the ZX <a class=\"read-more\" href=\"https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/\">&#8230;read more</a>"
+  },
+  {
     "title": "Random Bits From Nuclear Decay Made Publicly Available",
     "source": "Hackaday",
     "date": "2026-12-17",
@@ -63,6 +77,27 @@
     "summary": "<div><img alt=\"Bluetooth HDT video transfer\" class=\"attachment-medium size-medium wp-post-image\" height=\"464\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Bluetooth-HDT-video-transfer-720x464.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Bluetooth has traditionally been used for audio streaming due to its limited bitrate. However, with Bluetooth HDT (High Data Throughput) introduced in Bluetooth 7.0, it&#8217;s now possible to perform live video streaming thanks to the higher 7.5 Mbps bitrate. At least that&#8217;s what Argenox has demonstrated using their custom multi-protocol Firestorm radio platform and proprietary BlueNox Bluetooth protocol stack, transmitting a 720p30 NASA video encoded with H.264 and including stereo audio over Bluetooth HDT and streaming it &#8220;live&#8221;. The demo consists of a Linux-based Bluetooth HDT transmitter sending local video or an H.264-encoded stream from a camera, and a similar Bluetooth HDT receiver connected to an HDMI monitor. The flows goes as follows: Video file/Camera →Linux Computer→ Argenox BT Radio ~~~ Bluetooth HDT ~~~&#62; Argenox BT Radio → Linux computer →Screen In more detail: Capture &#8211; A Linux SoC with a camera records video and compresses it to a standard [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/17/bluetooth-hdt-live-video-streaming/\">Using Bluetooth HDT for live video streaming</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
+    "title": "Cadence Agentic AI Tools Accelerate Renesas Automotive Design",
+    "source": "Embedded.com",
+    "date": "2026-12-17",
+    "url": "https://www.embedded.com/cadence-agentic-ai-tools-accelerate-renesas-automotive-design/",
+    "summary": "<p>Cadence Design Systems Inc. has released the results of an evaluation conducted by Renesas Electronics Corp. of the Cadence InnoStack, ChipStack, and ViraStack AI Super Agents used by its engineering teams in automotive design. These agentic AI systems automate complex engineering tasks, and are supported by Cadence's domain-specialized AI models for chip and system design. [...]</p>\n<p>The post <a href=\"https://www.embedded.com/cadence-agentic-ai-tools-accelerate-renesas-automotive-design/\">Cadence Agentic AI Tools Accelerate Renesas Automotive Design</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
+  },
+  {
+    "title": "Silanna sampling its FirePower Octane laser-firing chipset for LiDAR",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/news/products/silanna-sampling-the-firepower-octane-laser-firing-chipset-for-lidar-2026-12/",
+    "summary": "<p>Silanna is sampling its FirePower Octane, a matched laser-firing chipset for high-performance multi-channel LiDAR arrays. It targets time-of-flight ranging systems based on either VCSEL or EEL lasers. The company highlights [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/products/silanna-sampling-the-firepower-octane-laser-firing-chipset-for-lidar-2026-12/\">Silanna sampling its FirePower Octane laser-firing chipset for LiDAR</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Micron to spend $25bn on HBM packaging plant in New York",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/news/business/micron-to-spend-25bn-on-hbm-packaging-plant-in-new-york-2026-12/",
+    "summary": "<p>Micron plans to invest $25bn to build its first US advanced packaging site for HBM products at Marcy, New York, including packaging R&#38;D and high-volume manufacturing. At full build out, [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/micron-to-spend-25bn-on-hbm-packaging-plant-in-new-york-2026-12/\">Micron to spend $25bn on HBM packaging plant in New York</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
     "title": "Fable: The CEO Who Created Value",
     "source": "Electronics Weekly",
     "date": "2026-12-17",
@@ -119,95 +154,116 @@
     "summary": "<p>GPU-ASIC Competition Intensifies as AI Chip Liquid Cooling Penetration Set to Exceed 60% AI Memory Architectures Evolve as HBM4 Enters Large-Scale Deployment AI Server Rack Power Architectures Evolve as BESS [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/trendforces-2027-trends-2026-12/\">TrendForce’s 2027 Trends</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
-    "title": "Intel Conundrum",
-    "source": "Electronics Weekly",
-    "date": "2026-12-17",
-    "url": "https://www.electronicsweekly.com/blogs/mannerisms/delusions/intel-conundrum-2026-12/",
-    "summary": "<p>What on earth is going on at Intel? The headline story, I think, is that it is still trying to make headway in the foundry market by challenging TSMC in [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/delusions/intel-conundrum-2026-12/\">Intel Conundrum</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "NEW GUIDE: Adafruit Newxie Nine Controller Board #AdafruitLearningSystem @Adafruit",
+    "title": "LilyGo T3S3 V1 Meshtastic Case #3DThursday #3DPrinting",
     "source": "Adafruit",
     "date": "2026-12-17",
-    "url": "https://blog.adafruit.com/2026/12/17/new-guide-adafruit-newxie-nine-controller-board-adafruitlearningsystem-adafruit/",
-    "summary": "The Newxie Nine is a 9&#8243; x 1.25&#8243; controller board that drives NINE Adafruit 1.14&#8243; 240&#215;135 Color Newxie TFT Displays. We originally designed it to either function as a TFT menorah (yes, technically a hannukiah because it has 9 not 7 lights), or a desk clock with animated digits. But there&#8217;s probably other ridiculous possibilities! [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/17/lilygo-t3s3-v1-meshtastic-case-3dthursday-3dprinting-3dthursday-3dprinting/",
+    "summary": "planmarksshares: A LilyGo T3S3 V1 Meshtastic case — specifically for the T3S3 form factor. Hardware: 2× M2 20mm screws. Material: PETG. 0.16mm layer, 2 walls, 10% infill, 1.1h, 1 plate. Covers T3S3, ESP32, LoRa, SMA antenna layout. Third Meshtastic board family in this batch (alongside T-Beam LoRa at 12PM + Heltec V4 at 1PM) — [&#8230;]"
   },
   {
-    "title": "Santa Claus SWORD #3Dprinting #3DThursday",
+    "title": "Heltec V4 Meshtastic Case – MagSafe + LiPo Battery for Mobile iPhone Use #3DThursday #3DPrinting",
     "source": "Adafruit",
     "date": "2026-12-17",
-    "url": "https://blog.adafruit.com/2026/12/17/santa-claus-sword-3dprinting-3dthursday/",
-    "summary": "SEVALS2 Shares this great design for a Santa Sword! download the files on: https://makerworld.com/en/models/2088895-santa-claus-sword Every Thursday is #3dthursday here at Adafruit! The DIY 3D printing community has passion and dedication for making solid objects from digital models. Recently, we have noticed electronics projects integrated with 3D printed enclosures, brackets, and sculptures, so each Thursday we [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/17/heltec-v4-meshtastic-case-magsafe-lipo-battery-for-mobile-iphone-use-3dthursday-3dprinting/",
+    "summary": "A compact rugged enclosure for Heltec V4 Meshtastic or Meshcore node — fits on a mobile iPhone. Holds ~3000mAh battery. V2 (Aug 2026) update: added magnet holes for 10mm×2mm magnets for easy removal, improved fit for Heltec V4 (fixed thin battery cable wall), easier button access through case, extrusions on backing for perfect magnet alignment, [&#8230;]"
   },
   {
-    "title": "Gridfinity Screw Organizer #3DThursday #3DPrinting",
+    "title": "LILYGO T-Beam Case Meshtastic LoRa #3DThursday #3DPrinting",
     "source": "Adafruit",
     "date": "2026-12-17",
-    "url": "https://blog.adafruit.com/2026/12/17/gridfinity-screw-organizer-3dthursday-3dprinting/",
-    "summary": "Dingwerkshares: A compact Gridfinity-compatible organizer for screws, nuts, and washers. Keeps small fasteners sorted, visible, and easy to grab. Designed for makers, workshops, and electronics builds. ~1.8h, 1 plate. 5.0★ from 14 ratings. Stackable, modular. Workshop-essential pick for Adafruit&#8217;s maker audience — complements the Oct 29 Gridfinity Knife Block + Nov 5 Desktop Tool Organizer [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/17/lilygo-t-beam-case-meshtastic-lora-3dthursday-3dprinting-3dthursday-3dprinting/",
+    "summary": "SixtyAteWhiskeyshares: A custom LilyGO T-Beam LoRa Meshtastic case designed for clean fit. Top cover: integrated power + function buttons, precise micro-USB cutout, smooth low-profile for backpack/bike mounting. Bottom shell: internal GPS antenna recess for improved satellite lock, 4× M3 mounting holes, reinforced base for outdoor/mobile LoRa nodes. Hardware: 4× M3×30mm screws + 4× M3 nuts. [&#8230;]"
   },
   {
-    "title": "Adafruit Rewind: Top Social Posts of 2026",
+    "title": "Illuminated Fairy Wings with n00ds #Adafruit Products #AdafruitLearningSystem @Adafruit",
     "source": "Adafruit",
     "date": "2026-12-17",
-    "url": "https://blog.adafruit.com/2026/12/17/adafruit-rewind-top-social-posts-of-2026/",
-    "summary": "Winding back Adafruit&#8217;s Top Social Posts of 2026! Now&#8217;s the time when we get to say THANK YOU! Thank you for following along and engaging with us. Adafruit is all about community and ya know what makes up community? YOU! (cOmmUnitY. yea, we went there. sorry not sorry) TikTok Facebook Instagram X Threads Mastodon Bluesky [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/17/illuminated-fairy-wings-with-n00ds-adafruit-products-adafruitlearningsystem-adafruit/",
+    "summary": "Bring a little fairy magic to your next masquerade ball, Renaissance faire, or midnight adventure. In this new tutorial from Erin St Blaine, learn how to transform a pair of fairy wings into a glowing, otherworldly costume piece using Adafruit’s flexible LED n00ds. Iridescent fantasy film catches the sunlight by day, while delicate veins of [&#8230;]"
   },
   {
-    "title": "Low Poly Tea Light Holder #3DThursday #3DPrinting",
+    "title": "Adafruit Holiday Shipping 2026 – Cutting It Close Now! UPS 2 Day and Next Day",
     "source": "Adafruit",
     "date": "2026-12-17",
-    "url": "https://blog.adafruit.com/2026/12/17/low-poly-tea-light-holder-3dthursday-3dprinting/",
-    "summary": "klworxshares: Low-poly tea light holders — small but beautiful faceted design. Print upside down for best quality. No supports needed; supports optional. 119 reviews total. LED tea lights only (no real flame). Different aesthetic from the Designer Tree Tea Light (replacement 5, organic fuzzy skin) — this is geometric faceted. Home, decor, desk, festive. By [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/17/adafruit-holiday-shipping-2026-cutting-it-close-now-ups-2-day-and-next-day/",
+    "summary": "&#160; Don’t hesitate if you want your gifts to arrive on-time. You’ve only got two shipping options left. For delivery by Wednesday, December 23 Please place all UPS 2 Day orders by 11 am ET Friday, December 18 Please place all UPS Next Day orders by 11 am ET Monday, December 21 Stressed about holiday [&#8230;]"
   },
   {
-    "title": "iMac G4 Inspired Stand for XIAO ePaper #3Dprinting #3DThursday",
+    "title": "3D Hangouts – HomeView, Holiday Lightbulb and Santa Claus Sword",
     "source": "Adafruit",
     "date": "2026-12-17",
-    "url": "https://blog.adafruit.com/2026/12/17/imac-g4-inspired-stand-for-xiao-epaper-3dprinting-3dthursday/",
-    "summary": "Remixed by Klingy23 shares: I have always loved the iconic floating screen design of the classic iMac G4, so I decided to bring that aesthetic to my E-ink display. This project is a remix of the excellent Enclosure for Seeed Studio XIAO 7.5&#8221; ePaper Panel download the files on: https://makerworld.com/en/models/2423356-imac-g4-inspired-stand-for-xiao-7-5-epaper-panel Every Thursday is #3dthursday here [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/17/3d-hangouts-homeview-holiday-lightbulb-and-santa-claus-sword/",
+    "summary": "﻿ 3D Hangouts – HomeView, Holiday Lightbulb and Santa Claus Sword https://youtube.com/live/SVUfqXD4kkY This week @adafruit it’s last livestream of the year! Closing out our projects with the Metro ESP32-P4 HomeView and a giant holiday lightbulb with Circuit Playground Bluefruit. Timelapse Tuesday video features a candy cane inspired print-in-place multi-colored collapsible sword. HomeView Learn Guide https://learn.adafruit.com/diy-homeview [&#8230;]"
   },
   {
-    "title": "ESP32 WLED Case #3DThursday #3DPrinting",
+    "title": "Mastering distributed system debugging: a guide for modern engineers",
     "source": "Adafruit",
     "date": "2026-12-17",
-    "url": "https://blog.adafruit.com/2026/12/17/esp32-wled-case-3dthursday-3dprinting/",
-    "summary": "PureRandomshares: A compact case housing the ESP32 + barrel jack to control + power your LED strip. Fits ESP32 WROOM-32 TYPE-C CH340C (other boards may work, untested). Note: ESP32 handles 3.3-5V so LED strips + power supply should be 5V since both run off same power. Slots for mini + regular zip ties to fasten [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/17/mastering-distributed-system-debugging-a-guide-for-modern-engineers/",
+    "summary": "Ajay Lotan Thakur has written a guide to debugging distributed systems for Open Source For You. One API request can pass through twenty services before a response comes back. Observability rests on three pillars: metrics, logs and traces. Metrics from Prometheus, shown in Grafana, give the first sign of a problem and when it started. [&#8230;]"
   },
   {
-    "title": "Elf on the Shelf – Legs or Pants #3DThursday #3DPrinting",
+    "title": "The Python on Microcontrollers Newsletter: subscribe for free",
     "source": "Adafruit",
     "date": "2026-12-17",
-    "url": "https://blog.adafruit.com/2026/12/17/elf-on-the-shelf-legs-or-pants-3dthursday-3dprinting/",
-    "summary": "TIMBERLAKEBizshares: A pair of standing-leg/pant accessories that turn the classic floppy Elf on the Shelf plush into a poseable standing figure. The hollow interior is sized to snugly accommodate the plush&#8217;s flexible legs. Great for dynamic Elf-posing — a creative hack for the Elf on the Shelf holiday tradition. Bambu Lab AMS + multicolor compatible. [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/17/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-17-2/",
+    "summary": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no [&#8230;]"
   },
   {
-    "title": "Articulated Christmas Candy Cane #3DThursday #3DPrinting",
+    "title": "An open-source ESP32 coaster reminds users to drink water",
     "source": "Adafruit",
     "date": "2026-12-17",
-    "url": "https://blog.adafruit.com/2026/12/17/articulated-christmas-candy-cane-3dthursday-3dprinting/",
-    "summary": "irealityshares: An articulated Christmas candy cane in the SLIM variant — part of a full Articulated Christmas Characters collection. Flexi, print-in-place, flexible design. Also available as a plumper version (model 799178). Different form factor from the SLIM here — ornament or display piece. By Ireality download the files on: https://makerworld.com/en/models/819144-articulated-christmas-candy-cane-slim-version Every Thursday is #3dthursday here [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/17/an-open-source-esp32-coaster-reminds-users-to-drink-water/",
+    "summary": "Alain Mauer built T.A.S.C., the Take A Sip Coaster, to remind people to drink water. Open Source For You wrote about the project. An infrared transmitter and receiver sense when a bottle is set down on the coaster, and that starts a 15-minute timer. The LED ring flashes yellow after 5 minutes. It turns cyan [&#8230;]"
   },
   {
-    "title": "Meshtastic Case Lilygo Lora Slim Fit #3DThursday #3DPrinting",
+    "title": "Turning a cheap yellow display ESP32 into a Winamp mp3 player",
     "source": "Adafruit",
     "date": "2026-12-17",
-    "url": "https://blog.adafruit.com/2026/12/17/meshtastic-case-lilygo-lora-slim-fit-3dthursday-3dprinting/",
-    "summary": "user_3238955251shares: A slim case for LILYGO TTGO LoRa Meshtastic node. Main advantage: requires no additional hardware; a special lip keeps debris away. Designed with external powerbank in mind but can fit a small internal battery. Squares next to screen for marking device easier. 0.2mm layer, 2 walls, 15% infill, 51 min, 1 plate, 18g PLA. [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/17/turning-a-cheap-yellow-display-esp32-into-a-winamp-mp3-player/",
+    "summary": "Hacktuber turned a CYD board into an mp3 player with a Winamp-style interface on its screen. CYD is short for Cheap Yellow Display. It&#8217;s a low cost ESP32 board with a 2.8 inch color screen and a touch panel. It sells on AliExpress for a few dollars, and many small ESP32 projects start with it. [&#8230;]"
   },
   {
-    "title": "Steampunk Inspired Lantern for Tea Lights #3DThursday #3DPrinting",
+    "title": "An electronic Christmas bauble with a CH32V003 and 30 LEDs",
     "source": "Adafruit",
     "date": "2026-12-17",
-    "url": "https://blog.adafruit.com/2026/12/17/steampunk-inspired-lantern-for-tea-lights-3dthursday-3dprinting-2/",
-    "summary": "cdadamoshares: A 2-piece snap-together case for a T-Deck. Modeled around internal ribbon antenna. Tested with small + medium batteries (6000mAh untested — tape to interior back panel). Uses factory power switch. No hardware required. 0.2mm layer, 2 walls, 15% infill, 1.3h, 1 plate, 35g PLA. 4.9★ from 32 ratings. Alt Meshtastic T-Deck case. By Chris [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/17/an-electronic-christmas-bauble-with-a-ch32v003-and-30-leds/",
+    "summary": "Fabio Souza built a Christmas tree ornament around the CH32V003, a low cost RISC-V microcontroller. It has 30 LEDs and runs from a CR2032 coin cell. The Brazilian open hardware community Franzininho set the challenge and asked for that chip and that battery. The round PCB is designed in KiCad to fit inside a clear [&#8230;]"
   },
   {
-    "title": "From the mail bag…",
+    "title": "This WiFi detector uses a vintage analog dial",
     "source": "Adafruit",
     "date": "2026-12-17",
-    "url": "https://blog.adafruit.com/2026/12/17/from-the-mail-bag-818/",
-    "summary": "From the mail bag! This is above and beyond what I was expecting. Wow! Thank you. I hope you all have a relaxing holiday. Kind Regards, Rick"
+    "url": "https://blog.adafruit.com/2026/12/17/this-wifi-detector-uses-a-vintage-analog-dial/",
+    "summary": "The Open Source Hardware Enterprise at Michigan Technological University has published a WiFi detector built by students Evan Howard, Jordan Chopskie and Hank Van Ast. The team first tried a fully open source police radar detector for the Ka band. The custom horn antenna and RF parts cost over $641 and were hard for others [&#8230;]"
+  },
+  {
+    "title": "Amphenol Industrial Operations Releases a New AC Charging Adapter UL2252 with Interlock",
+    "source": "EE Journal",
+    "date": "2026-12-17",
+    "url": "https://www.eejournal.com/industry_news/amphenol-industrial-operations-releases-a-new-ac-charging-adapter-ul2252-with-interlock/",
+    "summary": "Technical Specifications Enable Chargers with J1772 to power NACS Vehicles and vice versa Robust construction withstands rugged environments 10,000+ mating cycles over -30° to +50° operation Type 3R protection and CSA (UL 2252) certified for high reliability Poka yoke interlock to secure while charging Endicott, NY December 2026 – Amphenol Industrial Operations, a global leader [&#8230;]"
+  },
+  {
+    "title": "Infineon introduces next-generation medium-voltage GaN portfolio with CoolGaN™ Transistor 100 V G5 for high efficiency power conversion",
+    "source": "EE Journal",
+    "date": "2026-12-17",
+    "url": "https://www.eejournal.com/industry_news/infineon-introduces-next-generation-medium-voltage-gan-portfolio-with-coolgan-transistor-100-v-g5-for-high-efficiency-power-conversion/",
+    "summary": "Munich, Germany – 17 December 2026 – Infineon Technologies AG (FSE: IFX / OTCQX: IFNNY) introduces its next-generation medium-voltage GaN technology with the launch of the CoolGaN™ Transistor 100 V G5. Production of the devices is planned to transition to 300-millimeter wafers by the end of 2027, reinforcing Infineon’s roadmap to become a leading GaN [&#8230;]"
+  },
+  {
+    "title": "Siemens brings Innexis ANA virtual SoC-based software development to Google Cloud",
+    "source": "EE Journal",
+    "date": "2026-12-17",
+    "url": "https://www.eejournal.com/industry_news/siemens-brings-innexis-ana-virtual-soc-based-software-development-to-google-cloud/",
+    "summary": "Innexis ANA on Google Cloud gives software development teams access to a high-speed virtual system-on-chip (SoC) development environment Empowers distributed teams to develop, integrate and validate software before physical target hardware is available Delivers an Arm-native cloud environment for autonomous systems across teams developing software for Arm-based physical AI applications including automotive, robotics and industrial [&#8230;]"
+  },
+  {
+    "title": "Knowles Introduces Next-Generation Cornell Dubilier Brand DCMG Series of Screw-Terminal Capacitors",
+    "source": "EE Journal",
+    "date": "2026-12-17",
+    "url": "https://www.eejournal.com/industry_news/knowles-introduces-next-generation-cornell-dubilier-brand-dcmg-series-of-screw-terminal-capacitors/",
+    "summary": "December 17, 2026 – ITASCA, IL, — Knowles Corporation (NYSE: KN), a leading manufacturer of specialty electronic components, including high-performance capacitors, radio frequency (“RF”) filters, advanced medtech microphones, and balanced armature (BA) speakers, today announced the introduction of its Cornell Dubilier Brand DCMG Series of aluminum electrolytic screw-terminal capacitors. Designed for bulk energy storage and [&#8230;]"
   },
   {
     "title": "CEA-Leti researchers present advances in ferroelectric memory reliability and 400°C CMOS process at IEEE IEDM 2026",
@@ -215,20 +271,6 @@
     "date": "2026-12-17",
     "url": "https://www.eejournal.com/industry_news/cea-leti-researchers-present-advances-in-ferroelectric-memory-reliability-and-400c-cmos-process-at-ieee-iedm-2026/",
     "summary": "Grenoble, France, December 15, 2026 – CEA-Leti, a leading research institution in microelectronics and information technologies, today announces the presentation of two scientific advances at the IEEE IEDM (International Electron Devices Meeting), demonstrating progress in the reliability of Hafnium Zirconium Oxide (HZO)-based ferroelectric memory and advances in low-temperature CMOS processing for three-dimensional (3D) sequential integration. The paper titled ‘Insights [&#8230;]"
-  },
-  {
-    "title": "FLOSS Weekly Episode 885: Doesn’t Have to be Terrible",
-    "source": "Hackaday",
-    "date": "2026-12-16",
-    "url": "https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"484\" src=\"https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>This week Jonathan chats with Lukas Sénicourt about Renart and Sandbox Studio. Renart is a UI to design and manage data flows from all sorts of sources, and includes data <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Cyberdeck Hides Inside Polly Pocket",
-    "source": "Hackaday",
-    "date": "2026-12-16",
-    "url": "https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/polly-pocket-main.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The Polly Pocket line of toys has been a staple for young children since the 1980s, with a focus on small size and portability, as the name suggests. In many <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/\">&#8230;read more</a>"
   },
   {
     "title": "Tweed by Thread Group sub-GHz wireless standard targets commercial and industrial environments",
@@ -266,13 +308,6 @@
     "summary": "<p>An MPU can prevent a low-value operation from corrupting a safety-critical task's memory, but struggles to restrict pre-trained AI workloadsrunning on hardware accelerators.</p>\n<p>The post <a href=\"https://www.embedded.com/how-memory-protection-units-work-and-where-they-fall-short/\">How Memory Protection Units Work and Where They Fall Short</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   },
   {
-    "title": "CHIIPS #42 – TI celebrating 70 years in Europe",
-    "source": "Electronics Weekly",
-    "date": "2026-12-16",
-    "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/chiips-42-ti-celebrating-70-years-in-europe-2026-12/",
-    "summary": "<p>Be sure to catch latest episode of our Electronics Weekly podcast, CHIIPS. It features a discussion with three executives at TI, to celebrate the company&#8217;s 70 years of operation in [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/chiips-42-ti-celebrating-70-years-in-europe-2026-12/\">CHIIPS #42 &#8211; TI celebrating 70 years in Europe</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
     "title": "Infineon launches EiceDRIVER™ gate drivers with integrated DESAT protection for industrial power conversion",
     "source": "EE Journal",
     "date": "2026-12-16",
@@ -308,27 +343,6 @@
     "summary": "SANTA CLARA, Calif. and AUSTIN, Texas – December 15, 2026 – xMEMS Labs, the pioneer of solid-state MEMS speakers and μCooling® fan-on-a-chip technology, and Cirrus Logic (NASDAQ: CRUS), a leader in low-power, high-precision mixed-signal processing solutions, today announced the pairing of xMEMS PulseAir™ speakers with Cirrus Logic’s IVM6320, a low-power, low-latency drive IC that Cirrus [&#8230;]"
   },
   {
-    "title": "MIPI Alliance Launches New Exploratory Die-to-Die Group to Evaluate Potential Standardized Solutions",
-    "source": "EE Journal",
-    "date": "2026-12-16",
-    "url": "https://www.eejournal.com/industry_news/mipi-alliance-launches-new-exploratory-die-to-die-group-to-evaluate-potential-standardized-solutions/",
-    "summary": "BRIDGEWATER, N.J., December 15, 2026 – The MIPI Alliance, an international organization that develops specifications that standardize wired interfaces for mobile and other connected ecosystems, today announced the formation of a Die-to-Die Birds of a Feather (BoF) Group to explore potential new die-to-die solutions that address gaps not currently covered by other standards organizations. The initiative follows a member [&#8230;]"
-  },
-  {
-    "title": "Hackster celebrates the holiday season with giveaways and annual Junk Drawer Competition",
-    "source": "EE Journal",
-    "date": "2026-12-16",
-    "url": "https://www.eejournal.com/industry_news/hackster-celebrates-the-holiday-season-with-giveaways-and-annual-junk-drawer-competition/",
-    "summary": "PHOENIX – December 15, 2026: Hackster, an Avnet community, is celebrating the holiday season with Hackster Holidays, its largest annual community event featuring weekly hardware giveaways, competitions and opportunities for makers and developers to showcase their creativity. The celebration runs through January 10, 2027, offering more than $10,000 in prizes, including hardware from leading technology suppliers. Hackster [&#8230;]"
-  },
-  {
-    "title": "conga-connect Core simplifies BIOS management of distributed embedded systems throughout the product lifecycle",
-    "source": "EE Journal",
-    "date": "2026-12-16",
-    "url": "https://www.eejournal.com/industry_news/conga-connect-core-simplifies-bios-management-of-distributed-embedded-systems-throughout-the-product-lifecycle/",
-    "summary": "SAN DIEGO, CA, 15 December 2026 * * * congatec – a leading provider of embedded and edge computing technology – is expanding its aReady.IOT portfolio with conga-connect Core, a hardware-oriented software platform for secure remote BIOS updates. With this new software building block, OEMs and system integrators can securely and efficiently maintain embedded applications [&#8230;]"
-  },
-  {
     "title": "Sonocotta HiFi-ESP32-Input audio capture board turns analog audio input into a network stream for Home Assistant’s Sendspin",
     "source": "CNX Software",
     "date": "2026-12-15",
@@ -362,13 +376,6 @@
     "date": "2026-12-15",
     "url": "https://www.embedded.com/mikroe-adds-integrated-firmware-trace-tool-to-necto-studio/",
     "summary": "<p>Mikroe has released NECTO Studio 7.5.3, introducing an integrated Trace Tool that brings firmware tracing and logic analysis into its multi-architecture development environment. The feature allows embedded developers to monitor peripheral communication, inspect GPIO activity, measure signal timing, and investigate firmware behavior without connecting an external logic analyzer or additional measurement equipment. The Trace Tool [...]</p>\n<p>The post <a href=\"https://www.embedded.com/mikroe-adds-integrated-firmware-trace-tool-to-necto-studio/\">Mikroe Adds Integrated Firmware Trace Tool to NECTO Studio</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
-  },
-  {
-    "title": "New eBook from Mouser and Amphenol Explores the Latest Technologies Powering AI Data Centers",
-    "source": "EE Journal",
-    "date": "2026-12-15",
-    "url": "https://www.eejournal.com/industry_news/new-ebook-from-mouser-and-amphenol-explores-the-latest-technologies-powering-ai-data-centers/",
-    "summary": "December 8, 2026 – Mouser Electronics, Inc., the industry&#8217;s leading New Product Introduction (NPI) distributor with the widest selection of semiconductors and electronic components™, today announces a new eBook in collaboration with Amphenol, The Invisible Infrastructure of AI, examining the connectivity, sensing, cooling and power technologies supporting the growth of artificial intelligence (AI). As AI workloads become more demanding, data centers must support [&#8230;]"
   },
   {
     "title": "Ronetix OSM v1.2 carrier board with LGA662 socket enables module switching without soldering",
@@ -418,12 +425,5 @@
     "date": "2026-12-10",
     "url": "https://www.embedded.com/silicon-labs-antmicro-bring-virtual-hardware-testing-to-wireless-socs/",
     "summary": "<p>Silicon Labs has expanded its virtual hardware capabilities using Antmicro's Renode simulation framework. The open-source simulation and virtual development platform allows developers and AI agents to access virtual Silicon Labs devices for testing and debugging application code, and network testing. \"Developers need to know whether their code works and how their devices work together,\" said [...]</p>\n<p>The post <a href=\"https://www.embedded.com/silicon-labs-antmicro-bring-virtual-hardware-testing-to-wireless-socs/\">Silicon Labs, Antmicro Bring Virtual Hardware Testing to Wireless SoCs</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
-  },
-  {
-    "title": "Altera Expands Defense-Grade FPGA Portfolio",
-    "source": "Embedded.com",
-    "date": "2026-12-09",
-    "url": "https://www.embedded.com/altera-expands-defense-grade-fpga-portfolio/",
-    "summary": "<p>Altera Corp. has expanded its Agilex 9 Direct RF FPGA family with the AGRW008, its smallest Direct RF device to date. Measuring 32 × 22 mm, the FPGA uses a lidless multichip package that combines a 64 GSPS RF tile with programmable compute. The device is designed for mission-critical aerospace and defense applications, particularly platforms [...]</p>\n<p>The post <a href=\"https://www.embedded.com/altera-expands-defense-grade-fpga-portfolio/\">Altera Expands Defense-Grade FPGA Portfolio</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   }
 ]
