@@ -1,5 +1,19 @@
 [
   {
+    "title": "Random Bits From Nuclear Decay Made Publicly Available",
+    "source": "Hackaday",
+    "date": "2026-12-17",
+    "url": "https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"449\" src=\"https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>There are plenty of ways to get pseudo-random numbers out of your computer. If you want something truly random, though, you probably want to go ahead and rely on some <a class=\"read-more\" href=\"https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/\">&#8230;read more</a>"
+  },
+  {
+    "title": "A Bluetooth Bridge For Google Stadia Controllers",
+    "source": "Hackaday",
+    "date": "2026-12-17",
+    "url": "https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Google is notorious for bailing on products which aren&#8217;t performing they way they hoped, so the news that they would be shuttering their Stadia game streaming service back in 2023 <a class=\"read-more\" href=\"https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/\">&#8230;read more</a>"
+  },
+  {
     "title": "WiFi Detector Uses Vintage Analog Dial",
     "source": "Hackaday",
     "date": "2026-12-17",
@@ -21,6 +35,20 @@
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"441\" src=\"https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Generally heart-rate monitoring on wrist-mounted devices including smart watches is done optically, but in a 2025 paper by [Marco Giordiano] et al. they describe using ultrasound for this purpose instead. <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/\">&#8230;read more</a>"
   },
   {
+    "title": "ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5",
+    "source": "CNX Software",
+    "date": "2026-12-17",
+    "url": "https://www.cnx-software.com/2026/12/17/odroid-r1-sbc-features-realtek-rtd1501-quad-core-cortex-a78-4k-multimedia-soc-up-to-4gb-lpddr5/",
+    "summary": "<div><img alt=\"ODROID-R1\" class=\"attachment-medium size-medium wp-post-image\" height=\"528\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/ODROID-R1-720x528.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Hardkernel ODROID-R1 SBC is based on a Realtek RTD1501 SoC with four Cortex-A78 cores clocked at up to 2.0/2.3 GHz, an Arm Mali-G310 V5 GPU, and a 4K VPU, and should outperform Raspberry Pi 5 and Rockchip RK3588 boards in most workloads. The board comes with 2GB or 4GB of LPDDR5 memory, features an 8MB SPI flash for the bootloader, supports eMMC or M.2 NVMe storage,  and offers HDMI 2.0 video output, 2.5GbE networking, four USB 3.2/2.0 ports, and two GPIO headers for expansion. ODROID-R1 specifications: SoC &#8211; Realtek RTD1501 CPU Quad-core Arm Cortex-A78 (ARMv8.2-A) clocked up to 2.0GHz (or up to 2.3GHz with user overclock setting) GPU &#8211; Arm Mali-G310 V5 with support for OpenGLES 3.2, Vulkan 1.1, OpenCL 2.0 VPU Decoder &#8211; 4K AV1, H.264/AVC, H.265/HEVC, VP9 Encoder &#8211; 4K H.265 and H.264 Simultaneous decoding and encoding supported System Memory &#8211; 2GB or 4GB 32-bit LPDDR5 Storage eMMC [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/17/odroid-r1-sbc-features-realtek-rtd1501-quad-core-cortex-a78-4k-multimedia-soc-up-to-4gb-lpddr5/\">ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "AstroNav Nano – A tiny RP2350A-powered open-source flight computer for model rockets",
+    "source": "CNX Software",
+    "date": "2026-12-17",
+    "url": "https://www.cnx-software.com/2026/12/17/astronav-nano-a-tiny-rp2350a-powered-open-source-flight-computer-for-model-rockets/",
+    "summary": "<div><img alt=\"Raspberry Pi RP2350A powered AstroNav Nano v1.2 board\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Raspberry-Pi-RP2350A-powered-AstroNav-Nano-v1.2-board-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>The AstroNav Nano from YoupSpace is a tiny open-source hardware flight computer and data logger for model rockets based on a Raspberry Pi RP2350A microcontroller, a TDK InvenSense ICM-45686 6-axis IMU, and a Bosch BMP581 barometric pressure sensor. Measuring just 16 x 13.6 mm, the board features 4MB of flash storage, a single parachute deployment channel, two RGB status LEDs, and GPIO expansion with support for UART, I2C, and PWM. The complete flight-ready assembly, including the board, battery, and 3D-printed holder, weighs about 10 grams. AstroNav Nano specifications: SoC – Raspberry Pi RP2350A CPU Dual-core Arm Cortex-M33 @ 150 MHz with Arm Trustzone, Secure boot OR Dual-core RISC-V Hazard3 @ 150 MHz Up to two cores can be used in any combination Memory – 520 KB on-chip SRAM Package – QFN-60 Storage – 4MB Winbond QSPI flash (2MB allocated to flight logs) USB – 8-pin FFC connector for an external [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/17/astronav-nano-a-tiny-rp2350a-powered-open-source-flight-computer-for-model-rockets/\">AstroNav Nano – A tiny RP2350A-powered open-source flight computer for model rockets</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
     "title": "KAMRUI G2 PRO (AMD Ryzen 9 270) AI mini PC review – Part 1: Specs, unboxing, teardown, and first boot",
     "source": "CNX Software",
     "date": "2026-12-17",
@@ -35,11 +63,32 @@
     "summary": "<div><img alt=\"Bluetooth HDT video transfer\" class=\"attachment-medium size-medium wp-post-image\" height=\"464\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Bluetooth-HDT-video-transfer-720x464.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Bluetooth has traditionally been used for audio streaming due to its limited bitrate. However, with Bluetooth HDT (High Data Throughput) introduced in Bluetooth 7.0, it&#8217;s now possible to perform live video streaming thanks to the higher 7.5 Mbps bitrate. At least that&#8217;s what Argenox has demonstrated using their custom multi-protocol Firestorm radio platform and proprietary BlueNox Bluetooth protocol stack, transmitting a 720p30 NASA video encoded with H.264 and including stereo audio over Bluetooth HDT and streaming it &#8220;live&#8221;. The demo consists of a Linux-based Bluetooth HDT transmitter sending local video or an H.264-encoded stream from a camera, and a similar Bluetooth HDT receiver connected to an HDMI monitor. The flows goes as follows: Video file/Camera →Linux Computer→ Argenox BT Radio ~~~ Bluetooth HDT ~~~&#62; Argenox BT Radio → Linux computer →Screen In more detail: Capture &#8211; A Linux SoC with a camera records video and compresses it to a standard [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/17/bluetooth-hdt-live-video-streaming/\">Using Bluetooth HDT for live video streaming</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
+    "title": "Fable: The CEO Who Created Value",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-ceo-who-created-value-2026-12/",
+    "summary": "<p>There was once a tech CEO who, in his 15 year tenure, presided over a rise in the company’s  market cap of over $4.5 trillion. It represented an increase in [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-ceo-who-created-value-2026-12/\">Fable: The CEO Who Created Value</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "DigiKey premieres three-part Aerospace and Exploration video series",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/news/business/distribution/digikey-premieres-aerospace-and-exploration-video-series-2026-12/",
+    "summary": "<p>DigiKey is releasing a new video series, Aerospace and Exploration, covering the technologies driving developments in aerospace, defence and satellite communications. The series &#8211; which is sponsored by by Qorvo, [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/distribution/digikey-premieres-aerospace-and-exploration-video-series-2026-12/\">DigiKey premieres three-part Aerospace and Exploration video series</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Blue Origin gets New Glenn boost from $10 billion Series A funding",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/news/business/finance/blue-origin-gets-new-glenn-boost-from-10-billion-series-a-funding-2026-12/",
+    "summary": "<p>Blue Origin&#8217;s first external financing round has raised $10 billion for the Jeff Bezos space company. The series A funding was lead by Coatue and Jeff Bezos himself. There was [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/finance/blue-origin-gets-new-glenn-boost-from-10-billion-series-a-funding-2026-12/\">Blue Origin gets New Glenn boost from $10 billion Series A funding</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
     "title": "Samsung to invest another $100bn in Texas",
     "source": "Electronics Weekly",
     "date": "2026-12-17",
     "url": "https://www.electronicsweekly.com/news/business/samsung-to-invest-another-100bn-in-texas-2026-12/",
-    "summary": "<p>Samsung plans to expand its semiconductor investment in Texas to strengthen its leading-edge chip manufacturing capabilities and add advanced packaging infrastructure in the United States. Building on its decision to [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/samsung-to-invest-another-100bn-in-texas-2026-12/\">Samsung to invest another $100bn in Texas</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+    "summary": "<p>Samsung plans to expand its semiconductor investment in Texas to strengthen its leading-edge chip manufacturing capabilities and add advanced packaging infrastructure in the US. Building on its decision to invest [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/samsung-to-invest-another-100bn-in-texas-2026-12/\">Samsung to invest another $100bn in Texas</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
     "title": "Anthropic, Arm pushing open sourced MHS for hardware agents",
@@ -77,6 +126,76 @@
     "summary": "<p>What on earth is going on at Intel? The headline story, I think, is that it is still trying to make headway in the foundry market by challenging TSMC in [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/delusions/intel-conundrum-2026-12/\">Intel Conundrum</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
+    "title": "NEW GUIDE: Adafruit Newxie Nine Controller Board #AdafruitLearningSystem @Adafruit",
+    "source": "Adafruit",
+    "date": "2026-12-17",
+    "url": "https://blog.adafruit.com/2026/12/17/new-guide-adafruit-newxie-nine-controller-board-adafruitlearningsystem-adafruit/",
+    "summary": "The Newxie Nine is a 9&#8243; x 1.25&#8243; controller board that drives NINE Adafruit 1.14&#8243; 240&#215;135 Color Newxie TFT Displays. We originally designed it to either function as a TFT menorah (yes, technically a hannukiah because it has 9 not 7 lights), or a desk clock with animated digits. But there&#8217;s probably other ridiculous possibilities! [&#8230;]"
+  },
+  {
+    "title": "Santa Claus SWORD #3Dprinting #3DThursday",
+    "source": "Adafruit",
+    "date": "2026-12-17",
+    "url": "https://blog.adafruit.com/2026/12/17/santa-claus-sword-3dprinting-3dthursday/",
+    "summary": "SEVALS2 Shares this great design for a Santa Sword! download the files on: https://makerworld.com/en/models/2088895-santa-claus-sword Every Thursday is #3dthursday here at Adafruit! The DIY 3D printing community has passion and dedication for making solid objects from digital models. Recently, we have noticed electronics projects integrated with 3D printed enclosures, brackets, and sculptures, so each Thursday we [&#8230;]"
+  },
+  {
+    "title": "Gridfinity Screw Organizer #3DThursday #3DPrinting",
+    "source": "Adafruit",
+    "date": "2026-12-17",
+    "url": "https://blog.adafruit.com/2026/12/17/gridfinity-screw-organizer-3dthursday-3dprinting/",
+    "summary": "Dingwerkshares: A compact Gridfinity-compatible organizer for screws, nuts, and washers. Keeps small fasteners sorted, visible, and easy to grab. Designed for makers, workshops, and electronics builds. ~1.8h, 1 plate. 5.0★ from 14 ratings. Stackable, modular. Workshop-essential pick for Adafruit&#8217;s maker audience — complements the Oct 29 Gridfinity Knife Block + Nov 5 Desktop Tool Organizer [&#8230;]"
+  },
+  {
+    "title": "Adafruit Rewind: Top Social Posts of 2026",
+    "source": "Adafruit",
+    "date": "2026-12-17",
+    "url": "https://blog.adafruit.com/2026/12/17/adafruit-rewind-top-social-posts-of-2026/",
+    "summary": "Winding back Adafruit&#8217;s Top Social Posts of 2026! Now&#8217;s the time when we get to say THANK YOU! Thank you for following along and engaging with us. Adafruit is all about community and ya know what makes up community? YOU! (cOmmUnitY. yea, we went there. sorry not sorry) TikTok Facebook Instagram X Threads Mastodon Bluesky [&#8230;]"
+  },
+  {
+    "title": "Low Poly Tea Light Holder #3DThursday #3DPrinting",
+    "source": "Adafruit",
+    "date": "2026-12-17",
+    "url": "https://blog.adafruit.com/2026/12/17/low-poly-tea-light-holder-3dthursday-3dprinting/",
+    "summary": "klworxshares: Low-poly tea light holders — small but beautiful faceted design. Print upside down for best quality. No supports needed; supports optional. 119 reviews total. LED tea lights only (no real flame). Different aesthetic from the Designer Tree Tea Light (replacement 5, organic fuzzy skin) — this is geometric faceted. Home, decor, desk, festive. By [&#8230;]"
+  },
+  {
+    "title": "iMac G4 Inspired Stand for XIAO ePaper #3Dprinting #3DThursday",
+    "source": "Adafruit",
+    "date": "2026-12-17",
+    "url": "https://blog.adafruit.com/2026/12/17/imac-g4-inspired-stand-for-xiao-epaper-3dprinting-3dthursday/",
+    "summary": "Remixed by Klingy23 shares: I have always loved the iconic floating screen design of the classic iMac G4, so I decided to bring that aesthetic to my E-ink display. This project is a remix of the excellent Enclosure for Seeed Studio XIAO 7.5&#8221; ePaper Panel download the files on: https://makerworld.com/en/models/2423356-imac-g4-inspired-stand-for-xiao-7-5-epaper-panel Every Thursday is #3dthursday here [&#8230;]"
+  },
+  {
+    "title": "ESP32 WLED Case #3DThursday #3DPrinting",
+    "source": "Adafruit",
+    "date": "2026-12-17",
+    "url": "https://blog.adafruit.com/2026/12/17/esp32-wled-case-3dthursday-3dprinting/",
+    "summary": "PureRandomshares: A compact case housing the ESP32 + barrel jack to control + power your LED strip. Fits ESP32 WROOM-32 TYPE-C CH340C (other boards may work, untested). Note: ESP32 handles 3.3-5V so LED strips + power supply should be 5V since both run off same power. Slots for mini + regular zip ties to fasten [&#8230;]"
+  },
+  {
+    "title": "Elf on the Shelf – Legs or Pants #3DThursday #3DPrinting",
+    "source": "Adafruit",
+    "date": "2026-12-17",
+    "url": "https://blog.adafruit.com/2026/12/17/elf-on-the-shelf-legs-or-pants-3dthursday-3dprinting/",
+    "summary": "TIMBERLAKEBizshares: A pair of standing-leg/pant accessories that turn the classic floppy Elf on the Shelf plush into a poseable standing figure. The hollow interior is sized to snugly accommodate the plush&#8217;s flexible legs. Great for dynamic Elf-posing — a creative hack for the Elf on the Shelf holiday tradition. Bambu Lab AMS + multicolor compatible. [&#8230;]"
+  },
+  {
+    "title": "Articulated Christmas Candy Cane #3DThursday #3DPrinting",
+    "source": "Adafruit",
+    "date": "2026-12-17",
+    "url": "https://blog.adafruit.com/2026/12/17/articulated-christmas-candy-cane-3dthursday-3dprinting/",
+    "summary": "irealityshares: An articulated Christmas candy cane in the SLIM variant — part of a full Articulated Christmas Characters collection. Flexi, print-in-place, flexible design. Also available as a plumper version (model 799178). Different form factor from the SLIM here — ornament or display piece. By Ireality download the files on: https://makerworld.com/en/models/819144-articulated-christmas-candy-cane-slim-version Every Thursday is #3dthursday here [&#8230;]"
+  },
+  {
+    "title": "Meshtastic Case Lilygo Lora Slim Fit #3DThursday #3DPrinting",
+    "source": "Adafruit",
+    "date": "2026-12-17",
+    "url": "https://blog.adafruit.com/2026/12/17/meshtastic-case-lilygo-lora-slim-fit-3dthursday-3dprinting/",
+    "summary": "user_3238955251shares: A slim case for LILYGO TTGO LoRa Meshtastic node. Main advantage: requires no additional hardware; a special lip keeps debris away. Designed with external powerbank in mind but can fit a small internal battery. Squares next to screen for marking device easier. 0.2mm layer, 2 walls, 15% infill, 51 min, 1 plate, 18g PLA. [&#8230;]"
+  },
+  {
     "title": "Steampunk Inspired Lantern for Tea Lights #3DThursday #3DPrinting",
     "source": "Adafruit",
     "date": "2026-12-17",
@@ -91,18 +210,11 @@
     "summary": "From the mail bag! This is above and beyond what I was expecting. Wow! Thank you. I hope you all have a relaxing holiday. Kind Regards, Rick"
   },
   {
-    "title": "Steampunk Inspired Lantern for Tea Lights #3DThursday #3DPrinting",
-    "source": "Adafruit",
+    "title": "CEA-Leti researchers present advances in ferroelectric memory reliability and 400°C CMOS process at IEEE IEDM 2026",
+    "source": "EE Journal",
     "date": "2026-12-17",
-    "url": "https://blog.adafruit.com/2026/12/17/steampunk-inspired-lantern-for-tea-lights-3dthursday-3dprinting/",
-    "summary": "Tillidin shares: Steampunk inspired lantern for use with electric candles download the files on: https://www.printables.com/model/1949253-steampunk-lantern Every Thursday is #3dthursday here at Adafruit! The DIY 3D printing community has passion and dedication for making solid objects from digital models. Recently, we have noticed electronics projects integrated with 3D printed enclosures, brackets, and sculptures, so each Thursday [&#8230;]"
-  },
-  {
-    "title": "RGB Matrix Traffic Lights #piday #raspberrypi",
-    "source": "Adafruit",
-    "date": "2026-12-17",
-    "url": "https://blog.adafruit.com/2026/12/16/rgb-matrix-traffic-lights-piday-raspberrypi/",
-    "summary": "Ryder Calm Down 3D printed and designed this custom traffic light. The traditional Red, Yellow Green is replaced by RGB&#8230;matrices. The three matrix displays are controlled with a Raspberry Pi Zero so  you can fully customize, from alerts, train times and even playing games! &#160; Via Ryder Calm Down: &#160; A traffic light is basically [&#8230;]"
+    "url": "https://www.eejournal.com/industry_news/cea-leti-researchers-present-advances-in-ferroelectric-memory-reliability-and-400c-cmos-process-at-ieee-iedm-2026/",
+    "summary": "Grenoble, France, December 15, 2026 – CEA-Leti, a leading research institution in microelectronics and information technologies, today announces the presentation of two scientific advances at the IEEE IEDM (International Electron Devices Meeting), demonstrating progress in the reliability of Hafnium Zirconium Oxide (HZO)-based ferroelectric memory and advances in low-temperature CMOS processing for three-dimensional (3D) sequential integration. The paper titled ‘Insights [&#8230;]"
   },
   {
     "title": "FLOSS Weekly Episode 885: Doesn’t Have to be Terrible",
@@ -117,20 +229,6 @@
     "date": "2026-12-16",
     "url": "https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/",
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/polly-pocket-main.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The Polly Pocket line of toys has been a staple for young children since the 1980s, with a focus on small size and portability, as the name suggests. In many <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Making a 3D Printed Rocket Engine that does Not Melt",
-    "source": "Hackaday",
-    "date": "2026-12-16",
-    "url": "https://hackaday.com/2026/12/16/making-a-3d-printed-rocket-engine-that-does-not-melt/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"411\" src=\"https://hackaday.com/wp-content/uploads/2026/12/air_vortex_rocket_engine_jacopo_youtube.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The hardest part of creating a rocket engine isn&#8217;t to make the fuel combust, but to prevent said high-temperature combustion from melting and combusting the engine&#8217;s materials along with it. <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/making-a-3d-printed-rocket-engine-that-does-not-melt/\">&#8230;read more</a>"
-  },
-  {
-    "title": "USB-C Joins The Military",
-    "source": "Hackaday",
-    "date": "2026-12-16",
-    "url": "https://hackaday.com/2026/12/16/usb-c-joins-the-military/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"484\" src=\"https://hackaday.com/wp-content/uploads/2026/12/USBCmilitary.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>USB-C has won many fans since it arrived on the scene just over a decade ago. It&#8217;s sturdier and less failure-prone than micro-USB Type-B, can support high speed transfers, and <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/usb-c-joins-the-military/\">&#8230;read more</a>"
   },
   {
     "title": "Tweed by Thread Group sub-GHz wireless standard targets commercial and industrial environments",
@@ -168,88 +266,11 @@
     "summary": "<p>An MPU can prevent a low-value operation from corrupting a safety-critical task's memory, but struggles to restrict pre-trained AI workloadsrunning on hardware accelerators.</p>\n<p>The post <a href=\"https://www.embedded.com/how-memory-protection-units-work-and-where-they-fall-short/\">How Memory Protection Units Work and Where They Fall Short</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   },
   {
-    "title": "Using Chatbots For Accessing News",
+    "title": "CHIIPS #42 – TI celebrating 70 years in Europe",
     "source": "Electronics Weekly",
     "date": "2026-12-16",
-    "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/using-chatbots-for-accessing-news-2026-12/",
-    "summary": "<p>According to the Reuters Institute‘s latest Digital News Report, 10 percent of the more than 90,000 respondents surveyed globally use AI chatbots for news on a weekly basis, with the [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/consumer/using-chatbots-for-accessing-news-2026-12/\">Using Chatbots For Accessing News</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "What an AI-generated RTL draft does not teach a new engineer",
-    "source": "Electronics Weekly",
-    "date": "2026-12-16",
-    "url": "https://www.electronicsweekly.com/news/business/what-an-ai-generated-rtl-draft-does-not-teach-a-new-engineer-2026-12/",
-    "summary": "<p>Figure 1: Illustrative timing sketch showing a clock signal (top), asynchronous reset release (middle), and state response (bottom). Routine digital simulation may not reveal recovery/removal timing or reset-domain-crossing risks. The [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/what-an-ai-generated-rtl-draft-does-not-teach-a-new-engineer-2026-12/\">What an AI-generated RTL draft does not teach a new engineer</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Get the Gadget Master newsletter!",
-    "source": "Electronics Weekly",
-    "date": "2026-12-16",
-    "url": "https://www.electronicsweekly.com/blogs/gadget-master/general/sign-up-for-the-newsletter-2-2026-12/",
-    "summary": "<p>Ensure you receive the latest and greatest Gadget Master posts, hot and fresh, straight into your inbox!</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/gadget-master/general/sign-up-for-the-newsletter-2-2026-12/\">Get the Gadget Master newsletter!</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "ST extends InP supply deal with AWS",
-    "source": "Electronics Weekly",
-    "date": "2026-12-16",
-    "url": "https://www.electronicsweekly.com/news/business/st-extends-inp-supply-deal-with-aws-2026-12/",
-    "summary": "<p>ST today announced a further expanded strategic collaboration with Amazon Web Services (AWS) through a second multi-year, multi-billion USD commercial engagement serving AWS’s optical interconnect technology platform. ST will invest [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/st-extends-inp-supply-deal-with-aws-2026-12/\">ST extends InP supply deal with AWS</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "About Unsung: Pixel-perfect",
-    "source": "Adafruit",
-    "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/about-unsung-pixel-perfect/",
-    "summary": "Marcin Wichary has written about how screenshots and video work on Unsung, his blog about software craft and quality. He shows screenshots at their natural size and accounts for retina displays. The screenshots support transparency and soft shadows, and videos sit next to the text. His frustration started with Slack, which enlarges screenshots and often [&#8230;]"
-  },
-  {
-    "title": "WindFleet: the global wind-assisted propulsion fleet",
-    "source": "Adafruit",
-    "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/windfleet-the-global-wind-assisted-propulsion-fleet/",
-    "summary": "WindFleet is a web page that tracks the ships now sailing with wind-assisted propulsion. These are sails and rotors that add thrust alongside a ship&#8217;s engines to cut fuel use. The fleet is sorted by the kind of wind device fitted, and picking a type also groups the ships by size class. Suction sails lead [&#8230;]"
-  },
-  {
-    "title": "HDMI audio for the LT8912B DSI to DVI Converter: Arduino, CircuitPython and Raspberry Pi",
-    "source": "Adafruit",
-    "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/hdmi-audio-for-the-lt8912b-dsi-to-dvi-converter-arduino-circuitpython-and-raspberry-pi/",
-    "summary": "The Adafruit LT8912B DSI to DVI Converter can now play sound as well as video. Connect three I2S wires (BCK, LRC and DIN) and audio comes out of your HDMI monitor&#8217;s speakers. For Arduino and CircuitPython, the DSI video comes from the Adafruit Metro ESP32-P4, the first Adafruit board with a DSI connector. We&#8217;ve added [&#8230;]"
-  },
-  {
-    "title": "An unofficial, open-source Swift SDK and macOS CLI for Fujifilm X-series cameras",
-    "source": "Adafruit",
-    "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/an-unofficial-open-source-swift-sdk-and-macos-cli-for-fujifilm-x-series-cameras/",
-    "summary": "maam00 has released FujiKit, an unofficial Swift SDK and macOS command line tool for Fujifilm X-series cameras, on GitHub. It backs up, compares and writes the custom film simulation slots over USB. It also pulls full-size photos over the camera&#8217;s WiFi and drives the camera&#8217;s X-Processor for in-camera RAW conversion. The camera connects over USB [&#8230;]"
-  },
-  {
-    "title": "Turning Lignin into Electronic Ink for Wearable Health Sensors",
-    "source": "Adafruit",
-    "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/turning-lignin-into-electronic-ink-for-wearable-health-sensors/",
-    "summary": "A lignin-based sensor worn on the wrist captures arterial pulse waves. Purdue researchers developed a water-based ink that turns this biomass material into a functional sensing film. (Purdue University photo/Wenzhuo Wu) via Purdue University Professor Wenzhuo Wu and his team at Purdue University have developed a formula that turns lignin into electronic ink for wearable [&#8230;]"
-  },
-  {
-    "title": "Open-source firmware for the FiiO Snowsky Disc music player",
-    "source": "Adafruit",
-    "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/open-source-firmware-for-the-fiio-snowsky-disc-music-player/",
-    "summary": "Oleg Antonyan has released discfw on GitHub, open-source firmware for the FiiO Snowsky Disc music player. It replaces all of the user space, including the audio engine, and it&#8217;s built with Buildroot. The stock boot loader and kernel stay in place, so discfw writes only the root file system. Installation runs from a flasher app [&#8230;]"
-  },
-  {
-    "title": "TinyGo 0.45.0 released",
-    "source": "Adafruit",
-    "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/tinygo-0-45-0-released/",
-    "summary": "TinyGo is a Go compiler for microcontrollers and small systems, and version 0.45.0 is now out. It&#8217;s the project&#8217;s biggest release so far, with more than 560 commits. It needs Go 1.26 or newer. The reflect package lets a program inspect and build types while it runs, and it&#8217;s now much more complete. Programs can [&#8230;]"
-  },
-  {
-    "title": "Cumulative transistors ever made vs. personal device chips",
-    "source": "Adafruit",
-    "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/cumulative-transistors-ever-made-vs-personal-device-chips/",
-    "summary": "ver made A chart on piyh.github.io compares the number of transistors ever made against the number inside a single device. It covers 51 devices, including iPhones, PCs, GPUs and supercomputers. The crossover year for a device is the year when every transistor made up to that point added up to what&#8217;s in that one machine. [&#8230;]"
+    "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/chiips-42-ti-celebrating-70-years-in-europe-2026-12/",
+    "summary": "<p>Be sure to catch latest episode of our Electronics Weekly podcast, CHIIPS. It features a discussion with three executives at TI, to celebrate the company&#8217;s 70 years of operation in [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/chiips-42-ti-celebrating-70-years-in-europe-2026-12/\">CHIIPS #42 &#8211; TI celebrating 70 years in Europe</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
     "title": "Infineon launches EiceDRIVER™ gate drivers with integrated DESAT protection for industrial power conversion",
@@ -350,13 +371,6 @@
     "summary": "December 8, 2026 – Mouser Electronics, Inc., the industry&#8217;s leading New Product Introduction (NPI) distributor with the widest selection of semiconductors and electronic components™, today announces a new eBook in collaboration with Amphenol, The Invisible Infrastructure of AI, examining the connectivity, sensing, cooling and power technologies supporting the growth of artificial intelligence (AI). As AI workloads become more demanding, data centers must support [&#8230;]"
   },
   {
-    "title": "Synopsys to Showcase AI-Powered Engineering Advancements at CES 2027",
-    "source": "EE Journal",
-    "date": "2026-12-15",
-    "url": "https://www.eejournal.com/industry_news/synopsys-to-showcase-ai-powered-engineering-advancements-at-ces-2027/",
-    "summary": "SUNNYVALE, Calif., Dec. 15, 2026 /PRNewswire/ &#8212; Synopsys, Inc. (NASDAQ: SNPS) will exhibit at CES 2027, January 6–9 in Las Vegas, showcasing the company&#8217;s latest silicon-to-systems engineering solutions that advance the development of software-defined, intelligent systems. The Synopsys CES booth (West Hall, Booth #6601) will include demonstrations and interactive experiences featuring the company&#8217;s latest solutions and collaborations, [&#8230;]"
-  },
-  {
     "title": "Ronetix OSM v1.2 carrier board with LGA662 socket enables module switching without soldering",
     "source": "CNX Software",
     "date": "2026-12-14",
@@ -369,20 +383,6 @@
     "date": "2026-12-14",
     "url": "https://www.cnx-software.com/2026/12/14/pironman-5-ultra-a-raspberry-pi-5-enclosure-with-built-in-ups-two-m-2-pcie-sockets/",
     "summary": "<div><img alt=\"Pironman 5 Ultra Raspberry Pi 5 enclosure UPS\" class=\"attachment-medium size-medium wp-post-image\" height=\"601\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Pironman-5-Ultra-Raspberry-Pi-5-enclosure-UPS-720x601.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>When I reviewed the Pironman 5 Pro MAX Raspberry Pi 5 enclosure, I was also sent a PiPower 5 UPS board. While the UPS solution worked, it wasn&#8217;t ideal because the board had to connect to the 40-pin GPIO connector, and both the batteries and UPS board were mounted outside the enclosure instead of inside. SunFounder has now launched a proper Raspberry Pi 5 case with a built-in UPS using a 7.4V/2000 mAh battery. The Pironman 5 Ultra still features two M.2 PCIe sockets for NVMe storage or AI accelerators, three PWM Fans, a small information OLED, built-in speakers, full-size HDMI ports, and more. Pironman 5 Ultra enclosure specifications: Designed for the Raspberry Pi 5 and compatible SBCs Storage Pironman 5 Dual NVMe PiP supporting 2x M.2 2230, 2242, 2260, or 2280 NVMe SSDs at up to PCIe 2.0 x1 speeds due to the switch used; RAID 0/1 support MicroSD [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/14/pironman-5-ultra-a-raspberry-pi-5-enclosure-with-built-in-ups-two-m-2-pcie-sockets/\">Pironman 5 Ultra &#8211; A Raspberry Pi 5 enclosure with built-in UPS, two M.2 PCIe sockets</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
-  },
-  {
-    "title": "VZMORE Early Christmas Deals: Save Big on the Flagship AX9 Max and Core Ultra 9 iX9 Max Mini PCs (Sponsored)",
-    "source": "CNX Software",
-    "date": "2026-12-14",
-    "url": "https://www.cnx-software.com/2026/12/14/vzmore-early-christmas-deals-save-big-on-the-flagship-ax9-max-and-core-ultra-9-ix9-max-mini-pcs/",
-    "summary": "<div><img alt=\"VZMORE A9 Max i9 Max Christmas 2026 deals\" class=\"attachment-medium size-medium wp-post-image\" height=\"380\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/VZMORE-A9-Max-i9-Max-Christmas-2026-deals-720x380.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Mini PC manufacturer VZMORE has launched early Christmas 2026 deals for its AMD Ryzen AI 9 HX 470-powered AX9 Max and Intel Core Ultra 185H-powered iX9 Max mini computers, offering up to a 27% discount. VZMORE AX9 Max mini PC VZMORE AX9 Max specifications: SoC – AMD Ryzen AI 9 HX 470 CPU – 12-core/24-thread processor (4x Zen 5, 8x Zen 5c) clocked at up to 5.2 GHz GPU – 16-core AMD Radeon 890M clocked at up to 3.1 GHz AI accelerator – 55 TOPS Ryzen AI NPU; Up to 86 combined TOPS Power Modes Silent – 45 W Balanced – 54 W Performance – 65 W System Memory – 32GB dual-channel DDR5 SO-DIMM memory; upgradeable up to 256GB Storage 1TB NVMe SSD in M.2 2280 PCIeGen4 x4 socket; upgradeable up to 4 TB M.2 2230 PCIe Gen4 x4 SSD socket; up to 1 TB Full-size SD 4.0 card slot [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/14/vzmore-early-christmas-deals-save-big-on-the-flagship-ax9-max-and-core-ultra-9-ix9-max-mini-pcs/\">VZMORE Early Christmas Deals: Save Big on the Flagship AX9 Max and Core Ultra 9 iX9 Max Mini PCs (Sponsored)</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
-  },
-  {
-    "title": "GeoShake T1 Pro earthquake monitoring sensor features a 4.5 Hz geophone, 32-bit ADC, WiFi 6, and PoE",
-    "source": "CNX Software",
-    "date": "2026-12-14",
-    "url": "https://www.cnx-software.com/2026/12/14/geoshake-t1-pro-earthquake-monitoring-sensor-features-a-4-5-hz-geophone-32-bit-adc-wifi-6-and-poe/",
-    "summary": "<div><img alt=\"GeoShake T1 Pro\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/GeoShake-T1-Pro-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>The GeoShake T1 Pro is an earthquake-monitoring and early-warning sensor with a 4.5 Hz vertical geophone, a 32-bit delta-sigma ADC, and a three-axis MEMS accelerometer. The specifications also list a dual-core RISC-V processor clocked up to 400 MHz (most likely an ESP32-P4), with 32MB PSRAM, 32MB flash, and a separate wireless module (likely an ESP32-C6) providing WiFi 6, Bluetooth LE, and IEEE 802.15.4 connectivity. Designed for residential, scientific, and industrial applications, the seismic monitoring sensor supports local earthquake detection without relying on a cloud service and features a microSD card slot for local data storage, an optional GNSS module for precise time synchronization, two isolated RS485 interfaces, two digital inputs, and two relay outputs for integration with building automation systems. GeoShake T1 Pro specifications: MCU – Dual-core RISC-V microcontroller (probably Espressif Systems ESP32-P4) @ up to 400 MHz System Memory – 32MB PSRAM Storage 32MB onboard flash microSD card slot Networking [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/14/geoshake-t1-pro-earthquake-monitoring-sensor-features-a-4-5-hz-geophone-32-bit-adc-wifi-6-and-poe/\">GeoShake T1 Pro earthquake monitoring sensor features a 4.5 Hz geophone, 32-bit ADC, WiFi 6, and PoE</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "From Code to Compliance: AI Meets MISRA",
