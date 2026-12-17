@@ -1,11 +1,47 @@
 [
   {
-    "model": "chps5/agentic-robotics-group06-pa2",
+    "model": "CRUISEResearchGroup/ReasonSpec-VLA",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/chps5/agentic-robotics-group06-pa2",
+    "url": "https://huggingface.co/CRUISEResearchGroup/ReasonSpec-VLA",
+    "date": "2026-12-17",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "Symbiosis-Robotics/HUMANO-models",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Symbiosis-Robotics/HUMANO-models",
     "date": "2026-12-16",
     "keyword": "robotics",
+    "score": 0.1
+  },
+  {
+    "model": "yyupsong/roboturn-pear-qwen4-35b-a3b-mix075-step70",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/yyupsong/roboturn-pear-qwen4-35b-a3b-mix075-step70",
+    "date": "2026-12-16",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "AR-Ex2/agentic-robotics-group06-Ex2",
+    "downloads": 0,
+    "likes": 1,
+    "url": "https://huggingface.co/AR-Ex2/agentic-robotics-group06-Ex2",
+    "date": "2026-12-16",
+    "keyword": "robotics",
+    "score": 0.3
+  },
+  {
+    "model": "RobotisSW/basket3-groot-n17",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/RobotisSW/basket3-groot-n17",
+    "date": "2026-12-16",
+    "keyword": "robot",
     "score": 0.1
   },
   {
@@ -16,15 +52,6 @@
     "date": "2026-12-16",
     "keyword": "robot",
     "score": 2.3
-  },
-  {
-    "model": "yyupsong/roboturn-pear-qwen4-35b-a3b-mix075-step70",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/yyupsong/roboturn-pear-qwen4-35b-a3b-mix075-step70",
-    "date": "2026-12-16",
-    "keyword": "robot",
-    "score": 0.1
   },
   {
     "model": "yinchengli111/agentic-robotics-pa2-group19",
@@ -81,30 +108,21 @@
     "score": 0.1
   },
   {
-    "model": "Symbiosis-Robotics/HUMANO-models",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Symbiosis-Robotics/HUMANO-models",
-    "date": "2026-12-16",
-    "keyword": "robotics",
-    "score": 0.1
-  },
-  {
-    "model": "RobotisSW/basket3-groot-n17",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/RobotisSW/basket3-groot-n17",
-    "date": "2026-12-16",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
     "model": "jason784450/robotics-vision-language-sandbox",
     "downloads": 0,
     "likes": 0,
     "url": "https://huggingface.co/jason784450/robotics-vision-language-sandbox",
     "date": "2026-12-16",
     "keyword": "robotics",
+    "score": 0.1
+  },
+  {
+    "model": "VladyslavSh/ua-gec-qwen-lora-2ep",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/VladyslavSh/ua-gec-qwen-lora-2ep",
+    "date": "2026-12-16",
+    "keyword": "vla",
     "score": 0.1
   },
   {
@@ -297,6 +315,24 @@
     "score": 26.8
   },
   {
+    "model": "Freakyban/policy_test_5",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Freakyban/policy_test_5",
+    "date": "2026-12-16",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "Leeyounggi/smolvla_policy",
+    "downloads": 35,
+    "likes": 0,
+    "url": "https://huggingface.co/Leeyounggi/smolvla_policy",
+    "date": "2026-12-16",
+    "keyword": "policy",
+    "score": 10.6
+  },
+  {
     "model": "Mayfull/mimicgen-policy-ckpts",
     "downloads": 0,
     "likes": 0,
@@ -369,24 +405,6 @@
     "score": 0.3
   },
   {
-    "model": "MakinoKF/rebot_push_pick_nut_dataset_20261204_170614_wrist_cam_groot-n1.7-policy-v1",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/MakinoKF/rebot_push_pick_nut_dataset_20261204_170614_wrist_cam_groot-n1.7-policy-v1",
-    "date": "2026-12-16",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "metask-ai/metask-jev-4b-policy-mix",
-    "downloads": 294,
-    "likes": 3,
-    "url": "https://huggingface.co/metask-ai/metask-jev-4b-policy-mix",
-    "date": "2026-12-16",
-    "keyword": "policy",
-    "score": 88.9
-  },
-  {
     "model": "minagayid/robotic-surgery-cholec-unet-int8",
     "downloads": 0,
     "likes": 0,
@@ -421,24 +439,6 @@
     "date": "2026-12-16",
     "keyword": "robotics",
     "score": 0.1
-  },
-  {
-    "model": "Fichtl00/Unifolm-VLA_real",
-    "downloads": 25,
-    "likes": 0,
-    "url": "https://huggingface.co/Fichtl00/Unifolm-VLA_real",
-    "date": "2026-12-15",
-    "keyword": "vla",
-    "score": 7.6
-  },
-  {
-    "model": "Fichtl00/Unifolm-VLA_mix",
-    "downloads": 24,
-    "likes": 0,
-    "url": "https://huggingface.co/Fichtl00/Unifolm-VLA_mix",
-    "date": "2026-12-15",
-    "keyword": "vla",
-    "score": 7.3
   },
   {
     "model": "shun1968/roller-kiln-world-model",

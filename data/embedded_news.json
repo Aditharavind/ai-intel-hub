@@ -1,5 +1,26 @@
 [
   {
+    "title": "Ultrasound-Based Continuous Heart-Rate Monitoring on a Wrist-Worn Device",
+    "source": "Hackaday",
+    "date": "2026-12-17",
+    "url": "https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"441\" src=\"https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Generally heart-rate monitoring on wrist-mounted devices including smart watches is done optically, but in a 2025 paper by [Marco Giordiano] et al. they describe using ultrasound for this purpose instead. <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/\">&#8230;read more</a>"
+  },
+  {
+    "title": "RGB Matrix Traffic Lights #piday #raspberrypi",
+    "source": "Adafruit",
+    "date": "2026-12-17",
+    "url": "https://blog.adafruit.com/2026/12/16/rgb-matrix-traffic-lights-piday-raspberrypi/",
+    "summary": "Ryder Calm Down 3D printed and designed this custom traffic light. The traditional Red, Yellow Green is replaced by RGB&#8230;matrices. The three matrix displays are controlled with a Raspberry Pi Zero so  you can fully customize, from alerts, train times and even playing games! &#160; Via Ryder Calm Down: &#160; A traffic light is basically [&#8230;]"
+  },
+  {
+    "title": "FLOSS Weekly Episode 885: Doesn’t Have to be Terrible",
+    "source": "Hackaday",
+    "date": "2026-12-16",
+    "url": "https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"484\" src=\"https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>This week Jonathan chats with Lukas Sénicourt about Renart and Sandbox Studio. Renart is a UI to design and manage data flows from all sorts of sources, and includes data <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/\">&#8230;read more</a>"
+  },
+  {
     "title": "Cyberdeck Hides Inside Polly Pocket",
     "source": "Hackaday",
     "date": "2026-12-16",
@@ -35,20 +56,6 @@
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>If you were on British Rail during the right era, you may remember the slogan &#8220;Pull the Chain, Stop the Train&#8221; as it pertained to the passenger alarm system. The <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/\">&#8230;read more</a>"
   },
   {
-    "title": "Take a Sip Coaster Gently Reminds You to Hydrate",
-    "source": "Hackaday",
-    "date": "2026-12-16",
-    "url": "https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>One of the fun things about great hardware and components being available is the ability to solve specific problems for oneself, while building something enjoyable in the process. In that <a class=\"read-more\" href=\"https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/\">&#8230;read more</a>"
-  },
-  {
-    "title": "RNGesus Takes The Wheel In A Surprising Number of Papers",
-    "source": "Hackaday",
-    "date": "2026-12-16",
-    "url": "https://hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"324\" src=\"https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-17-19-37-Hundreds-of-papers-report-randomly-generated-numbers-as-data-·-Blacklight.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The vast majority of random number generators, or RNGs, are not truly random&#8211; whatever version of rand() you&#8217;re calling, it&#8217;s guaranteed you&#8217;re going to get a pseudorandom output with a <a class=\"read-more\" href=\"https://hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers/\">&#8230;read more</a>"
-  },
-  {
     "title": "Tweed by Thread Group sub-GHz wireless standard targets commercial and industrial environments",
     "source": "CNX Software",
     "date": "2026-12-16",
@@ -70,88 +77,165 @@
     "summary": "<div><img alt=\"Raspberry Pi ESP-NOW\" class=\"attachment-medium size-medium wp-post-image\" height=\"580\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Raspberry-Pi-ESP-NOW-720x580.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>ESP-NOW is a proprietary, low-power protocol developed by Espressif Systems that supports unicast (P2P) and broadcast communication over the Wi-Fi radio of ESP32 and ESP8266 wireless microcontrollers. However, chrmlinux found that because it relies on the Wi-Fi radio, it could work on other hardware platforms, and implemented ESP-NOW support on Raspberry Pi SBCs with a Wi-Fi (and Bluetooth) module such as BCM43438 or CYW43455. The RPINOW project relies on the stock radio firmware and uses the Wi-Fi Direct (P2P) action-frame path that the patched host driver provides as normal operation, so the solution should be compliant with regulations, and chrmlinux claims &#8220;it is possible to ignore radio regulations&#8221;. It works as follows: A Python library (src/rpiNow.py) starts a P2P-Device interface over nl80211 on the Raspberry Pi, and sends/receives ESP-NOW frames on channel 1. The Raspberry Pi broadcasts packets so every ESP node receives them. The stock firmware does not pass [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/16/rpinow-esp-now-raspberry-pi/\">RPINOW implements the ESP-NOW protocol on Raspberry Pi SBCs (with a Wi-Fi module)</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
-    "title": "An open source linear CCD detector system for spectroscopy",
-    "source": "Adafruit",
+    "title": "xMEMS, Cirrus Logic Simplify Audio Integration in AI Wearables",
+    "source": "Embedded.com",
     "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/an-open-source-linear-ccd-detector-system-for-spectroscopy/",
-    "summary": "Dr M. C. Nelson has published an open source linear CCD detector system for spectroscopy on GitHub. It uses a Toshiba TCD1304DG sensor on two boards. The detector and its analog circuits are on one, and a Teensy 4.0 runs the other. The host computer talks to the controller over USB and powers the system. [&#8230;]"
+    "url": "https://www.embedded.com/xmems-cirrus-logic-simplify-audio-integration-in-ai-wearables/",
+    "summary": "<p>xMEMS Labs and Cirrus Logic have announced an integrated semiconductor audio platform combining xMEMS PulseAir speakers with Cirrus Logic's IVM6320 low-power drive IC. Developed specifically for PulseAir, the driver delivers full-range audio in compact, lightweight devices, targeting AI-enabled glasses, intelligent eyewear, and next-generation wearable products. The combination replaces conventional speaker and amplifier configurations with a [...]</p>\n<p>The post <a href=\"https://www.embedded.com/xmems-cirrus-logic-simplify-audio-integration-in-ai-wearables/\">xMEMS, Cirrus Logic Simplify Audio Integration in AI Wearables</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   },
   {
-    "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-    "source": "Adafruit",
+    "title": "How Memory Protection Units Work and Where They Fall Short",
+    "source": "Embedded.com",
     "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-16-2/",
-    "summary": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no [&#8230;]"
+    "url": "https://www.embedded.com/how-memory-protection-units-work-and-where-they-fall-short/",
+    "summary": "<p>An MPU can prevent a low-value operation from corrupting a safety-critical task's memory, but struggles to restrict pre-trained AI workloadsrunning on hardware accelerators.</p>\n<p>The post <a href=\"https://www.embedded.com/how-memory-protection-units-work-and-where-they-fall-short/\">How Memory Protection Units Work and Where They Fall Short</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   },
   {
-    "title": "New Guide! Bluetooth Holiday Lightbulb",
-    "source": "Adafruit",
+    "title": "Using Chatbots For Accessing News",
+    "source": "Electronics Weekly",
     "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/new-guide-bluetooth-holiday-lightbulb/",
-    "summary": "Build a large bluetooth controlled holiday lightbulb with Circuit Playground Bluefruit. The 3D printed lightbulb is inspired by the Home Depot LED Giant Bulb. This version is roughly 45.2 cm (17.8 inches) tall and can be controlled via the Bluefruit Connect app for iOS or Android. The parts are designed to be 3D printed with [&#8230;]"
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/using-chatbots-for-accessing-news-2026-12/",
+    "summary": "<p>According to the Reuters Institute‘s latest Digital News Report, 10 percent of the more than 90,000 respondents surveyed globally use AI chatbots for news on a weekly basis, with the [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/consumer/using-chatbots-for-accessing-news-2026-12/\">Using Chatbots For Accessing News</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
-    "title": "RPINOW sends and receives ESP-NOW packets between a Raspberry Pi Zero W and ESP32 nodes",
-    "source": "Adafruit",
+    "title": "What an AI-generated RTL draft does not teach a new engineer",
+    "source": "Electronics Weekly",
     "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/rpinow-sends-and-receives-esp-now-packets-between-a-raspberry-pi-zero-w-and-esp32-nodes/",
-    "summary": "chrmlinux03 has published RPINOW, a project that sends and receives ESP-NOW packets between a Raspberry Pi Zero W and ESP32 nodes. It uses the Pi&#8217;s built-in WiFi chip with stock wireless firmware. ESP-NOW is a vendor-specific 802.11 action frame, so a radio from another maker can talk to Espressif chips when the frame format matches. [&#8230;]"
+    "url": "https://www.electronicsweekly.com/news/business/what-an-ai-generated-rtl-draft-does-not-teach-a-new-engineer-2026-12/",
+    "summary": "<p>Figure 1: Illustrative timing sketch showing a clock signal (top), asynchronous reset release (middle), and state response (bottom). Routine digital simulation may not reveal recovery/removal timing or reset-domain-crossing risks. The [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/what-an-ai-generated-rtl-draft-does-not-teach-a-new-engineer-2026-12/\">What an AI-generated RTL draft does not teach a new engineer</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
-    "title": "Reverse engineering an USB mouse for Linux",
-    "source": "Adafruit",
+    "title": "Get the Gadget Master newsletter!",
+    "source": "Electronics Weekly",
     "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/reverse-engineering-an-usb-mouse-for-linux/",
-    "summary": "AmberFrost reverse engineered an AOC GM110 gaming mouse on their blog to configure it from Linux. The vendor software runs on Windows only. Old Windows software for a Philips SPK9505 mouse drives the AOC one, so the two share the same hardware. They captured USB traffic on Windows with Wireshark and USBPcap. Changing a setting [&#8230;]"
+    "url": "https://www.electronicsweekly.com/blogs/gadget-master/general/sign-up-for-the-newsletter-2-2026-12/",
+    "summary": "<p>Ensure you receive the latest and greatest Gadget Master posts, hot and fresh, straight into your inbox!</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/gadget-master/general/sign-up-for-the-newsletter-2-2026-12/\">Get the Gadget Master newsletter!</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
-    "title": "MicroPython running (almost) bare-metal on an iPhone 6",
-    "source": "Adafruit",
+    "title": "ST extends InP supply deal with AWS",
+    "source": "Electronics Weekly",
     "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/micropython-running-almost-bare-metal-on-an-iphone-6/",
-    "summary": "MicroPython developer hoihu has MicroPython running almost bare-metal on an iPhone 6. He posted about it on the MicroPython GitHub repository. The interpreter runs on the phone hardware itself, instead of as an app under iOS. The title says &#8220;(almost)&#8221; because some of Apple&#8217;s own low-level code is still in the picture. hoihu describes the [&#8230;]"
+    "url": "https://www.electronicsweekly.com/news/business/st-extends-inp-supply-deal-with-aws-2026-12/",
+    "summary": "<p>ST today announced a further expanded strategic collaboration with Amazon Web Services (AWS) through a second multi-year, multi-billion USD commercial engagement serving AWS’s optical interconnect technology platform. ST will invest [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/st-extends-inp-supply-deal-with-aws-2026-12/\">ST extends InP supply deal with AWS</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
-    "title": "Seven electronic candles with music and a radar sensor",
-    "source": "Adafruit",
+    "title": "TSMC chooses Brazos, Texas for $22.6bn fab-site",
+    "source": "Electronics Weekly",
     "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/seven-electronic-candles-with-music-and-a-radar-sensor/",
-    "summary": "A maker replaced the lighting in a bathroom with seven electronic candles that also work as a timer. A radar sensor detects when someone comes into the room. The candles light up and quiet music starts. The music is Gregorio Allegri&#8217;s Miserere mei, Deus. Over the next six minutes the candles go out one at [&#8230;]"
+    "url": "https://www.electronicsweekly.com/news/business/tsmc-chooses-brazos-texas-for-22-6bn-fab-site-2026-12/",
+    "summary": "<p>Yesterday, the Governor of Texas, Greg Abbott, announced that TSMC has selected Brazos County for a new $22.6 billion semiconductor manufacturing campus. The governor’s office says they investment will create [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/tsmc-chooses-brazos-texas-for-22-6bn-fab-site-2026-12/\">TSMC chooses Brazos, Texas for $22.6bn fab-site</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
-    "title": "Building a breadboard Gameboy",
-    "source": "Adafruit",
+    "title": "Microchip implementing NSA PQC strategy",
+    "source": "Electronics Weekly",
     "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/building-a-breadboard-gameboy/",
-    "summary": "Pimoroni has posted part 4 of its breadboard Game Boy series. The handheld is built around a Pimoroni Pico LiPo 2. That board uses an RP2350 chip. It has a LiPo battery connector with charging built in, and a LiPo battery pack powers the handheld. A Pimoroni SP/CE display is the screen. See the video [&#8230;]"
+    "url": "https://www.electronicsweekly.com/news/business/microchip-implementing-nsa-pqc-strategy-2026-12/",
+    "summary": "<p>Microchip Technology is helping customers cope with the advisory issued by the US National Security Agency (NSA) which urged an immediate acceleration of the transition to post-quantum cryptography (PQC), citing [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/microchip-implementing-nsa-pqc-strategy-2026-12/\">Microchip implementing NSA PQC strategy</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
-    "title": "Wikipedia’s AI woes: hardware demand triples costs, while scraping strains servers",
-    "source": "Adafruit",
+    "title": "Die-To-Die Birds of a Feather Group formed",
+    "source": "Electronics Weekly",
     "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/wikipedias-ai-woes-hardware-demand-triples-costs-while-scraping-strains-servers/",
-    "summary": "Jeremy Hsu reports at Ars Technica that the Wikimedia Foundation is paying much more for computer hardware. AI data centers are taking up the chip supply. The foundation spent $13 million on hardware this fiscal year. That&#8217;s about triple what it spent a year earlier. Wikimedia runs its projects on about 2,500 of its own [&#8230;]"
+    "url": "https://www.electronicsweekly.com/news/business/die-to-die-birds-of-a-feather-group-formed-2026-12/",
+    "summary": "<p>The MIPI Alliance, which develops specifications that standardise wired interfaces for mobile and other connected ecosystems, today announced the formation of a Die-to-Die Birds of a Feather (BoF) Group to [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/die-to-die-birds-of-a-feather-group-formed-2026-12/\">Die-To-Die Birds of a Feather Group formed</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
-    "title": "LSX was the first UNIX on a microprocessor",
-    "source": "Adafruit",
+    "title": "Renesas to convert old Sharp LCD plant into 300mm power semi line",
+    "source": "Electronics Weekly",
     "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/lsx-was-the-first-unix-on-a-microprocessor/",
-    "summary": "Nemanja Trifunovic has written up LSX, a cut-down UNIX that Heinz Lycklama built at Bell Labs in 1977. It&#8217;s arguably the first UNIX that ran on a microprocessor. It ran on the DEC LSI-11. The chip used the PDP-11 instruction set, so the C compiler and the assembly parts came over as they were. Lycklama&#8217;s [&#8230;]"
+    "url": "https://www.electronicsweekly.com/news/renesas-to-convert-old-sharp-lcd-plant-into-300mm-power-semi-line-2026-12/",
+    "summary": "<p>Renesas is to buy Sharp’s Kameyama Plant No. 2 (pictured) for $525 million and equip it to make power semiconductors, power MOSFETs, analogue ICs and memory interfaces on 300mm wafers. [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/renesas-to-convert-old-sharp-lcd-plant-into-300mm-power-semi-line-2026-12/\">Renesas to convert old Sharp LCD plant into 300mm power semi line</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
-    "title": "Building an Open-Source Mobile Robot with an AI Agent and ROS 2",
-    "source": "Adafruit",
+    "title": "Q3 datacentre component cost up 202% YoY",
+    "source": "Electronics Weekly",
     "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/building-an-open-source-mobile-robot-with-an-ai-agent-and-ros-2/",
-    "summary": "Christopher built an open-source mobile robot that runs an AI agent, ROS 2 navigation and vision-based tracking on one small platform. The hardware and the software are both open source. The AI agent handles high-level task reasoning, deciding what the robot should do next. Navigation runs on ROS 2, a common set of robot software [&#8230;]"
+    "url": "https://www.electronicsweekly.com/news/business/q3-datacentre-component-cost-up-202-yoy-2026-12/",
+    "summary": "<p>Q3 datacentre semiconductor and component revenue rose 202% YoY. DRAM and storage drive revenues increased sixfold and fourfold, respectively, primarily driven by sharply higher prices. “While memory and storage accounted [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/q3-datacentre-component-cost-up-202-yoy-2026-12/\">Q3 datacentre component cost up 202% YoY</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
-    "title": "Court documents reveal Meta’s plans to buy and destroy millions of books to train AI",
+    "title": "Top Ten Auto IC Vendors In Q3",
+    "source": "Electronics Weekly",
+    "date": "2026-12-16",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-auto-ic-vendors-2026-12/",
+    "summary": "<p>Thanks to Mordor Intelligence for this one &#8211; the top ten IC vendors to the automotive industry in Q3 2026: Infineon NXP ST TI Renesas onsemi Bosch ADI Micron Qualcomm [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-auto-ic-vendors-2026-12/\">Top Ten Auto IC Vendors In Q3</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "About Unsung: Pixel-perfect",
     "source": "Adafruit",
     "date": "2026-12-16",
-    "url": "https://blog.adafruit.com/2026/12/16/court-documents-reveal-metas-plans-to-buy-and-destroy-millions-of-books-to-train-ai/",
-    "summary": "Daniel Sims at TechSpot reports on unsealed court documents that describe Meta&#8217;s plan to buy book suppliers and scan the books for AI training. 404 Media obtained the documents. The internal presentation says the company has &#8220;maxed out&#8221; the commercial book-scanning industry. Meta looked at buying small book chains and private libraries, along with deals [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/16/about-unsung-pixel-perfect/",
+    "summary": "Marcin Wichary has written about how screenshots and video work on Unsung, his blog about software craft and quality. He shows screenshots at their natural size and accounts for retina displays. The screenshots support transparency and soft shadows, and videos sit next to the text. His frustration started with Slack, which enlarges screenshots and often [&#8230;]"
+  },
+  {
+    "title": "WindFleet: the global wind-assisted propulsion fleet",
+    "source": "Adafruit",
+    "date": "2026-12-16",
+    "url": "https://blog.adafruit.com/2026/12/16/windfleet-the-global-wind-assisted-propulsion-fleet/",
+    "summary": "WindFleet is a web page that tracks the ships now sailing with wind-assisted propulsion. These are sails and rotors that add thrust alongside a ship&#8217;s engines to cut fuel use. The fleet is sorted by the kind of wind device fitted, and picking a type also groups the ships by size class. Suction sails lead [&#8230;]"
+  },
+  {
+    "title": "HDMI audio for the LT8912B DSI to DVI Converter: Arduino, CircuitPython and Raspberry Pi",
+    "source": "Adafruit",
+    "date": "2026-12-16",
+    "url": "https://blog.adafruit.com/2026/12/16/hdmi-audio-for-the-lt8912b-dsi-to-dvi-converter-arduino-circuitpython-and-raspberry-pi/",
+    "summary": "The Adafruit LT8912B DSI to DVI Converter can now play sound as well as video. Connect three I2S wires (BCK, LRC and DIN) and audio comes out of your HDMI monitor&#8217;s speakers. For Arduino and CircuitPython, the DSI video comes from the Adafruit Metro ESP32-P4, the first Adafruit board with a DSI connector. We&#8217;ve added [&#8230;]"
+  },
+  {
+    "title": "An unofficial, open-source Swift SDK and macOS CLI for Fujifilm X-series cameras",
+    "source": "Adafruit",
+    "date": "2026-12-16",
+    "url": "https://blog.adafruit.com/2026/12/16/an-unofficial-open-source-swift-sdk-and-macos-cli-for-fujifilm-x-series-cameras/",
+    "summary": "maam00 has released FujiKit, an unofficial Swift SDK and macOS command line tool for Fujifilm X-series cameras, on GitHub. It backs up, compares and writes the custom film simulation slots over USB. It also pulls full-size photos over the camera&#8217;s WiFi and drives the camera&#8217;s X-Processor for in-camera RAW conversion. The camera connects over USB [&#8230;]"
+  },
+  {
+    "title": "Turning Lignin into Electronic Ink for Wearable Health Sensors",
+    "source": "Adafruit",
+    "date": "2026-12-16",
+    "url": "https://blog.adafruit.com/2026/12/16/turning-lignin-into-electronic-ink-for-wearable-health-sensors/",
+    "summary": "A lignin-based sensor worn on the wrist captures arterial pulse waves. Purdue researchers developed a water-based ink that turns this biomass material into a functional sensing film. (Purdue University photo/Wenzhuo Wu) via Purdue University Professor Wenzhuo Wu and his team at Purdue University have developed a formula that turns lignin into electronic ink for wearable [&#8230;]"
+  },
+  {
+    "title": "Open-source firmware for the FiiO Snowsky Disc music player",
+    "source": "Adafruit",
+    "date": "2026-12-16",
+    "url": "https://blog.adafruit.com/2026/12/16/open-source-firmware-for-the-fiio-snowsky-disc-music-player/",
+    "summary": "Oleg Antonyan has released discfw on GitHub, open-source firmware for the FiiO Snowsky Disc music player. It replaces all of the user space, including the audio engine, and it&#8217;s built with Buildroot. The stock boot loader and kernel stay in place, so discfw writes only the root file system. Installation runs from a flasher app [&#8230;]"
+  },
+  {
+    "title": "TinyGo 0.45.0 released",
+    "source": "Adafruit",
+    "date": "2026-12-16",
+    "url": "https://blog.adafruit.com/2026/12/16/tinygo-0-45-0-released/",
+    "summary": "TinyGo is a Go compiler for microcontrollers and small systems, and version 0.45.0 is now out. It&#8217;s the project&#8217;s biggest release so far, with more than 560 commits. It needs Go 1.26 or newer. The reflect package lets a program inspect and build types while it runs, and it&#8217;s now much more complete. Programs can [&#8230;]"
+  },
+  {
+    "title": "Cumulative transistors ever made vs. personal device chips",
+    "source": "Adafruit",
+    "date": "2026-12-16",
+    "url": "https://blog.adafruit.com/2026/12/16/cumulative-transistors-ever-made-vs-personal-device-chips/",
+    "summary": "ver made A chart on piyh.github.io compares the number of transistors ever made against the number inside a single device. It covers 51 devices, including iPhones, PCs, GPUs and supercomputers. The crossover year for a device is the year when every transistor made up to that point added up to what&#8217;s in that one machine. [&#8230;]"
+  },
+  {
+    "title": "Battery percentage of a 1-cell LiPo from voltage only",
+    "source": "Adafruit",
+    "date": "2026-12-16",
+    "url": "https://blog.adafruit.com/2026/12/16/battery-percentage-of-a-1-cell-lipo-from-voltage-only/",
+    "summary": "Alex Maza has released LipoGauge on GitHub, a C++11 library that estimates the charge left in a single-cell LiPo from voltage alone. Most ESP32 and Arduino boards read the battery through a voltage divider and convert the reading with a generic table. That table assumes a resting battery, so the percentage drops when the wifi [&#8230;]"
+  },
+  {
+    "title": "Merging multiple reads of an Apple II floppy by majority vote",
+    "source": "Adafruit",
+    "date": "2026-12-16",
+    "url": "https://blog.adafruit.com/2026/12/16/merging-multiple-reads-of-an-apple-ii-floppy-by-majority-vote/",
+    "summary": "Part 7 of the Norse Wanderer disk revival project merges multiple reads of the same Apple II floppy by majority vote. The program lines up the sectors from each re-read and counts which bytes agree. ADT Pro fills sectors it can&#8217;t read with zeros. The program treats a sector made of one repeating pattern as [&#8230;]"
+  },
+  {
+    "title": "Rob Hubbard and the sound of the Commodore 64",
+    "source": "Adafruit",
+    "date": "2026-12-16",
+    "url": "https://blog.adafruit.com/2026/12/16/rob-hubbard-and-the-sound-of-the-commodore-64/",
+    "summary": "Lost Retro Tapes has published a history of Commodore 64 game music and the composers who wrote it, Rob Hubbard, Martin Galway and Ben Daglish. The sound came from the MOS 6581 SID chip, designed by Bob Yannes. It has three voices and an analog filter. Hubbard trained as a musician and heard the C64 [&#8230;]"
   },
   {
     "title": "Infineon launches EiceDRIVER™ gate drivers with integrated DESAT protection for industrial power conversion",
@@ -341,19 +425,5 @@
     "date": "2026-12-09",
     "url": "https://www.embedded.com/altera-expands-defense-grade-fpga-portfolio/",
     "summary": "<p>Altera Corp. has expanded its Agilex 9 Direct RF FPGA family with the AGRW008, its smallest Direct RF device to date. Measuring 32 × 22 mm, the FPGA uses a lidless multichip package that combines a 64 GSPS RF tile with programmable compute. The device is designed for mission-critical aerospace and defense applications, particularly platforms [...]</p>\n<p>The post <a href=\"https://www.embedded.com/altera-expands-defense-grade-fpga-portfolio/\">Altera Expands Defense-Grade FPGA Portfolio</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
-  },
-  {
-    "title": "Embedded Devices Under Attack: Are We Learning the Wrong Security Lessons?",
-    "source": "Embedded.com",
-    "date": "2026-12-09",
-    "url": "https://www.embedded.com/embedded-devices-under-attack-are-we-learning-the-wrong-security-lessons/",
-    "summary": "<p>The deeper embedded security problem is a lack of continuous visibility into product risk once devices enter the field.</p>\n<p>The post <a href=\"https://www.embedded.com/embedded-devices-under-attack-are-we-learning-the-wrong-security-lessons/\">Embedded Devices Under Attack: Are We Learning the Wrong Security Lessons?</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
-  },
-  {
-    "title": "Grinn, Canonical Bring Ubuntu to MediaTek Genio SBCs",
-    "source": "Embedded.com",
-    "date": "2026-12-08",
-    "url": "https://www.embedded.com/grinn-canonical-bring-ubuntu-to-mediatek-genio-sbcs/",
-    "summary": "<p>Grinn, an IoT and embedded systems company, has announced a collaboration with Canonical to bring Ubuntu to its single-board computers (SBCs). The agreement enables Grinn to develop and maintain Ubuntu images for its hardware, including platform-specific customizations to the kernel, device tree blobs, and Ubuntu userspace. The first supported product is the Grinn GenioBoard, an [...]</p>\n<p>The post <a href=\"https://www.embedded.com/grinn-canonical-bring-ubuntu-to-mediatek-genio-sbcs/\">Grinn, Canonical Bring Ubuntu to MediaTek Genio SBCs</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   }
 ]
