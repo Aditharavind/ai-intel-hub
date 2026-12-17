@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-17 19:25 UTC
+Generated: 2026-12-17 23:11 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,11 +14,11 @@ Generated: 2026-12-17 19:25 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85194 | 34077.7 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 65188 | 26075.3 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44841 | 17936.5 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31131 | 12452.5 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30541 | 12216.5 | [link](https://github.com/harvard-edge/cs249r_book) |
+| Developer-Y/cs-video-courses | 85198 | 34079.3 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 65281 | 26112.5 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44842 | 17936.9 | [link](https://github.com/NaiboWang/EasySpider) |
+| AtsushiSakai/PythonRobotics | 31132 | 12452.9 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30557 | 12222.9 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
@@ -43,6 +43,6 @@ Generated: 2026-12-17 19:25 UTC
 | --- | --- | --- | --- |
 | 2026-12-17 | Persim Labs Raises $12M in Seed Funding to Train Robots Using Human Videos and Simulation - AI Insider | physical ai startup | [link](https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3djOWVxM2RBVzlzaHFSaGxSdTBHMmtsSzU2cTdrZHVqMWx3Ni1EaTZ5SUVHU1NTUHBKeHZzLUx3WHNMUkNxSHNWWklpZ05nNDZ4cG56VEJUYTBJdG8tZkctSkt2U1VOVDNTb0V4VFM3bHRIUndtZF9hdVdHb1FXWDUzMjZnbUhBWE9ucS1RNHFIZUdYek92ajJTQnBhTGpxZmVZSV9WWG05OU9nZ2VUUElBMWEyeGZxQUhNM21kTF81Vktv?oc=5) |
 | 2026-12-17 | DeepSeek invests in embodied AI startup Grid Robotics - TechNode | embodied ai startup | [link](https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2hGMEMtTlpvMGFmc3phdzJRT09XX1RJLW0ybXlTOTN5SDRsZnFTd2dWMlU5TEVLTU16UGFJS2lDUUdTY1NFdnY4R1hHLVp4MGNEM3I0Qk1WUWFocmZfcEV1YWV3THA0b0cwZmhMa1VEUllyOGhBYXBPYURTTXNhc0g5ZWJxcFFJMEQ1TG5IWQ?oc=5) |
-| 2026-12-17 | Analysis: China leads humanoid robot shipments, but startup failures signal a looming industry shakeout - digitimes | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3BiQl9TVEhfd2lvWTdHckVlSXN4bkFRQlFaR1pUOThzTE9aVjBCSWs2M05tcEw3M3ZYV0NldG1nOFZHOHNjYTB5ajZZWU9HSkpIM3VvV1BubklLM1NtMWZBODFEVEhNTHhXNXFXUDFHN1dhcFFZcXJPU1NGQ0NPNnNCN0dsNHctRHVRTE9mSExLT183WDJEaWYxbXplc3UtNGc?oc=5) |
+| 2026-12-17 | Analysis: China leads humanoid robot shipments, but startup failures signal a looming industry shakeout - digitimes | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSzhfaXNZdkZUaDdfeHB3SHdHUzZmcjV2UUpMOFJVc0FRUFlHMnBDMHMzaUtFOUt5SzBiSnF5bnc1aGJzWWpxYlNtQW0ySUdST1NneU5IaEZqTFdhaFdESy1IbzgxZ0t1XzZIYWlOcHlBOTU1THJITG8xaHBldHZlSnpSR0VzYzdENzN3WldjZlRBc3dBNldV?oc=5) |
 | 2026-12-16 | Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation - Forbes | physical ai startup | [link](https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU9CNnJqMXhya3haM1FqMnNhRGNBUERnWmFGbXc3Nm4yaXVpRWZ4cEwyeUI1WEFjVjdwT3pYaElBckViSUpUTTdZRWszUmM2U1VaVFhnN0dfLTFnVXljX0haODBGMkZQLWUwalRTcDN4ZEs1RC11QUtmMTBudDJWRkc3V1lzTERBNnNRSTZuWjNNM243YmwtOFR1OWc5RnNCUzlEOXVESmE0emt4cWthUk8tWEtENmhqSHBjOW5RblYtRHFJcTJr?oc=5) |
 | 2026-12-16 | Europe’s physical AI ambitions get boost with robotics deal - TechTarget | physical ai startup | [link](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdXhzUU8wNDZlWkhYZUljVzNtQi10eTQyV2xUcVZiLW9aNkNxTUdzbE1IbFVSVUwwdHhIRUEySWktZDRiRHlLdjY1MHJGUTk4YS1HcHdwazhVM1R6MVN2bFA3QjBrYzN5eWlVejRnTUxCYWRBV2F6MnAyelFhY1ZGblN0SE9GSXYtMGpzSnUwYUFDQXZUR0tmdXlTQ1MwdW8?oc=5) |
