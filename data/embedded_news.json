@@ -1,5 +1,19 @@
 [
   {
+    "title": "Tearing Down Defunct Mining Hardware",
+    "source": "Hackaday",
+    "date": "2026-12-18",
+    "url": "https://hackaday.com/2026/12/17/tearing-down-defunct-mining-hardware/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"449\" src=\"https://hackaday.com/wp-content/uploads/2026/12/739771295-b466b01e-3032-4750-8794-61f70d471051_48f6cb-e1797484664722.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Rowan Energy was a startup with an oddball pitch—it would measure the solar output of individual houses, and reward the owners with cryptocurrency in turn. The company is now defunct, <a class=\"read-more\" href=\"https://hackaday.com/2026/12/17/tearing-down-defunct-mining-hardware/\">&#8230;read more</a>"
+  },
+  {
+    "title": "An Automated Wildfire Defense System",
+    "source": "Hackaday",
+    "date": "2026-12-18",
+    "url": "https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Wildfires are a difficult problem for homeowners in certain areas, particularly in the hotter, drier parts of Australia. Often, it&#8217;s desirable to try and defend a home to some degree, <a class=\"read-more\" href=\"https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/\">&#8230;read more</a>"
+  },
+  {
     "title": "A Versatile Keyboard Firmware Written In Rust",
     "source": "Hackaday",
     "date": "2026-12-18",
@@ -7,11 +21,18 @@
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"449\" src=\"https://hackaday.com/wp-content/uploads/2026/12/pando-e1797481707924.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>A keyboard isn&#8217;t too hard to build from the ground up. With that said, there is a certain degree of reinventing the wheel when it comes to things like the firmware. <a class=\"read-more\" href=\"https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/\">&#8230;read more</a>"
   },
   {
-    "title": "Who The F. is Alice?",
-    "source": "Electronics Weekly",
+    "title": "Pixel Pump 2 speeds up small volume PCBA production with compact vacuum pump, SMD magazines, and desktop software",
+    "source": "CNX Software",
     "date": "2026-12-18",
-    "url": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/who-the-f-is-alice-2026-12/",
-    "summary": "<p>The US Congress is apparently very keen to find out the answer to this question. US Commerce Secretary Howard Lutnick says he expects Jensen’s inamorata Alice Huang to be indicted [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/who-the-f-is-alice-2026-12/\">Who The F. is Alice?</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+    "url": "https://www.cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software/",
+    "summary": "<div><img alt=\"Pixel Pump 2\" class=\"attachment-medium size-medium wp-post-image\" height=\"405\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Pixel-Pump-2-720x405.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>The Pixel Pump 2 is an evolution of the original Pixel Pump open-source manual pick-and-place machine introduced in 2022, with a smaller vacuum pump and support for USB-C power and data. It&#8217;s now more than just a vacuum pump to pick and place SMT components, since Robins Tools now also offers modular SMD component magazines to keep parts organized and the Boardfactory companion desktop software allowing users to import all their projects for guidance during the assembly. Pixel Pump 2 pick-and-place machine highlights: Tactile silicone buttons and a multifunction rotary dial RGB ring light integrated into the rotary dial for state indication Supports up to two foot pedals Primary pedal: trigger vacuum Optional secondary pedal: advance to next component in software or trigger advanced functions Vacuum pump system Pen and set of vacuum nozzles covering all common SMD package sizes Heat-resistant and flexible silicone hose connecting the pen and the [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software/\">Pixel Pump 2 speeds up small volume PCBA production with compact vacuum pump, SMD magazines, and desktop software</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "$36 Arduino UNO UWB Shield adds indoor positioning to the UNO Q SBC",
+    "source": "CNX Software",
+    "date": "2026-12-18",
+    "url": "https://www.cnx-software.com/2026/12/18/36-arduino-uno-uwb-shield-adds-indoor-positioning-to-the-uno-q-sbc/",
+    "summary": "<div><img alt=\"Arduino UNO UWB shield\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Arduino-UNO-UWB-shield-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>The Arduino UNO UWB shield adds Ultra-Wideband to the UNO Q board to enable indoor positioning more precisely than with Bluetooth and/or Wi-Fi scanning. Typical applications for UWB include hands-free access, indoor object tracking, anti-theft solutions, and games and interactive builds. The shield is built around the Truesense DCU150 UWB module based on NXP Trimension SR150 chip and featuring three embedded antennas. It plugs directly onto the UNO Q through the standard UNO headers. Arduino UNO UWB shield (ASX00087) specifications: Compatibility &#8211; Arduino UNO Q UWB Module &#8211; Truesense DCU150 UWB Module Based on NXP Trimension SR150 Standard &#8211; IEEE 802.15.4z HRP UWB Frequency Range &#8211; 6.24-8.24 GHz Channels &#8211; 5 and 9 Ranging Modes &#8211; Two-way ranging (TWR) and uplink TDoA (UL-TDoA) Smartphone Ranging &#8211; With UWB-enabled smartphones, over Bluetooth LE Antennas &#8211; 3 embedded PCB antennas (1x transmit, 2x receive) Max Output Power (EIRP) &#8211; 14.1 dBm @ CH9 [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/18/36-arduino-uno-uwb-shield-adds-indoor-positioning-to-the-uno-q-sbc/\">$36 Arduino UNO UWB Shield adds indoor positioning to the UNO Q SBC</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "Mimic Christmas Ornament #3DThursday #3DPrinting",
@@ -56,20 +77,6 @@
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"449\" src=\"https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>There are plenty of ways to get pseudo-random numbers out of your computer. If you want something truly random, though, you probably want to go ahead and rely on some <a class=\"read-more\" href=\"https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/\">&#8230;read more</a>"
   },
   {
-    "title": "A Bluetooth Bridge For Google Stadia Controllers",
-    "source": "Hackaday",
-    "date": "2026-12-17",
-    "url": "https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Google is notorious for bailing on products which aren&#8217;t performing they way they hoped, so the news that they would be shuttering their Stadia game streaming service back in 2023 <a class=\"read-more\" href=\"https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/\">&#8230;read more</a>"
-  },
-  {
-    "title": "WiFi Detector Uses Vintage Analog Dial",
-    "source": "Hackaday",
-    "date": "2026-12-17",
-    "url": "https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"451\" src=\"https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Have you ever wanted to detect the presence of WiFi networks in the area in an old-school, anachronistic way? Then you might like this project from [Evan Howard], [Jordan Chopski], <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/\">&#8230;read more</a>"
-  },
-  {
     "title": "ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5",
     "source": "CNX Software",
     "date": "2026-12-17",
@@ -110,69 +117,6 @@
     "date": "2026-12-17",
     "url": "https://www.embedded.com/cadence-agentic-ai-tools-accelerate-renesas-automotive-design/",
     "summary": "<p>Cadence Design Systems Inc. has released the results of an evaluation conducted by Renesas Electronics Corp. of the Cadence InnoStack, ChipStack, and ViraStack AI Super Agents used by its engineering teams in automotive design. These agentic AI systems automate complex engineering tasks, and are supported by Cadence's domain-specialized AI models for chip and system design. [...]</p>\n<p>The post <a href=\"https://www.embedded.com/cadence-agentic-ai-tools-accelerate-renesas-automotive-design/\">Cadence Agentic AI Tools Accelerate Renesas Automotive Design</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
-  },
-  {
-    "title": "Silanna sampling its FirePower Octane laser-firing chipset for LiDAR",
-    "source": "Electronics Weekly",
-    "date": "2026-12-17",
-    "url": "https://www.electronicsweekly.com/news/products/silanna-sampling-the-firepower-octane-laser-firing-chipset-for-lidar-2026-12/",
-    "summary": "<p>Silanna is sampling its FirePower Octane, a matched laser-firing chipset for high-performance multi-channel LiDAR arrays. It targets time-of-flight ranging systems based on either VCSEL or EEL lasers. The company highlights [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/products/silanna-sampling-the-firepower-octane-laser-firing-chipset-for-lidar-2026-12/\">Silanna sampling its FirePower Octane laser-firing chipset for LiDAR</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Micron to spend $25bn on HBM packaging plant in New York",
-    "source": "Electronics Weekly",
-    "date": "2026-12-17",
-    "url": "https://www.electronicsweekly.com/news/business/micron-to-spend-25bn-on-hbm-packaging-plant-in-new-york-2026-12/",
-    "summary": "<p>Micron plans to invest $25bn to build its first US advanced packaging site for HBM products at Marcy, New York, including packaging R&#38;D and high-volume manufacturing. At full build out, [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/micron-to-spend-25bn-on-hbm-packaging-plant-in-new-york-2026-12/\">Micron to spend $25bn on HBM packaging plant in New York</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Fable: The CEO Who Created Value",
-    "source": "Electronics Weekly",
-    "date": "2026-12-17",
-    "url": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-ceo-who-created-value-2026-12/",
-    "summary": "<p>There was once a tech CEO who, in his 15 year tenure, presided over a rise in the company’s  market cap of over $4.5 trillion. It represented an increase in [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-ceo-who-created-value-2026-12/\">Fable: The CEO Who Created Value</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "DigiKey premieres three-part Aerospace and Exploration video series",
-    "source": "Electronics Weekly",
-    "date": "2026-12-17",
-    "url": "https://www.electronicsweekly.com/news/business/distribution/digikey-premieres-aerospace-and-exploration-video-series-2026-12/",
-    "summary": "<p>DigiKey is releasing a new video series, Aerospace and Exploration, covering the technologies driving developments in aerospace, defence and satellite communications. The series &#8211; which is sponsored by by Qorvo, [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/distribution/digikey-premieres-aerospace-and-exploration-video-series-2026-12/\">DigiKey premieres three-part Aerospace and Exploration video series</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Blue Origin gets New Glenn boost from $10 billion Series A funding",
-    "source": "Electronics Weekly",
-    "date": "2026-12-17",
-    "url": "https://www.electronicsweekly.com/news/business/finance/blue-origin-gets-new-glenn-boost-from-10-billion-series-a-funding-2026-12/",
-    "summary": "<p>Blue Origin&#8217;s first external financing round has raised $10 billion for the Jeff Bezos space company. The series A funding was lead by Coatue and Jeff Bezos himself. There was [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/finance/blue-origin-gets-new-glenn-boost-from-10-billion-series-a-funding-2026-12/\">Blue Origin gets New Glenn boost from $10 billion Series A funding</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Samsung to invest another $100bn in Texas",
-    "source": "Electronics Weekly",
-    "date": "2026-12-17",
-    "url": "https://www.electronicsweekly.com/news/business/samsung-to-invest-another-100bn-in-texas-2026-12/",
-    "summary": "<p>Samsung plans to expand its semiconductor investment in Texas to strengthen its leading-edge chip manufacturing capabilities and add advanced packaging infrastructure in the US. Building on its decision to invest [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/samsung-to-invest-another-100bn-in-texas-2026-12/\">Samsung to invest another $100bn in Texas</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Anthropic, Arm pushing open sourced MHS for hardware agents",
-    "source": "Electronics Weekly",
-    "date": "2026-12-17",
-    "url": "https://www.electronicsweekly.com/news/business/anthropic-arm-standardising-on-mhs-open-source-agents-for-hardware-2026-12/",
-    "summary": "<p>Anthropic, HHMI Janelia Research Campus and Arm aim to make the Model Hardware Standard (MHS) open source so anyone building hardware can connect their devices to AI agents. MHS is [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/anthropic-arm-standardising-on-mhs-open-source-agents-for-hardware-2026-12/\">Anthropic, Arm pushing open sourced MHS for hardware agents</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "JPMorgan, BofA and JBIC to fund two Globalfoundries fabs in New York",
-    "source": "Electronics Weekly",
-    "date": "2026-12-17",
-    "url": "https://www.electronicsweekly.com/news/business/j-p-morgan-bofa-and-jbic-to-fund-two-globalfoundries-fabs-in-new-york-2026-12/",
-    "summary": "<p>Bank of America and JPMorgan will participate in a loan of $21 billion to fund two Globalfoundries fabs in New York, reports the Nikkei. The funding will be shared equally [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/j-p-morgan-bofa-and-jbic-to-fund-two-globalfoundries-fabs-in-new-york-2026-12/\">JPMorgan, BofA and JBIC to fund two Globalfoundries fabs in New York</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Siemens and Globalfoundries hook up to advance eMRAM",
-    "source": "Electronics Weekly",
-    "date": "2026-12-17",
-    "url": "https://www.electronicsweekly.com/news/business/siemens-and-globalfoundries-hook-up-to-advance-emram-2026-12/",
-    "summary": "<p>Siemens and GlobalFoundries (GF) have joined up to advance production-ready test and repair for GF’s eMRAM. The collaboration brings together GF’s process technology and Siemens’ DFT software to support the [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/siemens-and-globalfoundries-hook-up-to-advance-emram-2026-12/\">Siemens and Globalfoundries hook up to advance eMRAM</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
     "title": "Lilygo T-Beam Meshtastic Case #3DThursday #3DPrinting",
@@ -383,20 +327,6 @@
     "date": "2026-12-15",
     "url": "https://www.embedded.com/mikroe-adds-integrated-firmware-trace-tool-to-necto-studio/",
     "summary": "<p>Mikroe has released NECTO Studio 7.5.3, introducing an integrated Trace Tool that brings firmware tracing and logic analysis into its multi-architecture development environment. The feature allows embedded developers to monitor peripheral communication, inspect GPIO activity, measure signal timing, and investigate firmware behavior without connecting an external logic analyzer or additional measurement equipment. The Trace Tool [...]</p>\n<p>The post <a href=\"https://www.embedded.com/mikroe-adds-integrated-firmware-trace-tool-to-necto-studio/\">Mikroe Adds Integrated Firmware Trace Tool to NECTO Studio</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
-  },
-  {
-    "title": "Ronetix OSM v1.2 carrier board with LGA662 socket enables module switching without soldering",
-    "source": "CNX Software",
-    "date": "2026-12-14",
-    "url": "https://www.cnx-software.com/2026/12/14/ronetix-osm-v1-2-carrier-board-with-lga662-socket-enables-module-switching-without-soldering/",
-    "summary": "<div><img alt=\"RNX-OSM-CARRIER v2.0 board\" class=\"attachment-medium size-medium wp-post-image\" height=\"720\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/RNX-OSM-CARRIER-v2.0-board-720x720.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Ronetix RNX-OSM-CARRIER v2.0 is a carrier board for Open Standard Modules (OSM v1.2) in sizes S, M, and L that features an LGA622 socket to easily switch between modules. OSM modules are designed to be soldered on a carrier board, but during development and when testing OSM modules during production, it&#8217;s not always practical to solder modules on a carrier board, especially when evaluating multiple OSM solutions. The Ronetix carrier board fixes that. Ronetix RNX-OSM-CARRIER v2.0 specifications: LGA662 socket for OSM v1.2 modules compatible with sizes S, M, and L. Custom-designed press plate in the lid made to fit a specific module (made from a 3D STEP model) Storage &#8211; MicroSD card slot Display Interfaces &#8211; HDMI, dual-channel LVDS, MIPI-DSI (Raspberry Pi CM4 IO board pinout), RGB display headers Camera Interfaces &#8211; 2x 4-lane MIPI-CSI connectors (Raspberry Pi CM4 IO board pinout) Audio &#8211; PMOD Type 7 (I2S) connector, e.g., [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/14/ronetix-osm-v1-2-carrier-board-with-lga662-socket-enables-module-switching-without-soldering/\">Ronetix OSM v1.2 carrier board with LGA662 socket enables module switching without soldering</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
-  },
-  {
-    "title": "Pironman 5 Ultra – A Raspberry Pi 5 enclosure with built-in UPS, two M.2 PCIe sockets",
-    "source": "CNX Software",
-    "date": "2026-12-14",
-    "url": "https://www.cnx-software.com/2026/12/14/pironman-5-ultra-a-raspberry-pi-5-enclosure-with-built-in-ups-two-m-2-pcie-sockets/",
-    "summary": "<div><img alt=\"Pironman 5 Ultra Raspberry Pi 5 enclosure UPS\" class=\"attachment-medium size-medium wp-post-image\" height=\"601\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Pironman-5-Ultra-Raspberry-Pi-5-enclosure-UPS-720x601.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>When I reviewed the Pironman 5 Pro MAX Raspberry Pi 5 enclosure, I was also sent a PiPower 5 UPS board. While the UPS solution worked, it wasn&#8217;t ideal because the board had to connect to the 40-pin GPIO connector, and both the batteries and UPS board were mounted outside the enclosure instead of inside. SunFounder has now launched a proper Raspberry Pi 5 case with a built-in UPS using a 7.4V/2000 mAh battery. The Pironman 5 Ultra still features two M.2 PCIe sockets for NVMe storage or AI accelerators, three PWM Fans, a small information OLED, built-in speakers, full-size HDMI ports, and more. Pironman 5 Ultra enclosure specifications: Designed for the Raspberry Pi 5 and compatible SBCs Storage Pironman 5 Dual NVMe PiP supporting 2x M.2 2230, 2242, 2260, or 2280 NVMe SSDs at up to PCIe 2.0 x1 speeds due to the switch used; RAID 0/1 support MicroSD [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/14/pironman-5-ultra-a-raspberry-pi-5-enclosure-with-built-in-ups-two-m-2-pcie-sockets/\">Pironman 5 Ultra &#8211; A Raspberry Pi 5 enclosure with built-in UPS, two M.2 PCIe sockets</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "From Code to Compliance: AI Meets MISRA",
