@@ -1,5 +1,33 @@
 [
   {
+    "title": "A Versatile Keyboard Firmware Written In Rust",
+    "source": "Hackaday",
+    "date": "2026-12-18",
+    "url": "https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"449\" src=\"https://hackaday.com/wp-content/uploads/2026/12/pando-e1797481707924.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>A keyboard isn&#8217;t too hard to build from the ground up. With that said, there is a certain degree of reinventing the wheel when it comes to things like the firmware. <a class=\"read-more\" href=\"https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/\">&#8230;read more</a>"
+  },
+  {
+    "title": "Who The F. is Alice?",
+    "source": "Electronics Weekly",
+    "date": "2026-12-18",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/who-the-f-is-alice-2026-12/",
+    "summary": "<p>The US Congress is apparently very keen to find out the answer to this question. US Commerce Secretary Howard Lutnick says he expects Jensen’s inamorata Alice Huang to be indicted [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/who-the-f-is-alice-2026-12/\">Who The F. is Alice?</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Mimic Christmas Ornament #3DThursday #3DPrinting",
+    "source": "Adafruit",
+    "date": "2026-12-18",
+    "url": "https://blog.adafruit.com/2026/12/17/mimic-christmas-ornament-3dthursday-3dprinting/",
+    "summary": "50ShadesOfPLA shares: The perfect Christmas ornament for all dnd players. download the files on: https://makerworld.com/en/models/3755876-mimic-christmas-ornament Every Thursday is #3dthursday here at Adafruit! The DIY 3D printing community has passion and dedication for making solid objects from digital models. Recently, we have noticed electronics projects integrated with 3D printed enclosures, brackets, and sculptures, so each Thursday [&#8230;]"
+  },
+  {
+    "title": "Designer Christmas Tea Light Ornament #3DThursday #3DPrinting",
+    "source": "Adafruit",
+    "date": "2026-12-18",
+    "url": "https://blog.adafruit.com/2026/12/17/designer-christmas-tea-light-ornament-3dthursday-3dprinting/",
+    "summary": "Shared by Maxx Design on Maker World: This designer tealight ornament adds a cozy sparkle to your Christmas decor. Its delicate openwork structure lets the light shine through and cast elegant patterns all around, creating a warm, festive highlight in any holiday setting. Download the files and learn more Every Thursday is #3dthursday here at [&#8230;]"
+  },
+  {
     "title": "ESP32 SDR Breaks Into LTE — Just Beware the FCC",
     "source": "Hackaday",
     "date": "2026-12-17",
@@ -42,13 +70,6 @@
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"451\" src=\"https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Have you ever wanted to detect the presence of WiFi networks in the area in an old-school, anachronistic way? Then you might like this project from [Evan Howard], [Jordan Chopski], <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/\">&#8230;read more</a>"
   },
   {
-    "title": "The Best Paper For Toner Transfer",
-    "source": "Hackaday",
-    "date": "2026-12-17",
-    "url": "https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>We&#8217;ve all no doubt heard of toner transfer as a means to make PCBs, in which an overprinted laser print is heated over a piece of PCB material, causing the <a class=\"read-more\" href=\"https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/\">&#8230;read more</a>"
-  },
-  {
     "title": "ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5",
     "source": "CNX Software",
     "date": "2026-12-17",
@@ -77,11 +98,88 @@
     "summary": "<div><img alt=\"Bluetooth HDT video transfer\" class=\"attachment-medium size-medium wp-post-image\" height=\"464\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Bluetooth-HDT-video-transfer-720x464.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Bluetooth has traditionally been used for audio streaming due to its limited bitrate. However, with Bluetooth HDT (High Data Throughput) introduced in Bluetooth 7.0, it&#8217;s now possible to perform live video streaming thanks to the higher 7.5 Mbps bitrate. At least that&#8217;s what Argenox has demonstrated using their custom multi-protocol Firestorm radio platform and proprietary BlueNox Bluetooth protocol stack, transmitting a 720p30 NASA video encoded with H.264 and including stereo audio over Bluetooth HDT and streaming it &#8220;live&#8221;. The demo consists of a Linux-based Bluetooth HDT transmitter sending local video or an H.264-encoded stream from a camera, and a similar Bluetooth HDT receiver connected to an HDMI monitor. The flows goes as follows: Video file/Camera →Linux Computer→ Argenox BT Radio ~~~ Bluetooth HDT ~~~&#62; Argenox BT Radio → Linux computer →Screen In more detail: Capture &#8211; A Linux SoC with a camera records video and compresses it to a standard [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/17/bluetooth-hdt-live-video-streaming/\">Using Bluetooth HDT for live video streaming</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
+    "title": "Dracula Technologies Introduces LAYER Integration Accelerator",
+    "source": "Embedded.com",
+    "date": "2026-12-17",
+    "url": "https://www.embedded.com/dracula-technologies-introduces-layer-integration-accelerator/",
+    "summary": "<p>Dracula Technologies has introduced the LAYER Integration Accelerator, an engineering service that helps manufacturers evaluate and integrate organic photovoltaics (OPV) into connected products. The offering supports development activities ranging from application characterization and energy-harvesting feasibility studies to OPV sizing, functional prototyping, and experimental validation. The service targets manufacturers developing connected sensors and other low-power devices [...]</p>\n<p>The post <a href=\"https://www.embedded.com/dracula-technologies-introduces-layer-integration-accelerator/\">Dracula Technologies Introduces LAYER Integration Accelerator</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
+  },
+  {
     "title": "Cadence Agentic AI Tools Accelerate Renesas Automotive Design",
     "source": "Embedded.com",
     "date": "2026-12-17",
     "url": "https://www.embedded.com/cadence-agentic-ai-tools-accelerate-renesas-automotive-design/",
     "summary": "<p>Cadence Design Systems Inc. has released the results of an evaluation conducted by Renesas Electronics Corp. of the Cadence InnoStack, ChipStack, and ViraStack AI Super Agents used by its engineering teams in automotive design. These agentic AI systems automate complex engineering tasks, and are supported by Cadence's domain-specialized AI models for chip and system design. [...]</p>\n<p>The post <a href=\"https://www.embedded.com/cadence-agentic-ai-tools-accelerate-renesas-automotive-design/\">Cadence Agentic AI Tools Accelerate Renesas Automotive Design</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
+  },
+  {
+    "title": "Silanna sampling its FirePower Octane laser-firing chipset for LiDAR",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/news/products/silanna-sampling-the-firepower-octane-laser-firing-chipset-for-lidar-2026-12/",
+    "summary": "<p>Silanna is sampling its FirePower Octane, a matched laser-firing chipset for high-performance multi-channel LiDAR arrays. It targets time-of-flight ranging systems based on either VCSEL or EEL lasers. The company highlights [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/products/silanna-sampling-the-firepower-octane-laser-firing-chipset-for-lidar-2026-12/\">Silanna sampling its FirePower Octane laser-firing chipset for LiDAR</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Micron to spend $25bn on HBM packaging plant in New York",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/news/business/micron-to-spend-25bn-on-hbm-packaging-plant-in-new-york-2026-12/",
+    "summary": "<p>Micron plans to invest $25bn to build its first US advanced packaging site for HBM products at Marcy, New York, including packaging R&#38;D and high-volume manufacturing. At full build out, [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/micron-to-spend-25bn-on-hbm-packaging-plant-in-new-york-2026-12/\">Micron to spend $25bn on HBM packaging plant in New York</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Fable: The CEO Who Created Value",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-ceo-who-created-value-2026-12/",
+    "summary": "<p>There was once a tech CEO who, in his 15 year tenure, presided over a rise in the company’s  market cap of over $4.5 trillion. It represented an increase in [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-ceo-who-created-value-2026-12/\">Fable: The CEO Who Created Value</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "DigiKey premieres three-part Aerospace and Exploration video series",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/news/business/distribution/digikey-premieres-aerospace-and-exploration-video-series-2026-12/",
+    "summary": "<p>DigiKey is releasing a new video series, Aerospace and Exploration, covering the technologies driving developments in aerospace, defence and satellite communications. The series &#8211; which is sponsored by by Qorvo, [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/distribution/digikey-premieres-aerospace-and-exploration-video-series-2026-12/\">DigiKey premieres three-part Aerospace and Exploration video series</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Blue Origin gets New Glenn boost from $10 billion Series A funding",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/news/business/finance/blue-origin-gets-new-glenn-boost-from-10-billion-series-a-funding-2026-12/",
+    "summary": "<p>Blue Origin&#8217;s first external financing round has raised $10 billion for the Jeff Bezos space company. The series A funding was lead by Coatue and Jeff Bezos himself. There was [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/finance/blue-origin-gets-new-glenn-boost-from-10-billion-series-a-funding-2026-12/\">Blue Origin gets New Glenn boost from $10 billion Series A funding</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Samsung to invest another $100bn in Texas",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/news/business/samsung-to-invest-another-100bn-in-texas-2026-12/",
+    "summary": "<p>Samsung plans to expand its semiconductor investment in Texas to strengthen its leading-edge chip manufacturing capabilities and add advanced packaging infrastructure in the US. Building on its decision to invest [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/samsung-to-invest-another-100bn-in-texas-2026-12/\">Samsung to invest another $100bn in Texas</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Anthropic, Arm pushing open sourced MHS for hardware agents",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/news/business/anthropic-arm-standardising-on-mhs-open-source-agents-for-hardware-2026-12/",
+    "summary": "<p>Anthropic, HHMI Janelia Research Campus and Arm aim to make the Model Hardware Standard (MHS) open source so anyone building hardware can connect their devices to AI agents. MHS is [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/anthropic-arm-standardising-on-mhs-open-source-agents-for-hardware-2026-12/\">Anthropic, Arm pushing open sourced MHS for hardware agents</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "JPMorgan, BofA and JBIC to fund two Globalfoundries fabs in New York",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/news/business/j-p-morgan-bofa-and-jbic-to-fund-two-globalfoundries-fabs-in-new-york-2026-12/",
+    "summary": "<p>Bank of America and JPMorgan will participate in a loan of $21 billion to fund two Globalfoundries fabs in New York, reports the Nikkei. The funding will be shared equally [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/j-p-morgan-bofa-and-jbic-to-fund-two-globalfoundries-fabs-in-new-york-2026-12/\">JPMorgan, BofA and JBIC to fund two Globalfoundries fabs in New York</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Siemens and Globalfoundries hook up to advance eMRAM",
+    "source": "Electronics Weekly",
+    "date": "2026-12-17",
+    "url": "https://www.electronicsweekly.com/news/business/siemens-and-globalfoundries-hook-up-to-advance-emram-2026-12/",
+    "summary": "<p>Siemens and GlobalFoundries (GF) have joined up to advance production-ready test and repair for GF’s eMRAM. The collaboration brings together GF’s process technology and Siemens’ DFT software to support the [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/siemens-and-globalfoundries-hook-up-to-advance-emram-2026-12/\">Siemens and Globalfoundries hook up to advance eMRAM</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Lilygo T-Beam Meshtastic Case #3DThursday #3DPrinting",
+    "source": "Adafruit",
+    "date": "2026-12-17",
+    "url": "https://blog.adafruit.com/2026/12/17/lilygo-t-beam-meshtastic-case-3dthursday-3dprinting/",
+    "summary": "penzz shares: A Lilygo T-Beam Meshtastic case designed for rugged mounting. Heatset inserts on bottom/back for M3 screws. Bill of materials: M3×4×5 SHSS screws, M3×5×4 round threaded brass heat-insert nuts, M2×2.5×6 SHSS. 0.12mm layer, 2 walls, 15% infill. Rugged alternative to the clean-fit T-Beam Case (12PM) — different use case (fixed mounting vs portable). Rounds [&#8230;]"
   },
   {
     "title": "Bringing a Commodore C64 back to life",
@@ -145,27 +243,6 @@
     "date": "2026-12-17",
     "url": "https://blog.adafruit.com/2026/12/17/open-source-hardware-certifications-for-november-2026/",
     "summary": "Sid Drmay has posted the November roundup of open source hardware certifications at Make:. The Open Source Hardware Association runs a free program that certifies hardware meeting the community definition of open source. The database now lists 3,513 certifications. Greg Steiert&#8217;s NFC Poke Chiptune is a beeping NFC tag built to the size of a [&#8230;]"
-  },
-  {
-    "title": "A $3 ESP32 acting as an AirTag-style tracker",
-    "source": "Adafruit",
-    "date": "2026-12-17",
-    "url": "https://blog.adafruit.com/2026/12/17/a-3-esp32-acting-as-an-airtag-style-tracker/",
-    "summary": "ardchain posted on X about OpenHaystack, an open-source framework that turns an ESP32 into a tracker on Apple&#8217;s Find My network. The firmware broadcasts a Bluetooth Low Energy advertisement that carries a public key. Nearby iPhones receive it and encrypt their own GPS position with that key. They then upload the report to Apple&#8217;s servers. [&#8230;]"
-  },
-  {
-    "title": "LilyGo T3S3 V1 Meshtastic Case #3DThursday #3DPrinting",
-    "source": "Adafruit",
-    "date": "2026-12-17",
-    "url": "https://blog.adafruit.com/2026/12/17/lilygo-t3s3-v1-meshtastic-case-3dthursday-3dprinting-3dthursday-3dprinting/",
-    "summary": "planmarksshares: A LilyGo T3S3 V1 Meshtastic case — specifically for the T3S3 form factor. Hardware: 2× M2 20mm screws. Material: PETG. 0.16mm layer, 2 walls, 10% infill, 1.1h, 1 plate. Covers T3S3, ESP32, LoRa, SMA antenna layout. Third Meshtastic board family in this batch (alongside T-Beam LoRa at 12PM + Heltec V4 at 1PM) — [&#8230;]"
-  },
-  {
-    "title": "Heltec V4 Meshtastic Case – MagSafe + LiPo Battery for Mobile iPhone Use #3DThursday #3DPrinting",
-    "source": "Adafruit",
-    "date": "2026-12-17",
-    "url": "https://blog.adafruit.com/2026/12/17/heltec-v4-meshtastic-case-magsafe-lipo-battery-for-mobile-iphone-use-3dthursday-3dprinting/",
-    "summary": "A compact rugged enclosure for Heltec V4 Meshtastic or Meshcore node — fits on a mobile iPhone. Holds ~3000mAh battery. V2 (Aug 2026) update: added magnet holes for 10mm×2mm magnets for easy removal, improved fit for Heltec V4 (fixed thin battery cable wall), easier button access through case, extrusions on backing for perfect magnet alignment, [&#8230;]"
   },
   {
     "title": "Amphenol Industrial Operations Releases a New AC Charging Adapter UL2252 with Interlock",
@@ -348,12 +425,5 @@
     "date": "2026-12-10",
     "url": "https://www.embedded.com/iso-pas-8800-in-practice-how-dataset-metadata-supports-the-adas-ai-safety-case/",
     "summary": "<p>Dataset insufficiencies can directly cause unwanted behavior observable at the vehicle level, particularly in vehicles equipped with advanced driver assistance systems (ADAS) and automated driving systems. These insufficiencies can be introduced anywhere in the dataset lifecycle but are often detected at the very end of the lifecycle, or worse during operation. Understanding where and how [...]</p>\n<p>The post <a href=\"https://www.embedded.com/iso-pas-8800-in-practice-how-dataset-metadata-supports-the-adas-ai-safety-case/\">ISO/PAS 8800 in Practice: How Dataset Metadata Supports the ADAS AI Safety Case</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
-  },
-  {
-    "title": "Silicon Labs, Antmicro Bring Virtual Hardware Testing to Wireless SoCs",
-    "source": "Embedded.com",
-    "date": "2026-12-10",
-    "url": "https://www.embedded.com/silicon-labs-antmicro-bring-virtual-hardware-testing-to-wireless-socs/",
-    "summary": "<p>Silicon Labs has expanded its virtual hardware capabilities using Antmicro's Renode simulation framework. The open-source simulation and virtual development platform allows developers and AI agents to access virtual Silicon Labs devices for testing and debugging application code, and network testing. \"Developers need to know whether their code works and how their devices work together,\" said [...]</p>\n<p>The post <a href=\"https://www.embedded.com/silicon-labs-antmicro-bring-virtual-hardware-testing-to-wireless-socs/\">Silicon Labs, Antmicro Bring Virtual Hardware Testing to Wireless SoCs</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   }
 ]
