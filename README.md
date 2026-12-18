@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-12-18 20:10 UTC
+Last Updated: 2026-12-18 23:57 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -10,17 +10,18 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-12-18 | Staying in the loop: Measuring human oversight of agent-mediated AI research | OpenAI | [link](https://openai.com/index/human-oversight-of-ai-research) |
 | 2026-12-18 | How we built Intelligent UI in ChatGPT | OpenAI | [link](https://openai.com/index/how-we-built-intelligent-ui) |
 | 2026-12-18 | Introducing GPT-Live-1.2 with full-duplex video | OpenAI | [link](https://openai.com/index/introducing-gpt-live-1-2) |
+| 2026-12-18 | From better models to faster inference with Etched | OpenAI | [link](https://openai.com/index/faster-inference-with-etched) |
 | 2026-12-18 | Market beyond your means | OpenAI | [link](https://openai.com/index/market-beyond-your-means) |
+| 2026-12-18 | Qodo reviews code 1.5x as fast with 50% fewer tokens | OpenAI | [link](https://openai.com/business/customer-stories/qodo) |
 | 2026-12-18 | Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters | Hugging Face | [link](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) |
 | 2026-12-18 | The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level | Hugging Face | [link](https://huggingface.co/blog/qwen4-harness-adapters) |
 | 2026-12-17 | Global post-election report | OpenAI | [link](https://openai.com/index/global-post-election-report) |
 | 2026-12-17 | PerfectTed is making AI everyone’s advantage | OpenAI | [link](https://openai.com/business/customer-stories/perfectted) |
-| 2026-12-17 | Adding segmentation and text-free pointing to vLLM for Molmo 3 | Hugging Face | [link](https://huggingface.co/blog/allenai/molmo3-vllm) |
-| 2026-12-17 | Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch | Hugging Face | [link](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) |
 
 ## Physical AI News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-18 | Boston Dynamics targets 2x speed improvement after Atlas pilot | Robotics Business Review | [link](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/) |
 | 2026-12-16 | Ping-Pong Robot Is a Breakthrough for Humanoids | IEEE Spectrum Robotics | [link](https://spectrum.ieee.org/ping-pong-humanoid-robot) |
 | 2026-12-16 | Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue | Robotics Business Review | [link](https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/) |
 | 2026-12-15 | How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors | IEEE Spectrum Robotics | [link](https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots) |
@@ -30,32 +31,31 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-11-20 | Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces | IEEE Spectrum Robotics | [link](https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor) |
 | 2026-11-17 | Boston Dynamics’ Atlas humanoid lands first non-automotive trial | Robotics Business Review | [link](https://www.therobotreport.com/boston-dynamics-atlas-humanoid-lands-first-non-automotive-trial/) |
 | 2026-11-16 | Can Robots Bring Stroke Surgery to Remote Hospitals? | IEEE Spectrum Robotics | [link](https://spectrum.ieee.org/telesurgery-stroke) |
-| 2026-11-13 | Video Friday: NASA PROMISEs a New Moon Rover | IEEE Spectrum Robotics | [link](https://spectrum.ieee.org/video-friday-moon-rover-promise) |
 
 ## Robotics News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-18 | Boston Dynamics targets 2x speed improvement after Atlas pilot | Robotics Business Review | [link](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/) |
 | 2026-12-17 | Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents | NVIDIA Robotics | [link](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/) |
+| 2026-12-17 | CreateMe wants to use robots to change how we make clothes, starting with T-shirts | Robotics Business Review | [link](https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/) |
+| 2026-12-17 | Intel’s VP of robotics on how physical AI can move from demos to deployments | Robotics Business Review | [link](https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/) |
+| 2026-12-17 | How to win your first customers in robotics | Robotics Business Review | [link](https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/) |
 | 2026-12-16 | Ping-Pong Robot Is a Breakthrough for Humanoids | IEEE Spectrum Robotics | [link](https://spectrum.ieee.org/ping-pong-humanoid-robot) |
 | 2026-12-16 | Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT | Robotics Business Review | [link](https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/) |
 | 2026-12-16 | Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue | Robotics Business Review | [link](https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/) |
 | 2026-12-16 | The best of times, the worst of times: robotics investing in 2026 | Robotics Business Review | [link](https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/) |
 | 2026-12-15 | How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors | IEEE Spectrum Robotics | [link](https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots) |
-| 2026-12-15 | Human delivery drivers are showing Spot the way | Robotics Business Review | [link](https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/) |
-| 2026-12-15 | ABB wants AI developers to put its robots to work | Robotics Business Review | [link](https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/) |
-| 2026-12-15 | From trailer to pallet, Pixmo robots pull double duty at Saddle Creek | Robotics Business Review | [link](https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/) |
-| 2026-12-14 | Meet the robots helping FedEx deliver packages through the holidays | Robotics Business Review | [link](https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/) |
 
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-18 | Which Is Faster, Z80 Or 6502? Answering The Ultimate 1980s Playground Question | Hackaday | [link](https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/) |
 | 2026-12-18 | Flippin’ Awesome 50×9 Display Only Needs 9 Solenoids and a Motor | Hackaday | [link](https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/) |
 | 2026-12-18 | Hackaday Podcast Episode 399: SDRs Aplenty, ESPNow Everywhere, and Random Rants | Hackaday | [link](https://hackaday.com/2026/12/18/hackaday-podcast-episode-399-sdrs-aplenty-espnow-everywhere-and-random-rants/) |
 | 2026-12-18 | This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud | Hackaday | [link](https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/) |
 | 2026-12-18 | Line Follower Uses Reinforcement Learning | Hackaday | [link](https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/) |
 | 2026-12-18 | Fresh Baked Apple Pi Brings Back Hackintosh | Hackaday | [link](https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/) |
 | 2026-12-18 | Tearing Down Defunct Mining Hardware | Hackaday | [link](https://hackaday.com/2026/12/17/tearing-down-defunct-mining-hardware/) |
-| 2026-12-18 | An Automated Wildfire Defense System | Hackaday | [link](https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/) |
 | 2026-12-18 | SpotPear RPi CM0 to PI3B – A Raspberry Pi CM0-based SBC in Raspberry Pi 3B form factor | CNX Software | [link](https://www.cnx-software.com/2026/12/18/spotpear-rpi-cm0-to-pi3b-a-raspberry-pi-cm0-based-sbc-in-raspberry-pi-3b-form-factor/) |
 | 2026-12-18 | M5Stamp Stamp-C6 – A tiny ESP32-C6 USB-C IoT board with 8MB flash, up to 18x GPIO pins, battery support | CNX Software | [link](https://www.cnx-software.com/2026/12/18/m5stamp-stamp-c6-a-tiny-esp32-c6-usb-c-iot-board-with-8mb-flash-up-to-18x-gpio-pins-battery-support/) |
 | 2026-12-18 | Pixel Pump 2 speeds up small volume PCBA production with compact vacuum pump, SMD magazines, and desktop software | CNX Software | [link](https://www.cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software/) |
@@ -77,29 +77,29 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Hugging Face Models
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
+| 2026-12-18 | RobotisSW/basket3-groot-n17 | 0 | 0 | [link](https://huggingface.co/RobotisSW/basket3-groot-n17) |
+| 2026-12-18 | constructelligence/painting-vision-robotics-kit | 48 | 1 | [link](https://huggingface.co/constructelligence/painting-vision-robotics-kit) |
 | 2026-12-18 | jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct | 0 | 0 | [link](https://huggingface.co/jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct) |
 | 2026-12-18 | Guowei-Zou/RoboTwin2-RollJEPA-MINERVA | 0 | 0 | [link](https://huggingface.co/Guowei-Zou/RoboTwin2-RollJEPA-MINERVA) |
 | 2026-12-18 | RobotoDS/gemma-4-E4B-coreai-ios-32k-vision | 0 | 0 | [link](https://huggingface.co/RobotoDS/gemma-4-E4B-coreai-ios-32k-vision) |
 | 2026-12-18 | RobotoDS/gemma-4-E2B-qat-coreai-ios-16k | 0 | 0 | [link](https://huggingface.co/RobotoDS/gemma-4-E2B-qat-coreai-ios-16k) |
-| 2026-12-18 | RobotisSW/basket3-groot-n17 | 0 | 0 | [link](https://huggingface.co/RobotisSW/basket3-groot-n17) |
 | 2026-12-18 | paulpacaud/reki-2b-robotwin-cleanrand | 0 | 0 | [link](https://huggingface.co/paulpacaud/reki-2b-robotwin-cleanrand) |
 | 2026-12-18 | paulpacaud/reki-2b-robotwin-clean | 0 | 0 | [link](https://huggingface.co/paulpacaud/reki-2b-robotwin-clean) |
 | 2026-12-18 | Good-Fellow/NativeRUA-9B-RoboTwin | 27 | 0 | [link](https://huggingface.co/Good-Fellow/NativeRUA-9B-RoboTwin) |
 | 2026-12-18 | nvidia/Alpamayo2-Edge-Robotics | 2752 | 83 | [link](https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics) |
-| 2026-12-18 | TingtingDu/vla-jepa-rlbench16 | 0 | 0 | [link](https://huggingface.co/TingtingDu/vla-jepa-rlbench16) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
-| harvard-edge/cs249r_book | 30567 | Python | 12226.9 | [link](https://github.com/harvard-edge/cs249r_book) |
-| rerun-io/rerun | 12024 | Rust | 4809.7 | [link](https://github.com/rerun-io/rerun) |
-| dimensionalOS/dimos | 4872 | Python | 1948.9 | [link](https://github.com/dimensionalOS/dimos) |
-| NVIDIA/skills | 4513 | Python | 1805.3 | [link](https://github.com/NVIDIA/skills) |
-| copper-project/copper-rs | 1577 | Rust | 630.9 | [link](https://github.com/copper-project/copper-rs) |
+| harvard-edge/cs249r_book | 30568 | Python | 12227.3 | [link](https://github.com/harvard-edge/cs249r_book) |
+| rerun-io/rerun | 12025 | Rust | 4810.1 | [link](https://github.com/rerun-io/rerun) |
+| dimensionalOS/dimos | 4874 | Python | 1949.7 | [link](https://github.com/dimensionalOS/dimos) |
+| NVIDIA/skills | 4514 | Python | 1805.7 | [link](https://github.com/NVIDIA/skills) |
+| copper-project/copper-rs | 1578 | Rust | 631.3 | [link](https://github.com/copper-project/copper-rs) |
 | mosaico-labs/mosaico | 1222 | Python | 488.9 | [link](https://github.com/mosaico-labs/mosaico) |
-| commaai/openpilot | 65774 | Python | 26309.7 | [link](https://github.com/commaai/openpilot) |
-| earthtojake/text-to-cad | 29028 | Python | 11611.3 | [link](https://github.com/earthtojake/text-to-cad) |
-| google-deepmind/mujoco | 19079 | C++ | 7631.7 | [link](https://github.com/google-deepmind/mujoco) |
+| commaai/openpilot | 65831 | Python | 26332.5 | [link](https://github.com/commaai/openpilot) |
+| earthtojake/text-to-cad | 29034 | Python | 11613.7 | [link](https://github.com/earthtojake/text-to-cad) |
+| google-deepmind/mujoco | 19082 | C++ | 7632.9 | [link](https://github.com/google-deepmind/mujoco) |
 | questdb/questdb | 17610 | Java | 7044.1 | [link](https://github.com/questdb/questdb) |
 
 ## Startup Funding
@@ -131,18 +131,7 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-12-16 | Robot brain startup Physical Intelligence raises $2.3 billion at a $32 billion valuation - Forbes Australia | physical ai startup | [link](https://news.google.com/rss/articles/CBMivgFBVV95cUxQX3RVdmdGejlTVWNjZHlUQ1V2T3RsT1ViT2Z5UGJCYVE4NTNIUm85QlNBWk9ncHp6ckpvRjgtaXRzalhDeENJdFpMa0lYcWROXzVrazh6cUstamExRXJiTERnQTVQbmhIcURoejBaOVlVa2xFRTI5Xy0yQ2RsTlhyeDEydklNN3NLOFVleVNmSTVkUUZhdEZIVzFvTG1mR2pJLXBjN0JGS3NxNHJWMUJtR0Z1ODAyNGpoOE81NE5n?oc=5) |
 
 ## Jobs
-| Posted | Title | Company | Location | URL |
-| --- | --- | --- | --- | --- |
-| 2026-12-18 | Warehouse Supervisor | Figure AI | San Jose, CA | [link](https://job-boards.greenhouse.io/figureai/jobs/4729228006) |
-| 2026-12-17 | Mechanical Engineer, Softgoods/Plastics | Figure AI | San Jose, CA | [link](https://job-boards.greenhouse.io/figureai/jobs/4596421006) |
-| 2026-12-16 | AI Electrical Engineer | Figure AI | San Jose, CA | [link](https://job-boards.greenhouse.io/figureai/jobs/4736906006) |
-| 2026-12-16 | Deployment Engineer (Data Collection) | Figure AI | San Jose, CA | [link](https://job-boards.greenhouse.io/figureai/jobs/4696724006) |
-| 2026-12-16 | Developer Productivity Intern [Summer 2027] | Figure AI | San Jose, CA | [link](https://job-boards.greenhouse.io/figureai/jobs/4736955006) |
-| 2026-12-16 | Embedded Software Engineering Intern [Summer 2027] | Figure AI | San Jose, CA | [link](https://job-boards.greenhouse.io/figureai/jobs/4736969006) |
-| 2026-12-16 | Manager, Special Events | Figure AI | San Jose, CA | [link](https://job-boards.greenhouse.io/figureai/jobs/4736820006) |
-| 2026-12-16 | Middleware Intern [Summer 2027] | Figure AI | San Jose, CA | [link](https://job-boards.greenhouse.io/figureai/jobs/4736967006) |
-| 2026-12-16 | Test Automation Intern [Summer 2027] | Figure AI | San Jose, CA | [link](https://job-boards.greenhouse.io/figureai/jobs/4736958006) |
-| 2026-12-16 | Senior Staff Software Engineer, Perception Sensors | Agility Robotics | Remote | [link](https://www.agilityrobotics.com/about/job-post?gh_jid=6236599004) |
+_No items collected yet._
 
 ## Automation
 

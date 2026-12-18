@@ -21,11 +21,25 @@
     "summary": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>"
   },
   {
+    "title": "From better models to faster inference with Etched",
+    "source": "OpenAI",
+    "date": "2026-12-18",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "summary": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>"
+  },
+  {
     "title": "Market beyond your means",
     "source": "OpenAI",
     "date": "2026-12-18",
     "url": "https://openai.com/index/market-beyond-your-means",
     "summary": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>"
+  },
+  {
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "source": "OpenAI",
+    "date": "2026-12-18",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "summary": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>"
   },
   {
     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -112,13 +126,6 @@
     "summary": ""
   },
   {
-    "title": "Dynamic Weird Machine Programming",
-    "source": "OpenAI",
-    "date": "2026-12-15",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>"
-  },
-  {
     "title": "The judgement bubble",
     "source": "OpenAI",
     "date": "2026-12-15",
@@ -126,18 +133,11 @@
     "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>"
   },
   {
-    "title": "AI use is accelerating. So is the gap between companies.",
+    "title": "Dynamic Weird Machine Programming",
     "source": "OpenAI",
     "date": "2026-12-15",
-    "url": "https://openai.com/index/enterprise-ai-in-2027",
-    "summary": "<p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p>"
-  },
-  {
-    "title": "How Meesho lets AI clear low-risk pull requests",
-    "source": "OpenAI",
-    "date": "2026-12-15",
-    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "summary": "<p>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.</p>"
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>"
   },
   {
     "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
