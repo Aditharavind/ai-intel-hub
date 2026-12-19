@@ -1,5 +1,59 @@
 [
   {
+    "model": "fansunqi/RL-9B-RoboTwin-joint7-step100",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/fansunqi/RL-9B-RoboTwin-joint7-step100",
+    "date": "2026-12-19",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "Guowei-Zou/RoboTwin2-RollJEPA-MINERVA",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Guowei-Zou/RoboTwin2-RollJEPA-MINERVA",
+    "date": "2026-12-19",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "cagataydev/microduck-097-robot-mime",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/cagataydev/microduck-097-robot-mime",
+    "date": "2026-12-19",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "Physical-AI-G3-2026-Fall/cup_stacking_policy_runB4_fixed",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Physical-AI-G3-2026-Fall/cup_stacking_policy_runB4_fixed",
+    "date": "2026-12-19",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "CSIRO-PhysicalAI/BenthicSage-Qwen3.5-9B",
+    "downloads": 110,
+    "likes": 0,
+    "url": "https://huggingface.co/CSIRO-PhysicalAI/BenthicSage-Qwen3.5-9B",
+    "date": "2026-12-19",
+    "keyword": "physical ai",
+    "score": 33.1
+  },
+  {
+    "model": "Mayfull/mimicgen-policy-ckpts",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Mayfull/mimicgen-policy-ckpts",
+    "date": "2026-12-19",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
     "model": "RobotisSW/basket3-groot-n17",
     "downloads": 0,
     "likes": 0,
@@ -24,15 +78,6 @@
     "url": "https://huggingface.co/jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct",
     "date": "2026-12-18",
     "keyword": "robotics",
-    "score": 0.1
-  },
-  {
-    "model": "Guowei-Zou/RoboTwin2-RollJEPA-MINERVA",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Guowei-Zou/RoboTwin2-RollJEPA-MINERVA",
-    "date": "2026-12-18",
-    "keyword": "robot",
     "score": 0.1
   },
   {
@@ -207,15 +252,6 @@
     "score": 1.3
   },
   {
-    "model": "Mayfull/mimicgen-policy-ckpts",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Mayfull/mimicgen-policy-ckpts",
-    "date": "2026-12-18",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
     "model": "Autism-Skill-Issue/pi05-lora-scale-dualar5-3cam-60fps-policy-20k",
     "downloads": 0,
     "likes": 0,
@@ -295,33 +331,6 @@
     "date": "2026-12-18",
     "keyword": "policy",
     "score": 1.2
-  },
-  {
-    "model": "Autism-Skill-Issue/pi05-lora-scale-dualar5-3cam-60fps-policy-stage-one-10-30000",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Autism-Skill-Issue/pi05-lora-scale-dualar5-3cam-60fps-policy-stage-one-10-30000",
-    "date": "2026-12-18",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "hqanh308/rotvla-robotwin8-lapa",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/hqanh308/rotvla-robotwin8-lapa",
-    "date": "2026-12-17",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "Symbiosis-Robotics/HUMANO-models",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Symbiosis-Robotics/HUMANO-models",
-    "date": "2026-12-17",
-    "keyword": "robotics",
-    "score": 0.1
   },
   {
     "model": "VladShash/ape_80k_abstractor",
@@ -432,13 +441,13 @@
     "score": 0.1
   },
   {
-    "model": "physical-ai26-toy-blocks/toy-blocks-act-bluelift-20261217",
-    "downloads": 22,
+    "model": "Symbiosis-Robotics/HUMANO-models",
+    "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/physical-ai26-toy-blocks/toy-blocks-act-bluelift-20261217",
+    "url": "https://huggingface.co/Symbiosis-Robotics/HUMANO-models",
     "date": "2026-12-17",
-    "keyword": "physical ai",
-    "score": 6.7
+    "keyword": "robotics",
+    "score": 0.1
   },
   {
     "model": "HIT-Robotics/ur5e_Laura_smolvla_remove_bricks",
@@ -475,15 +484,6 @@
     "date": "2026-12-16",
     "keyword": "embodied",
     "score": 0.3
-  },
-  {
-    "model": "Physical-AI-G3-2026-Fall/cup_stacking_policy_runB2_fixed",
-    "downloads": 28,
-    "likes": 0,
-    "url": "https://huggingface.co/Physical-AI-G3-2026-Fall/cup_stacking_policy_runB2_fixed",
-    "date": "2026-12-16",
-    "keyword": "physical ai",
-    "score": 8.5
   },
   {
     "model": "AR-Ex2/agentic-robotics-group06-Ex2",
