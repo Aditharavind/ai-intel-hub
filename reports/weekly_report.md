@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-19 19:23 UTC
+Generated: 2026-12-19 22:36 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,11 +14,11 @@ Generated: 2026-12-19 19:23 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85212 | 34084.9 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66129 | 26451.7 | [link](https://github.com/commaai/openpilot) |
+| Developer-Y/cs-video-courses | 85213 | 34085.3 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 66176 | 26470.5 | [link](https://github.com/commaai/openpilot) |
 | NaiboWang/EasySpider | 44845 | 17938.1 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31143 | 12457.3 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30565 | 12226.1 | [link](https://github.com/harvard-edge/cs249r_book) |
+| AtsushiSakai/PythonRobotics | 31144 | 12457.7 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30568 | 12227.3 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |

@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-12-19 19:23 UTC
+Last Updated: 2026-12-19 22:36 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,16 +49,16 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-19 | Neural Net Gives Plotter Personalized Penmanship | Hackaday | [link](https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/) |
 | 2026-12-19 | Your First Animatronics | Hackaday | [link](https://hackaday.com/2026/12/19/your-first-animatronics/) |
 | 2026-12-19 | Making an Electron Source for your DIY Electron Microscope | Hackaday | [link](https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/) |
 | 2026-12-19 | WiiDot: Porting the Godot Engine to the Nintendo Wii | Hackaday | [link](https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/) |
 | 2026-12-19 | A Festive Ring Accelerator for the Holidays | Hackaday | [link](https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/) |
 | 2026-12-19 | Trilithon Magi Cluster Is The Adoration of the Raspberry | Hackaday | [link](https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/) |
 | 2026-12-19 | Using Crystallography to See How Light-Sensitive Proteins Work | Hackaday | [link](https://hackaday.com/2026/12/18/using-crystallography-to-see-how-light-sensitive-proteins-work/) |
-| 2026-12-19 | Controlling a Toy Jeep With a Real Car Can Be Educational, If You Let It | Hackaday | [link](https://hackaday.com/2026/12/18/controlling-a-toy-jeep-with-a-real-car-can-be-educational-if-you-let-it/) |
 | 2026-12-19 | LILYGO T-CAN485 C5 – An ESP32-C5 board with CAN Bus, RS485, Ethernet, digital and analog inputs | CNX Software | [link](https://www.cnx-software.com/2026/12/19/lilygo-t-can485-c5-an-esp32-c5-board-with-can-bus-rs485-ethernet-digital-and-analog-inputs/) |
-| 2026-12-19 | Adafruit New Products this Week | Adafruit | [link](https://blog.adafruit.com/2026/12/19/adafruit-new-products-this-week-6/) |
-| 2026-12-19 | Altair 8800 kits went on sale December 19, 1974 | Adafruit | [link](https://blog.adafruit.com/2026/12/19/altair-8800-kits-went-on-sale-december-19-1974/) |
+| 2026-12-19 | Adafruit Weekly Editorial Round-Up: Adafruit Holiday Shipping 2026, CERN releases its KiCad component libraries, & more! | Adafruit | [link](https://blog.adafruit.com/2026/12/19/adafruit-weekly-editorial-round-up-adafruit-holiday-shipping-2026-cern-releases-its-kicad-component-libraries-m-ore/) |
+| 2026-12-19 | Give the Gift that Let’s Them Decide, An Adafruit Gift Certificate | Adafruit | [link](https://blog.adafruit.com/2026/12/19/give-the-gift-that-lets-them-decide-an-adafruit-gift-certificate/) |
 
 ## New Research Papers
 | Published | Title | PDF |
@@ -77,30 +77,30 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Hugging Face Models
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
+| 2026-12-19 | ambitionmagician/drbrentallenjensen-robot-design | 0 | 0 | [link](https://huggingface.co/ambitionmagician/drbrentallenjensen-robot-design) |
+| 2026-12-19 | RobotisSW/basket3-groot-n17 | 0 | 0 | [link](https://huggingface.co/RobotisSW/basket3-groot-n17) |
 | 2026-12-19 | mvdelibas/tr-robot-eklem-ariza-uyarici | 0 | 0 | [link](https://huggingface.co/mvdelibas/tr-robot-eklem-ariza-uyarici) |
 | 2026-12-19 | jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct | 0 | 0 | [link](https://huggingface.co/jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct) |
 | 2026-12-19 | sebastianbrzustowicz/robot-sumo-rl | 0 | 0 | [link](https://huggingface.co/sebastianbrzustowicz/robot-sumo-rl) |
 | 2026-12-19 | stein-robotics/prefix-assembly-languages | 0 | 0 | [link](https://huggingface.co/stein-robotics/prefix-assembly-languages) |
 | 2026-12-19 | anatolicvs/flow-rl-steering-point-robot | 0 | 0 | [link](https://huggingface.co/anatolicvs/flow-rl-steering-point-robot) |
-| 2026-12-19 | RobotisSW/basket3-groot-n17 | 0 | 0 | [link](https://huggingface.co/RobotisSW/basket3-groot-n17) |
 | 2026-12-19 | HUANGYIFEI/RobotDLSS-RT | 0 | 0 | [link](https://huggingface.co/HUANGYIFEI/RobotDLSS-RT) |
 | 2026-12-19 | ycchiu226/rloop-robotarena-agents | 0 | 0 | [link](https://huggingface.co/ycchiu226/rloop-robotarena-agents) |
-| 2026-12-19 | ambitionmagician/drbrentallenjensen-robot-design | 0 | 0 | [link](https://huggingface.co/ambitionmagician/drbrentallenjensen-robot-design) |
 | 2026-12-19 | RoboTwin-PI05/RoboTwin_PI05 | 0 | 0 | [link](https://huggingface.co/RoboTwin-PI05/RoboTwin_PI05) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
-| harvard-edge/cs249r_book | 30565 | Python | 12226.1 | [link](https://github.com/harvard-edge/cs249r_book) |
+| harvard-edge/cs249r_book | 30568 | Python | 12227.3 | [link](https://github.com/harvard-edge/cs249r_book) |
 | dimensionalOS/dimos | 4877 | Python | 1950.9 | [link](https://github.com/dimensionalOS/dimos) |
 | NVIDIA/skills | 4538 | Python | 1815.3 | [link](https://github.com/NVIDIA/skills) |
+| copper-project/copper-rs | 1578 | Rust | 631.3 | [link](https://github.com/copper-project/copper-rs) |
 | mosaico-labs/mosaico | 1224 | Python | 489.7 | [link](https://github.com/mosaico-labs/mosaico) |
-| Developer-Y/cs-video-courses | 85212 |  | 34084.9 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66129 | Python | 26451.7 | [link](https://github.com/commaai/openpilot) |
-| earthtojake/text-to-cad | 29077 | Python | 11630.9 | [link](https://github.com/earthtojake/text-to-cad) |
-| google-deepmind/mujoco | 19102 | C++ | 7640.9 | [link](https://github.com/google-deepmind/mujoco) |
+| Developer-Y/cs-video-courses | 85213 |  | 34085.3 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 66176 | Python | 26470.5 | [link](https://github.com/commaai/openpilot) |
+| earthtojake/text-to-cad | 29082 | Python | 11632.9 | [link](https://github.com/earthtojake/text-to-cad) |
+| google-deepmind/mujoco | 19103 | C++ | 7641.3 | [link](https://github.com/google-deepmind/mujoco) |
 | questdb/questdb | 17611 | Java | 7044.5 | [link](https://github.com/questdb/questdb) |
-| ArduPilot/ardupilot | 16612 | C++ | 6644.9 | [link](https://github.com/ArduPilot/ardupilot) |
 
 ## Startup Funding
 | Date | Company | Round | Amount | Source |
