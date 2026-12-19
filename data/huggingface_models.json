@@ -1,5 +1,41 @@
 [
   {
+    "model": "mvdelibas/tr-robot-eklem-ariza-uyarici",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/mvdelibas/tr-robot-eklem-ariza-uyarici",
+    "date": "2026-12-19",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct",
+    "date": "2026-12-19",
+    "keyword": "robotics",
+    "score": 0.1
+  },
+  {
+    "model": "sebastianbrzustowicz/robot-sumo-rl",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/sebastianbrzustowicz/robot-sumo-rl",
+    "date": "2026-12-19",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "stein-robotics/prefix-assembly-languages",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/stein-robotics/prefix-assembly-languages",
+    "date": "2026-12-19",
+    "keyword": "robotics",
+    "score": 0.1
+  },
+  {
     "model": "anatolicvs/flow-rl-steering-point-robot",
     "downloads": 0,
     "likes": 0,
@@ -72,19 +108,10 @@
     "score": 0.1
   },
   {
-    "model": "cagataydev/microduck-097-robot-mime",
-    "downloads": 10,
-    "likes": 0,
-    "url": "https://huggingface.co/cagataydev/microduck-097-robot-mime",
-    "date": "2026-12-19",
-    "keyword": "robot",
-    "score": 3.1
-  },
-  {
-    "model": "igor69raz/VLA",
+    "model": "LiberalMind/exp-vla",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/igor69raz/VLA",
+    "url": "https://huggingface.co/LiberalMind/exp-vla",
     "date": "2026-12-19",
     "keyword": "vla",
     "score": 0.1
@@ -94,6 +121,24 @@
     "downloads": 0,
     "likes": 0,
     "url": "https://huggingface.co/Gom-sy/so101_vla_n16_etri_noaug_1217_infer",
+    "date": "2026-12-19",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "Gom-sy/so101_vla_n16_etri_realonly_1217noaug_resume",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Gom-sy/so101_vla_n16_etri_realonly_1217noaug_resume",
+    "date": "2026-12-19",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "igor69raz/VLA",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/igor69raz/VLA",
     "date": "2026-12-19",
     "keyword": "vla",
     "score": 0.1
@@ -133,6 +178,15 @@
     "date": "2026-12-19",
     "keyword": "embodied",
     "score": 0.3
+  },
+  {
+    "model": "mws-physical-ai/gr00t-n16-real-synth-checkpoints",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/mws-physical-ai/gr00t-n16-real-synth-checkpoints",
+    "date": "2026-12-19",
+    "keyword": "physical ai",
+    "score": 0.1
   },
   {
     "model": "Physical-AI-G3-2026-Fall/cup_stacking_policy_runB5_fixed",
@@ -176,7 +230,7 @@
     "likes": 0,
     "url": "https://huggingface.co/Physical-AI-G3-2026-Fall/cup_stacking_policy_runB4_fixed",
     "date": "2026-12-19",
-    "keyword": "policy",
+    "keyword": "physical ai",
     "score": 5.2
   },
   {
@@ -189,10 +243,37 @@
     "score": 38.5
   },
   {
-    "model": "utm-newbie-ecm27/ecm27-policy-sub2",
+    "model": "lucazanett/act_wiping_policy_adaptive_01_no_force_c50_v07",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/utm-newbie-ecm27/ecm27-policy-sub2",
+    "url": "https://huggingface.co/lucazanett/act_wiping_policy_adaptive_01_no_force_c50_v07",
+    "date": "2026-12-19",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "lucazanett/act_wiping_policy_bs_low_01_no_force_c50_v07",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/lucazanett/act_wiping_policy_bs_low_01_no_force_c50_v07",
+    "date": "2026-12-19",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "Mayfull/mimicgen-policy-ckpts",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Mayfull/mimicgen-policy-ckpts",
+    "date": "2026-12-19",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "lucazanett/act_wiping_policy_bs_high_01_no_force_c50_v07",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/lucazanett/act_wiping_policy_bs_high_01_no_force_c50_v07",
     "date": "2026-12-19",
     "keyword": "policy",
     "score": 0.1
@@ -202,6 +283,15 @@
     "downloads": 0,
     "likes": 0,
     "url": "https://huggingface.co/SphericalCowww/CubicDoggo_06Z_policy",
+    "date": "2026-12-19",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "utm-newbie-ecm27/ecm27-policy-sub2",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/utm-newbie-ecm27/ecm27-policy-sub2",
     "date": "2026-12-19",
     "keyword": "policy",
     "score": 0.1
@@ -234,15 +324,6 @@
     "score": 0.1
   },
   {
-    "model": "Mayfull/mimicgen-policy-ckpts",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Mayfull/mimicgen-policy-ckpts",
-    "date": "2026-12-19",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
     "model": "Fuhar/policysimplify-qwen-1.5b",
     "downloads": 0,
     "likes": 0,
@@ -259,42 +340,6 @@
     "date": "2026-12-19",
     "keyword": "policy",
     "score": 0.1
-  },
-  {
-    "model": "kobayashi1225/my_policy_record-test_22",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/kobayashi1225/my_policy_record-test_22",
-    "date": "2026-12-19",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "constructelligence/painting-vision-robotics-kit",
-    "downloads": 52,
-    "likes": 1,
-    "url": "https://huggingface.co/constructelligence/painting-vision-robotics-kit",
-    "date": "2026-12-18",
-    "keyword": "robotics",
-    "score": 15.9
-  },
-  {
-    "model": "jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct",
-    "date": "2026-12-18",
-    "keyword": "robotics",
-    "score": 0.1
-  },
-  {
-    "model": "RobotoDS/gemma-4-E4B-coreai-ios-32k-vision",
-    "downloads": 35,
-    "likes": 0,
-    "url": "https://huggingface.co/RobotoDS/gemma-4-E4B-coreai-ios-32k-vision",
-    "date": "2026-12-18",
-    "keyword": "robot",
-    "score": 10.6
   },
   {
     "model": "TingtingDu/vla-jepa-rlbench16",
@@ -342,24 +387,6 @@
     "score": 7.3
   },
   {
-    "model": "devhyun6318/Carrot_VLA",
-    "downloads": 46,
-    "likes": 0,
-    "url": "https://huggingface.co/devhyun6318/Carrot_VLA",
-    "date": "2026-12-18",
-    "keyword": "vla",
-    "score": 13.9
-  },
-  {
-    "model": "BAAI/Tac-vla",
-    "downloads": 140,
-    "likes": 4,
-    "url": "https://huggingface.co/BAAI/Tac-vla",
-    "date": "2026-12-18",
-    "keyword": "vla",
-    "score": 42.9
-  },
-  {
     "model": "wolframko/dota-world-model",
     "downloads": 0,
     "likes": 0,
@@ -405,13 +432,13 @@
     "score": 7.9
   },
   {
-    "model": "Autism-Skill-Issue/pi05-lora-scale-dualar5-3cam-60fps-policy-20k",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Autism-Skill-Issue/pi05-lora-scale-dualar5-3cam-60fps-policy-20k",
+    "model": "constructelligence/painting-vision-robotics-kit",
+    "downloads": 52,
+    "likes": 1,
+    "url": "https://huggingface.co/constructelligence/painting-vision-robotics-kit",
     "date": "2026-12-18",
-    "keyword": "policy",
-    "score": 0.1
+    "keyword": "robotics",
+    "score": 15.9
   },
   {
     "model": "nvidia/Alpamayo2-Edge-Robotics",
@@ -448,15 +475,6 @@
     "date": "2026-12-17",
     "keyword": "physical ai",
     "score": 0.7
-  },
-  {
-    "model": "csingh27/act_physical_ai_1star_so101_pick_place_it2",
-    "downloads": 3,
-    "likes": 0,
-    "url": "https://huggingface.co/csingh27/act_physical_ai_1star_so101_pick_place_it2",
-    "date": "2026-12-17",
-    "keyword": "physical ai",
-    "score": 1.0
   },
   {
     "model": "Symbiosis-Robotics/HUMANO-models",
@@ -547,15 +565,6 @@
     "date": "2026-12-16",
     "keyword": "robotics",
     "score": 0.1
-  },
-  {
-    "model": "jason784450/robotics-vision-language-sandbox",
-    "downloads": 23,
-    "likes": 0,
-    "url": "https://huggingface.co/jason784450/robotics-vision-language-sandbox",
-    "date": "2026-12-16",
-    "keyword": "robotics",
-    "score": 7.0
   },
   {
     "model": "shun1968/roller-kiln-world-model",

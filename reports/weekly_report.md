@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-19 15:14 UTC
+Generated: 2026-12-19 19:23 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,11 +14,11 @@ Generated: 2026-12-19 15:14 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85211 | 34084.5 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66053 | 26421.3 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44846 | 17938.5 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31139 | 12455.7 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30560 | 12224.1 | [link](https://github.com/harvard-edge/cs249r_book) |
+| Developer-Y/cs-video-courses | 85212 | 34084.9 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 66129 | 26451.7 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44845 | 17938.1 | [link](https://github.com/NaiboWang/EasySpider) |
+| AtsushiSakai/PythonRobotics | 31143 | 12457.3 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30565 | 12226.1 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
@@ -27,7 +27,7 @@ Generated: 2026-12-19 15:14 UTC
 | nvidia/Alpamayo2-Edge-Robotics | 3873 | 1178.6 | [link](https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics) |
 | mradermacher/VLAA-Thinker-Qwen2VL-2B-GGUF | 1538 | 461.5 | [link](https://huggingface.co/mradermacher/VLAA-Thinker-Qwen2VL-2B-GGUF) |
 | kenantabak/yolo26s-traffic-sign-navigation-tr | 238 | 71.5 | [link](https://huggingface.co/kenantabak/yolo26s-traffic-sign-navigation-tr) |
-| BAAI/Tac-vla | 140 | 42.9 | [link](https://huggingface.co/BAAI/Tac-vla) |
+| CSIRO-PhysicalAI/BenthicSage-Qwen3.5-9B | 128 | 38.5 | [link](https://huggingface.co/CSIRO-PhysicalAI/BenthicSage-Qwen3.5-9B) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |
