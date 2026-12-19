@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-19 09:41 UTC
+Generated: 2026-12-19 15:14 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,20 +14,20 @@ Generated: 2026-12-19 09:41 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85209 | 34083.7 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 65964 | 26385.7 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44847 | 17938.9 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31137 | 12454.9 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| Developer-Y/cs-video-courses | 85211 | 34084.5 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 66053 | 26421.3 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44846 | 17938.5 | [link](https://github.com/NaiboWang/EasySpider) |
+| AtsushiSakai/PythonRobotics | 31139 | 12455.7 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
 | harvard-edge/cs249r_book | 30560 | 12224.1 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
-| pollen-robotics/microduck-policies | 179194 | 53770.7 | [link](https://huggingface.co/pollen-robotics/microduck-policies) |
-| nvidia/Alpamayo2-Edge-Robotics | 2752 | 842.3 | [link](https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics) |
+| pollen-robotics/microduck-policies | 158253 | 47488.4 | [link](https://huggingface.co/pollen-robotics/microduck-policies) |
+| nvidia/Alpamayo2-Edge-Robotics | 3873 | 1178.6 | [link](https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics) |
 | mradermacher/VLAA-Thinker-Qwen2VL-2B-GGUF | 1538 | 461.5 | [link](https://huggingface.co/mradermacher/VLAA-Thinker-Qwen2VL-2B-GGUF) |
 | kenantabak/yolo26s-traffic-sign-navigation-tr | 238 | 71.5 | [link](https://huggingface.co/kenantabak/yolo26s-traffic-sign-navigation-tr) |
-| CSIRO-PhysicalAI/BenthicSage-Qwen3.5-9B | 110 | 33.1 | [link](https://huggingface.co/CSIRO-PhysicalAI/BenthicSage-Qwen3.5-9B) |
+| BAAI/Tac-vla | 140 | 42.9 | [link](https://huggingface.co/BAAI/Tac-vla) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |
@@ -41,8 +41,8 @@ Generated: 2026-12-19 09:41 UTC
 ## Most Active Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
-| 2026-12-19 | San Francisco Robot Startup Raises $1.5B At $20.6B Valuation - Forbes Middle East | physical ai startup | [link](https://news.google.com/rss/articles/CBMizgFBVV95cUxNbUNXLWl2QVZnZEpSY21VRXRGWVV4WWljSXNXSzhwSVRzYS1QbkpIWmNfZUMtb1FQb2JoQ2w0VF84RFd4Qnp6NzMtUGM1d01hMVZpckdvYnczSkRLSG5yc1hSMlV3MUo2Q2UzSHNQTjJsS24tSTVOQ3A0ZVJDckx0a0RYeE5FZDlfMEhWOElFMnN4TG9XaHBxOC1JcUpHVTZGZmM0QzloRmR4NV9mYXppZ3RXMmVxY0JfZVc4cTZUX1d3eVVrazFaV3BLLVNuUQ?oc=5) |
 | 2026-12-18 | Top 10 physical AI startups of 2026, from Prometheus to Walden Robotics - Tech Funding News | physical ai startup | [link](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM2E3eFpwVHBPV1pzNDZvZ2oya1Z2cG5mTTJhU2M4NWRSNnVrUTB1T3M1LW9tQ0p3RUFYWWtLazJaZ0ZXUlZxLWd4NjNKczYwTzJvRmh0eVN2SVhFQXNNMF80VXZsNWUwbFhLS1pUQWFFQWJvSEluT1FoRnVuRmZmY0d0dEdsRnpKVjB1cWhUOG5uUFdnRUtla3NMZnpXTFpK?oc=5) |
-| 2026-12-18 | AI hits the government buzzsaw, encryption hits its Y2K moment and AI gets physical - SiliconANGLE | physical ai startup | [link](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaS0zMmxqS21NNEFzY2VLZ0ZQbWgtVlVzdkRKcUdBSGxrZE1zYmxjVjFKRDhWZFlmOHdUT2RITUE0LVhYdTE1RTFkajh0S0JYVVdxMHZTcHpaWEdIWjRueDJtUTdyWTRJbG9MMWgycXVwWUNDREpDeWpBOFBWRVdHTnU5dV9UMmh2SElqTktvekQtSmNtdkVFV185cmdKOFpXMWU3a0F0NUROMi1TZWJUQnhnWTVYVVBvYjRz?oc=5) |
 | 2026-12-18 | OPINION: Europe’s industrial expertise could give it an edge in physical AI - EU-Startups | physical ai startup | [link](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQmU4S2xRaGdodGlMU0RDeWxZRW0wZHF1a0QxUHVZbFJWSjFtMUk1WXBGMFRmdmxpNkt0aEs1NUY0QlBGUzNkaDYtTkstVW8zYkh5ZWJlX2pURl85TC1IU25acGxUdVZzcTl0ZUlKQTdEYzZFQWQ0YjhCbWU0YUZIUUxyckRFb0xhbEVkdmRnWXYyZWl4aHZFS2ZYVU1Oa0xXeDdvRzBDU2NvNUhqaW1F?oc=5) |
 | 2026-12-17 | Physical Intelligence reportedly raises $1.5bn at $20.6bn as it launches π1 - The Next Web | physical ai startup | [link](https://news.google.com/rss/articles/CBMiggFBVV95cUxOclpacEFiWHpyOGhrUVZ6VWN4NXNRZnM2bGNPWUtjWXBJNWZhM0sxSnlpd0tFMkxIeklGSmFUSnlxR2tNNGROakhOMVktWmtEUEtjamVYX0FmVEpOQmJLVUVLeVdXY3hvZTJFa1RUWGpYREpGcFV4TXFxUWNEMlI0Qmxn?oc=5) |
+| 2026-12-17 | DeepSeek invests in embodied AI startup Grid Robotics - TechNode | embodied ai startup | [link](https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2hGMEMtTlpvMGFmc3phdzJRT09XX1RJLW0ybXlTOTN5SDRsZnFTd2dWMlU5TEVLTU16UGFJS2lDUUdTY1NFdnY4R1hHLVp4MGNEM3I0Qk1WUWFocmZfcEV1YWV3THA0b0cwZmhMa1VEUllyOGhBYXBPYURTTXNhc0g5ZWJxcFFJMEQ1TG5IWQ?oc=5) |
+| 2026-12-17 | "This thing is not going to Mars": Inside the turmoil at humanoid robotics startup Foundation - Business Insider | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHhiQU1DVndwYWtsQllzSHpVbGhzbFdSSVlHYnNvMFdqSGtVS0VPUUVVWkFRbnR2RkMtN1Y4ekZJeDhRWEpBdVFMbmxxNGtoUkdfdW5WdTN6dXptQWNxSDYyRExfTGFaWEtrYTRlM3NsblBmY24tYWR3cmxUYUFzSkpXSlZEdlVQTkhKLQ?oc=5) |
