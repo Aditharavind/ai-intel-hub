@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-20 17:59 UTC
+Generated: 2026-12-20 21:05 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -15,17 +15,17 @@ Generated: 2026-12-20 17:59 UTC
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
 | Developer-Y/cs-video-courses | 85215 | 34086.1 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66358 | 26543.3 | [link](https://github.com/commaai/openpilot) |
+| commaai/openpilot | 66365 | 26546.1 | [link](https://github.com/commaai/openpilot) |
 | NaiboWang/EasySpider | 44848 | 17939.3 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31153 | 12461.3 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30576 | 12230.5 | [link](https://github.com/harvard-edge/cs249r_book) |
+| AtsushiSakai/PythonRobotics | 31155 | 12462.1 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30580 | 12232.1 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
 | pollen-robotics/microduck-policies | 131118 | 39347.9 | [link](https://huggingface.co/pollen-robotics/microduck-policies) |
 | nvidia/Alpamayo2-Edge-Robotics | 3994 | 1215.1 | [link](https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics) |
-| allenai/RobotDLSS | 634 | 192.3 | [link](https://huggingface.co/allenai/RobotDLSS) |
+| allenai/RobotDLSS | 634 | 192.5 | [link](https://huggingface.co/allenai/RobotDLSS) |
 | kenantabak/yolo26s-traffic-sign-navigation-tr | 270 | 81.1 | [link](https://huggingface.co/kenantabak/yolo26s-traffic-sign-navigation-tr) |
 | ambitionmagician/drbrentallenjensen-robot-design | 116 | 34.9 | [link](https://huggingface.co/ambitionmagician/drbrentallenjensen-robot-design) |
 

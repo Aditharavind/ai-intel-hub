@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-12-20 17:59 UTC
+Last Updated: 2026-12-20 21:05 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,16 +49,16 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-20 | Camera Lens Changes Shape to Adjust Focus | Hackaday | [link](https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/) |
+| 2026-12-20 | A Web Browser From Scratch, In 6000 Lines Of C | Hackaday | [link](https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/) |
 | 2026-12-20 | Color e-ink Pokémon: Gotta Dither ‘Em All! | Hackaday | [link](https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/) |
 | 2026-12-20 | A DVD Player for the Sega Genesis | Hackaday | [link](https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/) |
 | 2026-12-20 | Nothing Jingles Like Bells You Make Yourself | Hackaday | [link](https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/) |
 | 2026-12-20 | Reviving the N-Gage Online Experience | Hackaday | [link](https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/) |
 | 2026-12-20 | Useless Box Finds Its Purpose as Xmas Decor | Hackaday | [link](https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/) |
-| 2026-12-20 | A Private, Self-Hosted 5G Network On Consumer Hardware | Hackaday | [link](https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/) |
 | 2026-12-20 | Laservii M1s review – A 24W blue diode fully enclosed laser engraver with USB camera tested using Lightburn | CNX Software | [link](https://www.cnx-software.com/2026/12/20/laservii-m1s-review-a-24w-blue-diode-fully-enclosed-laser-engraver-with-usb-camera-tested-using-lightburn/) |
+| 2026-12-20 | How Dune’s Arrakis Can Help Us Understand Life on Earth #SciFiSunday | Adafruit | [link](https://blog.adafruit.com/2026/12/20/how-dunes-arrakis-can-help-us-understand-life-on-earth-scifisunday/) |
 | 2026-12-20 | The Python on Microcontrollers Newsletter: subscribe for free | Adafruit | [link](https://blog.adafruit.com/2026/12/20/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-20/) |
-| 2026-12-20 | A wireless smart switch built with an ESP8266 and a relay | Adafruit | [link](https://blog.adafruit.com/2026/12/20/a-wireless-smart-switch-built-with-an-esp8266-and-a-relay/) |
-| 2026-12-20 | The Python on Microcontrollers Newsletter: subscribe for free | Adafruit | [link](https://blog.adafruit.com/2026/12/19/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-19-3/) |
 
 ## New Research Papers
 | Published | Title | PDF |
@@ -78,24 +78,24 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
 | 2026-12-20 | RobotisSW/EmptyPaperTowelCore-GR00T-N1.7-Eval30k-Public-20261220 | 0 | 0 | [link](https://huggingface.co/RobotisSW/EmptyPaperTowelCore-GR00T-N1.7-Eval30k-Public-20261220) |
+| 2026-12-20 | yanshi-robotics/so101-qwen35-9b-action-block-sort-v1-runs | 0 | 0 | [link](https://huggingface.co/yanshi-robotics/so101-qwen35-9b-action-block-sort-v1-runs) |
 | 2026-12-20 | Xylolabs/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin-Tenstorrent-Tensix | 0 | 0 | [link](https://huggingface.co/Xylolabs/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin-Tenstorrent-Tensix) |
 | 2026-12-20 | MSNR-Trading-Robot-V1/ayanokoji-brain | 0 | 0 | [link](https://huggingface.co/MSNR-Trading-Robot-V1/ayanokoji-brain) |
 | 2026-12-20 | ethanCSL/robotwin_handover_block_lerobot_source_10_p04_smolvla_b32 | 0 | 0 | [link](https://huggingface.co/ethanCSL/robotwin_handover_block_lerobot_source_10_p04_smolvla_b32) |
 | 2026-12-20 | ethanCSL/robotwin_handover_block_lerobot_source_and_robotwin_rand_100_smolvla_b32 | 0 | 0 | [link](https://huggingface.co/ethanCSL/robotwin_handover_block_lerobot_source_and_robotwin_rand_100_smolvla_b32) |
 | 2026-12-20 | jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct | 0 | 0 | [link](https://huggingface.co/jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct) |
 | 2026-12-20 | fansunqi/RL-9B-RoboTwin-joint7-step200 | 0 | 0 | [link](https://huggingface.co/fansunqi/RL-9B-RoboTwin-joint7-step200) |
-| 2026-12-20 | allenai/RobotDLSS | 634 | 10 | [link](https://huggingface.co/allenai/RobotDLSS) |
-| 2026-12-20 | Dexverse-CSI/DexJoCo-X_single_XL-VLA_pi05_full | 0 | 0 | [link](https://huggingface.co/Dexverse-CSI/DexJoCo-X_single_XL-VLA_pi05_full) |
-| 2026-12-20 | VladShash/Qwen3-hinted-3ep | 0 | 0 | [link](https://huggingface.co/VladShash/Qwen3-hinted-3ep) |
+| 2026-12-20 | allenai/RobotDLSS | 634 | 11 | [link](https://huggingface.co/allenai/RobotDLSS) |
+| 2026-12-20 | siliconperception/vla | 113 | 0 | [link](https://huggingface.co/siliconperception/vla) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
-| harvard-edge/cs249r_book | 30576 | Python | 12230.5 | [link](https://github.com/harvard-edge/cs249r_book) |
+| harvard-edge/cs249r_book | 30580 | Python | 12232.1 | [link](https://github.com/harvard-edge/cs249r_book) |
 | dimensionalOS/dimos | 4878 | Python | 1951.3 | [link](https://github.com/dimensionalOS/dimos) |
 | copper-project/copper-rs | 1578 | Rust | 631.3 | [link](https://github.com/copper-project/copper-rs) |
-| commaai/openpilot | 66358 | Python | 26543.3 | [link](https://github.com/commaai/openpilot) |
-| google-deepmind/mujoco | 19116 | C++ | 7646.5 | [link](https://github.com/google-deepmind/mujoco) |
+| commaai/openpilot | 66365 | Python | 26546.1 | [link](https://github.com/commaai/openpilot) |
+| google-deepmind/mujoco | 19118 | C++ | 7647.3 | [link](https://github.com/google-deepmind/mujoco) |
 | questdb/questdb | 17612 | Java | 7044.9 | [link](https://github.com/questdb/questdb) |
 | zauberzeug/nicegui | 16415 | Python | 6566.1 | [link](https://github.com/zauberzeug/nicegui) |
 | dora-rs/dora | 4141 | Rust | 1656.5 | [link](https://github.com/dora-rs/dora) |
