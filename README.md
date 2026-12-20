@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-12-20 07:12 UTC
+Last Updated: 2026-12-20 13:51 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,16 +49,16 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-20 | A DVD Player for the Sega Genesis | Hackaday | [link](https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/) |
+| 2026-12-20 | Nothing Jingles Like Bells You Make Yourself | Hackaday | [link](https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/) |
 | 2026-12-20 | Reviving the N-Gage Online Experience | Hackaday | [link](https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/) |
 | 2026-12-20 | Useless Box Finds Its Purpose as Xmas Decor | Hackaday | [link](https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/) |
 | 2026-12-20 | A Private, Self-Hosted 5G Network On Consumer Hardware | Hackaday | [link](https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/) |
+| 2026-12-20 | Laservii M1s review – A 24W blue diode fully enclosed laser engraver with USB camera tested using Lightburn | CNX Software | [link](https://www.cnx-software.com/2026/12/20/laservii-m1s-review-a-24w-blue-diode-fully-enclosed-laser-engraver-with-usb-camera-tested-using-lightburn/) |
 | 2026-12-20 | The Python on Microcontrollers Newsletter: subscribe for free | Adafruit | [link](https://blog.adafruit.com/2026/12/19/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-19-3/) |
 | 2026-12-19 | Neural Net Gives Plotter Personalized Penmanship | Hackaday | [link](https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/) |
 | 2026-12-19 | Your First Animatronics | Hackaday | [link](https://hackaday.com/2026/12/19/your-first-animatronics/) |
-| 2026-12-19 | Making an Electron Source for your DIY Electron Microscope | Hackaday | [link](https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/) |
-| 2026-12-19 | WiiDot: Porting the Godot Engine to the Nintendo Wii | Hackaday | [link](https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/) |
 | 2026-12-19 | LILYGO T-CAN485 C5 – An ESP32-C5 board with CAN Bus, RS485, Ethernet, digital and analog inputs | CNX Software | [link](https://www.cnx-software.com/2026/12/19/lilygo-t-can485-c5-an-esp32-c5-board-with-can-bus-rs485-ethernet-digital-and-analog-inputs/) |
-| 2026-12-19 | Adafruit Weekly Editorial Round-Up: Adafruit Holiday Shipping 2026, CERN releases its KiCad component libraries, & more! | Adafruit | [link](https://blog.adafruit.com/2026/12/19/adafruit-weekly-editorial-round-up-adafruit-holiday-shipping-2026-cern-releases-its-kicad-component-libraries-m-ore/) |
 
 ## New Research Papers
 | Published | Title | PDF |
@@ -77,30 +77,30 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Hugging Face Models
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
-| 2026-12-20 | allenai/RobotDLSS | 590 | 10 | [link](https://huggingface.co/allenai/RobotDLSS) |
-| 2026-12-20 | mws-physical-ai/gr00t-n16-real-synth-checkpoints | 0 | 0 | [link](https://huggingface.co/mws-physical-ai/gr00t-n16-real-synth-checkpoints) |
-| 2026-12-20 | Physical-AI-G3-2026-Fall/cup_stacking_policy_runB1_fixed | 0 | 0 | [link](https://huggingface.co/Physical-AI-G3-2026-Fall/cup_stacking_policy_runB1_fixed) |
-| 2026-12-20 | Physical-AI-G3-2026-Fall/cup_stacking_policy_runB5_fixed_ddim10 | 0 | 0 | [link](https://huggingface.co/Physical-AI-G3-2026-Fall/cup_stacking_policy_runB5_fixed_ddim10) |
-| 2026-12-20 | Mayfull/mimicgen-policy-ckpts | 0 | 0 | [link](https://huggingface.co/Mayfull/mimicgen-policy-ckpts) |
-| 2026-12-20 | junokira/hal-doom-policy | 0 | 0 | [link](https://huggingface.co/junokira/hal-doom-policy) |
-| 2026-12-19 | ambitionmagician/drbrentallenjensen-robot-design | 0 | 0 | [link](https://huggingface.co/ambitionmagician/drbrentallenjensen-robot-design) |
-| 2026-12-19 | RobotisSW/basket3-groot-n17 | 0 | 0 | [link](https://huggingface.co/RobotisSW/basket3-groot-n17) |
-| 2026-12-19 | mvdelibas/tr-robot-eklem-ariza-uyarici | 0 | 0 | [link](https://huggingface.co/mvdelibas/tr-robot-eklem-ariza-uyarici) |
-| 2026-12-19 | jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct | 0 | 0 | [link](https://huggingface.co/jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct) |
+| 2026-12-20 | RobotisSW/EmptyPaperTowelCore-GR00T-N1.7-Eval30k-Public-20261220 | 0 | 0 | [link](https://huggingface.co/RobotisSW/EmptyPaperTowelCore-GR00T-N1.7-Eval30k-Public-20261220) |
+| 2026-12-20 | jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct | 0 | 0 | [link](https://huggingface.co/jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct) |
+| 2026-12-20 | fansunqi/RL-9B-RoboTwin-joint7-step200 | 0 | 0 | [link](https://huggingface.co/fansunqi/RL-9B-RoboTwin-joint7-step200) |
+| 2026-12-20 | allenai/RobotDLSS | 634 | 10 | [link](https://huggingface.co/allenai/RobotDLSS) |
+| 2026-12-20 | VladShash/Qwen3-hinted-3ep | 0 | 0 | [link](https://huggingface.co/VladShash/Qwen3-hinted-3ep) |
+| 2026-12-20 | VladShash/Qwen3-hinted-2ep | 0 | 0 | [link](https://huggingface.co/VladShash/Qwen3-hinted-2ep) |
+| 2026-12-20 | VladShash/Qwen3-unhinted-3ep | 0 | 0 | [link](https://huggingface.co/VladShash/Qwen3-unhinted-3ep) |
+| 2026-12-20 | VladShash/Qwen3-unhinted-2ep | 0 | 0 | [link](https://huggingface.co/VladShash/Qwen3-unhinted-2ep) |
+| 2026-12-20 | VladShash/Qwen3.5-fake-hinted-3ep | 0 | 0 | [link](https://huggingface.co/VladShash/Qwen3.5-fake-hinted-3ep) |
+| 2026-12-20 | VladShash/Qwen3.5-classic | 0 | 0 | [link](https://huggingface.co/VladShash/Qwen3.5-classic) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
-| harvard-edge/cs249r_book | 30571 | Python | 12228.5 | [link](https://github.com/harvard-edge/cs249r_book) |
+| harvard-edge/cs249r_book | 30574 | Python | 12229.7 | [link](https://github.com/harvard-edge/cs249r_book) |
 | dimensionalOS/dimos | 4877 | Python | 1950.9 | [link](https://github.com/dimensionalOS/dimos) |
 | copper-project/copper-rs | 1578 | Rust | 631.3 | [link](https://github.com/copper-project/copper-rs) |
-| commaai/openpilot | 66275 | Python | 26510.1 | [link](https://github.com/commaai/openpilot) |
+| commaai/openpilot | 66347 | Python | 26538.9 | [link](https://github.com/commaai/openpilot) |
+| google-deepmind/mujoco | 19109 | C++ | 7643.7 | [link](https://github.com/google-deepmind/mujoco) |
 | questdb/questdb | 17612 | Java | 7044.9 | [link](https://github.com/questdb/questdb) |
-| dora-rs/dora | 4141 | Rust | 1656.5 | [link](https://github.com/dora-rs/dora) |
-| flashrt-project/FlashRT | 864 | C++ | 345.7 | [link](https://github.com/flashrt-project/FlashRT) |
+| zauberzeug/nicegui | 16416 | Python | 6566.5 | [link](https://github.com/zauberzeug/nicegui) |
+| dora-rs/dora | 4140 | Rust | 1656.1 | [link](https://github.com/dora-rs/dora) |
+| flashrt-project/FlashRT | 865 | C++ | 346.1 | [link](https://github.com/flashrt-project/FlashRT) |
 | sou350121/VLA-Handbook | 823 | HTML | 329.3 | [link](https://github.com/sou350121/VLA-Handbook) |
-| RealXiaoze/humanoid-motion-intelligence | 746 |  | 298.5 | [link](https://github.com/RealXiaoze/humanoid-motion-intelligence) |
-| deeplethe/utopia | 7935 | Rust | 3174.1 | [link](https://github.com/deeplethe/utopia) |
 
 ## Startup Funding
 | Date | Company | Round | Amount | Source |
