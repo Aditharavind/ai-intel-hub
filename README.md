@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-12-20 13:51 UTC
+Last Updated: 2026-12-20 17:59 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,16 +49,16 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-20 | Color e-ink Pokémon: Gotta Dither ‘Em All! | Hackaday | [link](https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/) |
 | 2026-12-20 | A DVD Player for the Sega Genesis | Hackaday | [link](https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/) |
 | 2026-12-20 | Nothing Jingles Like Bells You Make Yourself | Hackaday | [link](https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/) |
 | 2026-12-20 | Reviving the N-Gage Online Experience | Hackaday | [link](https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/) |
 | 2026-12-20 | Useless Box Finds Its Purpose as Xmas Decor | Hackaday | [link](https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/) |
 | 2026-12-20 | A Private, Self-Hosted 5G Network On Consumer Hardware | Hackaday | [link](https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/) |
 | 2026-12-20 | Laservii M1s review – A 24W blue diode fully enclosed laser engraver with USB camera tested using Lightburn | CNX Software | [link](https://www.cnx-software.com/2026/12/20/laservii-m1s-review-a-24w-blue-diode-fully-enclosed-laser-engraver-with-usb-camera-tested-using-lightburn/) |
+| 2026-12-20 | The Python on Microcontrollers Newsletter: subscribe for free | Adafruit | [link](https://blog.adafruit.com/2026/12/20/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-20/) |
+| 2026-12-20 | A wireless smart switch built with an ESP8266 and a relay | Adafruit | [link](https://blog.adafruit.com/2026/12/20/a-wireless-smart-switch-built-with-an-esp8266-and-a-relay/) |
 | 2026-12-20 | The Python on Microcontrollers Newsletter: subscribe for free | Adafruit | [link](https://blog.adafruit.com/2026/12/19/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-19-3/) |
-| 2026-12-19 | Neural Net Gives Plotter Personalized Penmanship | Hackaday | [link](https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/) |
-| 2026-12-19 | Your First Animatronics | Hackaday | [link](https://hackaday.com/2026/12/19/your-first-animatronics/) |
-| 2026-12-19 | LILYGO T-CAN485 C5 – An ESP32-C5 board with CAN Bus, RS485, Ethernet, digital and analog inputs | CNX Software | [link](https://www.cnx-software.com/2026/12/19/lilygo-t-can485-c5-an-esp32-c5-board-with-can-bus-rs485-ethernet-digital-and-analog-inputs/) |
 
 ## New Research Papers
 | Published | Title | PDF |
@@ -78,28 +78,28 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
 | 2026-12-20 | RobotisSW/EmptyPaperTowelCore-GR00T-N1.7-Eval30k-Public-20261220 | 0 | 0 | [link](https://huggingface.co/RobotisSW/EmptyPaperTowelCore-GR00T-N1.7-Eval30k-Public-20261220) |
+| 2026-12-20 | Xylolabs/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin-Tenstorrent-Tensix | 0 | 0 | [link](https://huggingface.co/Xylolabs/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin-Tenstorrent-Tensix) |
+| 2026-12-20 | MSNR-Trading-Robot-V1/ayanokoji-brain | 0 | 0 | [link](https://huggingface.co/MSNR-Trading-Robot-V1/ayanokoji-brain) |
+| 2026-12-20 | ethanCSL/robotwin_handover_block_lerobot_source_10_p04_smolvla_b32 | 0 | 0 | [link](https://huggingface.co/ethanCSL/robotwin_handover_block_lerobot_source_10_p04_smolvla_b32) |
+| 2026-12-20 | ethanCSL/robotwin_handover_block_lerobot_source_and_robotwin_rand_100_smolvla_b32 | 0 | 0 | [link](https://huggingface.co/ethanCSL/robotwin_handover_block_lerobot_source_and_robotwin_rand_100_smolvla_b32) |
 | 2026-12-20 | jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct | 0 | 0 | [link](https://huggingface.co/jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct) |
 | 2026-12-20 | fansunqi/RL-9B-RoboTwin-joint7-step200 | 0 | 0 | [link](https://huggingface.co/fansunqi/RL-9B-RoboTwin-joint7-step200) |
 | 2026-12-20 | allenai/RobotDLSS | 634 | 10 | [link](https://huggingface.co/allenai/RobotDLSS) |
+| 2026-12-20 | Dexverse-CSI/DexJoCo-X_single_XL-VLA_pi05_full | 0 | 0 | [link](https://huggingface.co/Dexverse-CSI/DexJoCo-X_single_XL-VLA_pi05_full) |
 | 2026-12-20 | VladShash/Qwen3-hinted-3ep | 0 | 0 | [link](https://huggingface.co/VladShash/Qwen3-hinted-3ep) |
-| 2026-12-20 | VladShash/Qwen3-hinted-2ep | 0 | 0 | [link](https://huggingface.co/VladShash/Qwen3-hinted-2ep) |
-| 2026-12-20 | VladShash/Qwen3-unhinted-3ep | 0 | 0 | [link](https://huggingface.co/VladShash/Qwen3-unhinted-3ep) |
-| 2026-12-20 | VladShash/Qwen3-unhinted-2ep | 0 | 0 | [link](https://huggingface.co/VladShash/Qwen3-unhinted-2ep) |
-| 2026-12-20 | VladShash/Qwen3.5-fake-hinted-3ep | 0 | 0 | [link](https://huggingface.co/VladShash/Qwen3.5-fake-hinted-3ep) |
-| 2026-12-20 | VladShash/Qwen3.5-classic | 0 | 0 | [link](https://huggingface.co/VladShash/Qwen3.5-classic) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
-| harvard-edge/cs249r_book | 30574 | Python | 12229.7 | [link](https://github.com/harvard-edge/cs249r_book) |
-| dimensionalOS/dimos | 4877 | Python | 1950.9 | [link](https://github.com/dimensionalOS/dimos) |
+| harvard-edge/cs249r_book | 30576 | Python | 12230.5 | [link](https://github.com/harvard-edge/cs249r_book) |
+| dimensionalOS/dimos | 4878 | Python | 1951.3 | [link](https://github.com/dimensionalOS/dimos) |
 | copper-project/copper-rs | 1578 | Rust | 631.3 | [link](https://github.com/copper-project/copper-rs) |
-| commaai/openpilot | 66347 | Python | 26538.9 | [link](https://github.com/commaai/openpilot) |
-| google-deepmind/mujoco | 19109 | C++ | 7643.7 | [link](https://github.com/google-deepmind/mujoco) |
+| commaai/openpilot | 66358 | Python | 26543.3 | [link](https://github.com/commaai/openpilot) |
+| google-deepmind/mujoco | 19116 | C++ | 7646.5 | [link](https://github.com/google-deepmind/mujoco) |
 | questdb/questdb | 17612 | Java | 7044.9 | [link](https://github.com/questdb/questdb) |
-| zauberzeug/nicegui | 16416 | Python | 6566.5 | [link](https://github.com/zauberzeug/nicegui) |
-| dora-rs/dora | 4140 | Rust | 1656.1 | [link](https://github.com/dora-rs/dora) |
-| flashrt-project/FlashRT | 865 | C++ | 346.1 | [link](https://github.com/flashrt-project/FlashRT) |
+| zauberzeug/nicegui | 16415 | Python | 6566.1 | [link](https://github.com/zauberzeug/nicegui) |
+| dora-rs/dora | 4141 | Rust | 1656.5 | [link](https://github.com/dora-rs/dora) |
+| flashrt-project/FlashRT | 866 | C++ | 346.5 | [link](https://github.com/flashrt-project/FlashRT) |
 | sou350121/VLA-Handbook | 823 | HTML | 329.3 | [link](https://github.com/sou350121/VLA-Handbook) |
 
 ## Startup Funding
@@ -119,7 +119,6 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
-| 2026-12-20 | Robot AI Developer Physical Intelligence Raises $1.5B at a $20.6B Valuation - Wowtale | physical ai startup | [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTE12OGhmbTFxS0c3Tjk4b2V0ckpyY3JDalQ5SGoyWUJkcDV4eTBoalN1Zm1faVZaazZPeV9zSzdQaTVhRjlseF81TmhwNTlyX2hGdVZ3?oc=5) |
 | 2026-12-18 | Top 10 physical AI startups of 2026, from Prometheus to Walden Robotics - Tech Funding News | physical ai startup | [link](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM2E3eFpwVHBPV1pzNDZvZ2oya1Z2cG5mTTJhU2M4NWRSNnVrUTB1T3M1LW9tQ0p3RUFYWWtLazJaZ0ZXUlZxLWd4NjNKczYwTzJvRmh0eVN2SVhFQXNNMF80VXZsNWUwbFhLS1pUQWFFQWJvSEluT1FoRnVuRmZmY0d0dEdsRnpKVjB1cWhUOG5uUFdnRUtla3NMZnpXTFpK?oc=5) |
 | 2026-12-18 | OPINION: Europe’s industrial expertise could give it an edge in physical AI - EU-Startups | physical ai startup | [link](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQmU4S2xRaGdodGlMU0RDeWxZRW0wZHF1a0QxUHVZbFJWSjFtMUk1WXBGMFRmdmxpNkt0aEs1NUY0QlBGUzNkaDYtTkstVW8zYkh5ZWJlX2pURl85TC1IU25acGxUdVZzcTl0ZUlKQTdEYzZFQWQ0YjhCbWU0YUZIUUxyckRFb0xhbEVkdmRnWXYyZWl4aHZFS2ZYVU1Oa0xXeDdvRzBDU2NvNUhqaW1F?oc=5) |
 | 2026-12-17 | Physical Intelligence reportedly raises $1.5bn at $20.6bn as it launches π1 - The Next Web | physical ai startup | [link](https://news.google.com/rss/articles/CBMiggFBVV95cUxOclpacEFiWHpyOGhrUVZ6VWN4NXNRZnM2bGNPWUtjWXBJNWZhM0sxSnlpd0tFMkxIeklGSmFUSnlxR2tNNGROakhOMVktWmtEUEtjamVYX0FmVEpOQmJLVUVLeVdXY3hvZTJFa1RUWGpYREpGcFV4TXFxUWNEMlI0Qmxn?oc=5) |
@@ -129,6 +128,7 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-12-16 | Europe’s physical AI ambitions get boost with robotics deal - TechTarget | physical ai startup | [link](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdXhzUU8wNDZlWkhYZUljVzNtQi10eTQyV2xUcVZiLW9aNkNxTUdzbE1IbFVSVUwwdHhIRUEySWktZDRiRHlLdjY1MHJGUTk4YS1HcHdwazhVM1R6MVN2bFA3QjBrYzN5eWlVejRnTUxCYWRBV2F6MnAyelFhY1ZGblN0SE9GSXYtMGpzSnUwYUFDQXZUR0tmdXlTQ1MwdW8?oc=5) |
 | 2026-12-16 | Top BAAI Talent Launches Physical AI Startup Backed by GL Ventures & HSG - 36Kr | physical ai startup | [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KcUJ2ZzRXNy04bHE0Z2tmSnRpNUJOVHFpZ1I2Sk9qSDgyVzFLWWZ4d0FyRDhjSUx4a0tYYzd4dF9Pcm5nUDVQWXhQWGt4Q0wwZTF3?oc=5) |
 | 2026-12-16 | DNP signs MOU with humanoid robot startup ATOM to co-develop physical AI, robot materials, security - digitimes | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMipgFBVV95cUxNckE4VHFPd2RwWXltWkdBeUZwdHJWUVN3UUxkTS1TYWZXX0xzbkloYlBwZ0t5NDBReDM1MzJUdlZRbUxfeUNheUhkZEdOaFdJaGp6RFF1a1dWUnluc3c3ZTBYTmtMZm8zS2ZxX0tMYWF6bWVqMkJhd1dQcVkxTVFGdXVSNlg3b2FiS3BwSGYzQzVKYi12cmpDa0xMUmJSd1hKd19Nb1ln?oc=5) |
+| 2026-12-15 | Will a cuter robot get physical AI into homes faster? - TechCrunch | physical ai startup | [link](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbTVfeFBpMHozSDZVbXhpal9KS3JVb0V6Wi1qbHJrUUxlaU91a2UxV1NCS1FzRURrWUFyRWhNWWM0M29DOVZqTEhVNXM2QTFmdnNjOFJON2lDZkxQN1ZCUlZDR0ZWMlZ4anNucWxpMFlmVm5kRGJ6OTJCYTZPUU1QWklfMXo3WHU5QWtHVWIwdWU?oc=5) |
 
 ## Jobs
 | Posted | Title | Company | Location | URL |
