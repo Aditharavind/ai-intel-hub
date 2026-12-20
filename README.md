@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-12-20 01:29 UTC
+Last Updated: 2026-12-20 07:12 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,16 +49,16 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-20 | Reviving the N-Gage Online Experience | Hackaday | [link](https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/) |
+| 2026-12-20 | Useless Box Finds Its Purpose as Xmas Decor | Hackaday | [link](https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/) |
 | 2026-12-20 | A Private, Self-Hosted 5G Network On Consumer Hardware | Hackaday | [link](https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/) |
+| 2026-12-20 | The Python on Microcontrollers Newsletter: subscribe for free | Adafruit | [link](https://blog.adafruit.com/2026/12/19/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-19-3/) |
 | 2026-12-19 | Neural Net Gives Plotter Personalized Penmanship | Hackaday | [link](https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/) |
 | 2026-12-19 | Your First Animatronics | Hackaday | [link](https://hackaday.com/2026/12/19/your-first-animatronics/) |
 | 2026-12-19 | Making an Electron Source for your DIY Electron Microscope | Hackaday | [link](https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/) |
 | 2026-12-19 | WiiDot: Porting the Godot Engine to the Nintendo Wii | Hackaday | [link](https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/) |
-| 2026-12-19 | A Festive Ring Accelerator for the Holidays | Hackaday | [link](https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/) |
-| 2026-12-19 | Trilithon Magi Cluster Is The Adoration of the Raspberry | Hackaday | [link](https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/) |
 | 2026-12-19 | LILYGO T-CAN485 C5 – An ESP32-C5 board with CAN Bus, RS485, Ethernet, digital and analog inputs | CNX Software | [link](https://www.cnx-software.com/2026/12/19/lilygo-t-can485-c5-an-esp32-c5-board-with-can-bus-rs485-ethernet-digital-and-analog-inputs/) |
 | 2026-12-19 | Adafruit Weekly Editorial Round-Up: Adafruit Holiday Shipping 2026, CERN releases its KiCad component libraries, & more! | Adafruit | [link](https://blog.adafruit.com/2026/12/19/adafruit-weekly-editorial-round-up-adafruit-holiday-shipping-2026-cern-releases-its-kicad-component-libraries-m-ore/) |
-| 2026-12-19 | Give the Gift that Let’s Them Decide, An Adafruit Gift Certificate | Adafruit | [link](https://blog.adafruit.com/2026/12/19/give-the-gift-that-lets-them-decide-an-adafruit-gift-certificate/) |
 
 ## New Research Papers
 | Published | Title | PDF |
@@ -79,28 +79,28 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | --- | --- | --- | --- | --- |
 | 2026-12-20 | allenai/RobotDLSS | 590 | 10 | [link](https://huggingface.co/allenai/RobotDLSS) |
 | 2026-12-20 | mws-physical-ai/gr00t-n16-real-synth-checkpoints | 0 | 0 | [link](https://huggingface.co/mws-physical-ai/gr00t-n16-real-synth-checkpoints) |
-| 2026-12-20 | junokira/hal-doom-policy | 0 | 0 | [link](https://huggingface.co/junokira/hal-doom-policy) |
+| 2026-12-20 | Physical-AI-G3-2026-Fall/cup_stacking_policy_runB1_fixed | 0 | 0 | [link](https://huggingface.co/Physical-AI-G3-2026-Fall/cup_stacking_policy_runB1_fixed) |
+| 2026-12-20 | Physical-AI-G3-2026-Fall/cup_stacking_policy_runB5_fixed_ddim10 | 0 | 0 | [link](https://huggingface.co/Physical-AI-G3-2026-Fall/cup_stacking_policy_runB5_fixed_ddim10) |
 | 2026-12-20 | Mayfull/mimicgen-policy-ckpts | 0 | 0 | [link](https://huggingface.co/Mayfull/mimicgen-policy-ckpts) |
+| 2026-12-20 | junokira/hal-doom-policy | 0 | 0 | [link](https://huggingface.co/junokira/hal-doom-policy) |
 | 2026-12-19 | ambitionmagician/drbrentallenjensen-robot-design | 0 | 0 | [link](https://huggingface.co/ambitionmagician/drbrentallenjensen-robot-design) |
 | 2026-12-19 | RobotisSW/basket3-groot-n17 | 0 | 0 | [link](https://huggingface.co/RobotisSW/basket3-groot-n17) |
 | 2026-12-19 | mvdelibas/tr-robot-eklem-ariza-uyarici | 0 | 0 | [link](https://huggingface.co/mvdelibas/tr-robot-eklem-ariza-uyarici) |
 | 2026-12-19 | jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct | 0 | 0 | [link](https://huggingface.co/jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct) |
-| 2026-12-19 | sebastianbrzustowicz/robot-sumo-rl | 0 | 0 | [link](https://huggingface.co/sebastianbrzustowicz/robot-sumo-rl) |
-| 2026-12-19 | stein-robotics/prefix-assembly-languages | 0 | 0 | [link](https://huggingface.co/stein-robotics/prefix-assembly-languages) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
-| harvard-edge/cs249r_book | 30569 | Python | 12227.7 | [link](https://github.com/harvard-edge/cs249r_book) |
+| harvard-edge/cs249r_book | 30571 | Python | 12228.5 | [link](https://github.com/harvard-edge/cs249r_book) |
 | dimensionalOS/dimos | 4877 | Python | 1950.9 | [link](https://github.com/dimensionalOS/dimos) |
 | copper-project/copper-rs | 1578 | Rust | 631.3 | [link](https://github.com/copper-project/copper-rs) |
-| commaai/openpilot | 66211 | Python | 26484.5 | [link](https://github.com/commaai/openpilot) |
-| questdb/questdb | 17611 | Java | 7044.5 | [link](https://github.com/questdb/questdb) |
+| commaai/openpilot | 66275 | Python | 26510.1 | [link](https://github.com/commaai/openpilot) |
+| questdb/questdb | 17612 | Java | 7044.9 | [link](https://github.com/questdb/questdb) |
+| dora-rs/dora | 4141 | Rust | 1656.5 | [link](https://github.com/dora-rs/dora) |
 | flashrt-project/FlashRT | 864 | C++ | 345.7 | [link](https://github.com/flashrt-project/FlashRT) |
+| sou350121/VLA-Handbook | 823 | HTML | 329.3 | [link](https://github.com/sou350121/VLA-Handbook) |
+| RealXiaoze/humanoid-motion-intelligence | 746 |  | 298.5 | [link](https://github.com/RealXiaoze/humanoid-motion-intelligence) |
 | deeplethe/utopia | 7935 | Rust | 3174.1 | [link](https://github.com/deeplethe/utopia) |
-| General-Sequences/sequence-ai | 249 | Python | 99.7 | [link](https://github.com/General-Sequences/sequence-ai) |
-| NVIDIA/skills | 4541 | Python | 1816.5 | [link](https://github.com/NVIDIA/skills) |
-| mosaico-labs/mosaico | 1224 | Python | 489.7 | [link](https://github.com/mosaico-labs/mosaico) |
 
 ## Startup Funding
 | Date | Company | Round | Amount | Source |
