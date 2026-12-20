@@ -1,5 +1,41 @@
 [
   {
+    "model": "allenai/RobotDLSS",
+    "downloads": 590,
+    "likes": 10,
+    "url": "https://huggingface.co/allenai/RobotDLSS",
+    "date": "2026-12-20",
+    "keyword": "robot",
+    "score": 179.1
+  },
+  {
+    "model": "mws-physical-ai/gr00t-n16-real-synth-checkpoints",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/mws-physical-ai/gr00t-n16-real-synth-checkpoints",
+    "date": "2026-12-20",
+    "keyword": "physical ai",
+    "score": 0.1
+  },
+  {
+    "model": "junokira/hal-doom-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/junokira/hal-doom-policy",
+    "date": "2026-12-20",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "Mayfull/mimicgen-policy-ckpts",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Mayfull/mimicgen-policy-ckpts",
+    "date": "2026-12-20",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
     "model": "ambitionmagician/drbrentallenjensen-robot-design",
     "downloads": 0,
     "likes": 0,
@@ -99,15 +135,6 @@
     "score": 4.0
   },
   {
-    "model": "Guowei-Zou/RoboTwin2-RollJEPA-MINERVA",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Guowei-Zou/RoboTwin2-RollJEPA-MINERVA",
-    "date": "2026-12-19",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
     "model": "siliconperception/vla",
     "downloads": 53,
     "likes": 0,
@@ -117,28 +144,10 @@
     "score": 16.0
   },
   {
-    "model": "LiberalMind/vla-flat",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/LiberalMind/vla-flat",
-    "date": "2026-12-19",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
     "model": "Gom-sy/so101_vla_n16_etri_realonly_1217noaug_resume",
     "downloads": 0,
     "likes": 0,
     "url": "https://huggingface.co/Gom-sy/so101_vla_n16_etri_realonly_1217noaug_resume",
-    "date": "2026-12-19",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
-    "model": "LiberalMind/exp-vla",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/LiberalMind/exp-vla",
     "date": "2026-12-19",
     "keyword": "vla",
     "score": 0.1
@@ -198,15 +207,6 @@
     "score": 0.3
   },
   {
-    "model": "mws-physical-ai/gr00t-n16-real-synth-checkpoints",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/mws-physical-ai/gr00t-n16-real-synth-checkpoints",
-    "date": "2026-12-19",
-    "keyword": "physical ai",
-    "score": 0.1
-  },
-  {
     "model": "Physical-AI-G3-2026-Fall/cup_stacking_policy_runB5_fixed",
     "downloads": 0,
     "likes": 0,
@@ -261,6 +261,15 @@
     "score": 38.5
   },
   {
+    "model": "LiberalMind/policy-flat",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/LiberalMind/policy-flat",
+    "date": "2026-12-19",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
     "model": "lucazanett/act_wiping_policy_adaptive_01_no_force_c50_v07",
     "downloads": 0,
     "likes": 0,
@@ -274,15 +283,6 @@
     "downloads": 0,
     "likes": 0,
     "url": "https://huggingface.co/lucazanett/act_wiping_policy_bs_low_01_no_force_c50_v07",
-    "date": "2026-12-19",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "Mayfull/mimicgen-policy-ckpts",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Mayfull/mimicgen-policy-ckpts",
     "date": "2026-12-19",
     "keyword": "policy",
     "score": 0.1
@@ -342,24 +342,6 @@
     "score": 0.1
   },
   {
-    "model": "Fuhar/policysimplify-qwen-1.5b",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Fuhar/policysimplify-qwen-1.5b",
-    "date": "2026-12-19",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "komokomo7/model_diffusion_policy_sciurus17_4fold1218_D50_500ep_chest_320",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/komokomo7/model_diffusion_policy_sciurus17_4fold1218_D50_500ep_chest_320",
-    "date": "2026-12-19",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
     "model": "TingtingDu/vla-jepa-rlbench16",
     "downloads": 18,
     "likes": 0,
@@ -394,6 +376,24 @@
     "date": "2026-12-18",
     "keyword": "vla",
     "score": 0.1
+  },
+  {
+    "model": "SamerAyyad/VLA_Samer_15.11.2026_300eps_Last_policy_Pi0_v2",
+    "downloads": 24,
+    "likes": 0,
+    "url": "https://huggingface.co/SamerAyyad/VLA_Samer_15.11.2026_300eps_Last_policy_Pi0_v2",
+    "date": "2026-12-18",
+    "keyword": "vla",
+    "score": 7.3
+  },
+  {
+    "model": "devhyun6318/Carrot_VLA",
+    "downloads": 46,
+    "likes": 0,
+    "url": "https://huggingface.co/devhyun6318/Carrot_VLA",
+    "date": "2026-12-18",
+    "keyword": "vla",
+    "score": 13.9
   },
   {
     "model": "mark000071/World_model_ship_traj_pred_Framework",
