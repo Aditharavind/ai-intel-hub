@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-20 21:05 UTC
+Generated: 2026-12-21 00:47 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,11 +14,11 @@ Generated: 2026-12-20 21:05 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85215 | 34086.1 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66365 | 26546.1 | [link](https://github.com/commaai/openpilot) |
+| Developer-Y/cs-video-courses | 85216 | 34086.5 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 66374 | 26549.7 | [link](https://github.com/commaai/openpilot) |
 | NaiboWang/EasySpider | 44848 | 17939.3 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31155 | 12462.1 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30580 | 12232.1 | [link](https://github.com/harvard-edge/cs249r_book) |
+| AtsushiSakai/PythonRobotics | 31156 | 12462.5 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30582 | 12232.9 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
@@ -32,11 +32,11 @@ Generated: 2026-12-20 21:05 UTC
 ## Top Funding Rounds
 | Date | Company | Amount | Source |
 | --- | --- | --- | --- |
-| 2026-12-20 | Physical Intelligence |  | [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTE12OGhmbTFxS0c3Tjk4b2V0ckpyY3JDalQ5SGoyWUJkcDV4eTBoalN1Zm1faVZaazZPeV9zSzdQaTVhRjlseF81TmhwNTlyX2hGdVZ3?oc=5) |
 | 2026-12-18 | Physical Intelligence |  | [link](https://news.google.com/rss/articles/CBMickFVX3lxTE5mc0FBLS1nd29ocW9FcUJ4dlkwVll3T3pNZUEteVZrdWx0X2MtSkUtUTRaVWdUYWNnSDZCRUU5d0VXRGZvTXdDOUwxNHZtdjhLbFhNMmtnQVhmMW9IM3FSV3ZsVDhkU1VONnluc3VhRjd0UQ?oc=5) |
 | 2026-12-18 | Physical Intelligence |  | [link](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdXByN2I2QWVUdHFtVlVrSHJ3VjhfVHBSa1lfUDBOdVRHRURDeXd3akxhdHBfMVEwT3FYS3E4SG45dm5yeG9fVE1CbU9kbWFVWHhVVGdadGVuQTVFWUl5WmttSUVIaGdFUEVWSW5JSnREbFMtb1c3Nzkyb3hWR2p4WUkyRmdiQjhkaVVWM2hFelNoVWRGdENXM1pUQkFFdzd0RTA1SzhOZkJqWGRBMFhQSHp5RUFLZ0FyTTZoQlN0RVdSSVZwNWpoVWN4d2duOUpnRVpINg?oc=5) |
 | 2026-12-18 | Physical Intelligence |  | [link](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNm40aUQ2RnJqeWFlVEVaUFZrNzJXei1PWFlMc0FDQjhTMmhaOFdJel8xeTJ2TnFYWnl4eTJfeDJyQkEzQjNzLS1yenR3aVBkaEFBZjFoOFlVX2JTZXJETUlBQzhlODY4M0p4U1U5dnV2cWVRMEYxdG1XOUZBV002dU1jSk1SMHJJSDQ3WExaNlg0UmpfektmRUV0WkV6TG41dHc3cXNPdnFwY3NfblEtV25LUDZSMEMxVFBERm9VS0JxeElU?oc=5) |
 | 2026-12-17 | Physical Intelligence |  | [link](https://news.google.com/rss/articles/CBMiggFBVV95cUxOclpacEFiWHpyOGhrUVZ6VWN4NXNRZnM2bGNPWUtjWXBJNWZhM0sxSnlpd0tFMkxIeklGSmFUSnlxR2tNNGROakhOMVktWmtEUEtjamVYX0FmVEpOQmJLVUVLeVdXY3hvZTJFa1RUWGpYREpGcFV4TXFxUWNEMlI0Qmxn?oc=5) |
+| 2026-12-17 | Physical Intelligence |  | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxPR3NCTkZHajVHeGYtNTBTeXRVVkstRi1qcWNCMVR1NU1VbkxjSDZPVzh3aTAtNElEdXBiR0h1VG5ITTV2aGo1T1RfbHVCdVF1cm5reUJqOGVHVGp4Y2F4ai1CWDRpRDlkajF5UndoSHFzLWxNSWtyQTNhX245dnM3ZEkyc0V0NGpUUFhDRg?oc=5) |
 
 ## Most Active Companies
 | Date | Signal | Category | Source |
