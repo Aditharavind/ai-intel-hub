@@ -1,13 +1,13 @@
 [
   {
     "repo": "harvard-edge/cs249r_book",
-    "stars": 30582,
+    "stars": 30583,
     "language": "Python",
     "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
     "url": "https://github.com/harvard-edge/cs249r_book",
     "date": "2026-12-21",
     "topic": "embodied-ai",
-    "score": 12232.9
+    "score": 12233.3
   },
   {
     "repo": "dimensionalOS/dimos",
@@ -30,14 +30,34 @@
     "score": 631.7
   },
   {
+    "repo": "Edgenesis/shifu",
+    "stars": 1437,
+    "language": "Go",
+    "description": "Kubernetes-native IoT gateway",
+    "url": "https://github.com/Edgenesis/shifu",
+    "date": "2026-12-21",
+    "topic": "physical-ai",
+    "score": 574.9
+  },
+  {
     "repo": "commaai/openpilot",
-    "stars": 66374,
+    "stars": 66405,
     "language": "Python",
     "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
     "url": "https://github.com/commaai/openpilot",
     "date": "2026-12-21",
     "topic": "robotics",
-    "score": 26549.7
+    "score": 26562.1
+  },
+  {
+    "repo": "earthtojake/text-to-cad",
+    "stars": 29157,
+    "language": "Python",
+    "description": "Design physical products with AI",
+    "url": "https://github.com/earthtojake/text-to-cad",
+    "date": "2026-12-21",
+    "topic": "robotics",
+    "score": 11662.9
   },
   {
     "repo": "questdb/questdb",
@@ -50,24 +70,84 @@
     "score": 7044.9
   },
   {
+    "repo": "dora-rs/dora",
+    "stars": 4141,
+    "language": "Rust",
+    "description": "DORA (Dataflow-Oriented Robotic Architecture) is middleware designed to streamline and simplify the creation of AI-based robotic applications. It offers low latency, composable, and distributed dataflow capabilities. Applications are modeled as directed graphs, also referred to as pipelines.",
+    "url": "https://github.com/dora-rs/dora",
+    "date": "2026-12-21",
+    "topic": "embodied-ai",
+    "score": 1656.5
+  },
+  {
+    "repo": "baidu-baige/LoongForge",
+    "stars": 1153,
+    "language": "Python",
+    "description": "A high-performance framework for training LLMs, VLMs, diffusion, and embodied models on NVIDIA GPUs and Kunlun XPUs.  Supports  Pi0.5, GR00T-N1.7, FastWAM, Cosmos3, DreamZero, DeepSeek-V4,  GLM-5.3, Kimi-K3 and more.",
+    "url": "https://github.com/baidu-baige/LoongForge",
+    "date": "2026-12-21",
+    "topic": "vla",
+    "score": 461.3
+  },
+  {
     "repo": "flashrt-project/FlashRT",
-    "stars": 866,
+    "stars": 867,
     "language": "C++",
     "description": "FlashRT is a high-performance realtime inference engine for small-batch, latency-sensitive AI workloads. The flagship integration is production VLA control for Pi0, Pi0.5, GROOT N1.6, and Pi0-FAST. Also support llm e.g, qwen3.6-27B",
     "url": "https://github.com/flashrt-project/FlashRT",
     "date": "2026-12-21",
     "topic": "vla",
-    "score": 346.5
+    "score": 346.9
+  },
+  {
+    "repo": "sou350121/VLA-Handbook",
+    "stars": 824,
+    "language": "HTML",
+    "description": "本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。  不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战",
+    "url": "https://github.com/sou350121/VLA-Handbook",
+    "date": "2026-12-21",
+    "topic": "robot-learning",
+    "score": 329.7
+  },
+  {
+    "repo": "syswonder/robonix",
+    "stars": 442,
+    "language": "Rust",
+    "description": "The Agentic Operating System for Robots",
+    "url": "https://github.com/syswonder/robonix",
+    "date": "2026-12-21",
+    "topic": "vla",
+    "score": 176.9
+  },
+  {
+    "repo": "vllm-project/vllm-omni",
+    "stars": 8438,
+    "language": "Python",
+    "description": "A framework for efficient model inference with omni-modality models",
+    "url": "https://github.com/vllm-project/vllm-omni",
+    "date": "2026-12-21",
+    "topic": "world-model",
+    "score": 3375.3
   },
   {
     "repo": "deeplethe/utopia",
-    "stars": 7939,
+    "stars": 7942,
     "language": "Rust",
     "description": "World's first open-source enterprise world model.",
     "url": "https://github.com/deeplethe/utopia",
     "date": "2026-12-21",
     "topic": "world-model",
-    "score": 3175.7
+    "score": 3176.9
+  },
+  {
+    "repo": "softmata/horus",
+    "stars": 456,
+    "language": "Rust",
+    "description": "Fastest Robotics Runtime System.  If phones have Android, robots deserve HORUS.",
+    "url": "https://github.com/softmata/horus",
+    "date": "2026-12-21",
+    "topic": "humanoid",
+    "score": 182.5
   },
   {
     "repo": "ROBOTIS-GIT/ai_worker",
@@ -80,14 +160,34 @@
     "score": 84.5
   },
   {
+    "repo": "arpitg1304/robotics-agent-skills",
+    "stars": 481,
+    "language": "Python",
+    "description": "Agent skills that make AI coding assistants write production-grade robotics software: ROS 2/ROS 1, perception, testing, bringup, security, LeRobot, imitation and reinforcement learning, MuJoCo and Isaac Sim. Plus a harness that verifies robot code in simulation. For Claude Code, Cursor, Copilot and any SKILL.md agent.",
+    "url": "https://github.com/arpitg1304/robotics-agent-skills",
+    "date": "2026-12-21",
+    "topic": "lerobot",
+    "score": 192.5
+  },
+  {
+    "repo": "Hebbian-Robotics/rua",
+    "stars": 185,
+    "language": "Rust",
+    "description": "Hebbian Robot-Use Agents (RUA)",
+    "url": "https://github.com/Hebbian-Robotics/rua",
+    "date": "2026-12-21",
+    "topic": "lerobot",
+    "score": 74.1
+  },
+  {
     "repo": "google-deepmind/mujoco",
-    "stars": 19119,
+    "stars": 19128,
     "language": "C++",
     "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
     "url": "https://github.com/google-deepmind/mujoco",
     "date": "2026-12-20",
     "topic": "robotics",
-    "score": 7647.7
+    "score": 7651.3
   },
   {
     "repo": "zauberzeug/nicegui",
@@ -98,26 +198,6 @@
     "date": "2026-12-20",
     "topic": "robotics",
     "score": 6566.1
-  },
-  {
-    "repo": "dora-rs/dora",
-    "stars": 4141,
-    "language": "Rust",
-    "description": "DORA (Dataflow-Oriented Robotic Architecture) is middleware designed to streamline and simplify the creation of AI-based robotic applications. It offers low latency, composable, and distributed dataflow capabilities. Applications are modeled as directed graphs, also referred to as pipelines.",
-    "url": "https://github.com/dora-rs/dora",
-    "date": "2026-12-20",
-    "topic": "embodied-ai",
-    "score": 1656.5
-  },
-  {
-    "repo": "sou350121/VLA-Handbook",
-    "stars": 823,
-    "language": "HTML",
-    "description": "本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。  不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战",
-    "url": "https://github.com/sou350121/VLA-Handbook",
-    "date": "2026-12-20",
-    "topic": "robot-learning",
-    "score": 329.3
   },
   {
     "repo": "RealXiaoze/humanoid-motion-intelligence",
@@ -131,13 +211,13 @@
   },
   {
     "repo": "DAGroup-PKU/PyRUA-Lean",
-    "stars": 564,
+    "stars": 567,
     "language": "Python",
     "description": "Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success but 65% Fewer Tokens",
     "url": "https://github.com/DAGroup-PKU/PyRUA-Lean",
     "date": "2026-12-20",
     "topic": "vla",
-    "score": 225.7
+    "score": 226.9
   },
   {
     "repo": "luohongk/Embodied-AI-Daily",
@@ -148,26 +228,6 @@
     "date": "2026-12-20",
     "topic": "vla",
     "score": 211.3
-  },
-  {
-    "repo": "syswonder/robonix",
-    "stars": 440,
-    "language": "Rust",
-    "description": "The Agentic Operating System for Robots",
-    "url": "https://github.com/syswonder/robonix",
-    "date": "2026-12-20",
-    "topic": "vla",
-    "score": 176.1
-  },
-  {
-    "repo": "vllm-project/vllm-omni",
-    "stars": 8431,
-    "language": "Python",
-    "description": "A framework for efficient model inference with omni-modality models",
-    "url": "https://github.com/vllm-project/vllm-omni",
-    "date": "2026-12-20",
-    "topic": "world-model",
-    "score": 3372.5
   },
   {
     "repo": "NVlabs/LongLive",
@@ -181,23 +241,23 @@
   },
   {
     "repo": "isaac-sim/IsaacLab",
-    "stars": 8916,
+    "stars": 8921,
     "language": "Python",
     "description": "Unified framework for robot learning with multi-physics/renderer support",
     "url": "https://github.com/isaac-sim/IsaacLab",
     "date": "2026-12-20",
     "topic": "robot-learning",
-    "score": 3566.5
+    "score": 3568.5
   },
   {
     "repo": "roboninecom/SO-ARM102",
-    "stars": 452,
+    "stars": 453,
     "language": "Python",
     "description": "An open-source SO-ARM102 robot arm, successor to SO-ARM100 and SO-ARM101. LeRobot-compatible leader-follower kit for teleoperation and imitation learning, with improved rigidity, parallel gripper, STEP/STL files and BOM.",
     "url": "https://github.com/roboninecom/SO-ARM102",
     "date": "2026-12-20",
     "topic": "lerobot",
-    "score": 180.9
+    "score": 181.3
   },
   {
     "repo": "General-Sequences/sequence-ai",
@@ -210,74 +270,54 @@
     "score": 99.7
   },
   {
-    "repo": "Hebbian-Robotics/rua",
-    "stars": 183,
-    "language": "Rust",
-    "description": "Hebbian Robot-Use Agents (RUA)",
-    "url": "https://github.com/Hebbian-Robotics/rua",
-    "date": "2026-12-20",
-    "topic": "lerobot",
-    "score": 73.3
-  },
-  {
     "repo": "NVIDIA/skills",
-    "stars": 4564,
+    "stars": 4566,
     "language": "Python",
     "description": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
     "url": "https://github.com/NVIDIA/skills",
     "date": "2026-12-19",
     "topic": "physical-ai",
-    "score": 1825.7
+    "score": 1826.5
   },
   {
     "repo": "mosaico-labs/mosaico",
-    "stars": 1231,
+    "stars": 1232,
     "language": "Python",
     "description": "Mosaico - The Data Platform for Physical AI",
     "url": "https://github.com/mosaico-labs/mosaico",
     "date": "2026-12-19",
     "topic": "physical-ai",
-    "score": 492.5
+    "score": 492.9
   },
   {
     "repo": "Developer-Y/cs-video-courses",
-    "stars": 85216,
+    "stars": 85215,
     "language": "",
     "description": "List of Computer Science courses with video lectures.",
     "url": "https://github.com/Developer-Y/cs-video-courses",
     "date": "2026-12-19",
     "topic": "robotics",
-    "score": 34086.5
-  },
-  {
-    "repo": "earthtojake/text-to-cad",
-    "stars": 29147,
-    "language": "Python",
-    "description": "Design physical products with AI",
-    "url": "https://github.com/earthtojake/text-to-cad",
-    "date": "2026-12-19",
-    "topic": "robotics",
-    "score": 11658.9
+    "score": 34086.1
   },
   {
     "repo": "ArduPilot/ardupilot",
-    "stars": 16613,
+    "stars": 16616,
     "language": "C++",
     "description": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
     "url": "https://github.com/ArduPilot/ardupilot",
     "date": "2026-12-19",
     "topic": "robotics",
-    "score": 6645.3
+    "score": 6646.5
   },
   {
     "repo": "RLinf/RLinf",
-    "stars": 5828,
+    "stars": 5832,
     "language": "Python",
     "description": "RLinf: Reinforcement Learning Infrastructure for Embodied and Agentic AI",
     "url": "https://github.com/RLinf/RLinf",
     "date": "2026-12-19",
     "topic": "embodied-ai",
-    "score": 2331.3
+    "score": 2332.9
   },
   {
     "repo": "LambdaHumanoid/openlambda",
@@ -291,23 +331,23 @@
   },
   {
     "repo": "zju3dv/INTACT-JEPA",
-    "stars": 1411,
+    "stars": 1422,
     "language": "Python",
     "description": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models.",
     "url": "https://github.com/zju3dv/INTACT-JEPA",
     "date": "2026-12-19",
     "topic": "robot-learning",
-    "score": 564.5
+    "score": 568.9
   },
   {
     "repo": "Hebbian-Robotics/hflow",
-    "stars": 321,
+    "stars": 322,
     "language": "Python",
     "description": "SDK for robotics teams to verify the quality of their data used for AI model training.",
     "url": "https://github.com/Hebbian-Robotics/hflow",
     "date": "2026-12-19",
     "topic": "lerobot",
-    "score": 128.5
+    "score": 128.9
   },
   {
     "repo": "rerun-io/rerun",
@@ -318,16 +358,6 @@
     "date": "2026-12-18",
     "topic": "physical-ai",
     "score": 4811.7
-  },
-  {
-    "repo": "baidu-baige/LoongForge",
-    "stars": 1152,
-    "language": "Python",
-    "description": "A high-performance framework for training LLMs, VLMs, diffusion, and embodied models on NVIDIA GPUs and Kunlun XPUs.  Supports  Pi0.5, GR00T-N1.7, FastWAM, Cosmos3, DreamZero, DeepSeek-V4,  GLM-5.3, Kimi-K3 and more.",
-    "url": "https://github.com/baidu-baige/LoongForge",
-    "date": "2026-12-18",
-    "topic": "vla",
-    "score": 460.9
   },
   {
     "repo": "LMD0311/Awesome-World-Model",
@@ -351,13 +381,13 @@
   },
   {
     "repo": "OpenHUTB/hutb",
-    "stars": 856,
+    "stars": 857,
     "language": "C++",
     "description": "人机模拟器（Human-vehicle Simulator）",
     "url": "https://github.com/OpenHUTB/hutb",
     "date": "2026-12-18",
     "topic": "humanoid",
-    "score": 342.5
+    "score": 342.9
   },
   {
     "repo": "rokbenko/roboglot",
@@ -371,23 +401,13 @@
   },
   {
     "repo": "huggingface/datasets",
-    "stars": 22267,
+    "stars": 22269,
     "language": "Python",
     "description": "🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools",
     "url": "https://github.com/huggingface/datasets",
     "date": "2026-12-17",
     "topic": "robotics",
-    "score": 8906.9
-  },
-  {
-    "repo": "arpitg1304/robotics-agent-skills",
-    "stars": 480,
-    "language": "Python",
-    "description": "Agent skills that make AI coding assistants write production-grade robotics software: ROS 2/ROS 1, perception, testing, bringup, security, LeRobot, imitation and reinforcement learning, MuJoCo and Isaac Sim. Plus a harness that verifies robot code in simulation. For Claude Code, Cursor, Copilot and any SKILL.md agent.",
-    "url": "https://github.com/arpitg1304/robotics-agent-skills",
-    "date": "2026-12-17",
-    "topic": "lerobot",
-    "score": 192.1
+    "score": 8907.7
   },
   {
     "repo": "black-forest-labs/flux-action",
@@ -410,16 +430,6 @@
     "score": 3.3
   },
   {
-    "repo": "Edgenesis/shifu",
-    "stars": 1437,
-    "language": "Go",
-    "description": "Kubernetes-native IoT gateway",
-    "url": "https://github.com/Edgenesis/shifu",
-    "date": "2026-12-16",
-    "topic": "physical-ai",
-    "score": 574.9
-  },
-  {
     "repo": "leofan90/Awesome-World-Models",
     "stars": 2076,
     "language": "Python",
@@ -431,13 +441,13 @@
   },
   {
     "repo": "AgentExams/OlympicBench",
-    "stars": 198,
+    "stars": 203,
     "language": "TypeScript",
     "description": "OlympicBench: Can Agents Win Olympic Events? 19 MuJoCo events for a Unitree G1 humanoid, scored against human world records.",
     "url": "https://github.com/AgentExams/OlympicBench",
     "date": "2026-12-16",
     "topic": "humanoid",
-    "score": 79.3
+    "score": 81.3
   },
   {
     "repo": "NVlabs/alpasim",
@@ -451,33 +461,33 @@
   },
   {
     "repo": "datawhalechina/every-embodied",
-    "stars": 4809,
+    "stars": 4810,
     "language": "Jupyter Notebook",
     "description": "仅需Python基础，从0构建自己的具身智能机器人；从0逐步构建VLA/OpenVLA/SmolVLA/Pi0， 深入理解具身智能",
     "url": "https://github.com/datawhalechina/every-embodied",
     "date": "2026-12-15",
     "topic": "embodied-ai",
-    "score": 1923.7
+    "score": 1924.1
   },
   {
     "repo": "inspatio/InSpatio-R2S2R",
-    "stars": 350,
+    "stars": 351,
     "language": "Python",
     "description": "An open-source Real-to-Sim-to-Real system for robot manipulation, from workcell reconstruction and simulated demonstrations to real-robot deployment.",
     "url": "https://github.com/inspatio/InSpatio-R2S2R",
     "date": "2026-12-15",
     "topic": "lerobot",
-    "score": 140.1
+    "score": 140.5
   },
   {
     "repo": "AtsushiSakai/PythonRobotics",
-    "stars": 31156,
+    "stars": 31158,
     "language": "Python",
     "description": "Python sample codes and textbook for robotics algorithms.",
     "url": "https://github.com/AtsushiSakai/PythonRobotics",
     "date": "2026-12-14",
     "topic": "robotics",
-    "score": 12462.5
+    "score": 12463.3
   },
   {
     "repo": "unrealcv/unrealcv",
@@ -491,13 +501,13 @@
   },
   {
     "repo": "BeingBeyond/Being-H",
-    "stars": 1160,
+    "stars": 1161,
     "language": "Python",
     "description": "Being-H is BeingBeyond's family of human-centric embodied foundation models.",
     "url": "https://github.com/BeingBeyond/Being-H",
     "date": "2026-12-14",
     "topic": "lerobot",
-    "score": 464.1
+    "score": 464.5
   },
   {
     "repo": "OpenDCAI/OpenWorldLib",
@@ -510,24 +520,14 @@
     "score": 358.9
   },
   {
-    "repo": "softmata/horus",
-    "stars": 456,
-    "language": "Rust",
-    "description": "Fastest Robotics Runtime System.  If phones have Android, robots deserve HORUS.",
-    "url": "https://github.com/softmata/horus",
-    "date": "2026-12-14",
-    "topic": "humanoid",
-    "score": 182.5
-  },
-  {
     "repo": "ARISE-Initiative/robosuite",
-    "stars": 2761,
+    "stars": 2763,
     "language": "Python",
     "description": "robosuite: A Modular Simulation Framework and Benchmark for Robot Learning",
     "url": "https://github.com/ARISE-Initiative/robosuite",
     "date": "2026-12-14",
     "topic": "robot-learning",
-    "score": 1104.5
+    "score": 1105.3
   },
   {
     "repo": "worldbench/awesome-vla-for-ad",
@@ -551,13 +551,13 @@
   },
   {
     "repo": "DLR-RM/stable-baselines3",
-    "stars": 14141,
+    "stars": 14142,
     "language": "Python",
     "description": "PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms. ",
     "url": "https://github.com/DLR-RM/stable-baselines3",
     "date": "2026-12-11",
     "topic": "robotics",
-    "score": 5656.5
+    "score": 5656.9
   },
   {
     "repo": "huangjunsen0406/py-xiaozhi",
@@ -571,13 +571,13 @@
   },
   {
     "repo": "knightnemo/Awesome-World-Models",
-    "stars": 3570,
+    "stars": 3571,
     "language": "",
     "description": "A Curated List of Awesome Works in World Modeling, Aiming to Serve as a One-stop Resource for Researchers, Practitioners, and Enthusiasts Interested in World Modeling.",
     "url": "https://github.com/knightnemo/Awesome-World-Models",
     "date": "2026-12-11",
     "topic": "embodied-ai",
-    "score": 1428.1
+    "score": 1428.5
   },
   {
     "repo": "NaiboWang/EasySpider",
@@ -651,13 +651,13 @@
   },
   {
     "repo": "Octoday-Hub/Embodied-AI",
-    "stars": 3362,
+    "stars": 3366,
     "language": "",
     "description": "「Octoday Hub 星期八具身智能生态社区」聚合论文、项目、课程、工具、数据集、招聘等资源，连接全球开发者、研究者与产业伙伴。",
     "url": "https://github.com/Octoday-Hub/Embodied-AI",
     "date": "2026-12-07",
     "topic": "robot-learning",
-    "score": 1344.9
+    "score": 1346.5
   },
   {
     "repo": "eust-w/opengeniemaster",
@@ -681,23 +681,23 @@
   },
   {
     "repo": "robocasa/robocasa",
-    "stars": 1923,
+    "stars": 1924,
     "language": "Python",
     "description": "RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots",
     "url": "https://github.com/robocasa/robocasa",
     "date": "2026-12-03",
     "topic": "robot-learning",
-    "score": 769.3
+    "score": 769.7
   },
   {
     "repo": "sailab-ai/NablaMimic",
-    "stars": 258,
+    "stars": 259,
     "language": "Shell",
     "description": "Ultra-Efficient Humanoid Control with Differentiable Simulation.",
     "url": "https://github.com/sailab-ai/NablaMimic",
     "date": "2026-12-02",
     "topic": "humanoid",
-    "score": 103.3
+    "score": 103.7
   },
   {
     "repo": "leggedrobotics/foothold-prediction-model",
@@ -771,13 +771,13 @@
   },
   {
     "repo": "Tencent-Hunyuan/HunyuanWorld-Voyager",
-    "stars": 1627,
+    "stars": 1629,
     "language": "Python",
     "description": "Voyager is an interactive RGBD video generation model conditioned on camera input, and supports real-time 3D reconstruction.",
     "url": "https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager",
     "date": "2026-11-25",
     "topic": "world-model",
-    "score": 650.9
+    "score": 651.7
   },
   {
     "repo": "Tencent-Hunyuan/HunyuanWorld-Mirror",
@@ -811,12 +811,12 @@
   },
   {
     "repo": "PhyAgentOS/PhyAgentOS-core",
-    "stars": 3197,
+    "stars": 3212,
     "language": "Python",
     "description": "PhyAgentOS is a Recursive Self-Improving (RSI)  physical agent operating system that enables agents to recursively self-improve through agentic workflows.",
     "url": "https://github.com/PhyAgentOS/PhyAgentOS-core",
     "date": "2026-11-22",
     "topic": "embodied-ai",
-    "score": 1278.9
+    "score": 1284.9
   }
 ]
