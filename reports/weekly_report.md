@@ -1,33 +1,33 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-22 04:27 UTC
+Generated: 2026-12-22 12:12 UTC
 
 ## Top Papers
 | Published | Title | PDF |
 | --- | --- | --- |
-| 2026-12-20 | AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3 | [link](https://arxiv.org/pdf/2612.33114v1) |
-| 2026-12-20 | ScenePress: Fast, Low-Cost, Simulation-Ready Indoor Worlds from Lightweight LLMs | [link](https://arxiv.org/pdf/2612.33100v1) |
-| 2026-12-20 | Become a MindReadAR: Improving Shared Mental Models during AR-HRC through Epistemically Informed AR Guidance | [link](https://arxiv.org/pdf/2612.33090v1) |
-| 2026-12-20 | EvUBody: Resolving Kinematic Ambiguity in Event-Assisted Joint Upper-Body and Hand Reconstruction | [link](https://arxiv.org/pdf/2612.33069v1) |
-| 2026-12-20 | CLEAR: Combining Scene Changes and Action Trajectories for Robot Control | [link](https://arxiv.org/pdf/2612.33052v1) |
+| 2026-12-21 | Atlas: Persistent Spatial Memory for Map-Grounded World Generation | [link](https://arxiv.org/pdf/2612.35528v1) |
+| 2026-12-21 | TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models | [link](https://arxiv.org/pdf/2612.35525v1) |
+| 2026-12-21 | States Before Pixels: Large-scale Text-to-Video Generation in Representation Space | [link](https://arxiv.org/pdf/2612.35523v1) |
+| 2026-12-21 | Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots | [link](https://arxiv.org/pdf/2612.35514v1) |
+| 2026-12-21 | Driving-LRM: 4D Large Reconstruction Model for Driving Scenes | [link](https://arxiv.org/pdf/2612.35513v1) |
 
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85228 | 34091.3 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66486 | 26594.5 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44851 | 17940.5 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31165 | 12466.1 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30589 | 12235.7 | [link](https://github.com/harvard-edge/cs249r_book) |
+| Developer-Y/cs-video-courses | 85226 | 34090.5 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 66506 | 26602.5 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44856 | 17942.5 | [link](https://github.com/NaiboWang/EasySpider) |
+| AtsushiSakai/PythonRobotics | 31170 | 12468.1 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30588 | 12235.3 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
-| pollen-robotics/microduck-policies | 107762 | 32340.9 | [link](https://huggingface.co/pollen-robotics/microduck-policies) |
-| MYJ-World/myj-assistant-models | 880 | 264.1 | [link](https://huggingface.co/MYJ-World/myj-assistant-models) |
-| kenantabak/yolo26s-traffic-sign-navigation-tr | 228 | 68.5 | [link](https://huggingface.co/kenantabak/yolo26s-traffic-sign-navigation-tr) |
-| siliconperception/vla | 177 | 53.2 | [link](https://huggingface.co/siliconperception/vla) |
-| tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin | 90 | 27.1 | [link](https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin) |
+| pollen-robotics/microduck-policies | 77451 | 23247.6 | [link](https://huggingface.co/pollen-robotics/microduck-policies) |
+| MYJ-World/myj-assistant-models | 925 | 277.6 | [link](https://huggingface.co/MYJ-World/myj-assistant-models) |
+| tsinghua-sigs-robot-lab/VeriLoop-E2 | 745 | 235.8 | [link](https://huggingface.co/tsinghua-sigs-robot-lab/VeriLoop-E2) |
+| yanshi-robotics/so101-qwen35-9b-action-block-sort-v1 | 471 | 141.4 | [link](https://huggingface.co/yanshi-robotics/so101-qwen35-9b-action-block-sort-v1) |
+| mradermacher/stackexchange_robotics-GGUF | 381 | 114.4 | [link](https://huggingface.co/mradermacher/stackexchange_robotics-GGUF) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |
@@ -42,7 +42,7 @@ Generated: 2026-12-22 04:27 UTC
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
 | 2026-12-22 | Overnight, GPT-Ada broke through the most expensive moat in embodied AI. - 深潮TechFlow | embodied ai startup | [link](https://news.google.com/rss/articles/CBMifkFVX3lxTFBXRjNVU2FBdUI2N2hFV2s4aTBfWnpNbk5VMG9jdDJmNm5VME1fSTBpeDA5SnNNcklfdFFrSU9aNU4xclVMQV8wZzhIYXF6cXJnSGNfTjlnU2pqUkZnVWdMXzNBQjJNQjlMY3dGRll3WTlVRHlWTEJnOTJfVUo2QQ?oc=5) |
+| 2026-12-22 | Taiwanese AI startup Graphen shows humanoid robots at New York AI summit - Bushwick Daily | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeHJZeGwzcTluTGRqclZHNXUtcUVyWGRJdWg1bzAzY2JmQU1NeWNvQUY5bml4dWgtcUhkYUVBSC1iOU1oMGRBT29oNVFBTTM3dXZMMFA1c3dJMUlITFN2R1dOTnVFODBISUY0cm9OQk5jYXFzZDUwdzdDQUw1Zy1oaldjQnRfZk5kSlljeXJhMk9oX3dIWDljZU1ETDN0aHFEdUtkZlRXdw?oc=5) |
 | 2026-12-18 | Top 10 physical AI startups of 2026, from Prometheus to Walden Robotics - Tech Funding News | physical ai startup | [link](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM2E3eFpwVHBPV1pzNDZvZ2oya1Z2cG5mTTJhU2M4NWRSNnVrUTB1T3M1LW9tQ0p3RUFYWWtLazJaZ0ZXUlZxLWd4NjNKczYwTzJvRmh0eVN2SVhFQXNNMF80VXZsNWUwbFhLS1pUQWFFQWJvSEluT1FoRnVuRmZmY0d0dEdsRnpKVjB1cWhUOG5uUFdnRUtla3NMZnpXTFpK?oc=5) |
 | 2026-12-18 | OPINION: Europe’s industrial expertise could give it an edge in physical AI - EU-Startups | physical ai startup | [link](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQmU4S2xRaGdodGlMU0RDeWxZRW0wZHF1a0QxUHVZbFJWSjFtMUk1WXBGMFRmdmxpNkt0aEs1NUY0QlBGUzNkaDYtTkstVW8zYkh5ZWJlX2pURl85TC1IU25acGxUdVZzcTl0ZUlKQTdEYzZFQWQ0YjhCbWU0YUZIUUxyckRFb0xhbEVkdmRnWXYyZWl4aHZFS2ZYVU1Oa0xXeDdvRzBDU2NvNUhqaW1F?oc=5) |
 | 2026-12-17 | Physical Intelligence reportedly raises $1.5bn at $20.6bn as it launches π1 - The Next Web | physical ai startup | [link](https://news.google.com/rss/articles/CBMiggFBVV95cUxOclpacEFiWHpyOGhrUVZ6VWN4NXNRZnM2bGNPWUtjWXBJNWZhM0sxSnlpd0tFMkxIeklGSmFUSnlxR2tNNGROakhOMVktWmtEUEtjamVYX0FmVEpOQmJLVUVLeVdXY3hvZTJFa1RUWGpYREpGcFV4TXFxUWNEMlI0Qmxn?oc=5) |
-| 2026-12-17 | 'This thing is not going to Mars': Inside the chaos at a billion-dollar robotics startup - Business Insider | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHhiQU1DVndwYWtsQllzSHpVbGhzbFdSSVlHYnNvMFdqSGtVS0VPUUVVWkFRbnR2RkMtN1Y4ekZJeDhRWEpBdVFMbmxxNGtoUkdfdW5WdTN6dXptQWNxSDYyRExfTGFaWEtrYTRlM3NsblBmY24tYWR3cmxUYUFzSkpXSlZEdlVQTkhKLQ?oc=5) |
