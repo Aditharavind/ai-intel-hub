@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-12-22 19:41 UTC
+Last Updated: 2026-12-22 23:59 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,13 +49,13 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-22 | Tomy Tutor Transfer: a Bitbanged Serial Port in TMS9995 Assembly | Hackaday | [link](https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/) |
 | 2026-12-22 | I Cast A Very Small Lightning Bolt | Hackaday | [link](https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/) |
 | 2026-12-22 | The (Fictional) Invention of the Cell Phone | Hackaday | [link](https://hackaday.com/2026/12/22/the-fictional-invention-of-the-cell-phone/) |
 | 2026-12-22 | 3D Printing a Proper Train | Hackaday | [link](https://hackaday.com/2026/12/22/3d-printing-a-proper-train/) |
 | 2026-12-22 | The NES Was Almost A Home Gambling System | Hackaday | [link](https://hackaday.com/2026/12/22/the-nes-was-almost-a-home-gambling-system/) |
 | 2026-12-22 | Making a 100 year old Airplane with 21st Century Technology | Hackaday | [link](https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/) |
 | 2026-12-22 | Bicycle Provides Power for Thresher | Hackaday | [link](https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/) |
-| 2026-12-22 | Used Motor Oil Is not an Ideal Fuel, But It Works | Hackaday | [link](https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works/) |
 | 2026-12-22 | System76 Meerkat Core Linux mini PC gets Intel Core 3 304 Wildcat Lake processor, dual 2.5GbE, and WiFi 7 | CNX Software | [link](https://www.cnx-software.com/2026/12/22/system76-meerkat-core-linux-mini-pc-gets-intel-core-3-304-wildcat-lake-processor-dual-2-5gbe-and-wifi-7/) |
 | 2026-12-22 | When 2 cores are faster than 4: LLM decoding on Raspberry Pi 5 | CNX Software | [link](https://www.cnx-software.com/2026/12/22/when-2-cores-are-faster-than-4-llm-decoding-on-raspberry-pi-5/) |
 | 2026-12-22 | SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding) | CNX Software | [link](https://www.cnx-software.com/2026/12/22/snowx-snowpod-a-desktop-metal-3d-printer-with-a-200w-fiber-laser-and-30%ce%bcm-layer-thickness/) |
@@ -77,8 +77,8 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Hugging Face Models
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
+| 2026-12-22 | hf-intelligence-index/robot-policy-r55fa851f | 0 | 0 | [link](https://huggingface.co/hf-intelligence-index/robot-policy-r55fa851f) |
 | 2026-12-22 | roboticslaburjc/cav_followlane_benchmark | 0 | 0 | [link](https://huggingface.co/roboticslaburjc/cav_followlane_benchmark) |
-| 2026-12-22 | hf-intelligence-index/robot-policy-rdc56921c | 0 | 0 | [link](https://huggingface.co/hf-intelligence-index/robot-policy-rdc56921c) |
 | 2026-12-22 | jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct | 0 | 0 | [link](https://huggingface.co/jrvr16f84/onb-robotics-copilot-qwen2.5-1.5b-instruct) |
 | 2026-12-22 | pollen-robotics/pose_landmarker_lite_noseg | 0 | 0 | [link](https://huggingface.co/pollen-robotics/pose_landmarker_lite_noseg) |
 | 2026-12-22 | pollen-robotics/gesture_recognizer_mediapipe | 0 | 0 | [link](https://huggingface.co/pollen-robotics/gesture_recognizer_mediapipe) |
@@ -91,22 +91,21 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
-| harvard-edge/cs249r_book | 30590 | Python | 12236.1 | [link](https://github.com/harvard-edge/cs249r_book) |
-| rerun-io/rerun | 12036 | Rust | 4814.5 | [link](https://github.com/rerun-io/rerun) |
+| harvard-edge/cs249r_book | 30592 | Python | 12236.9 | [link](https://github.com/harvard-edge/cs249r_book) |
+| rerun-io/rerun | 12038 | Rust | 4815.3 | [link](https://github.com/rerun-io/rerun) |
 | dimensionalOS/dimos | 4887 | Python | 1954.9 | [link](https://github.com/dimensionalOS/dimos) |
 | copper-project/copper-rs | 1579 | Rust | 631.7 | [link](https://github.com/copper-project/copper-rs) |
 | mosaico-labs/mosaico | 1235 | Python | 494.1 | [link](https://github.com/mosaico-labs/mosaico) |
-| commaai/openpilot | 66544 | Python | 26617.7 | [link](https://github.com/commaai/openpilot) |
-| google-deepmind/mujoco | 19174 | C++ | 7669.7 | [link](https://github.com/google-deepmind/mujoco) |
+| robocurve/inspect-robots | 809 | Python | 323.7 | [link](https://github.com/robocurve/inspect-robots) |
+| commaai/openpilot | 66564 | Python | 26625.7 | [link](https://github.com/commaai/openpilot) |
+| google-deepmind/mujoco | 19179 | C++ | 7671.7 | [link](https://github.com/google-deepmind/mujoco) |
 | questdb/questdb | 17610 | Java | 7044.1 | [link](https://github.com/questdb/questdb) |
-| ArduPilot/ardupilot | 16625 | C++ | 6650.1 | [link](https://github.com/ArduPilot/ardupilot) |
-| zauberzeug/nicegui | 16418 | Python | 6567.3 | [link](https://github.com/zauberzeug/nicegui) |
+| ArduPilot/ardupilot | 16626 | C++ | 6650.5 | [link](https://github.com/ArduPilot/ardupilot) |
 
 ## Startup Funding
 | Date | Company | Round | Amount | Source |
 | --- | --- | --- | --- | --- |
 | 2026-12-21 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHFBS1FTVUFMOV8wZnhLWmh0akVMbjFiNTJhbUgyMG03ZDRoaUpVRW8tWFVVR3hSc3BudnM3SkxGbmExOGRIMnRWUVltMVN0ZkIxdmFsTEVkX25BLUt2R1BvWGdac1pZc3U5bUhuQjRlRWxuMTl5V0JFdlRzOUppNGc1ekFFMGJRZ3VuV1lZb3JwNGpUalFhWWpwZ1BkclR5a09XTEsxWmxoRjQ?oc=5) |
-| 2026-12-20 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTE12OGhmbTFxS0c3Tjk4b2V0ckpyY3JDalQ5SGoyWUJkcDV4eTBoalN1Zm1faVZaazZPeV9zSzdQaTVhRjlseF81TmhwNTlyX2hGdVZ3?oc=5) |
 | 2026-12-20 | Boston Dynamics |  |  | [link](https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yU0lvc09FWjFEMFdQaFhYeFQwbUE0bmNYTjRQZEJ5ZmhhTE1QZlNKNko5bzZVM0VmTXVvRlpEQi15MDUxSmtvcHl6Q3J4cVRReXhSVnNhRkZTOHhVS19uZg?oc=5) |
 | 2026-12-20 | Unitree |  |  | [link](https://news.google.com/rss/articles/CBMidkFVX3lxTFA4blhzd3MyR3dBSFVMSmVnbDF0VWxoUFk3cVIxU3dYWWk5clg5X3d6VjZ2eEEzMXNiNElONDRUOFBYbGhBUFRqU2l1YkFLSU5hLWN5NHNWS0Zha09Vd0E2TFMyam9qUEZ6NUtPR3RrSF84MTBQOUE?oc=5) |
 | 2026-12-18 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMickFVX3lxTE5mc0FBLS1nd29ocW9FcUJ4dlkwVll3T3pNZUEteVZrdWx0X2MtSkUtUTRaVWdUYWNnSDZCRUU5d0VXRGZvTXdDOUwxNHZtdjhLbFhNMmtnQVhmMW9IM3FSV3ZsVDhkU1VONnluc3VhRjd0UQ?oc=5) |
@@ -115,20 +114,21 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-12-17 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMiggFBVV95cUxOclpacEFiWHpyOGhrUVZ6VWN4NXNRZnM2bGNPWUtjWXBJNWZhM0sxSnlpd0tFMkxIeklGSmFUSnlxR2tNNGROakhOMVktWmtEUEtjamVYX0FmVEpOQmJLVUVLeVdXY3hvZTJFa1RUWGpYREpGcFV4TXFxUWNEMlI0Qmxn?oc=5) |
 | 2026-12-17 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxPR3NCTkZHajVHeGYtNTBTeXRVVkstRi1qcWNCMVR1NU1VbkxjSDZPVzh3aTAtNElEdXBiR0h1VG5ITTV2aGo1T1RfbHVCdVF1cm5reUJqOGVHVGp4Y2F4ai1CWDRpRDlkajF5UndoSHFzLWxNSWtyQTNhX245dnM3ZEkyc0V0NGpUUFhDRg?oc=5) |
 | 2026-12-16 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU9CNnJqMXhya3haM1FqMnNhRGNBUERnWmFGbXc3Nm4yaXVpRWZ4cEwyeUI1WEFjVjdwT3pYaElBckViSUpUTTdZRWszUmM2U1VaVFhnN0dfLTFnVXljX0haODBGMkZQLWUwalRTcDN4ZEs1RC11QUtmMTBudDJWRkc3V1lzTERBNnNRSTZuWjNNM243YmwtOFR1OWc5RnNCUzlEOXVESmE0emt4cWthUk8tWEtENmhqSHBjOW5RblYtRHFJcTJr?oc=5) |
+| 2026-12-16 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLWp3NTdWWHo3N0YzY0RZcEJEZE5kZWRLcUh2OG5EcGFzSUhHY2l0LXRQV3RsVFFLdlJzLTdtSGRNU1JveU0xdEM1TTA5bzFoTWIzTGVKWHlyM1hQT0NBV3dFRFhUTDQtQldsdFk5alJVYmcwRlBzS1FBVnJldktfV2JUVF9HTUVOQjBNSFhrQ2xqLTIyejcyaXJlaTJ6WDk3VUZGUnZMSVo5OF9QeS1LcTlpRG81NzA0b0thX3hPOA?oc=5) |
 
 ## New Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
 | 2026-12-22 | Bezos-backed AI startup valued at $41 billion; Morgan Stanley: Physical AI could usher in a new era of U.S. manufacturing renaissance. - 富途牛牛 | physical ai startup | [link](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNV95WUFKREo1eTE5YTduYnlVQUdMWnA5VDg4NGwtWDNUaWNGdHphODdvR2xQV0V1ckttQTlNTXRVNGdZOWljQUQ3S1J6bTJmVWphb3BfRXU5eXB4VG8yUzR4bVRDbWtDYjlRcG1ZTWZXSFJkVlBCS3ZnalZQQ1RRRkYyYWZpZXphWUEwWjk0eUpEaGE4M0tjMTlsTzRvWkpGbV9YaA?oc=5) |
-| 2026-12-22 | The Physical AI Frontier: How Hubballi-based Physics Motors Is Building the Core Hardware for India’s Robotics Revolution - YourStory.com | physical ai startup | [link](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTWl6VFlhNjdWZVYzaUlnWUJjQ3lzVW5Qd0JDVkJHTVBxMlBadUlodzZjYnB1aVVGN2JMQXlzeEJUWUpEVXl6dngtUmdiTkc2YXQtYjM5N2JCc0trV25vUVBFX2J0WUF1ZDRjczVKSEk0Q2FnNTNxMmx2OHpOQnZ3b3dEdk45NlE5cGVaUVVR?oc=5) |
 | 2026-12-22 | Overnight, GPT-Ada broke through the most expensive moat in embodied AI. - 深潮TechFlow | embodied ai startup | [link](https://news.google.com/rss/articles/CBMifkFVX3lxTFBXRjNVU2FBdUI2N2hFV2s4aTBfWnpNbk5VMG9jdDJmNm5VME1fSTBpeDA5SnNNcklfdFFrSU9aNU4xclVMQV8wZzhIYXF6cXJnSGNfTjlnU2pqUkZnVWdMXzNBQjJNQjlMY3dGRll3WTlVRHlWTEJnOTJfVUo2QQ?oc=5) |
 | 2026-12-22 | Taiwanese AI startup Graphen shows humanoid robots at New York AI summit - Bushwick Daily | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeHJZeGwzcTluTGRqclZHNXUtcUVyWGRJdWg1bzAzY2JmQU1NeWNvQUY5bml4dWgtcUhkYUVBSC1iOU1oMGRBT29oNVFBTTM3dXZMMFA1c3dJMUlITFN2R1dOTnVFODBISUY0cm9OQk5jYXFzZDUwdzdDQUw1Zy1oaldjQnRfZk5kSlljeXJhMk9oX3dIWDljZU1ETDN0aHFEdUtkZlRXdw?oc=5) |
+| 2026-12-21 | Singapore’s LionsBot lands $84.4M for its AI cleaning robots - Asia Tech Review | physical ai startup | [link](https://news.google.com/rss/articles/CBMidkFVX3lxTFBoRjFIS192VHEzemh4VXlpYkUwNkNQQ3JXMjFib2M2ZTJsdkUxc1h2c1NWeDVVVlRTUzRwY0NMQWhKMllwWGxjSERVazdsUUJPTktwaVFqdFZScEEyNkRqVkhrdlJTSTNyeTNDSDgyZ1RVNThQNlE?oc=5) |
 | 2026-12-18 | Top 10 physical AI startups of 2026, from Prometheus to Walden Robotics - Tech Funding News | physical ai startup | [link](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM2E3eFpwVHBPV1pzNDZvZ2oya1Z2cG5mTTJhU2M4NWRSNnVrUTB1T3M1LW9tQ0p3RUFYWWtLazJaZ0ZXUlZxLWd4NjNKczYwTzJvRmh0eVN2SVhFQXNNMF80VXZsNWUwbFhLS1pUQWFFQWJvSEluT1FoRnVuRmZmY0d0dEdsRnpKVjB1cWhUOG5uUFdnRUtla3NMZnpXTFpK?oc=5) |
 | 2026-12-18 | OPINION: Europe’s industrial expertise could give it an edge in physical AI - EU-Startups | physical ai startup | [link](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQmU4S2xRaGdodGlMU0RDeWxZRW0wZHF1a0QxUHVZbFJWSjFtMUk1WXBGMFRmdmxpNkt0aEs1NUY0QlBGUzNkaDYtTkstVW8zYkh5ZWJlX2pURl85TC1IU25acGxUdVZzcTl0ZUlKQTdEYzZFQWQ0YjhCbWU0YUZIUUxyckRFb0xhbEVkdmRnWXYyZWl4aHZFS2ZYVU1Oa0xXeDdvRzBDU2NvNUhqaW1F?oc=5) |
-| 2026-12-17 | 'This thing is not going to Mars': Inside the chaos at a billion-dollar robotics startup - Business Insider | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHhiQU1DVndwYWtsQllzSHpVbGhzbFdSSVlHYnNvMFdqSGtVS0VPUUVVWkFRbnR2RkMtN1Y4ekZJeDhRWEpBdVFMbmxxNGtoUkdfdW5WdTN6dXptQWNxSDYyRExfTGFaWEtrYTRlM3NsblBmY24tYWR3cmxUYUFzSkpXSlZEdlVQTkhKLQ?oc=5) |
+| 2026-12-17 | "This thing is not going to Mars": Inside the turmoil at humanoid robotics startup Foundation - Business Insider | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHhiQU1DVndwYWtsQllzSHpVbGhzbFdSSVlHYnNvMFdqSGtVS0VPUUVVWkFRbnR2RkMtN1Y4ekZJeDhRWEpBdVFMbmxxNGtoUkdfdW5WdTN6dXptQWNxSDYyRExfTGFaWEtrYTRlM3NsblBmY24tYWR3cmxUYUFzSkpXSlZEdlVQTkhKLQ?oc=5) |
 | 2026-12-16 | Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation - Forbes | physical ai startup | [link](https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU9CNnJqMXhya3haM1FqMnNhRGNBUERnWmFGbXc3Nm4yaXVpRWZ4cEwyeUI1WEFjVjdwT3pYaElBckViSUpUTTdZRWszUmM2U1VaVFhnN0dfLTFnVXljX0haODBGMkZQLWUwalRTcDN4ZEs1RC11QUtmMTBudDJWRkc3V1lzTERBNnNRSTZuWjNNM243YmwtOFR1OWc5RnNCUzlEOXVESmE0emt4cWthUk8tWEtENmhqSHBjOW5RblYtRHFJcTJr?oc=5) |
 | 2026-12-16 | Europe’s physical AI ambitions get boost with robotics deal - TechTarget | physical ai startup | [link](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdXhzUU8wNDZlWkhYZUljVzNtQi10eTQyV2xUcVZiLW9aNkNxTUdzbE1IbFVSVUwwdHhIRUEySWktZDRiRHlLdjY1MHJGUTk4YS1HcHdwazhVM1R6MVN2bFA3QjBrYzN5eWlVejRnTUxCYWRBV2F6MnAyelFhY1ZGblN0SE9GSXYtMGpzSnUwYUFDQXZUR0tmdXlTQ1MwdW8?oc=5) |
-| 2026-12-16 | DNP signs MOU with humanoid robot startup ATOM to co-develop physical AI, robot materials, security - digitimes | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMipgFBVV95cUxNckE4VHFPd2RwWXltWkdBeUZwdHJWUVN3UUxkTS1TYWZXX0xzbkloYlBwZ0t5NDBReDM1MzJUdlZRbUxfeUNheUhkZEdOaFdJaGp6RFF1a1dWUnluc3c3ZTBYTmtMZm8zS2ZxX0tMYWF6bWVqMkJhd1dQcVkxTVFGdXVSNlg3b2FiS3BwSGYzQzVKYi12cmpDa0xMUmJSd1hKd19Nb1ln?oc=5) |
+| 2026-12-16 | Robot brain startup Physical Intelligence raises $2.3 billion at a $32 billion valuation - Forbes Australia | physical ai startup | [link](https://news.google.com/rss/articles/CBMivgFBVV95cUxQX3RVdmdGejlTVWNjZHlUQ1V2T3RsT1ViT2Z5UGJCYVE4NTNIUm85QlNBWk9ncHp6ckpvRjgtaXRzalhDeENJdFpMa0lYcWROXzVrazh6cUstamExRXJiTERnQTVQbmhIcURoejBaOVlVa2xFRTI5Xy0yQ2RsTlhyeDEydklNN3NLOFVleVNmSTVkUUZhdEZIVzFvTG1mR2pJLXBjN0JGS3NxNHJWMUJtR0Z1ODAyNGpoOE81NE5n?oc=5) |
 
 ## Jobs
 | Posted | Title | Company | Location | URL |
