@@ -1,5 +1,33 @@
 [
   {
+    "title": "Making a Sub-250 Gram Long-Range Flying Wing Drone",
+    "source": "Hackaday",
+    "date": "2026-12-22",
+    "url": "https://hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"445\" src=\"https://hackaday.com/wp-content/uploads/2026/12/long-range_drone_adam_hajek_youtube.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>There are many ways to build flying drones, each with its own advantages and limitations. For [Adam Hajek] the goal was to make a light-weight, long-range and ideally very cheap <a class=\"read-more\" href=\"https://hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone/\">&#8230;read more</a>"
+  },
+  {
+    "title": "Sony Camera’s Security Features Lacking",
+    "source": "Hackaday",
+    "date": "2026-12-22",
+    "url": "https://hackaday.com/2026/12/21/sony-cameras-security-features-lacking/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/sony-camera-main.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The Coalition for Content Provenance and Authenticity (C2PA) is a recent industry initiative c. 2021 that has the aim of allowing the consumers of various types of media to verify <a class=\"read-more\" href=\"https://hackaday.com/2026/12/21/sony-cameras-security-features-lacking/\">&#8230;read more</a>"
+  },
+  {
+    "title": "SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding)",
+    "source": "CNX Software",
+    "date": "2026-12-22",
+    "url": "https://www.cnx-software.com/2026/12/22/snowx-snowpod-a-desktop-metal-3d-printer-with-a-200w-fiber-laser-and-30%ce%bcm-layer-thickness/",
+    "summary": "<div><img alt=\"SnowX SnowPod desktop metal 3D printer with a 200W fiber laser\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/SnowX-SnowPod-desktop-metal-3D-printer-with-a-200W-fiber-laser-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>The SnowX SnowPod is a desktop metal 3D printer based on Selective Laser Melting (SLM), also known as Laser Powder Bed Fusion (LPBF), featuring a 200W fiber laser with a 40μm spot size, an 80 x 80 x 100 mm build volume, and support for printing with 316L and 17-4PH stainless steel, as well as cobalt-chromium (CoCr) alloys. The printer offers a layer thickness of 30 to 60 μm, a printing speed of up to 800 mm/s, and a reported dimensional accuracy of ±0.05 mm. It also features an enclosed powder handling and recovery system, dual HEPA filters, a built-in camera with AI-based defect detection, WiFi 6, Ethernet, and USB-C connectivity. SnowX SnowPod specifications: Printing technology – Selective Laser Melting (SLM) / Laser Powder Bed Fusion (LPBF) Build volume – 80 x 80 x 100 mm (640 cm³) Laser system 200W fiber laser Approximately 40μm laser spot diameter Printing performance [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/22/snowx-snowpod-a-desktop-metal-3d-printer-with-a-200w-fiber-laser-and-30%ce%bcm-layer-thickness/\">SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding)</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "CircuitPython 11.0.1 Released!",
+    "source": "Adafruit",
+    "date": "2026-12-22",
+    "url": "https://blog.adafruit.com/2026/12/21/circuitpython-11-0-1-released/",
+    "summary": "From the GitHub release page: This is CircuitPython 11.0.1, a bugfix revision of CircuitPython, and is a new stable release. Highlights of changes since 11.0.0 PicoDVI display now available as board.DISPLAY on Adafruit Fruit Jam, Metro RP2350, and Feather RP2350. Mirrored display support in fourwire. Add usb_audio.set_names(). Fix boot loop and blank screen on ESP32 [&#8230;]"
+  },
+  {
     "title": "3D Printing the FDM Version of Wax Audio Cylinders",
     "source": "Hackaday",
     "date": "2026-12-21",
@@ -35,20 +63,6 @@
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"436\" src=\"https://hackaday.com/wp-content/uploads/2026/12/lollipop.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>On a recent visit to a local &#8220;outlet&#8221; store, I saw something that seemed improbable: a lollipop that claimed you could hear music when you had it in your mouth. <a class=\"read-more\" href=\"https://hackaday.com/2026/12/21/the-disposable-bluetooth-lollipop/\">&#8230;read more</a>"
   },
   {
-    "title": "Building the Smallest 3D-Printed Seven-Segment Display",
-    "source": "Hackaday",
-    "date": "2026-12-21",
-    "url": "https://hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display/",
-    "summary": "<div><img alt=\"A black box is shown with seven cutouts arranged in the pattern of the segments in a seven-segment display. Four of these have an orange plastic in the cutout, forming the number &quot;4&quot;.\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/mechanical_seven_segment_display.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>A seven-segment LED display is one of the simplest ways to add a numerical display to a project. Still, it has a few disadvantages, a constant power draw and limited <a class=\"read-more\" href=\"https://hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Sharing Your Music With the World Silently",
-    "source": "Hackaday",
-    "date": "2026-12-21",
-    "url": "https://hackaday.com/2026/12/21/sharing-your-music-with-the-world-silently/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/hairclip.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>We get it. You like your music. You want everyone to hear how awesome it is. But walking around with your boombox blaring on a train or in an airport <a class=\"read-more\" href=\"https://hackaday.com/2026/12/21/sharing-your-music-with-the-world-silently/\">&#8230;read more</a>"
-  },
-  {
     "title": "reComputer J6015 – A compact NVIDIA Jetson Thor T5000 edge AI box for robotics and physical AI",
     "source": "CNX Software",
     "date": "2026-12-21",
@@ -82,76 +96,6 @@
     "date": "2026-12-21",
     "url": "https://www.embedded.com/rethinking-edge-ai-economics-making-computer-vision-more-affordable/",
     "summary": "<p>Reducing computing requirements and costs could make edge AI and computer vision practical for billions of devices.</p>\n<p>The post <a href=\"https://www.embedded.com/rethinking-edge-ai-economics-making-computer-vision-more-affordable/\">Rethinking Edge AI Economics: Making Computer Vision More Affordable</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
-  },
-  {
-    "title": "Should We Join The AI Race? Or Not?",
-    "source": "Electronics Weekly",
-    "date": "2026-12-21",
-    "url": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/should-we-join-the-ai-race-or-not-2026-12/",
-    "summary": "<p>One of the main arguments against AI regulation is the fear that rules and guardrails would slow down AI development and put domestic AI labs and tech companies at a [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/should-we-join-the-ai-race-or-not-2026-12/\">Should We Join The AI Race? Or Not?</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "GPX10 Pro makes continuous safety intelligence practical for wearable health monitor",
-    "source": "Electronics Weekly",
-    "date": "2026-12-21",
-    "url": "https://www.electronicsweekly.com/news/business/gpx10-pro-makes-continuous-safety-intelligence-practical-for-wearable-health-monitor-2026-12/",
-    "summary": "<p>MAI is an AI-powered, screenless wrist-worn wearable that can continuously monitor health while providing a safety layer that remains available when needed most, write Saharsh Singhania and Nithin Jetty. Wearable technology [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/gpx10-pro-makes-continuous-safety-intelligence-practical-for-wearable-health-monitor-2026-12/\">GPX10 Pro makes continuous safety intelligence practical for wearable health monitor</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Imec’s HV FinFET devices have key metrics for 3D NAND flash peripheral applications",
-    "source": "Electronics Weekly",
-    "date": "2026-12-21",
-    "url": "https://www.electronicsweekly.com/news/business/imec-hv-finfet-devices-with-the-key-metrics-for-3d-nand-flash-peripheral-applications-2026-12/",
-    "summary": "<p>Imec and its industrial partners have presented high-voltage FinFET devices that deliver on the key metrics for 3D NAND flash peripheral applications: &#62;30V off-state breakdown voltage, high drive current per [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/imec-hv-finfet-devices-with-the-key-metrics-for-3d-nand-flash-peripheral-applications-2026-12/\">Imec’s HV FinFET devices have key metrics for 3D NAND flash peripheral applications</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
-    "source": "Electronics Weekly",
-    "date": "2026-12-21",
-    "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
-    "summary": "<p>Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised.</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/\">Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "SIM9650W module targets intelligent edge devices",
-    "source": "Electronics Weekly",
-    "date": "2026-12-21",
-    "url": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/sim9650w-module-targets-intelligent-edge-devices-2026-12/",
-    "summary": "<p>SIMCom is introducing its SIM9650W, an AI smart module designed to bridge the gap between complex data processing and wireless communication. Powered by the Qualcomm QCS6490 platform, and running Android [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/sim9650w-module-targets-intelligent-edge-devices-2026-12/\">SIM9650W module targets intelligent edge devices</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Collapse of part of Nscale datacentre",
-    "source": "Electronics Weekly",
-    "date": "2026-12-21",
-    "url": "https://www.electronicsweekly.com/news/business/collapse-of-part-of-nscale-datatacentre-2026-12/",
-    "summary": "<p>Nscale, the london neocloud with Nick Clegg on the board, had part of the Monarch datacentre it was building in West Virginia collapse shortly before the company announced it was [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/collapse-of-part-of-nscale-datatacentre-2026-12/\">Collapse of part of Nscale datacentre</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Thales Alenia studies HERAS satellite communications system for ESA",
-    "source": "Electronics Weekly",
-    "date": "2026-12-21",
-    "url": "https://www.electronicsweekly.com/news/thales-alenia-studies-heras-satellite-communications-for-esa-2026-12/",
-    "summary": "<p>Thales Alenia Space has been chosen by the European Space Agency (ESA) to conduct a study related to HERAS (High-altitude Elliptical Resilient Access satellite System). This is a satellite architecture [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/thales-alenia-studies-heras-satellite-communications-for-esa-2026-12/\">Thales Alenia studies HERAS satellite communications system for ESA</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Founders Fund backs Vertical $15m seed round",
-    "source": "Electronics Weekly",
-    "date": "2026-12-21",
-    "url": "https://www.electronicsweekly.com/news/business/founders-fund-backs-vertical-15m-seed-round-2026-12/",
-    "summary": "<p>Vertical, a London AI company, came out of stealth on 17 December 2026 with about $15m in seed money. Founders Fund, Peter Thiel’s venture capital unit, led the round alongside [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/founders-fund-backs-vertical-15m-seed-round-2026-12/\">Founders Fund backs Vertical $15m seed round</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Renesas buys Aras for $2.25bn",
-    "source": "Electronics Weekly",
-    "date": "2026-12-21",
-    "url": "https://www.electronicsweekly.com/news/business/renesas-buys-aras-for-2-25bn-2026-12/",
-    "summary": "<p>Renesas is to buy Aras &#8211; a US-based provider of product lifecycle management (PLM) and digital thread solutions. Aras’ flagship platform, Aras Innovator, provides configurable applications and workflows for managing [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/renesas-buys-aras-for-2-25bn-2026-12/\">Renesas buys Aras for $2.25bn</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "QoQ rise of 81% for top 10 fabless companies",
-    "source": "Electronics Weekly",
-    "date": "2026-12-21",
-    "url": "https://www.electronicsweekly.com/news/business/81-qoq-rise-for-top-ten-fabless-companies-2026-12/",
-    "summary": "<p>Q3 revenue of the top 10 fabless IC design houses grew 81% to $168.57bn, says TrendForce. Nvidia saw revenue grow 104% to $109.08bn, bringing its share of the top 10 [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/81-qoq-rise-for-top-ten-fabless-companies-2026-12/\">QoQ rise of 81% for top 10 fabless companies</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
     "title": "Rome: Rise and Fall is a new C64 strategy game",
@@ -229,13 +173,6 @@
     "date": "2026-12-21",
     "url": "https://blog.adafruit.com/2026/12/21/make-a-talking-light-sensor-with-three-wav-files-and-circuitpython/",
     "summary": "Bo Zhang built a fantasy football scoreboard and wrote it up on Adafruit Playground. It&#8217;s based on an Adafruit Matrix Portal S3 driving RGB LED matrix panels, and 3D printed brackets hold the panels together. It&#8217;s coded in CircuitPython, with parts from Adafruit&#8217;s sports scoreboard learning guides. A Python script prepares the team logos before [&#8230;]"
-  },
-  {
-    "title": "Linux kernel 7.4 makes it through a huge merge window and ships with HDMI 2.1 on by default",
-    "source": "Adafruit",
-    "date": "2026-12-21",
-    "url": "https://blog.adafruit.com/2026/12/21/linux-kernel-7-4-makes-it-through-a-huge-merge-window-and-ships-with-hdmi-2-1-on-by-default/",
-    "summary": "Sourav Rudra writes at It&#8217;s FOSS about the release of Linux kernel 7.4. The merge window took in almost 20,000 commits. Linus Torvalds put much of that volume down to AI-driven work. 7.4 is expected to become the next long-term support release. AMD GPUs now turn on HDMI 2.1 Fixed Rate Link by default. FreeSync [&#8230;]"
   },
   {
     "title": "Powering the Edge: NXP i.MX 95xx & Ezurio Nitrogen95 SMARC SOM – Mouser, NXP & Ezurio",
@@ -376,13 +313,6 @@
     "date": "2026-12-17",
     "url": "https://www.cnx-software.com/2026/12/17/astronav-nano-a-tiny-rp2350a-powered-open-source-flight-computer-for-model-rockets/",
     "summary": "<div><img alt=\"Raspberry Pi RP2350A powered AstroNav Nano v1.2 board\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Raspberry-Pi-RP2350A-powered-AstroNav-Nano-v1.2-board-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>The AstroNav Nano from YoupSpace is a tiny open-source hardware flight computer and data logger for model rockets based on a Raspberry Pi RP2350A microcontroller, a TDK InvenSense ICM-45686 6-axis IMU, and a Bosch BMP581 barometric pressure sensor. Measuring just 16 x 13.6 mm, the board features 4MB of flash storage, a single parachute deployment channel, two RGB status LEDs, and GPIO expansion with support for UART, I2C, and PWM. The complete flight-ready assembly, including the board, battery, and 3D-printed holder, weighs about 10 grams. AstroNav Nano specifications: SoC – Raspberry Pi RP2350A CPU Dual-core Arm Cortex-M33 @ 150 MHz with Arm Trustzone, Secure boot OR Dual-core RISC-V Hazard3 @ 150 MHz Up to two cores can be used in any combination Memory – 520 KB on-chip SRAM Package – QFN-60 Storage – 4MB Winbond QSPI flash (2MB allocated to flight logs) USB – 8-pin FFC connector for an external [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/17/astronav-nano-a-tiny-rp2350a-powered-open-source-flight-computer-for-model-rockets/\">AstroNav Nano – A tiny RP2350A-powered open-source flight computer for model rockets</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
-  },
-  {
-    "title": "KAMRUI G2 PRO (AMD Ryzen 9 270) AI mini PC review – Part 1: Specs, unboxing, teardown, and first boot",
-    "source": "CNX Software",
-    "date": "2026-12-17",
-    "url": "https://www.cnx-software.com/2026/12/17/kamrui-g2-pro-amd-ryzen-9-270-ai-mini-pc-review-part-1-specs-unboxing-teardown-and-first-boot/",
-    "summary": "<div><img alt=\"AMD Ryzen 9 270 mini PC\" class=\"attachment-medium size-medium wp-post-image\" height=\"484\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/AMD-Ryzen-9-270-mini-PC-720x484.webp\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>We&#8217;ve received a sample of the KAMRUI G2 PRO mini PC for review. It&#8217;s powered by an AMD Ryzen 9 270 featuring an 8core/16-thread Zen 4 processor, Radeon 780M graphics (RDNA 3), and a Ryzen AI Engine that delivers up to 39 TOPS of AI processing performance (combined CPU, GPU, and NPU). Our sample is equipped with 32GB of LPDDR5-6400 RAM and a 1TB NVMe PCIe 4.0 SSD. The Windows 11 Pro mini PC supports up to 4 simultaneous displays via HDMI, DisplayPort, and USB4 Type-C ports, and features an OCuLink port for connecting an external graphics card (eGPU), three USB 3.2 Gen 2 Type-A ports, one USB 2.0 Type-A port, two 2.5GbE LAN ports, Wi-Fi 6E, and Bluetooth 5.2. We&#8217;ll start the review by checking out the specifications, going through an unboxing and a teardown to examine the internal components, and quickly booting the system into Windows 11 Pro. [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/17/kamrui-g2-pro-amd-ryzen-9-270-ai-mini-pc-review-part-1-specs-unboxing-teardown-and-first-boot/\">KAMRUI G2 PRO (AMD Ryzen 9 270) AI mini PC review &#8211; Part 1: Specs, unboxing, teardown, and first boot</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "Dracula Technologies Introduces LAYER Integration Accelerator",
