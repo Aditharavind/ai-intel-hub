@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-22 12:12 UTC
+Generated: 2026-12-22 19:41 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,11 +14,11 @@ Generated: 2026-12-22 12:12 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85226 | 34090.5 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66506 | 26602.5 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44856 | 17942.5 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31170 | 12468.1 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30588 | 12235.3 | [link](https://github.com/harvard-edge/cs249r_book) |
+| Developer-Y/cs-video-courses | 85237 | 34094.9 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 66544 | 26617.7 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44855 | 17942.1 | [link](https://github.com/NaiboWang/EasySpider) |
+| AtsushiSakai/PythonRobotics | 31171 | 12468.5 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30590 | 12236.1 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
@@ -41,8 +41,8 @@ Generated: 2026-12-22 12:12 UTC
 ## Most Active Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
+| 2026-12-22 | Bezos-backed AI startup valued at $41 billion; Morgan Stanley: Physical AI could usher in a new era of U.S. manufacturing renaissance. - 富途牛牛 | physical ai startup | [link](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNV95WUFKREo1eTE5YTduYnlVQUdMWnA5VDg4NGwtWDNUaWNGdHphODdvR2xQV0V1ckttQTlNTXRVNGdZOWljQUQ3S1J6bTJmVWphb3BfRXU5eXB4VG8yUzR4bVRDbWtDYjlRcG1ZTWZXSFJkVlBCS3ZnalZQQ1RRRkYyYWZpZXphWUEwWjk0eUpEaGE4M0tjMTlsTzRvWkpGbV9YaA?oc=5) |
+| 2026-12-22 | The Physical AI Frontier: How Hubballi-based Physics Motors Is Building the Core Hardware for India’s Robotics Revolution - YourStory.com | physical ai startup | [link](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTWl6VFlhNjdWZVYzaUlnWUJjQ3lzVW5Qd0JDVkJHTVBxMlBadUlodzZjYnB1aVVGN2JMQXlzeEJUWUpEVXl6dngtUmdiTkc2YXQtYjM5N2JCc0trV25vUVBFX2J0WUF1ZDRjczVKSEk0Q2FnNTNxMmx2OHpOQnZ3b3dEdk45NlE5cGVaUVVR?oc=5) |
 | 2026-12-22 | Overnight, GPT-Ada broke through the most expensive moat in embodied AI. - 深潮TechFlow | embodied ai startup | [link](https://news.google.com/rss/articles/CBMifkFVX3lxTFBXRjNVU2FBdUI2N2hFV2s4aTBfWnpNbk5VMG9jdDJmNm5VME1fSTBpeDA5SnNNcklfdFFrSU9aNU4xclVMQV8wZzhIYXF6cXJnSGNfTjlnU2pqUkZnVWdMXzNBQjJNQjlMY3dGRll3WTlVRHlWTEJnOTJfVUo2QQ?oc=5) |
 | 2026-12-22 | Taiwanese AI startup Graphen shows humanoid robots at New York AI summit - Bushwick Daily | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeHJZeGwzcTluTGRqclZHNXUtcUVyWGRJdWg1bzAzY2JmQU1NeWNvQUY5bml4dWgtcUhkYUVBSC1iOU1oMGRBT29oNVFBTTM3dXZMMFA1c3dJMUlITFN2R1dOTnVFODBISUY0cm9OQk5jYXFzZDUwdzdDQUw1Zy1oaldjQnRfZk5kSlljeXJhMk9oX3dIWDljZU1ETDN0aHFEdUtkZlRXdw?oc=5) |
 | 2026-12-18 | Top 10 physical AI startups of 2026, from Prometheus to Walden Robotics - Tech Funding News | physical ai startup | [link](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM2E3eFpwVHBPV1pzNDZvZ2oya1Z2cG5mTTJhU2M4NWRSNnVrUTB1T3M1LW9tQ0p3RUFYWWtLazJaZ0ZXUlZxLWd4NjNKczYwTzJvRmh0eVN2SVhFQXNNMF80VXZsNWUwbFhLS1pUQWFFQWJvSEluT1FoRnVuRmZmY0d0dEdsRnpKVjB1cWhUOG5uUFdnRUtla3NMZnpXTFpK?oc=5) |
-| 2026-12-18 | OPINION: Europe’s industrial expertise could give it an edge in physical AI - EU-Startups | physical ai startup | [link](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQmU4S2xRaGdodGlMU0RDeWxZRW0wZHF1a0QxUHVZbFJWSjFtMUk1WXBGMFRmdmxpNkt0aEs1NUY0QlBGUzNkaDYtTkstVW8zYkh5ZWJlX2pURl85TC1IU25acGxUdVZzcTl0ZUlKQTdEYzZFQWQ0YjhCbWU0YUZIUUxyckRFb0xhbEVkdmRnWXYyZWl4aHZFS2ZYVU1Oa0xXeDdvRzBDU2NvNUhqaW1F?oc=5) |
-| 2026-12-17 | Physical Intelligence reportedly raises $1.5bn at $20.6bn as it launches π1 - The Next Web | physical ai startup | [link](https://news.google.com/rss/articles/CBMiggFBVV95cUxOclpacEFiWHpyOGhrUVZ6VWN4NXNRZnM2bGNPWUtjWXBJNWZhM0sxSnlpd0tFMkxIeklGSmFUSnlxR2tNNGROakhOMVktWmtEUEtjamVYX0FmVEpOQmJLVUVLeVdXY3hvZTJFa1RUWGpYREpGcFV4TXFxUWNEMlI0Qmxn?oc=5) |
