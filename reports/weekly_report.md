@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-23 18:16 UTC
+Generated: 2026-12-23 23:34 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,19 +14,19 @@ Generated: 2026-12-23 18:16 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85249 | 34099.7 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66637 | 26654.9 | [link](https://github.com/commaai/openpilot) |
+| Developer-Y/cs-video-courses | 85250 | 34100.1 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 66653 | 26661.3 | [link](https://github.com/commaai/openpilot) |
 | NaiboWang/EasySpider | 44858 | 17943.3 | [link](https://github.com/NaiboWang/EasySpider) |
 | AtsushiSakai/PythonRobotics | 31177 | 12470.9 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30603 | 12241.3 | [link](https://github.com/harvard-edge/cs249r_book) |
+| harvard-edge/cs249r_book | 30604 | 12241.7 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
-| pollen-robotics/microduck-policies | 58235 | 17482.8 | [link](https://huggingface.co/pollen-robotics/microduck-policies) |
 | mradermacher/stackexchange_robotics-GGUF | 1488 | 446.5 | [link](https://huggingface.co/mradermacher/stackexchange_robotics-GGUF) |
 | MYJ-World/myj-assistant-models | 943 | 283.0 | [link](https://huggingface.co/MYJ-World/myj-assistant-models) |
 | yanshi-robotics/so101-qwen35-9b-action-block-sort-v1 | 544 | 163.3 | [link](https://huggingface.co/yanshi-robotics/so101-qwen35-9b-action-block-sort-v1) |
+| litert-community/LFM2.5-Encoder-350M-Policy-Linter | 430 | 129.1 | [link](https://huggingface.co/litert-community/LFM2.5-Encoder-350M-Policy-Linter) |
 | siliconperception/vla | 269 | 80.8 | [link](https://huggingface.co/siliconperception/vla) |
 
 ## Top Funding Rounds

@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-12-23 18:16 UTC
+Last Updated: 2026-12-23 23:34 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,13 +49,13 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-23 | The Pregnancy Test Actually IS Positive for DOOM This Time | Hackaday | [link](https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/) |
+| 2026-12-23 | FLOSS Weekly Episode 886: You Got Bruced | Hackaday | [link](https://hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced/) |
 | 2026-12-23 | 2026 Supercon Talks: Thin Films for Science | Hackaday | [link](https://hackaday.com/2026/12/23/2026-supercon-talks-thin-films-for-science/) |
 | 2026-12-23 | Beating Minecraft via LLM | Hackaday | [link](https://hackaday.com/2026/12/23/beating-minecraft-via-llm/) |
 | 2026-12-23 | A Flying Whale, Some Strings Attached | Hackaday | [link](https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/) |
 | 2026-12-23 | Crashing the Bird Feeder Party | Hackaday | [link](https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/) |
 | 2026-12-23 | Writing to MiniDiscs From Your Browser in 2026 | Hackaday | [link](https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/) |
-| 2026-12-23 | Chemical Identification by ATR-FTIR | Hackaday | [link](https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/) |
-| 2026-12-23 | A Singing Fruit Fly | Hackaday | [link](https://hackaday.com/2026/12/22/a-singing-fruit-fly/) |
 | 2026-12-23 | LILYGO T-Deck Max – A BlackBerry-like handheld with ESP32-S3, LoRa, e-paper touchscreen, and 4G LTE support | CNX Software | [link](https://www.cnx-software.com/2026/12/23/lilygo-t-deck-max-a-blackberry-like-handheld-with-esp32-s3-lora-e-paper-touchscreen-and-4g-lte-support/) |
 | 2026-12-23 | Waveshare ESP32-P4-WIFI6-DB board gains dual-band WiFi 6, ships with optional touch display, camera, and speaker | CNX Software | [link](https://www.cnx-software.com/2026/12/23/waveshare-esp32-p4-wifi6-db-board-gains-dual-band-wifi-6-ships-with-optional-touch-display-camera-and-speaker/) |
 | 2026-12-23 | FeatherS31[D] – An ESP32-S31 board in Adafruit Feather form factor | CNX Software | [link](https://www.cnx-software.com/2026/12/23/feathers31d-an-esp32-s31-board-in-adafruit-feather-form-factor/) |
@@ -77,30 +77,30 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Hugging Face Models
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
+| 2026-12-23 | robot-midtraining2/recovery-checkpoint | 0 | 0 | [link](https://huggingface.co/robot-midtraining2/recovery-checkpoint) |
+| 2026-12-23 | hershel-robotics/smolvla_so100_jellybelly_popcorn | 0 | 0 | [link](https://huggingface.co/hershel-robotics/smolvla_so100_jellybelly_popcorn) |
+| 2026-12-23 | anatolicvs/flow-rl-steering-point-robot | 0 | 0 | [link](https://huggingface.co/anatolicvs/flow-rl-steering-point-robot) |
+| 2026-12-23 | ambitionmagician/drbrentallenjensen-robotics-automation | 0 | 0 | [link](https://huggingface.co/ambitionmagician/drbrentallenjensen-robotics-automation) |
 | 2026-12-23 | Rice-RobotPI-Lab/robotok-public | 0 | 7 | [link](https://huggingface.co/Rice-RobotPI-Lab/robotok-public) |
 | 2026-12-23 | nitesh501/LFM3-1.7B-no-robots-QLoRA | 0 | 0 | [link](https://huggingface.co/nitesh501/LFM3-1.7B-no-robots-QLoRA) |
 | 2026-12-23 | iMaxxgx/openarm-rldx1-robot-test | 0 | 0 | [link](https://huggingface.co/iMaxxgx/openarm-rldx1-robot-test) |
 | 2026-12-23 | AlphaBrain2/RoboTwin | 0 | 0 | [link](https://huggingface.co/AlphaBrain2/RoboTwin) |
 | 2026-12-23 | cwz19/wam-rl-robotwin-ckpt | 0 | 0 | [link](https://huggingface.co/cwz19/wam-rl-robotwin-ckpt) |
 | 2026-12-23 | x-square-robot/Wall-Brain-9B-0930 | 59 | 3 | [link](https://huggingface.co/x-square-robot/Wall-Brain-9B-0930) |
-| 2026-12-23 | Ishtiaqdev/Oryx-Robot-Dog | 0 | 0 | [link](https://huggingface.co/Ishtiaqdev/Oryx-Robot-Dog) |
-| 2026-12-23 | Ishtiaqdev/Nova-Humanoid-Robot | 0 | 0 | [link](https://huggingface.co/Ishtiaqdev/Nova-Humanoid-Robot) |
-| 2026-12-23 | Scicom-intl/robotic-contour | 8 | 0 | [link](https://huggingface.co/Scicom-intl/robotic-contour) |
-| 2026-12-23 | berkimren/kale-aphid-greenhouse-robot-yolo26s-640-v1 | 7 | 0 | [link](https://huggingface.co/berkimren/kale-aphid-greenhouse-robot-yolo26s-640-v1) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
-| harvard-edge/cs249r_book | 30603 | Python | 12241.3 | [link](https://github.com/harvard-edge/cs249r_book) |
-| rerun-io/rerun | 12045 | Rust | 4818.1 | [link](https://github.com/rerun-io/rerun) |
+| harvard-edge/cs249r_book | 30604 | Python | 12241.7 | [link](https://github.com/harvard-edge/cs249r_book) |
+| rerun-io/rerun | 12046 | Rust | 4818.5 | [link](https://github.com/rerun-io/rerun) |
 | dimensionalOS/dimos | 4891 | Python | 1956.5 | [link](https://github.com/dimensionalOS/dimos) |
-| mosaico-labs/mosaico | 1238 | Python | 495.3 | [link](https://github.com/mosaico-labs/mosaico) |
-| commaai/openpilot | 66637 | Python | 26654.9 | [link](https://github.com/commaai/openpilot) |
-| huggingface/datasets | 22305 | Python | 8922.1 | [link](https://github.com/huggingface/datasets) |
-| google-deepmind/mujoco | 19212 | C++ | 7684.9 | [link](https://github.com/google-deepmind/mujoco) |
-| questdb/questdb | 17609 | Java | 7043.7 | [link](https://github.com/questdb/questdb) |
-| ArduPilot/ardupilot | 16626 | C++ | 6650.5 | [link](https://github.com/ArduPilot/ardupilot) |
-| zauberzeug/nicegui | 16421 | Python | 6568.5 | [link](https://github.com/zauberzeug/nicegui) |
+| copper-project/copper-rs | 1580 | Rust | 632.1 | [link](https://github.com/copper-project/copper-rs) |
+| mosaico-labs/mosaico | 1240 | Python | 496.1 | [link](https://github.com/mosaico-labs/mosaico) |
+| commaai/openpilot | 66653 | Python | 26661.3 | [link](https://github.com/commaai/openpilot) |
+| huggingface/datasets | 22307 | Python | 8922.9 | [link](https://github.com/huggingface/datasets) |
+| google-deepmind/mujoco | 19217 | C++ | 7686.9 | [link](https://github.com/google-deepmind/mujoco) |
+| questdb/questdb | 17610 | Java | 7044.1 | [link](https://github.com/questdb/questdb) |
+| ArduPilot/ardupilot | 16631 | C++ | 6652.5 | [link](https://github.com/ArduPilot/ardupilot) |
 
 ## Startup Funding
 | Date | Company | Round | Amount | Source |
@@ -124,9 +124,9 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-12-23 | DIC Invests in Swiss Startup Enact that Develops Robots With a Sense of Force and Touch - AI Insider | physical ai startup | [link](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc0gzVzRBeHg4RU1xNWQxS25vMzE4UkxBa0VUc2p0amNXM3B5b2M2M3Q4TFFHTTNETlc3T3JrX1RJUjhvdWMwa19CVUFtTTFNZnhYUFJteHo4aXZZT3FpV2lzazhuQktoNHVVc3dRQmM1WUFXZUdQYzRCbzZ2SlBUU3ZrTU1xSDdRWFNzNFZ4YkpzVUo4cHQ4Q3JreTIwY2dDOUFSZHVEenNQYWNwaC1WOVI2T0Z3UW1Ub0daSjNKbDBSZWc?oc=5) |
 | 2026-12-23 | Kintai bags €250M, Armenia's physical AI future, and listen to Europe's biggest stories in 2026 - Tech.eu | physical ai startup | [link](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdDJLbDZIdzV3bWo3MFRHQTluZF8xSUlxcVRaNS1tWGZiQWU5b1k4NkFmSDJYWWstdkpaLXg3V0RhcklLQnFGVHpqWXBoa3laaW53aTU1eHFzdTBnU2dmeTJ2QWFHenNPX3ZvX21odmtHcUNfdW1Kc0c0ajZlbjlhV080UmVORkZuSnU3dW5jVW9Fa3VoLWpVVVJWMTJTaVE0ZS1MRUxDTUU1c2J2T051VXdiV3lsMU96Y2Y0Z3Zn?oc=5) |
 | 2026-12-23 | Europe bets on factory know-how in AI robot race against US, China - Reuters | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5) |
+| 2026-12-23 | European robot startups bet factory know-how beats China - Aju Press | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YRHFlZE44TElUXzBmck5pNFdTUEQyMzBaZ0NGOTI5Sl9WYTBwSzJQcFQ0NEJRN2lNRk5zZDYydV9RcEpFdFpyUThCbHpkVHpRX3JoeDJRYWVSazg?oc=5) |
 | 2026-12-23 | European robot startups bet on factory know-how to rival U.S., China - report - Investing.com | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdEc4bTBXb2lLS2lDc3BCSXpxQVBtcjAzekxlWVpFNWNQSVVvSzh4WnhjVUVzR09Ia0RxcXdvc3V5YjFQbmlLRDZoMTRSdzQxSVpieWZYWF9vTVFlWVhmdUk1YTVBUGdRdGVpUUxzSElUbGVqeHZZSHR1TlVTYlp3dzNBZWNfbGxlWXdJTU5zNldWNGFHVTZVSFRXYzRsUlU3emNMS0ItNGluQ2pON3lYR3JyY0FWelJSeWJnTmZaOWVjR1B4Yl96eQ?oc=5) |
 | 2026-12-23 | 400 Humanoid Robots Constantly Wash Dishes: US Startup Figure Opens "Robot School" - ASCII.jp | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xcHR1OExmM0VKVnVIOTF2THBlWTVZMWh5LWxWWlExQ19SZ1lJZU13em10WUppS0FJc1AtYkxXTnhmcHpnUS1qbGhSNGM4ZUpYY21VU1Vadzc?oc=5) |
-| 2026-12-22 | Bezos-backed AI startup valued at $41 billion; Morgan Stanley: Physical AI could usher in a new era of U.S. manufacturing renaissance. - 富途牛牛 | physical ai startup | [link](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNV95WUFKREo1eTE5YTduYnlVQUdMWnA5VDg4NGwtWDNUaWNGdHphODdvR2xQV0V1ckttQTlNTXRVNGdZOWljQUQ3S1J6bTJmVWphb3BfRXU5eXB4VG8yUzR4bVRDbWtDYjlRcG1ZTWZXSFJkVlBCS3ZnalZQQ1RRRkYyYWZpZXphWUEwWjk0eUpEaGE4M0tjMTlsTzRvWkpGbV9YaA?oc=5) |
 | 2026-12-22 | Overnight, GPT-Ada broke through the most expensive moat in embodied AI. - 深潮TechFlow | embodied ai startup | [link](https://news.google.com/rss/articles/CBMifkFVX3lxTFBXRjNVU2FBdUI2N2hFV2s4aTBfWnpNbk5VMG9jdDJmNm5VME1fSTBpeDA5SnNNcklfdFFrSU9aNU4xclVMQV8wZzhIYXF6cXJnSGNfTjlnU2pqUkZnVWdMXzNBQjJNQjlMY3dGRll3WTlVRHlWTEJnOTJfVUo2QQ?oc=5) |
 | 2026-12-22 | Taiwanese AI startup Graphen shows humanoid robots at New York AI summit - Bushwick Daily | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeHJZeGwzcTluTGRqclZHNXUtcUVyWGRJdWg1bzAzY2JmQU1NeWNvQUY5bml4dWgtcUhkYUVBSC1iOU1oMGRBT29oNVFBTTM3dXZMMFA1c3dJMUlITFN2R1dOTnVFODBISUY0cm9OQk5jYXFzZDUwdzdDQUw1Zy1oaldjQnRfZk5kSlljeXJhMk9oX3dIWDljZU1ETDN0aHFEdUtkZlRXdw?oc=5) |
 
@@ -142,7 +142,7 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-12-21 | Director, Functional Safety Engineering | Agility Robotics | Hybrid- Fremont, CA | [link](https://www.agilityrobotics.com/about/job-post?gh_jid=6274146004) |
 | 2026-12-21 | Director of Engineering, Fleet Applications | Agility Robotics | Hybrid- Any Office (Fremont, CA, Salem, OR, or Pittsburgh, PA) | [link](https://www.agilityrobotics.com/about/job-post?gh_jid=6212071004) |
 | 2026-12-21 | Director, Operations Program Management | Agility Robotics | Hybrid- Salem, OR | [link](https://www.agilityrobotics.com/about/job-post?gh_jid=6111228004) |
-| 2026-12-21 | Director, Product Quality | Agility Robotics | Onsite- Salem, OR | [link](https://www.agilityrobotics.com/about/job-post?gh_jid=6139687004) |
+| 2026-12-21 | Engineering Support Technician  | Agility Robotics | Onsite- Fremont, CA | [link](https://www.agilityrobotics.com/about/job-post?gh_jid=6126850004) |
 
 ## Automation
 

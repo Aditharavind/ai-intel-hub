@@ -1,5 +1,41 @@
 [
   {
+    "model": "robot-midtraining2/recovery-checkpoint",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/robot-midtraining2/recovery-checkpoint",
+    "date": "2026-12-23",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "hershel-robotics/smolvla_so100_jellybelly_popcorn",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/hershel-robotics/smolvla_so100_jellybelly_popcorn",
+    "date": "2026-12-23",
+    "keyword": "robotics",
+    "score": 0.1
+  },
+  {
+    "model": "anatolicvs/flow-rl-steering-point-robot",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/anatolicvs/flow-rl-steering-point-robot",
+    "date": "2026-12-23",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "ambitionmagician/drbrentallenjensen-robotics-automation",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/ambitionmagician/drbrentallenjensen-robotics-automation",
+    "date": "2026-12-23",
+    "keyword": "robotics",
+    "score": 0.1
+  },
+  {
     "model": "Rice-RobotPI-Lab/robotok-public",
     "downloads": 0,
     "likes": 7,
@@ -67,42 +103,6 @@
     "downloads": 0,
     "likes": 0,
     "url": "https://huggingface.co/Ishtiaqdev/Nova-Humanoid-Robot",
-    "date": "2026-12-23",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "Scicom-intl/robotic-contour",
-    "downloads": 8,
-    "likes": 0,
-    "url": "https://huggingface.co/Scicom-intl/robotic-contour",
-    "date": "2026-12-23",
-    "keyword": "robot",
-    "score": 2.5
-  },
-  {
-    "model": "berkimren/kale-aphid-greenhouse-robot-yolo26s-640-v1",
-    "downloads": 7,
-    "likes": 0,
-    "url": "https://huggingface.co/berkimren/kale-aphid-greenhouse-robot-yolo26s-640-v1",
-    "date": "2026-12-23",
-    "keyword": "robot",
-    "score": 2.2
-  },
-  {
-    "model": "anatolicvs/flow-rl-steering-point-robot",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/anatolicvs/flow-rl-steering-point-robot",
-    "date": "2026-12-23",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "AlexYe123/qwen4-35b-a3b-robot-rl-s80",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/AlexYe123/qwen4-35b-a3b-robot-rl-s80",
     "date": "2026-12-23",
     "keyword": "robot",
     "score": 0.1
@@ -216,6 +216,15 @@
     "score": 0.1
   },
   {
+    "model": "dionessa/world-models-pgm",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/dionessa/world-models-pgm",
+    "date": "2026-12-23",
+    "keyword": "world model",
+    "score": 0.1
+  },
+  {
     "model": "kobemanba/SWGB-WorldModel-Planning",
     "downloads": 0,
     "likes": 0,
@@ -240,6 +249,51 @@
     "url": "https://huggingface.co/anatolicvs/interndata-n1-small-navigation-policies",
     "date": "2026-12-23",
     "keyword": "navigation",
+    "score": 0.1
+  },
+  {
+    "model": "VTJiang/smolvla-pick-place-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/VTJiang/smolvla-pick-place-policy",
+    "date": "2026-12-23",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "litert-community/LFM2.5-Encoder-350M-Policy-Linter",
+    "downloads": 430,
+    "likes": 0,
+    "url": "https://huggingface.co/litert-community/LFM2.5-Encoder-350M-Policy-Linter",
+    "date": "2026-12-23",
+    "keyword": "policy",
+    "score": 129.1
+  },
+  {
+    "model": "essobi/KeyStone-0.8B-OB-PolicySpec",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/essobi/KeyStone-0.8B-OB-PolicySpec",
+    "date": "2026-12-23",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "MakinoKF/rebot_push_pick_nut_dataset_20261222_103006_wrist_cam_groot-n1.7-policy-v1",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/MakinoKF/rebot_push_pick_nut_dataset_20261222_103006_wrist_cam_groot-n1.7-policy-v1",
+    "date": "2026-12-23",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "ruosili/ecm27-policy-ecm144",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/ruosili/ecm27-policy-ecm144",
+    "date": "2026-12-23",
+    "keyword": "policy",
     "score": 0.1
   },
   {
@@ -301,51 +355,6 @@
     "downloads": 0,
     "likes": 0,
     "url": "https://huggingface.co/rusrakhimov/ecm276-policy",
-    "date": "2026-12-23",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "RalphVincent/policy-image",
-    "downloads": 0,
-    "likes": 1,
-    "url": "https://huggingface.co/RalphVincent/policy-image",
-    "date": "2026-12-23",
-    "keyword": "policy",
-    "score": 0.3
-  },
-  {
-    "model": "AMSOSRAM/ecm126-policy",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/AMSOSRAM/ecm126-policy",
-    "date": "2026-12-23",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "nus-clear/ecm27-policy-v8",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/nus-clear/ecm27-policy-v8",
-    "date": "2026-12-23",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "VTJiang/smolvla-pick-place-policy",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/VTJiang/smolvla-pick-place-policy",
-    "date": "2026-12-23",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "anatolicvs/g1-dex3-walking-policy",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/anatolicvs/g1-dex3-walking-policy",
     "date": "2026-12-23",
     "keyword": "policy",
     "score": 0.1
@@ -511,24 +520,6 @@
     "date": "2026-12-21",
     "keyword": "robotics",
     "score": 0.1
-  },
-  {
-    "model": "pollen-robotics/hand_tracking_mediapipe_lite_int8",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/pollen-robotics/hand_tracking_mediapipe_lite_int8",
-    "date": "2026-12-21",
-    "keyword": "robotics",
-    "score": 0.1
-  },
-  {
-    "model": "pollen-robotics/microduck-policies",
-    "downloads": 58235,
-    "likes": 61,
-    "url": "https://huggingface.co/pollen-robotics/microduck-policies",
-    "date": "2026-12-21",
-    "keyword": "robotics",
-    "score": 17482.8
   },
   {
     "model": "MYJ-World/myj-assistant-models",
@@ -754,15 +745,6 @@
     "date": "2026-12-08",
     "keyword": "world model",
     "score": 0.3
-  },
-  {
-    "model": "rbs-worldmodel/WorldFlow",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/rbs-worldmodel/WorldFlow",
-    "date": "2026-12-07",
-    "keyword": "world model",
-    "score": 0.1
   },
   {
     "model": "DudePerson12/WolfAI-Navigation",
