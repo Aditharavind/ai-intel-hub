@@ -1,12 +1,57 @@
 [
   {
-    "model": "x-square-robot/Wall-Brain-9B-0930",
+    "model": "Rice-RobotPI-Lab/robotok-public",
     "downloads": 0,
+    "likes": 7,
+    "url": "https://huggingface.co/Rice-RobotPI-Lab/robotok-public",
+    "date": "2026-12-23",
+    "keyword": "robot",
+    "score": 1.5
+  },
+  {
+    "model": "nitesh501/LFM3-1.7B-no-robots-QLoRA",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/nitesh501/LFM3-1.7B-no-robots-QLoRA",
+    "date": "2026-12-23",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "iMaxxgx/openarm-rldx1-robot-test",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/iMaxxgx/openarm-rldx1-robot-test",
+    "date": "2026-12-23",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "AlphaBrain2/RoboTwin",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/AlphaBrain2/RoboTwin",
+    "date": "2026-12-23",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "cwz19/wam-rl-robotwin-ckpt",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/cwz19/wam-rl-robotwin-ckpt",
+    "date": "2026-12-23",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "x-square-robot/Wall-Brain-9B-0930",
+    "downloads": 59,
     "likes": 3,
     "url": "https://huggingface.co/x-square-robot/Wall-Brain-9B-0930",
     "date": "2026-12-23",
     "keyword": "robot",
-    "score": 0.7
+    "score": 18.4
   },
   {
     "model": "Ishtiaqdev/Oryx-Robot-Dog",
@@ -28,21 +73,21 @@
   },
   {
     "model": "Scicom-intl/robotic-contour",
-    "downloads": 0,
+    "downloads": 8,
     "likes": 0,
     "url": "https://huggingface.co/Scicom-intl/robotic-contour",
     "date": "2026-12-23",
     "keyword": "robot",
-    "score": 0.1
+    "score": 2.5
   },
   {
     "model": "berkimren/kale-aphid-greenhouse-robot-yolo26s-640-v1",
-    "downloads": 0,
+    "downloads": 7,
     "likes": 0,
     "url": "https://huggingface.co/berkimren/kale-aphid-greenhouse-robot-yolo26s-640-v1",
     "date": "2026-12-23",
     "keyword": "robot",
-    "score": 0.1
+    "score": 2.2
   },
   {
     "model": "anatolicvs/flow-rl-steering-point-robot",
@@ -63,13 +108,22 @@
     "score": 0.1
   },
   {
-    "model": "hershel-robotics/act_so100_jellybelly_popcorn",
+    "model": "deepfakehiddenlayer/vla-quarry-smolvla",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/hershel-robotics/act_so100_jellybelly_popcorn",
+    "url": "https://huggingface.co/deepfakehiddenlayer/vla-quarry-smolvla",
     "date": "2026-12-23",
-    "keyword": "robotics",
+    "keyword": "vla",
     "score": 0.1
+  },
+  {
+    "model": "siliconperception/vla",
+    "downloads": 269,
+    "likes": 0,
+    "url": "https://huggingface.co/siliconperception/vla",
+    "date": "2026-12-23",
+    "keyword": "vla",
+    "score": 80.8
   },
   {
     "model": "Dexverse-CSI/DexVerse_single_XL-VLA_smolvla_held-out",
@@ -91,12 +145,12 @@
   },
   {
     "model": "Dexverse-CSI/DexVerse_single_XL-VLA_smolvla_full",
-    "downloads": 0,
+    "downloads": 25,
     "likes": 0,
     "url": "https://huggingface.co/Dexverse-CSI/DexVerse_single_XL-VLA_smolvla_full",
     "date": "2026-12-23",
     "keyword": "vla",
-    "score": 0.1
+    "score": 7.6
   },
   {
     "model": "Dexverse-CSI/DexVerse_XL-VLA_space_single_right_full",
@@ -109,21 +163,21 @@
   },
   {
     "model": "Dexverse-CSI/DexJoCo-X_single_XL-VLA_pi05_full",
-    "downloads": 9,
+    "downloads": 11,
     "likes": 0,
     "url": "https://huggingface.co/Dexverse-CSI/DexJoCo-X_single_XL-VLA_pi05_full",
     "date": "2026-12-23",
     "keyword": "vla",
-    "score": 2.8
+    "score": 3.4
   },
   {
     "model": "Dexverse-CSI/DexJoCo-X_single_XL-VLA_smolvla_full",
-    "downloads": 17,
+    "downloads": 21,
     "likes": 1,
     "url": "https://huggingface.co/Dexverse-CSI/DexJoCo-X_single_XL-VLA_smolvla_full",
     "date": "2026-12-23",
     "keyword": "vla",
-    "score": 5.4
+    "score": 6.6
   },
   {
     "model": "Dexverse-CSI/DexJoCo-X_XL-VLA_space_bimanual_left_full",
@@ -162,24 +216,6 @@
     "score": 0.1
   },
   {
-    "model": "Dexverse-CSI/DexJoCo-X_XL-VLA_space_bimanual_left_held-out",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Dexverse-CSI/DexJoCo-X_XL-VLA_space_bimanual_left_held-out",
-    "date": "2026-12-23",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
-    "model": "Dexverse-CSI/DexJoCo-X_XL-VLA_space_bimanual_right_held-out",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Dexverse-CSI/DexJoCo-X_XL-VLA_space_bimanual_right_held-out",
-    "date": "2026-12-23",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
     "model": "kobemanba/SWGB-WorldModel-Planning",
     "downloads": 0,
     "likes": 0,
@@ -205,6 +241,60 @@
     "date": "2026-12-23",
     "keyword": "navigation",
     "score": 0.1
+  },
+  {
+    "model": "Mark455/Copper-Policy",
+    "downloads": 0,
+    "likes": 1,
+    "url": "https://huggingface.co/Mark455/Copper-Policy",
+    "date": "2026-12-23",
+    "keyword": "policy",
+    "score": 0.3
+  },
+  {
+    "model": "soso121/ecm27-policy-v185b",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/soso121/ecm27-policy-v185b",
+    "date": "2026-12-23",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "sid-menon/ECM-425-evaluation-policy",
+    "downloads": 0,
+    "likes": 1,
+    "url": "https://huggingface.co/sid-menon/ECM-425-evaluation-policy",
+    "date": "2026-12-23",
+    "keyword": "policy",
+    "score": 0.3
+  },
+  {
+    "model": "guyue001aaa/ecm327-policy-st1",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/guyue001aaa/ecm327-policy-st1",
+    "date": "2026-12-23",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "Tamarillo/zeroshot-policy-guard-base",
+    "downloads": 146,
+    "likes": 0,
+    "url": "https://huggingface.co/Tamarillo/zeroshot-policy-guard-base",
+    "date": "2026-12-23",
+    "keyword": "policy",
+    "score": 43.9
+  },
+  {
+    "model": "Tamarillo/zeroshot-policy-guard-small",
+    "downloads": 166,
+    "likes": 0,
+    "url": "https://huggingface.co/Tamarillo/zeroshot-policy-guard-small",
+    "date": "2026-12-23",
+    "keyword": "policy",
+    "score": 49.9
   },
   {
     "model": "rusrakhimov/ecm276-policy",
@@ -261,13 +351,40 @@
     "score": 0.1
   },
   {
-    "model": "sid-menon/ECM-425-evaluation-policy",
-    "downloads": 0,
-    "likes": 1,
-    "url": "https://huggingface.co/sid-menon/ECM-425-evaluation-policy",
+    "model": "hershel-robotics/act_so100_jellybelly_popcorn",
+    "downloads": 7,
+    "likes": 0,
+    "url": "https://huggingface.co/hershel-robotics/act_so100_jellybelly_popcorn",
     "date": "2026-12-23",
-    "keyword": "policy",
-    "score": 0.3
+    "keyword": "robotics",
+    "score": 2.2
+  },
+  {
+    "model": "fansunqi/IntentLoc-Embodied-3B",
+    "downloads": 77,
+    "likes": 0,
+    "url": "https://huggingface.co/fansunqi/IntentLoc-Embodied-3B",
+    "date": "2026-12-22",
+    "keyword": "embodied",
+    "score": 23.2
+  },
+  {
+    "model": "mws-physical-ai/gr00t-n16-real-synth-checkpoints",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/mws-physical-ai/gr00t-n16-real-synth-checkpoints",
+    "date": "2026-12-22",
+    "keyword": "physical ai",
+    "score": 0.1
+  },
+  {
+    "model": "physicalai26-123/diffusion_cup_stacking_v1",
+    "downloads": 27,
+    "likes": 0,
+    "url": "https://huggingface.co/physicalai26-123/diffusion_cup_stacking_v1",
+    "date": "2026-12-22",
+    "keyword": "physical ai",
+    "score": 8.2
   },
   {
     "model": "roboticslaburjc/cav_followlane_benchmark",
@@ -289,102 +406,30 @@
   },
   {
     "model": "pollen-robotics/pose_landmarker_lite_noseg",
-    "downloads": 0,
+    "downloads": 33,
     "likes": 0,
     "url": "https://huggingface.co/pollen-robotics/pose_landmarker_lite_noseg",
     "date": "2026-12-22",
     "keyword": "robotics",
-    "score": 0.1
+    "score": 10.0
   },
   {
     "model": "pollen-robotics/gesture_recognizer_mediapipe",
-    "downloads": 0,
+    "downloads": 34,
     "likes": 0,
     "url": "https://huggingface.co/pollen-robotics/gesture_recognizer_mediapipe",
     "date": "2026-12-22",
     "keyword": "robotics",
-    "score": 0.1
-  },
-  {
-    "model": "fansunqi/IntentLoc-Embodied-3B",
-    "downloads": 44,
-    "likes": 0,
-    "url": "https://huggingface.co/fansunqi/IntentLoc-Embodied-3B",
-    "date": "2026-12-22",
-    "keyword": "embodied",
-    "score": 13.3
-  },
-  {
-    "model": "mws-physical-ai/gr00t-n16-real-synth-checkpoints",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/mws-physical-ai/gr00t-n16-real-synth-checkpoints",
-    "date": "2026-12-22",
-    "keyword": "physical ai",
-    "score": 0.1
-  },
-  {
-    "model": "physicalai26-123/diffusion_cup_stacking_v1",
-    "downloads": 13,
-    "likes": 0,
-    "url": "https://huggingface.co/physicalai26-123/diffusion_cup_stacking_v1",
-    "date": "2026-12-22",
-    "keyword": "physical ai",
-    "score": 4.0
-  },
-  {
-    "model": "MarkRedeman/dice-cleanup-pathc-policy",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/MarkRedeman/dice-cleanup-pathc-policy",
-    "date": "2026-12-22",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "rdteteam/converted_test_bags_v3_policy",
-    "downloads": 34,
-    "likes": 0,
-    "url": "https://huggingface.co/rdteteam/converted_test_bags_v3_policy",
-    "date": "2026-12-22",
-    "keyword": "policy",
     "score": 10.3
   },
   {
-    "model": "mohhakami/ECM-473-NeuroStar-policy",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/mohhakami/ECM-473-NeuroStar-policy",
-    "date": "2026-12-22",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "oasmet/e478-chamber-policy",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/oasmet/e478-chamber-policy",
-    "date": "2026-12-22",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "giocrisrai/pose6dof-diffusion-policy",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/giocrisrai/pose6dof-diffusion-policy",
-    "date": "2026-12-22",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
     "model": "pollen-robotics/face_landmark_mediapipe_lite",
-    "downloads": 0,
+    "downloads": 19,
     "likes": 0,
     "url": "https://huggingface.co/pollen-robotics/face_landmark_mediapipe_lite",
     "date": "2026-12-22",
     "keyword": "robotics",
-    "score": 0.1
+    "score": 5.8
   },
   {
     "model": "mradermacher/stackexchange_robotics-GGUF",
@@ -406,12 +451,12 @@
   },
   {
     "model": "yanshi-robotics/so101-qwen35-9b-action-block-sort-v1",
-    "downloads": 471,
+    "downloads": 544,
     "likes": 0,
     "url": "https://huggingface.co/yanshi-robotics/so101-qwen35-9b-action-block-sort-v1",
     "date": "2026-12-22",
     "keyword": "robotics",
-    "score": 141.4
+    "score": 163.3
   },
   {
     "model": "Appendix41/AS2-World-Model",
@@ -424,21 +469,21 @@
   },
   {
     "model": "physicalai26-123/act_cup_stacking_v1",
-    "downloads": 22,
+    "downloads": 36,
     "likes": 0,
     "url": "https://huggingface.co/physicalai26-123/act_cup_stacking_v1",
     "date": "2026-12-21",
     "keyword": "physical ai",
-    "score": 6.7
+    "score": 10.9
   },
   {
     "model": "Physical-AI-G3-2026-Fall/juggling-act-relay-v3",
-    "downloads": 18,
+    "downloads": 21,
     "likes": 0,
     "url": "https://huggingface.co/Physical-AI-G3-2026-Fall/juggling-act-relay-v3",
     "date": "2026-12-21",
     "keyword": "physical ai",
-    "score": 5.5
+    "score": 6.4
   },
   {
     "model": "Physical-AI-G3-2026-Fall/juggling-v2-round1-2",
@@ -451,12 +496,12 @@
   },
   {
     "model": "LinChou/physical-ai26-cup-stacking-entry-act-v1",
-    "downloads": 22,
+    "downloads": 23,
     "likes": 0,
     "url": "https://huggingface.co/LinChou/physical-ai26-cup-stacking-entry-act-v1",
     "date": "2026-12-21",
     "keyword": "physical ai",
-    "score": 6.7
+    "score": 7.0
   },
   {
     "model": "Reedy-Creek-Robotics/Bizzare-v4.3-Base",
@@ -487,12 +532,12 @@
   },
   {
     "model": "MYJ-World/myj-assistant-models",
-    "downloads": 925,
+    "downloads": 943,
     "likes": 0,
     "url": "https://huggingface.co/MYJ-World/myj-assistant-models",
     "date": "2026-12-20",
     "keyword": "world model",
-    "score": 277.6
+    "score": 283.0
   },
   {
     "model": "wolframko/dota-world-model",
@@ -577,12 +622,12 @@
   },
   {
     "model": "Physical-AI-G3-2026-Fall/cup_stacking_policy_runB1_fixed",
-    "downloads": 24,
+    "downloads": 25,
     "likes": 0,
     "url": "https://huggingface.co/Physical-AI-G3-2026-Fall/cup_stacking_policy_runB1_fixed",
     "date": "2026-12-20",
     "keyword": "physical ai",
-    "score": 7.3
+    "score": 7.6
   },
   {
     "model": "EngineAI-Embodied/Awaken-HI",
@@ -613,12 +658,12 @@
   },
   {
     "model": "IsabellaJonesna/reading-embodied-ai",
-    "downloads": 27,
+    "downloads": 28,
     "likes": 0,
     "url": "https://huggingface.co/IsabellaJonesna/reading-embodied-ai",
     "date": "2026-12-16",
     "keyword": "embodied",
-    "score": 8.2
+    "score": 8.5
   },
   {
     "model": "shun1968/roller-kiln-world-model",
@@ -685,12 +730,12 @@
   },
   {
     "model": "tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin",
-    "downloads": 93,
+    "downloads": 97,
     "likes": 0,
     "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin",
     "date": "2026-12-14",
     "keyword": "embodied",
-    "score": 28.0
+    "score": 29.2
   },
   {
     "model": "Yiming1234/harness-patch-world-model",

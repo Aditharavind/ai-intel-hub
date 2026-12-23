@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-23 11:53 UTC
+Generated: 2026-12-23 18:16 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,20 +14,20 @@ Generated: 2026-12-23 11:53 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85245 | 34098.1 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66615 | 26646.1 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44857 | 17942.9 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31174 | 12469.7 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30599 | 12239.7 | [link](https://github.com/harvard-edge/cs249r_book) |
+| Developer-Y/cs-video-courses | 85249 | 34099.7 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 66637 | 26654.9 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44858 | 17943.3 | [link](https://github.com/NaiboWang/EasySpider) |
+| AtsushiSakai/PythonRobotics | 31177 | 12470.9 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30603 | 12241.3 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
 | pollen-robotics/microduck-policies | 58235 | 17482.8 | [link](https://huggingface.co/pollen-robotics/microduck-policies) |
 | mradermacher/stackexchange_robotics-GGUF | 1488 | 446.5 | [link](https://huggingface.co/mradermacher/stackexchange_robotics-GGUF) |
-| MYJ-World/myj-assistant-models | 925 | 277.6 | [link](https://huggingface.co/MYJ-World/myj-assistant-models) |
-| yanshi-robotics/so101-qwen35-9b-action-block-sort-v1 | 471 | 141.4 | [link](https://huggingface.co/yanshi-robotics/so101-qwen35-9b-action-block-sort-v1) |
-| kenantabak/yolo26s-traffic-sign-navigation-tr | 198 | 59.5 | [link](https://huggingface.co/kenantabak/yolo26s-traffic-sign-navigation-tr) |
+| MYJ-World/myj-assistant-models | 943 | 283.0 | [link](https://huggingface.co/MYJ-World/myj-assistant-models) |
+| yanshi-robotics/so101-qwen35-9b-action-block-sort-v1 | 544 | 163.3 | [link](https://huggingface.co/yanshi-robotics/so101-qwen35-9b-action-block-sort-v1) |
+| siliconperception/vla | 269 | 80.8 | [link](https://huggingface.co/siliconperception/vla) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |
@@ -41,8 +41,8 @@ Generated: 2026-12-23 11:53 UTC
 ## Most Active Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
+| 2026-12-23 | Physical AI ambitions outpace manufacturing readiness - TechTarget | physical ai startup | [link](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaUJNN2Z5NzlPaE9HX3lQTVBQR2Nyd0FXeWNqTVBxdEM5RklNbnBTQTFoVlotOG53MTRhMVBOU1ZrVGU1eGFaaHBMa01ZVHM3cHc0M0JJc05GVk5GeVFjYjZuRlFuSkQtemhHakxraU1sZUo5Wk5PZzVYYzkxYW5HV1ctX0loVDlQMThReWstUEdER3pwTUZOTw?oc=5) |
+| 2026-12-23 | Indian AI Startups Hit $1.68B: What 2027 Holds - shattered.io | physical ai startup | [link](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZl9wbzVDUWFWaTNzMS1XbUJzTE1icEstd2VRSnkySjNTeDRRUzY5RVlRWU41WkV6cXY3em9QczJiS2FYV2RkMGxzUmdmejdaUzlmekQ2UWZ6MnBsWVVDTHJKZnRJQmpjQlpmd1R5QXI0M0lrNDBHQk5mX0UtbDRFX0x2RnZNWWtkT3ZRNlY3RUNSUQ?oc=5) |
+| 2026-12-23 | DIC Invests in Swiss Startup Enact that Develops Robots With a Sense of Force and Touch - AI Insider | physical ai startup | [link](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc0gzVzRBeHg4RU1xNWQxS25vMzE4UkxBa0VUc2p0amNXM3B5b2M2M3Q4TFFHTTNETlc3T3JrX1RJUjhvdWMwa19CVUFtTTFNZnhYUFJteHo4aXZZT3FpV2lzazhuQktoNHVVc3dRQmM1WUFXZUdQYzRCbzZ2SlBUU3ZrTU1xSDdRWFNzNFZ4YkpzVUo4cHQ4Q3JreTIwY2dDOUFSZHVEenNQYWNwaC1WOVI2T0Z3UW1Ub0daSjNKbDBSZWc?oc=5) |
+| 2026-12-23 | Kintai bags €250M, Armenia's physical AI future, and listen to Europe's biggest stories in 2026 - Tech.eu | physical ai startup | [link](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdDJLbDZIdzV3bWo3MFRHQTluZF8xSUlxcVRaNS1tWGZiQWU5b1k4NkFmSDJYWWstdkpaLXg3V0RhcklLQnFGVHpqWXBoa3laaW53aTU1eHFzdTBnU2dmeTJ2QWFHenNPX3ZvX21odmtHcUNfdW1Kc0c0ajZlbjlhV080UmVORkZuSnU3dW5jVW9Fa3VoLWpVVVJWMTJTaVE0ZS1MRUxDTUU1c2J2T051VXdiV3lsMU96Y2Y0Z3Zn?oc=5) |
 | 2026-12-23 | Europe bets on factory know-how in AI robot race against US, China - Reuters | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5) |
-| 2026-12-23 | European robot startups bet on factory know-how to rival U.S., China - report - Investing.com | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdEc4bTBXb2lLS2lDc3BCSXpxQVBtcjAzekxlWVpFNWNQSVVvSzh4WnhjVUVzR09Ia0RxcXdvc3V5YjFQbmlLRDZoMTRSdzQxSVpieWZYWF9vTVFlWVhmdUk1YTVBUGdRdGVpUUxzSElUbGVqeHZZSHR1TlVTYlp3dzNBZWNfbGxlWXdJTU5zNldWNGFHVTZVSFRXYzRsUlU3emNMS0ItNGluQ2pON3lYR3JyY0FWelJSeWJnTmZaOWVjR1B4Yl96eQ?oc=5) |
-| 2026-12-23 | 400 Humanoid Robots Constantly Wash Dishes: US Startup Figure Opens "Robot School" - ASCII.jp | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xcHR1OExmM0VKVnVIOTF2THBlWTVZMWh5LWxWWlExQ19SZ1lJZU13em10WUppS0FJc1AtYkxXTnhmcHpnUS1qbGhSNGM4ZUpYY21VU1Vadzc?oc=5) |
-| 2026-12-22 | Bezos-backed AI startup valued at $41 billion; Morgan Stanley: Physical AI could usher in a new era of U.S. manufacturing renaissance. - 富途牛牛 | physical ai startup | [link](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNV95WUFKREo1eTE5YTduYnlVQUdMWnA5VDg4NGwtWDNUaWNGdHphODdvR2xQV0V1ckttQTlNTXRVNGdZOWljQUQ3S1J6bTJmVWphb3BfRXU5eXB4VG8yUzR4bVRDbWtDYjlRcG1ZTWZXSFJkVlBCS3ZnalZQQ1RRRkYyYWZpZXphWUEwWjk0eUpEaGE4M0tjMTlsTzRvWkpGbV9YaA?oc=5) |
-| 2026-12-22 | Overnight, GPT-Ada broke through the most expensive moat in embodied AI. - 深潮TechFlow | embodied ai startup | [link](https://news.google.com/rss/articles/CBMifkFVX3lxTFBXRjNVU2FBdUI2N2hFV2s4aTBfWnpNbk5VMG9jdDJmNm5VME1fSTBpeDA5SnNNcklfdFFrSU9aNU4xclVMQV8wZzhIYXF6cXJnSGNfTjlnU2pqUkZnVWdMXzNBQjJNQjlMY3dGRll3WTlVRHlWTEJnOTJfVUo2QQ?oc=5) |
