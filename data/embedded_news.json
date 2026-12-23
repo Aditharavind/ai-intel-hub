@@ -1,5 +1,19 @@
 [
   {
+    "title": "Crashing the Bird Feeder Party",
+    "source": "Hackaday",
+    "date": "2026-12-23",
+    "url": "https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/",
+    "summary": "<div><img alt=\"Left side: A 3D printed bird feeder with a camera. Right side: Camera view of a little bird with a box super-imposed on it, showing the computer detected it as a bird.\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/birdfeeder.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>In an effort to supply birds with the most palatable selection of bird seeds, [Georg] wants to know the bird visitors to his house (translated). He adapted a 3D printed <a class=\"read-more\" href=\"https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/\">&#8230;read more</a>"
+  },
+  {
+    "title": "Writing to MiniDiscs From Your Browser in 2026",
+    "source": "Hackaday",
+    "date": "2026-12-23",
+    "url": "https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/",
+    "summary": "<div><img alt=\"MiniDisc player and random minidiscs\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The popularity of the MiniDisc recording format peaked between 1995 and 2005, although Sony actually didn&#8217;t stop producing new media until February of 2025. But the format still enjoys a <a class=\"read-more\" href=\"https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/\">&#8230;read more</a>"
+  },
+  {
     "title": "Chemical Identification by ATR-FTIR",
     "source": "Hackaday",
     "date": "2026-12-23",
@@ -14,11 +28,60 @@
     "summary": "<div><img alt=\"Replica fruit fly glowing with multi-coloured LEDs\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Ever wonder what the world would be like if pigs could actually fly, and fruit flies could really sing? We get to have a glimpse of the latter, thanks to <a class=\"read-more\" href=\"https://hackaday.com/2026/12/22/a-singing-fruit-fly/\">&#8230;read more</a>"
   },
   {
+    "title": "Waveshare ESP32-P4-WIFI6-DB board gains dual-band WiFi 6, ships with optional touch display, camera, and speaker",
+    "source": "CNX Software",
+    "date": "2026-12-23",
+    "url": "https://www.cnx-software.com/2026/12/23/waveshare-esp32-p4-wifi6-db-board-gains-dual-band-wifi-6-ships-with-optional-touch-display-camera-and-speaker/",
+    "summary": "<div><img alt=\"Waveshare ESP32-P4-WIFI6-DB\" class=\"attachment-medium size-medium wp-post-image\" height=\"516\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Waveshare-ESP32-P4-WIFI6-DB-720x516.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Waveshare ESP32-P4-WIFI6-DB is an upgrade to the earlier ESP32-P4-WIFI6 board, replacing an ESP32-C6 module with an ESP32-C5 module offering dual-band WiFi 6, Bluetooth 5.0 LE, and 802.15.4 (Zigbee/Thread) connectivity. The board also features an ESP32-P4X RISC-V microcontroller with 32MB of PSRAM in-chip, a microSD card slot, 32MB NOR flash, a USB 2.0 Type-C OTG port, a built-in microphone, a speaker connector, two 20-pin GPIO headers, and support for various MIPI displays and cameras. It targets HMI, Edge AI, and voice AI applications. Waveshare ESP32-P4-WIFI6-DB specifications: Main SoC – Espressif Systems ESP32-P4 CPU Dual-core 32-bit RISC-V HP (High-performance) CPU @ up to 400 MHz with AI instruction extension and single-precision FPU Single-RISC-V LP (Low-power) MCU core @ up to 40 MHz with 8KB of zero-wait TCM RAM Memory 768 KB HP L2MEM (for dual-core CPU), 32 KB LP SRAM, 8 KB TCM (for LP MCU core) 32MB PSRAM Storage – 128 [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/23/waveshare-esp32-p4-wifi6-db-board-gains-dual-band-wifi-6-ships-with-optional-touch-display-camera-and-speaker/\">Waveshare ESP32-P4-WIFI6-DB board gains dual-band WiFi 6, ships with optional touch display, camera, and speaker</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "FeatherS31[D] – An ESP32-S31 board in Adafruit Feather form factor",
+    "source": "CNX Software",
+    "date": "2026-12-23",
+    "url": "https://www.cnx-software.com/2026/12/23/feathers31d-an-esp32-s31-board-in-adafruit-feather-form-factor/",
+    "summary": "<div><img alt=\"UnexpectedMaker FeatherS31[D]\" class=\"attachment-medium size-medium wp-post-image\" height=\"680\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/UnexpectedMaker-FeatherS31D-720x680.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>UnexpectedMaker&#8217;s FeatherS31[D] is an ESP32-S31 development board in the Adafruit Feather form factor that supports 2.4GHz Wi-Fi 6, Bluetooth 5.4 Classic + LE, and 802.15.4 (Thread 1.4 and Zigbee 3.0) for IoT applications. The board features an ESP32-S31NRV16 SoC with a 16MB PSRAM, a 16MB external QSPI flash, a USB 2.0 OTG/Serial/JTAG Type-C connector, Feather GPIO headers and two STEMMA QT connectors for expansion, a few buttons and LEDs. It takes power from USB, headers, and a LiPo battery. FeatherS31[D] specifications: SoC – Espressif Systems ESP32-S31NRV16 CPU RISC-V HP (High-performance) RV32IMAFC CPU @ 320 MHz with FPU, SIMD, etc. RISC-V LP (Low-power) MCU core Memory – 512 KB SRAM, 16MB PSRAM Wireless 2.4 GHz WiFi 6 (802.11ax) Bluetooth 5.4 with support for LE Audio, direction finding, Bluetooth Mesh 1.1, and Classic (BR/EDR) 802.15.4 radio for Zigbee, Thread, and Matter Storage &#8211; 16 MB QSPI flash USB &#8211; 1x USB 2.0 OTG port [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/23/feathers31d-an-esp32-s31-board-in-adafruit-feather-form-factor/\">FeatherS31[D] &#8211; An ESP32-S31 board in Adafruit Feather form factor</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
     "title": "CMRX – An open-source RTOS with automatic memory protection for Arm Cortex-M and RISC-V microcontrollers",
     "source": "CNX Software",
     "date": "2026-12-23",
     "url": "https://www.cnx-software.com/2026/12/23/cmrx-an-open-source-rtos-with-automatic-memory-protection-for-arm-cortex-m-and-risc-v-microcontrollers/",
     "summary": "<div><img alt=\"CMRX microkernel\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/CMRX-microkernel-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>CMRX is an open-source real-time operating system (RTOS) designed for 32-bit Arm Cortex-M and RISC-V microcontrollers without a Memory Management Unit (MMU). It uses a microkernel architecture and hardware-based memory protection through Arm&#8217;s Memory Protection Unit (MPU) or RISC-V&#8217;s Physical Memory Protection (PMP) mechanism to automatically isolate individual firmware components, including applications and device drivers. The RTOS is written in C and supports Arm Cortex-M0+, M3, M4, M7, M23, and M33 MCUs with an MPU. It also has preliminary support for the Hazard3 RISC-V cores found in the Raspberry Pi RP2350 microcontroller. It requires as little as 1KB of RAM and 8KB of flash, while a fully featured kernel consumes around 2KB of RAM and 13KB of flash, depending on the configuration. CMRX RTOS key features and specifications: Supported architectures Arm Cortex-M0+, Cortex-M3, Cortex-M4, Cortex-M7, Cortex-M23, and Cortex-M33 with MPU RISC-V – Preliminary support for Raspberry Pi RP2350 Hazard3 cores [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/23/cmrx-an-open-source-rtos-with-automatic-memory-protection-for-arm-cortex-m-and-risc-v-microcontrollers/\">CMRX – An open-source RTOS with automatic memory protection for Arm Cortex-M and RISC-V microcontrollers</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "Italy doubtful on backing EU-subsidised datacentre",
+    "source": "Electronics Weekly",
+    "date": "2026-12-23",
+    "url": "https://www.electronicsweekly.com/news/business/italy-doubtful-on-backing-eu-subsidised-datacentre-2026-12/",
+    "summary": "<p>The future of an EU-subsidised datacentre in Italy is looking problematic as potential investors question whether it will generate adequate returns. Last July the EU asked for tenders by 31 [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/italy-doubtful-on-backing-eu-subsidised-datacentre-2026-12/\">Italy doubtful on backing EU-subsidised datacentre</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Infineon secures 200mm SiC supply",
+    "source": "Electronics Weekly",
+    "date": "2026-12-23",
+    "url": "https://www.electronicsweekly.com/news/business/infineon-secures-200mm-sic-supply-2026-12/",
+    "summary": "<p>Infineon and Resonac Corporation have signed a new multi-year supply agreement for 200mm SiC epitaxial materials, supporting Infineon&#8217;s transition to 200mm SiC manufacturing. “Silicon carbide is a key technology for [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/infineon-secures-200mm-sic-supply-2026-12/\">Infineon secures 200mm SiC supply</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Japanese satellite to monitor killer satellites",
+    "source": "Electronics Weekly",
+    "date": "2026-12-23",
+    "url": "https://www.electronicsweekly.com/news/business/japan-to-monitor-killer-satellites-2026-12/",
+    "summary": "<p>Japan is to take on the task of keeping an eye on Chinese and Russian killer satellites. Next February, Japan intends to launch a “space domain awareness satellite“ for surveillance [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/japan-to-monitor-killer-satellites-2026-12/\">Japanese satellite to monitor killer satellites</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Accelerated transition to PQC",
+    "source": "Electronics Weekly",
+    "date": "2026-12-23",
+    "url": "https://www.electronicsweekly.com/news/business/accelerated-transition-to-pqc-2026-12/",
+    "summary": "<p>AI advances have prompted cybersecurity authorities such as the UK&#8217;s National Cyber Security Centre (NCSC), the US National Institute of Standards and Technology (NIST) and Germany’s Federal Office for Information [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/accelerated-transition-to-pqc-2026-12/\">Accelerated transition to PQC</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Upgraded PQC certification for Marvell module",
+    "source": "Electronics Weekly",
+    "date": "2026-12-23",
+    "url": "https://www.electronicsweekly.com/news/business/upgraded-pqc-certification-for-marvell-module-2026-12/",
+    "summary": "<p>The Marvell LiquidSecurity 2 (LS2) hardware security module (HSM) has been certified by the US National Institute of Standards and Technology (NIST) for two post-quantum cryptography (PQC) algorithms through its [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/upgraded-pqc-certification-for-marvell-module-2026-12/\">Upgraded PQC certification for Marvell module</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
     "title": "Top Ten PC  Vendors In Q3",
@@ -47,20 +110,6 @@
     "date": "2026-12-22",
     "url": "https://hackaday.com/2026/12/22/the-fictional-invention-of-the-cell-phone/",
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"484\" src=\"https://hackaday.com/wp-content/uploads/2018/02/hovercraft.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The cell phone might just be the most successful consumer electronics product ever. While the technology that makes it possible is a recent invention, fiction has speculated on such a <a class=\"read-more\" href=\"https://hackaday.com/2026/12/22/the-fictional-invention-of-the-cell-phone/\">&#8230;read more</a>"
-  },
-  {
-    "title": "3D Printing a Proper Train",
-    "source": "Hackaday",
-    "date": "2026-12-22",
-    "url": "https://hackaday.com/2026/12/22/3d-printing-a-proper-train/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/3dp-train-featured.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>3D printing has revolutionised the hobby of model railways, with a resin printer being capable of turning out beautiful miniature rolling stock shells for exquisite models. But of course, model <a class=\"read-more\" href=\"https://hackaday.com/2026/12/22/3d-printing-a-proper-train/\">&#8230;read more</a>"
-  },
-  {
-    "title": "The NES Was Almost A Home Gambling System",
-    "source": "Hackaday",
-    "date": "2026-12-22",
-    "url": "https://hackaday.com/2026/12/22/the-nes-was-almost-a-home-gambling-system/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"435\" src=\"https://hackaday.com/wp-content/uploads/2026/12/NES-Console-Set_BG_white.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Gambling on a games console sounds like a thoroughly modern problem, what with the modern obsession with loot boxes and tradeable skins and all that. Yet back in 1991, an <a class=\"read-more\" href=\"https://hackaday.com/2026/12/22/the-nes-was-almost-a-home-gambling-system/\">&#8230;read more</a>"
   },
   {
     "title": "System76 Meerkat Core Linux mini PC gets Intel Core 3 304 Wildcat Lake processor, dual 2.5GbE, and WiFi 7",
@@ -117,41 +166,6 @@
     "date": "2026-12-22",
     "url": "https://www.electronicsweekly.com/news/business/how-storage-design-can-reduce-exposure-to-rising-nand-costs-2026-12/",
     "summary": "<p>When a qualified, lower-capacity eMMC device reaches end of life, manufacturers may have to buy more storage than their product needs, requiring them to weigh the higher component cost against [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/how-storage-design-can-reduce-exposure-to-rising-nand-costs-2026-12/\">How storage design can reduce exposure to rising NAND costs</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Imperial College London announces 2027 Robotics Summer School",
-    "source": "Electronics Weekly",
-    "date": "2026-12-22",
-    "url": "https://www.electronicsweekly.com/news/design/stem/imperial-college-london-announces-2027-robotics-summer-school-2026-12/",
-    "summary": "<p>Imperial College London has announced the launch of its 2027 Robotics Summer School. The Imperial College Robotics Forum is again inviting students and early career researchers from around the world [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/design/stem/imperial-college-london-announces-2027-robotics-summer-school-2026-12/\">Imperial College London announces 2027 Robotics Summer School</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Dr Becky Smethurst wins BCS Society Medal 2026",
-    "source": "Electronics Weekly",
-    "date": "2026-12-22",
-    "url": "https://www.electronicsweekly.com/news/design/stem/dr-becky-smethurst-wins-bcs-society-medal-2026-2026-12/",
-    "summary": "<p>The winner of this year&#8217;s BCS Society Medal has been announced. Dr Becky Smethurst of the University of Oxford &#8211; an award-winning astrophysicist and creator of the very popular YouTube [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/design/stem/dr-becky-smethurst-wins-bcs-society-medal-2026-2026-12/\">Dr Becky Smethurst wins BCS Society Medal 2026</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "US Congress votes for tough tech export controls",
-    "source": "Electronics Weekly",
-    "date": "2026-12-22",
-    "url": "https://www.electronicsweekly.com/news/business/us-congress-votes-for-tough-tech-export-controls-2026-12/",
-    "summary": "<p>Yesterday, the US Congress approved the Export Control Modernization Act following a 331-0 majority in the House of Representatives. The Act was passed by the Senate on Sunday. The Act [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/us-congress-votes-for-tough-tech-export-controls-2026-12/\">US Congress votes for tough tech export controls</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "TSMC unveils 1.4nm (A14) process",
-    "source": "Electronics Weekly",
-    "date": "2026-12-22",
-    "url": "https://www.electronicsweekly.com/news/business/tsmc-unveils-1-4nm-a14-process-2026-12/",
-    "summary": "<p>TSMC’s 1.4nm (A14) process has a sub-0.017 µm² SRAM cell and full-node gains over N2 and targeted for 2028 volume production. Comparisons with N2: Speed (same powe) +10% to 15% [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/tsmc-unveils-1-4nm-a14-process-2026-12/\">TSMC unveils 1.4nm (A14) process</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Iran bans GTA6",
-    "source": "Electronics Weekly",
-    "date": "2026-12-22",
-    "url": "https://www.electronicsweekly.com/news/business/iran-bans-gta6-2026-12/",
-    "summary": "<p>Iran’s Committee for Determining Instances of Criminal Content has banned the sale and distribution of Grand Theft Auto VI (GTA 6) citing concerns over violence and nudity. Reza Ahmadi, deputy [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/iran-bans-gta6-2026-12/\">Iran bans GTA6</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
     "title": "The Python on Microcontrollers Newsletter: subscribe for free",
@@ -355,20 +369,6 @@
     "date": "2026-12-18",
     "url": "https://www.cnx-software.com/2026/12/18/spotpear-rpi-cm0-to-pi3b-a-raspberry-pi-cm0-based-sbc-in-raspberry-pi-3b-form-factor/",
     "summary": "<div><img alt=\"SpotPear RPi CM0 to PI3B SBC in the Raspberry Pi 3B form factor\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/SpotPear-RPi-CM0-to-PI3B-SBC-in-the-Raspberry-Pi-3B-form-factor-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>SpotPear has introduced the RPi CM0 to PI3B, a Raspberry Pi 3 Model B/B+ form factor single-board computer (SBC) based on the Raspberry Pi Compute Module Zero (CM0) with the same Raspberry Pi RP3A0 system-in-package (SiP) found in the Raspberry Pi Zero 2 W. The board features 512MB LPDDR2 RAM, a microSD card slot, a full-size HDMI port, four USB 2.0 Type-A ports, a Fast Ethernet RJ45 port, a 3.5mm headphone jack, MIPI CSI and DSI connectors, and a color-coded 40-pin Raspberry Pi GPIO header, with most connectors located in the same positions as on the original Raspberry Pi 3B/3B+. SpotPear RPi CM0 to PI3B specifications: System-on-Module – Raspberry Pi Compute Module Zero (CM0 Lite) SiP – Raspberry Pi RP3A0 CPU – Quad-core Arm Cortex-A53 processor @ 1.0 GHz GPU – Broadcom VideoCore IV System Memory – 512MB LPDDR2 SDRAM Wireless – 2.4 GHz 802.11 b/g/n WiFi 4 and Bluetooth [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/18/spotpear-rpi-cm0-to-pi3b-a-raspberry-pi-cm0-based-sbc-in-raspberry-pi-3b-form-factor/\">SpotPear RPi CM0 to PI3B – A Raspberry Pi CM0-based SBC in Raspberry Pi 3B form factor</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
-  },
-  {
-    "title": "M5Stamp Stamp-C6 – A tiny ESP32-C6 USB-C IoT board with 8MB flash, up to 18x GPIO pins, battery support",
-    "source": "CNX Software",
-    "date": "2026-12-18",
-    "url": "https://www.cnx-software.com/2026/12/18/m5stamp-stamp-c6-a-tiny-esp32-c6-usb-c-iot-board-with-8mb-flash-up-to-18x-gpio-pins-battery-support/",
-    "summary": "<div><img alt=\"M5Stack StampC6\" class=\"attachment-medium size-medium wp-post-image\" height=\"377\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/M5Stack-StampC6-720x377.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>M5Stack Stamp-C6, also known as the M5StampC6, is an ultra-compact (18 x 17.6 mm) wireless IoT USB-C board based on the Espressif ESP32-C6 RISC-V microcontroller with 2.4 GHz WiFi 6, Bluetooth LE, and 802.15.4 (Zigbee/Thread) connectivity. We just wrote about the StampS3 Mini last week, and earlier this year, about the Stamp-C5 with dual-band WiFi 6, so I had to double-check that the StampC6 was indeed a new release, which it appears to be. The ESP32-C6 model basically offers the same features as the ESP32-C5 variant, except for 2.4 GHz WiFI 6 instead of dual-band Wi-Fi 6, and a larger 8MB SPI flash (vs 4MB in the StampC5). That means two 7-pin GPIO headers, a 12-pin FPC GPIO connector, and battery support. M5Stack Stamp-C6 specifications: SoC – Espressif Systems ESP32-C6FH8 CPU High-power 32-bit RISC-V core @ up to 160 MHz Low-power RISC-V core @ up to 20 MHz Memory – 512KB [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/18/m5stamp-stamp-c6-a-tiny-esp32-c6-usb-c-iot-board-with-8mb-flash-up-to-18x-gpio-pins-battery-support/\">M5Stamp Stamp-C6 &#8211; A tiny ESP32-C6 USB-C IoT board with 8MB flash, up to 18x GPIO pins, battery support</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
-  },
-  {
-    "title": "Pixel Pump 2 speeds up small volume PCBA production with compact vacuum pump, SMD magazines, and desktop software",
-    "source": "CNX Software",
-    "date": "2026-12-18",
-    "url": "https://www.cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software/",
-    "summary": "<div><img alt=\"Pixel Pump 2\" class=\"attachment-medium size-medium wp-post-image\" height=\"405\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Pixel-Pump-2-720x405.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>The Pixel Pump 2 is an evolution of the original Pixel Pump open-source manual pick-and-place machine introduced in 2022, with a smaller vacuum pump and support for USB-C power and data. It&#8217;s now more than just a vacuum pump to pick and place SMT components, since Robins Tools now also offers modular SMD component magazines to keep parts organized and the Boardfactory companion desktop software allowing users to import all their projects for guidance during the assembly. Pixel Pump 2 pick-and-place machine highlights: Tactile silicone buttons and a multifunction rotary dial RGB ring light integrated into the rotary dial for state indication Supports up to two foot pedals Primary pedal: trigger vacuum Optional secondary pedal: advance to next component in software or trigger advanced functions Vacuum pump system Pen and set of vacuum nozzles covering all common SMD package sizes Heat-resistant and flexible silicone hose connecting the pen and the [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software/\">Pixel Pump 2 speeds up small volume PCBA production with compact vacuum pump, SMD magazines, and desktop software</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "MPUs Protect Safety-Critical Tasks but Struggle With AI Accelerators, AI-Generated Code Cuts MISRA C Violations: Embedded Week Insights",
