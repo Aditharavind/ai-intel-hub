@@ -1,42 +1,36 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-22 23:59 UTC
+Generated: 2026-12-23 04:40 UTC
 
 ## Top Papers
-| Published | Title | PDF |
-| --- | --- | --- |
-| 2026-12-21 | Atlas: Persistent Spatial Memory for Map-Grounded World Generation | [link](https://arxiv.org/pdf/2612.35528v1) |
-| 2026-12-21 | TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models | [link](https://arxiv.org/pdf/2612.35525v1) |
-| 2026-12-21 | States Before Pixels: Large-scale Text-to-Video Generation in Representation Space | [link](https://arxiv.org/pdf/2612.35523v1) |
-| 2026-12-21 | Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots | [link](https://arxiv.org/pdf/2612.35514v1) |
-| 2026-12-21 | Driving-LRM: 4D Large Reconstruction Model for Driving Scenes | [link](https://arxiv.org/pdf/2612.35513v1) |
+_No items collected yet._
 
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85240 | 34096.1 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66564 | 26625.7 | [link](https://github.com/commaai/openpilot) |
+| Developer-Y/cs-video-courses | 85238 | 34095.3 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 66583 | 26633.3 | [link](https://github.com/commaai/openpilot) |
 | NaiboWang/EasySpider | 44855 | 17942.1 | [link](https://github.com/NaiboWang/EasySpider) |
 | AtsushiSakai/PythonRobotics | 31171 | 12468.5 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30592 | 12236.9 | [link](https://github.com/harvard-edge/cs249r_book) |
+| harvard-edge/cs249r_book | 30594 | 12237.7 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
 | pollen-robotics/microduck-policies | 77451 | 23247.6 | [link](https://huggingface.co/pollen-robotics/microduck-policies) |
 | MYJ-World/myj-assistant-models | 925 | 277.6 | [link](https://huggingface.co/MYJ-World/myj-assistant-models) |
-| tsinghua-sigs-robot-lab/VeriLoop-E2 | 745 | 235.8 | [link](https://huggingface.co/tsinghua-sigs-robot-lab/VeriLoop-E2) |
 | yanshi-robotics/so101-qwen35-9b-action-block-sort-v1 | 471 | 141.4 | [link](https://huggingface.co/yanshi-robotics/so101-qwen35-9b-action-block-sort-v1) |
 | mradermacher/stackexchange_robotics-GGUF | 381 | 114.4 | [link](https://huggingface.co/mradermacher/stackexchange_robotics-GGUF) |
+| vlad345rty/vesselfit-models | 379 | 113.8 | [link](https://huggingface.co/vlad345rty/vesselfit-models) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |
 | --- | --- | --- | --- |
+| 2026-12-23 | Skild AI |  | [link](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMW80c1pWYmFZYURNWXZDRFhHdTFFVEpkMm5mZzg4NHdFQkZiNmFLb2FYQnh2enY4RERLMUZwMXRBVGc4a2lza0xkVTIzaHhWSTk0aHI2T2psVzNOWElkM3BNR3QzVHI3bERFVGdaZGwzRGNPd2d1MGdFRUVjRk1QMS16bndkWFBfbV9MdEhDUkVDSjFua2k0ZjI5UEcyQ0hJYjVlVmZsb2pnZ0d1LWYta2ZYbURVcU8wTE1vVndZSVhGMXc3NXA4Z2pSTlM3OW1DaEt5WXI1dElwZ9IB3wFBVV95cUxNQ21xeEktS0xFc0VNR0I0TF9rSHlIbzVTR1Z1bVdWbi0xM3Jaby1yX2hwamlhOE4tTnFLa1oxOUdQU3IyZDIyaVdXYWpOQzdHbmJqTDRYcnJ3RUVoeVVISnpDSm0xR2dWUDQzb2V3RkFSNDlXV3Z4NnBCa25UVktvRm1qODBSdEtMaVVrSEZVaW94bDJnaGFuQWdZV3pfdXA5dXNCZEtYMml3QnJsaTZHRTBCbEI5SzZOX0NGWEhQRnM5UlctZFNmMnRBR0xYMEcwUks1MUpfZGJXRDN3SV93?oc=5) |
 | 2026-12-21 | Physical Intelligence |  | [link](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHFBS1FTVUFMOV8wZnhLWmh0akVMbjFiNTJhbUgyMG03ZDRoaUpVRW8tWFVVR3hSc3BudnM3SkxGbmExOGRIMnRWUVltMVN0ZkIxdmFsTEVkX25BLUt2R1BvWGdac1pZc3U5bUhuQjRlRWxuMTl5V0JFdlRzOUppNGc1ekFFMGJRZ3VuV1lZb3JwNGpUalFhWWpwZ1BkclR5a09XTEsxWmxoRjQ?oc=5) |
+| 2026-12-20 | Physical Intelligence |  | [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTE12OGhmbTFxS0c3Tjk4b2V0ckpyY3JDalQ5SGoyWUJkcDV4eTBoalN1Zm1faVZaazZPeV9zSzdQaTVhRjlseF81TmhwNTlyX2hGdVZ3?oc=5) |
 | 2026-12-20 | Boston Dynamics |  | [link](https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yU0lvc09FWjFEMFdQaFhYeFQwbUE0bmNYTjRQZEJ5ZmhhTE1QZlNKNko5bzZVM0VmTXVvRlpEQi15MDUxSmtvcHl6Q3J4cVRReXhSVnNhRkZTOHhVS19uZg?oc=5) |
 | 2026-12-20 | Unitree |  | [link](https://news.google.com/rss/articles/CBMidkFVX3lxTFA4blhzd3MyR3dBSFVMSmVnbDF0VWxoUFk3cVIxU3dYWWk5clg5X3d6VjZ2eEEzMXNiNElONDRUOFBYbGhBUFRqU2l1YkFLSU5hLWN5NHNWS0Zha09Vd0E2TFMyam9qUEZ6NUtPR3RrSF84MTBQOUE?oc=5) |
-| 2026-12-18 | Physical Intelligence |  | [link](https://news.google.com/rss/articles/CBMickFVX3lxTE5mc0FBLS1nd29ocW9FcUJ4dlkwVll3T3pNZUEteVZrdWx0X2MtSkUtUTRaVWdUYWNnSDZCRUU5d0VXRGZvTXdDOUwxNHZtdjhLbFhNMmtnQVhmMW9IM3FSV3ZsVDhkU1VONnluc3VhRjd0UQ?oc=5) |
-| 2026-12-18 | Physical Intelligence |  | [link](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdXByN2I2QWVUdHFtVlVrSHJ3VjhfVHBSa1lfUDBOdVRHRURDeXd3akxhdHBfMVEwT3FYS3E4SG45dm5yeG9fVE1CbU9kbWFVWHhVVGdadGVuQTVFWUl5WmttSUVIaGdFUEVWSW5JSnREbFMtb1c3Nzkyb3hWR2p4WUkyRmdiQjhkaVVWM2hFelNoVWRGdENXM1pUQkFFdzd0RTA1SzhOZkJqWGRBMFhQSHp5RUFLZ0FyTTZoQlN0RVdSSVZwNWpoVWN4d2duOUpnRVpINg?oc=5) |
 
 ## Most Active Companies
 | Date | Signal | Category | Source |

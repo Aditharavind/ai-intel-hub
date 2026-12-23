@@ -1,12 +1,102 @@
 [
   {
-    "model": "hf-intelligence-index/robot-policy-r55fa851f",
+    "model": "berkimren/kale-aphid-greenhouse-robot-yolo26s-640-v1",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/hf-intelligence-index/robot-policy-r55fa851f",
-    "date": "2026-12-22",
+    "url": "https://huggingface.co/berkimren/kale-aphid-greenhouse-robot-yolo26s-640-v1",
+    "date": "2026-12-23",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "anatolicvs/flow-rl-steering-point-robot",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/anatolicvs/flow-rl-steering-point-robot",
+    "date": "2026-12-23",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "AlexYe123/qwen4-35b-a3b-robot-rl-s80",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/AlexYe123/qwen4-35b-a3b-robot-rl-s80",
+    "date": "2026-12-23",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "hershel-robotics/act_so100_jellybelly_popcorn",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/hershel-robotics/act_so100_jellybelly_popcorn",
+    "date": "2026-12-23",
+    "keyword": "robotics",
+    "score": 0.1
+  },
+  {
+    "model": "anatolicvs/so101-nemotron-vla-grpo",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/anatolicvs/so101-nemotron-vla-grpo",
+    "date": "2026-12-23",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "anatolicvs/nemotron-vla-so101-metaworld",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/anatolicvs/nemotron-vla-so101-metaworld",
+    "date": "2026-12-23",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "siliconperception/vla",
+    "downloads": 212,
+    "likes": 0,
+    "url": "https://huggingface.co/siliconperception/vla",
+    "date": "2026-12-23",
+    "keyword": "vla",
+    "score": 63.7
+  },
+  {
+    "model": "anatolicvs/interndata-n1-small-navigation-policies",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/anatolicvs/interndata-n1-small-navigation-policies",
+    "date": "2026-12-23",
+    "keyword": "navigation",
+    "score": 0.1
+  },
+  {
+    "model": "VTJiang/smolvla-pick-place-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/VTJiang/smolvla-pick-place-policy",
+    "date": "2026-12-23",
     "keyword": "policy",
     "score": 0.1
+  },
+  {
+    "model": "anatolicvs/g1-dex3-walking-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/anatolicvs/g1-dex3-walking-policy",
+    "date": "2026-12-23",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "sid-menon/ECM-425-evaluation-policy",
+    "downloads": 0,
+    "likes": 1,
+    "url": "https://huggingface.co/sid-menon/ECM-425-evaluation-policy",
+    "date": "2026-12-23",
+    "keyword": "policy",
+    "score": 0.3
   },
   {
     "model": "roboticslaburjc/cav_followlane_benchmark",
@@ -81,33 +171,6 @@
     "score": 0.1
   },
   {
-    "model": "RobotoDS/gemma-4-E4B-it-book-agent-6bit-mlx",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/RobotoDS/gemma-4-E4B-it-book-agent-6bit-mlx",
-    "date": "2026-12-22",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "robotomize/resnet18_rot_v1",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/robotomize/resnet18_rot_v1",
-    "date": "2026-12-22",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "tsinghua-sigs-robot-lab/VeriLoop-E2",
-    "downloads": 745,
-    "likes": 61,
-    "url": "https://huggingface.co/tsinghua-sigs-robot-lab/VeriLoop-E2",
-    "date": "2026-12-22",
-    "keyword": "robot",
-    "score": 235.8
-  },
-  {
     "model": "Gom-sy/so101_vla_n16_etri_noaug_1217_infer",
     "downloads": 0,
     "likes": 0,
@@ -124,15 +187,6 @@
     "date": "2026-12-22",
     "keyword": "vla",
     "score": 0.1
-  },
-  {
-    "model": "siliconperception/vla",
-    "downloads": 212,
-    "likes": 0,
-    "url": "https://huggingface.co/siliconperception/vla",
-    "date": "2026-12-22",
-    "keyword": "vla",
-    "score": 63.7
   },
   {
     "model": "devhyun6318/Carrot_VLA",
@@ -198,24 +252,6 @@
     "score": 0.1
   },
   {
-    "model": "soominb/pi05-rby1-vlarl87",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/soominb/pi05-rby1-vlarl87",
-    "date": "2026-12-22",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
-    "model": "anatolicvs/so101-nemotron-vla-grpo",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/anatolicvs/so101-nemotron-vla-grpo",
-    "date": "2026-12-22",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
     "model": "fansunqi/IntentLoc-Embodied-3B",
     "downloads": 44,
     "likes": 0,
@@ -241,15 +277,6 @@
     "date": "2026-12-22",
     "keyword": "physical ai",
     "score": 4.0
-  },
-  {
-    "model": "anatolicvs/interndata-n1-small-navigation-policies",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/anatolicvs/interndata-n1-small-navigation-policies",
-    "date": "2026-12-22",
-    "keyword": "navigation",
-    "score": 0.1
   },
   {
     "model": "MarkRedeman/dice-cleanup-pathc-policy",
@@ -405,24 +432,6 @@
     "score": 0.1
   },
   {
-    "model": "capsize/spikeforge-rsi-search-policy-w1",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/capsize/spikeforge-rsi-search-policy-w1",
-    "date": "2026-12-21",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "ForenlyAI/frn-phail-policy",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/ForenlyAI/frn-phail-policy",
-    "date": "2026-12-21",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
     "model": "Reedy-Creek-Robotics/Bizzare-v4.3-Base",
     "downloads": 0,
     "likes": 0,
@@ -448,15 +457,6 @@
     "date": "2026-12-21",
     "keyword": "robotics",
     "score": 23247.6
-  },
-  {
-    "model": "minagayid/robotic-surgery-kvasir-instrument-unet",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/minagayid/robotic-surgery-kvasir-instrument-unet",
-    "date": "2026-12-21",
-    "keyword": "robotics",
-    "score": 0.1
   },
   {
     "model": "MYJ-World/myj-assistant-models",

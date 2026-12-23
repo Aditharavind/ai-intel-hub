@@ -1,5 +1,33 @@
 [
   {
+    "title": "Chemical Identification by ATR-FTIR",
+    "source": "Hackaday",
+    "date": "2026-12-23",
+    "url": "https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/spec.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>[The Signal Path] showcases an unassuming device that provides both Raman spectroscopy and ATR-FTIR (attenuated total reflectance–Fourier transform infrared) spectroscopy. It isn&#8217;t inexpensive, but these devices may be as close <a class=\"read-more\" href=\"https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/\">&#8230;read more</a>"
+  },
+  {
+    "title": "A Singing Fruit Fly",
+    "source": "Hackaday",
+    "date": "2026-12-23",
+    "url": "https://hackaday.com/2026/12/22/a-singing-fruit-fly/",
+    "summary": "<div><img alt=\"Replica fruit fly glowing with multi-coloured LEDs\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Ever wonder what the world would be like if pigs could actually fly, and fruit flies could really sing? We get to have a glimpse of the latter, thanks to <a class=\"read-more\" href=\"https://hackaday.com/2026/12/22/a-singing-fruit-fly/\">&#8230;read more</a>"
+  },
+  {
+    "title": "CMRX – An open-source RTOS with automatic memory protection for Arm Cortex-M and RISC-V microcontrollers",
+    "source": "CNX Software",
+    "date": "2026-12-23",
+    "url": "https://www.cnx-software.com/2026/12/23/cmrx-an-open-source-rtos-with-automatic-memory-protection-for-arm-cortex-m-and-risc-v-microcontrollers/",
+    "summary": "<div><img alt=\"CMRX microkernel\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/CMRX-microkernel-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>CMRX is an open-source real-time operating system (RTOS) designed for 32-bit Arm Cortex-M and RISC-V microcontrollers without a Memory Management Unit (MMU). It uses a microkernel architecture and hardware-based memory protection through Arm&#8217;s Memory Protection Unit (MPU) or RISC-V&#8217;s Physical Memory Protection (PMP) mechanism to automatically isolate individual firmware components, including applications and device drivers. The RTOS is written in C and supports Arm Cortex-M0+, M3, M4, M7, M23, and M33 MCUs with an MPU. It also has preliminary support for the Hazard3 RISC-V cores found in the Raspberry Pi RP2350 microcontroller. It requires as little as 1KB of RAM and 8KB of flash, while a fully featured kernel consumes around 2KB of RAM and 13KB of flash, depending on the configuration. CMRX RTOS key features and specifications: Supported architectures Arm Cortex-M0+, Cortex-M3, Cortex-M4, Cortex-M7, Cortex-M23, and Cortex-M33 with MPU RISC-V – Preliminary support for Raspberry Pi RP2350 Hazard3 cores [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/23/cmrx-an-open-source-rtos-with-automatic-memory-protection-for-arm-cortex-m-and-risc-v-microcontrollers/\">CMRX – An open-source RTOS with automatic memory protection for Arm Cortex-M and RISC-V microcontrollers</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "Top Ten PC  Vendors In Q3",
+    "source": "Electronics Weekly",
+    "date": "2026-12-23",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-pc-cendors-in-q3-2026-12/",
+    "summary": "<p>Thanks to AGS Devices for this one &#8211; the top ten PC vendors in Q3 2026: Lenovo Lenovo HP Dell Apple Apple Asus Saver Microsoft Samsung MSI Huawei</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-pc-cendors-in-q3-2026-12/\">Top Ten PC  Vendors In Q3</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
     "title": "Tomy Tutor Transfer: a Bitbanged Serial Port in TMS9995 Assembly",
     "source": "Hackaday",
     "date": "2026-12-22",
@@ -35,20 +63,6 @@
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"435\" src=\"https://hackaday.com/wp-content/uploads/2026/12/NES-Console-Set_BG_white.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Gambling on a games console sounds like a thoroughly modern problem, what with the modern obsession with loot boxes and tradeable skins and all that. Yet back in 1991, an <a class=\"read-more\" href=\"https://hackaday.com/2026/12/22/the-nes-was-almost-a-home-gambling-system/\">&#8230;read more</a>"
   },
   {
-    "title": "Making a 100 year old Airplane with 21st Century Technology",
-    "source": "Hackaday",
-    "date": "2026-12-22",
-    "url": "https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/wingRib.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The years between World War One and World War Two saw some of the greatest advances in aviation. This Golden Age of Aviation saw airships, the beginnings of commercial aviation, <a class=\"read-more\" href=\"https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Bicycle Provides Power for Thresher",
-    "source": "Hackaday",
-    "date": "2026-12-22",
-    "url": "https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>For the bulk of human history, most people spent a large portion of their time finding and preparing food or producing textiles from plants. Even after the agricultural revolution, a <a class=\"read-more\" href=\"https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/\">&#8230;read more</a>"
-  },
-  {
     "title": "System76 Meerkat Core Linux mini PC gets Intel Core 3 304 Wildcat Lake processor, dual 2.5GbE, and WiFi 7",
     "source": "CNX Software",
     "date": "2026-12-22",
@@ -75,6 +89,69 @@
     "date": "2026-12-22",
     "url": "https://www.embedded.com/case-study-lora-based-search-and-rescue-system/",
     "summary": "<p>Solving GPS-denied positioning with wireless synchronization</p>\n<p>The post <a href=\"https://www.embedded.com/case-study-lora-based-search-and-rescue-system/\">Case Study: LoRa-Based Search and Rescue System</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
+  },
+  {
+    "title": "Picture of the Day: Nasa brings the universe’s history to Piccadilly Circus",
+    "source": "Electronics Weekly",
+    "date": "2026-12-22",
+    "url": "https://www.electronicsweekly.com/blogs/gadget-master/picture-of-the-day/picture-of-the-day-nasa-brings-the-universes-history-to-piccadilly-circus-2026-12/",
+    "summary": "<p>Cool. The first seven images from Nasa&#8217;s Nancy Grace Roman Space Telescope were recently beaming across London&#8217;s Piccadilly Circus. The DOOH (Digital Out of Home) screen, on the north-east side, [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/gadget-master/picture-of-the-day/picture-of-the-day-nasa-brings-the-universes-history-to-piccadilly-circus-2026-12/\">Picture of the Day: Nasa brings the universe&#8217;s history to Piccadilly Circus</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Rigol DM5068 Digital Multimeter measures smart manufacturing",
+    "source": "Electronics Weekly",
+    "date": "2026-12-22",
+    "url": "https://www.electronicsweekly.com/news/products/test-measurement-products/rigol-dm5068-digital-multimeter-measures-smart-manufacturing-2026-12/",
+    "summary": "<p>Saelig is distributing the Rigol DM5068 6½-Digit Digital Multimeter, built on Rigol’s DM5000 platform. It&#8217;s aimed at R&#38;D, smart manufacturing, system integration, and new-energy applications. The DM5068 pairs 30 ppm [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/products/test-measurement-products/rigol-dm5068-digital-multimeter-measures-smart-manufacturing-2026-12/\">Rigol DM5068 Digital Multimeter measures smart manufacturing</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Warnings Mount",
+    "source": "Electronics Weekly",
+    "date": "2026-12-22",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/warnings-mount-2026-12/",
+    "summary": "<p>Microsoft President Brad Smith warns that AI is slipping beyond human control as security experts struggle to keep up with the pace of AI advances. He cites multiple failures in [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/warnings-mount-2026-12/\">Warnings Mount</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "How storage design can reduce exposure to rising NAND costs",
+    "source": "Electronics Weekly",
+    "date": "2026-12-22",
+    "url": "https://www.electronicsweekly.com/news/business/how-storage-design-can-reduce-exposure-to-rising-nand-costs-2026-12/",
+    "summary": "<p>When a qualified, lower-capacity eMMC device reaches end of life, manufacturers may have to buy more storage than their product needs, requiring them to weigh the higher component cost against [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/how-storage-design-can-reduce-exposure-to-rising-nand-costs-2026-12/\">How storage design can reduce exposure to rising NAND costs</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Imperial College London announces 2027 Robotics Summer School",
+    "source": "Electronics Weekly",
+    "date": "2026-12-22",
+    "url": "https://www.electronicsweekly.com/news/design/stem/imperial-college-london-announces-2027-robotics-summer-school-2026-12/",
+    "summary": "<p>Imperial College London has announced the launch of its 2027 Robotics Summer School. The Imperial College Robotics Forum is again inviting students and early career researchers from around the world [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/design/stem/imperial-college-london-announces-2027-robotics-summer-school-2026-12/\">Imperial College London announces 2027 Robotics Summer School</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Dr Becky Smethurst wins BCS Society Medal 2026",
+    "source": "Electronics Weekly",
+    "date": "2026-12-22",
+    "url": "https://www.electronicsweekly.com/news/design/stem/dr-becky-smethurst-wins-bcs-society-medal-2026-2026-12/",
+    "summary": "<p>The winner of this year&#8217;s BCS Society Medal has been announced. Dr Becky Smethurst of the University of Oxford &#8211; an award-winning astrophysicist and creator of the very popular YouTube [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/design/stem/dr-becky-smethurst-wins-bcs-society-medal-2026-2026-12/\">Dr Becky Smethurst wins BCS Society Medal 2026</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "US Congress votes for tough tech export controls",
+    "source": "Electronics Weekly",
+    "date": "2026-12-22",
+    "url": "https://www.electronicsweekly.com/news/business/us-congress-votes-for-tough-tech-export-controls-2026-12/",
+    "summary": "<p>Yesterday, the US Congress approved the Export Control Modernization Act following a 331-0 majority in the House of Representatives. The Act was passed by the Senate on Sunday. The Act [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/us-congress-votes-for-tough-tech-export-controls-2026-12/\">US Congress votes for tough tech export controls</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "TSMC unveils 1.4nm (A14) process",
+    "source": "Electronics Weekly",
+    "date": "2026-12-22",
+    "url": "https://www.electronicsweekly.com/news/business/tsmc-unveils-1-4nm-a14-process-2026-12/",
+    "summary": "<p>TSMC’s 1.4nm (A14) process has a sub-0.017 µm² SRAM cell and full-node gains over N2 and targeted for 2028 volume production. Comparisons with N2: Speed (same powe) +10% to 15% [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/tsmc-unveils-1-4nm-a14-process-2026-12/\">TSMC unveils 1.4nm (A14) process</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Iran bans GTA6",
+    "source": "Electronics Weekly",
+    "date": "2026-12-22",
+    "url": "https://www.electronicsweekly.com/news/business/iran-bans-gta6-2026-12/",
+    "summary": "<p>Iran’s Committee for Determining Instances of Criminal Content has banned the sale and distribution of Grand Theft Auto VI (GTA 6) citing concerns over violence and nudity. Reza Ahmadi, deputy [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/iran-bans-gta6-2026-12/\">Iran bans GTA6</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
     "title": "The Python on Microcontrollers Newsletter: subscribe for free",
@@ -292,13 +369,6 @@
     "date": "2026-12-18",
     "url": "https://www.cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software/",
     "summary": "<div><img alt=\"Pixel Pump 2\" class=\"attachment-medium size-medium wp-post-image\" height=\"405\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Pixel-Pump-2-720x405.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>The Pixel Pump 2 is an evolution of the original Pixel Pump open-source manual pick-and-place machine introduced in 2022, with a smaller vacuum pump and support for USB-C power and data. It&#8217;s now more than just a vacuum pump to pick and place SMT components, since Robins Tools now also offers modular SMD component magazines to keep parts organized and the Boardfactory companion desktop software allowing users to import all their projects for guidance during the assembly. Pixel Pump 2 pick-and-place machine highlights: Tactile silicone buttons and a multifunction rotary dial RGB ring light integrated into the rotary dial for state indication Supports up to two foot pedals Primary pedal: trigger vacuum Optional secondary pedal: advance to next component in software or trigger advanced functions Vacuum pump system Pen and set of vacuum nozzles covering all common SMD package sizes Heat-resistant and flexible silicone hose connecting the pen and the [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software/\">Pixel Pump 2 speeds up small volume PCBA production with compact vacuum pump, SMD magazines, and desktop software</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
-  },
-  {
-    "title": "$36 Arduino UNO UWB Shield adds indoor positioning to the UNO Q SBC",
-    "source": "CNX Software",
-    "date": "2026-12-18",
-    "url": "https://www.cnx-software.com/2026/12/18/36-arduino-uno-uwb-shield-adds-indoor-positioning-to-the-uno-q-sbc/",
-    "summary": "<div><img alt=\"Arduino UNO UWB shield\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Arduino-UNO-UWB-shield-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>The Arduino UNO UWB shield adds Ultra-Wideband to the UNO Q board to enable indoor positioning more precisely than with Bluetooth and/or Wi-Fi scanning. Typical applications for UWB include hands-free access, indoor object tracking, anti-theft solutions, and games and interactive builds. The shield is built around the Truesense DCU150 UWB module based on NXP Trimension SR150 chip and featuring three embedded antennas. It plugs directly onto the UNO Q through the standard UNO headers. Arduino UNO UWB shield (ASX00087) specifications: Compatibility &#8211; Arduino UNO Q UWB Module &#8211; Truesense DCU150 UWB Module Based on NXP Trimension SR150 Standard &#8211; IEEE 802.15.4z HRP UWB Frequency Range &#8211; 6.24-8.24 GHz Channels &#8211; 5 and 9 Ranging Modes &#8211; Two-way ranging (TWR) and uplink TDoA (UL-TDoA) Smartphone Ranging &#8211; With UWB-enabled smartphones, over Bluetooth LE Antennas &#8211; 3 embedded PCB antennas (1x transmit, 2x receive) Max Output Power (EIRP) &#8211; 14.1 dBm @ CH9 [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/18/36-arduino-uno-uwb-shield-adds-indoor-positioning-to-the-uno-q-sbc/\">$36 Arduino UNO UWB Shield adds indoor positioning to the UNO Q SBC</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "MPUs Protect Safety-Critical Tasks but Struggle With AI Accelerators, AI-Generated Code Cuts MISRA C Violations: Embedded Week Insights",
