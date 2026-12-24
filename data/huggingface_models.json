@@ -1,11 +1,20 @@
 [
   {
-    "model": "hf-index-slots/robot-policy-aloha-rde6bcf02",
+    "model": "Xylolabs/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin-Tenstorrent-Tensix",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/hf-index-slots/robot-policy-aloha-rde6bcf02",
+    "url": "https://huggingface.co/Xylolabs/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin-Tenstorrent-Tensix",
     "date": "2026-12-24",
-    "keyword": "policy",
+    "keyword": "embodied",
+    "score": 0.1
+  },
+  {
+    "model": "anatolicvs/film-to-robot",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/anatolicvs/film-to-robot",
+    "date": "2026-12-24",
+    "keyword": "robot",
     "score": 0.1
   },
   {
@@ -31,15 +40,6 @@
     "downloads": 0,
     "likes": 0,
     "url": "https://huggingface.co/Mr-Robot11/Ultron",
-    "date": "2026-12-24",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "anatolicvs/film-to-robot",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/anatolicvs/film-to-robot",
     "date": "2026-12-24",
     "keyword": "robot",
     "score": 0.1
@@ -81,15 +81,6 @@
     "score": 0.1
   },
   {
-    "model": "melchzd/RobotDLSS",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/melchzd/RobotDLSS",
-    "date": "2026-12-24",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
     "model": "jaeikkim/robotwin2-vlanext-paired-20261224",
     "downloads": 0,
     "likes": 0,
@@ -106,6 +97,15 @@
     "date": "2026-12-24",
     "keyword": "robot",
     "score": 0.1
+  },
+  {
+    "model": "fansunqi/RL-Qwen3.5-9B-RoboTwin-joint10-step200",
+    "downloads": 4,
+    "likes": 0,
+    "url": "https://huggingface.co/fansunqi/RL-Qwen3.5-9B-RoboTwin-joint10-step200",
+    "date": "2026-12-24",
+    "keyword": "robot",
+    "score": 1.3
   },
   {
     "model": "mradermacher/VLAA-Thinker-Qwen2.5VL-7B-GGUF",
@@ -216,6 +216,24 @@
     "score": 0.1
   },
   {
+    "model": "Xylolabs/Hy-Embodied-Apexio-1.0-m-hy05-Tenstorrent-Tensix",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Xylolabs/Hy-Embodied-Apexio-1.0-m-hy05-Tenstorrent-Tensix",
+    "date": "2026-12-24",
+    "keyword": "embodied",
+    "score": 0.1
+  },
+  {
+    "model": "Xylolabs/Hy-Embodied-Apexio-1.0-s-hy05-Tenstorrent-Tensix",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Xylolabs/Hy-Embodied-Apexio-1.0-s-hy05-Tenstorrent-Tensix",
+    "date": "2026-12-24",
+    "keyword": "embodied",
+    "score": 0.1
+  },
+  {
     "model": "noah3756/embodied-planner-openwam-30000",
     "downloads": 0,
     "likes": 0,
@@ -249,6 +267,33 @@
     "url": "https://huggingface.co/BravoRobots/microduck-mujoco-vision-predictive-navigation",
     "date": "2026-12-24",
     "keyword": "navigation",
+    "score": 0.1
+  },
+  {
+    "model": "VTJiang/smolvla-pick-place-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/VTJiang/smolvla-pick-place-policy",
+    "date": "2026-12-24",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "fc-chamber-lab/chamber-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/fc-chamber-lab/chamber-policy",
+    "date": "2026-12-24",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "signoff-space/payer-policy-benchmark",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/signoff-space/payer-policy-benchmark",
+    "date": "2026-12-24",
+    "keyword": "policy",
     "score": 0.1
   },
   {
@@ -331,24 +376,6 @@
     "date": "2026-12-24",
     "keyword": "policy",
     "score": 55.6
-  },
-  {
-    "model": "Suraj2004/General_Reinforce_Policygradient",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Suraj2004/General_Reinforce_Policygradient",
-    "date": "2026-12-24",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "VTJiang/smolvla-pick-place-policy",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/VTJiang/smolvla-pick-place-policy",
-    "date": "2026-12-24",
-    "keyword": "policy",
-    "score": 0.1
   },
   {
     "model": "hershel-robotics/smolvla_so100_jellybelly_popcorn",
@@ -582,33 +609,6 @@
     "url": "https://huggingface.co/wolframko/dota-world-model",
     "date": "2026-12-20",
     "keyword": "world model",
-    "score": 0.1
-  },
-  {
-    "model": "Xylolabs/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin-Tenstorrent-Tensix",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Xylolabs/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin-Tenstorrent-Tensix",
-    "date": "2026-12-20",
-    "keyword": "embodied",
-    "score": 0.1
-  },
-  {
-    "model": "Xylolabs/Hy-Embodied-Apexio-1.0-m-hy05-Tenstorrent-Tensix",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Xylolabs/Hy-Embodied-Apexio-1.0-m-hy05-Tenstorrent-Tensix",
-    "date": "2026-12-20",
-    "keyword": "embodied",
-    "score": 0.1
-  },
-  {
-    "model": "Xylolabs/Hy-Embodied-Apexio-1.0-s-hy05-Tenstorrent-Tensix",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Xylolabs/Hy-Embodied-Apexio-1.0-s-hy05-Tenstorrent-Tensix",
-    "date": "2026-12-20",
-    "keyword": "embodied",
     "score": 0.1
   },
   {
