@@ -1,24 +1,24 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-23 23:34 UTC
+Generated: 2026-12-24 03:46 UTC
 
 ## Top Papers
 | Published | Title | PDF |
 | --- | --- | --- |
-| 2026-12-22 | EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations | [link](https://arxiv.org/pdf/2612.37754v1) |
-| 2026-12-22 | Ordered Action Transport for Generative Robot Policies | [link](https://arxiv.org/pdf/2612.37738v1) |
-| 2026-12-22 | Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction | [link](https://arxiv.org/pdf/2612.37736v1) |
-| 2026-12-22 | Development and Validation of an Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy | [link](https://arxiv.org/pdf/2612.37721v1) |
-| 2026-12-22 | Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models | [link](https://arxiv.org/pdf/2612.37707v1) |
+| 2026-12-23 | RoboChief: A Highly Dynamic Holonomic Robot Platform for Logistics and Multi-Robot Research | [link](https://arxiv.org/pdf/2612.38854v1) |
+| 2026-12-23 | Fine-Tuning World Models Without Losing Their Sense of External Forces | [link](https://arxiv.org/pdf/2612.38820v1) |
+| 2026-12-23 | FlexIK: a fast, flexible, and differentiable solver for whole-body inverse kinematics | [link](https://arxiv.org/pdf/2612.38818v1) |
+| 2026-12-23 | Field calibration of a multibody simulation model of a forwarder operating in rough terrain | [link](https://arxiv.org/pdf/2612.38806v1) |
+| 2026-12-23 | CrossFunGrasp: Cross-Embodiment Functional Grasp Synthesis via Coordinated Optimization of Functional Contacts and Grasp Stability | [link](https://arxiv.org/pdf/2612.38805v1) |
 
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
 | Developer-Y/cs-video-courses | 85250 | 34100.1 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66653 | 26661.3 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44858 | 17943.3 | [link](https://github.com/NaiboWang/EasySpider) |
-| AtsushiSakai/PythonRobotics | 31177 | 12470.9 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
-| harvard-edge/cs249r_book | 30604 | 12241.7 | [link](https://github.com/harvard-edge/cs249r_book) |
+| commaai/openpilot | 66674 | 26669.7 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44859 | 17943.7 | [link](https://github.com/NaiboWang/EasySpider) |
+| AtsushiSakai/PythonRobotics | 31178 | 12471.3 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| harvard-edge/cs249r_book | 30606 | 12242.5 | [link](https://github.com/harvard-edge/cs249r_book) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
@@ -42,7 +42,7 @@ Generated: 2026-12-23 23:34 UTC
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
 | 2026-12-23 | Physical AI ambitions outpace manufacturing readiness - TechTarget | physical ai startup | [link](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaUJNN2Z5NzlPaE9HX3lQTVBQR2Nyd0FXeWNqTVBxdEM5RklNbnBTQTFoVlotOG53MTRhMVBOU1ZrVGU1eGFaaHBMa01ZVHM3cHc0M0JJc05GVk5GeVFjYjZuRlFuSkQtemhHakxraU1sZUo5Wk5PZzVYYzkxYW5HV1ctX0loVDlQMThReWstUEdER3pwTUZOTw?oc=5) |
-| 2026-12-23 | Indian AI Startups Hit $1.68B: What 2027 Holds - shattered.io | physical ai startup | [link](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZl9wbzVDUWFWaTNzMS1XbUJzTE1icEstd2VRSnkySjNTeDRRUzY5RVlRWU41WkV6cXY3em9QczJiS2FYV2RkMGxzUmdmejdaUzlmekQ2UWZ6MnBsWVVDTHJKZnRJQmpjQlpmd1R5QXI0M0lrNDBHQk5mX0UtbDRFX0x2RnZNWWtkT3ZRNlY3RUNSUQ?oc=5) |
+| 2026-12-23 | Indian AI Startups Raised $1.68B: What 2027 Holds - shattered.io | physical ai startup | [link](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZl9wbzVDUWFWaTNzMS1XbUJzTE1icEstd2VRSnkySjNTeDRRUzY5RVlRWU41WkV6cXY3em9QczJiS2FYV2RkMGxzUmdmejdaUzlmekQ2UWZ6MnBsWVVDTHJKZnRJQmpjQlpmd1R5QXI0M0lrNDBHQk5mX0UtbDRFX0x2RnZNWWtkT3ZRNlY3RUNSUQ?oc=5) |
 | 2026-12-23 | DIC Invests in Swiss Startup Enact that Develops Robots With a Sense of Force and Touch - AI Insider | physical ai startup | [link](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc0gzVzRBeHg4RU1xNWQxS25vMzE4UkxBa0VUc2p0amNXM3B5b2M2M3Q4TFFHTTNETlc3T3JrX1RJUjhvdWMwa19CVUFtTTFNZnhYUFJteHo4aXZZT3FpV2lzazhuQktoNHVVc3dRQmM1WUFXZUdQYzRCbzZ2SlBUU3ZrTU1xSDdRWFNzNFZ4YkpzVUo4cHQ4Q3JreTIwY2dDOUFSZHVEenNQYWNwaC1WOVI2T0Z3UW1Ub0daSjNKbDBSZWc?oc=5) |
 | 2026-12-23 | Kintai bags €250M, Armenia's physical AI future, and listen to Europe's biggest stories in 2026 - Tech.eu | physical ai startup | [link](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdDJLbDZIdzV3bWo3MFRHQTluZF8xSUlxcVRaNS1tWGZiQWU5b1k4NkFmSDJYWWstdkpaLXg3V0RhcklLQnFGVHpqWXBoa3laaW53aTU1eHFzdTBnU2dmeTJ2QWFHenNPX3ZvX21odmtHcUNfdW1Kc0c0ajZlbjlhV080UmVORkZuSnU3dW5jVW9Fa3VoLWpVVVJWMTJTaVE0ZS1MRUxDTUU1c2J2T051VXdiV3lsMU96Y2Y0Z3Zn?oc=5) |
-| 2026-12-23 | Europe bets on factory know-how in AI robot race against US, China - Reuters | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5) |
+| 2026-12-23 | In-Space Physical AI Workshop 2027 (ISPAI 2027) - Superpower Daily | physical ai startup | [link](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS05kMGZ5WUxPeWNJRXJDMVFHQnpwZDhDODRBaE5JcG1CQkFZZmlPY2tHY0M2Q2piLXJNbzZIRWxWa01tdzV6QzhTM3NiSFNwbE5zWXNsRTlDZDBWWTZXYU8xd3lEcVV4YjNuQjNybng5SDlaWEJzR1VyenBDSE5jU0l1Si1Rb1k4aUZpaWVmWkhuQkd1MWk3RjJEa3F6bW5ndjlhUjhRT3VVYldrWGZ3dmpXajRHcms5?oc=5) |
