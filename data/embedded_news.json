@@ -1,5 +1,19 @@
 [
   {
+    "title": "Fixture Based 3D Printing for No Supports",
+    "source": "Hackaday",
+    "date": "2026-12-24",
+    "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/Perfectly-smooth-prints-without-supports-or-glue-1-49-screenshot-1.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>One of the worst elements of traditional FDM 3D printing are the supports. Of course, the best way to get rid of this issue is to design around it and <a class=\"read-more\" href=\"https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/\">&#8230;read more</a>"
+  },
+  {
+    "title": "Merry Christmascene!",
+    "source": "Hackaday",
+    "date": "2026-12-24",
+    "url": "https://hackaday.com/2026/12/23/merry-christmascene/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Christmascene is what you get when chemists from the International Iberian Nanotechnology Laboratory (INL), in Portugal, Empa in Switzerland, TU Dresden, and the Max Planck Institute of Microstructure Physics in <a class=\"read-more\" href=\"https://hackaday.com/2026/12/23/merry-christmascene/\">&#8230;read more</a>"
+  },
+  {
     "title": "How Animal Cells Encode Their Position in the Body",
     "source": "Hackaday",
     "date": "2026-12-24",
@@ -14,11 +28,67 @@
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Routers are one of the most important aspects of home networking. Concerned by that the aging Google WiFi router would become unsupported [Made By Dennis] decided to get a new <a class=\"read-more\" href=\"https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/\">&#8230;read more</a>"
   },
   {
+    "title": "BeagleY-AI TI AM67A SBC gains Thames open-source NPU driver",
+    "source": "CNX Software",
+    "date": "2026-12-24",
+    "url": "https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/",
+    "summary": "<div><img alt=\"Open source NPU driver BeagleY AI SBC\" class=\"attachment-medium size-medium wp-post-image\" height=\"445\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Open-source-NPU-driver-BeagleY-AI-SBC-720x445.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Tomeu Vizoso has been working on open-source NPU drivers for accelerators found in the Rockchip RK3588 and Amlogic A311 for several years. His latest project, called Thames, brings an open-source NPU driver to the 4 TOPS (2x C7x DSP cores @ 2 TOPS) found in the Texas Instruments AM67A vision processor, notably found in the BeagleY-AI SBC. Thames offers a Mesa driver (userspace), Linux driver (kernel), and firmware, all open-source. The project aims to reuse the same driver stack used by previous drivers for Rockchip, NXP, and Amlogic SoCs, and a typical software implementation would rely on the existing user application in Python or C++, the LiteRT framework, and the Teflon Mesa frontend as shown in the diagram below. Tomeu selected the SSDLite MobileDet object detection model as its first model for development, and it&#8217;s already working fairly well at 15.8ms per inference on a single DSP core (2 TOPS), [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/\">BeagleY-AI TI AM67A SBC gains Thames open-source NPU driver</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "Creality Falcon T1C review – A dual laser (15W Diode + 5.5W IR) engraver with a high-speed galvo system",
+    "source": "CNX Software",
+    "date": "2026-12-24",
+    "url": "https://www.cnx-software.com/2026/12/24/creality-falcon-t1c-review-a-dual-laser-15w-diode-5-5w-ir-engraver-with-a-high-speed-galvo-system/",
+    "summary": "<div><img alt=\"creality falcon t1c review cover with accessories\" class=\"attachment-medium size-medium wp-post-image\" height=\"478\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/creality-falcon-t1c-review-cover-with-accessories-720x478.webp\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Creality sent us a review sample of the Falcon T1C desktop laser engraver featuring dual laser technology: a 15W blue diode laser for cutting and engraving non-metal materials such as wood, paper, leather, and acrylic, and a 5.5W infrared laser for engraving metal materials such as stainless steel, aluminum, brass, and titanium. It has a working area of 120 × 120 mm and supports workpieces up to 100 mm in height. Like the higher-end Falcon T1, the fully enclosed machine features a Galvo system, which controls the laser beam direction by adjusting the angle of reflective mirrors instead of moving the laser head along the X and Y axes like conventional laser machines. This enables engraving at a maximum speed of 6,500 mm per second. It also includes a built-in camera for workpiece positioning and an autofocus system. We tested the machine with the Falcon Design Space (FDS) software over [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/24/creality-falcon-t1c-review-a-dual-laser-15w-diode-5-5w-ir-engraver-with-a-high-speed-galvo-system/\">Creality Falcon T1C review &#8211; A dual laser (15W Diode + 5.5W IR) engraver with a high-speed galvo system</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
     "title": "CIX P1 SoC gets faster LLM inference, improved hardware video decoding/encoding performance",
     "source": "CNX Software",
     "date": "2026-12-24",
     "url": "https://www.cnx-software.com/2026/12/24/cix-p1-soc-gets-faster-llm-inference-improved-hardware-video-decoding-encoding-performance/",
-    "summary": "<div><img alt=\"CIX P1 LLM acceleration\" class=\"attachment-medium size-medium wp-post-image\" height=\"367\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/CIX-P1-LLM-acceleration-720x367.webp\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Two separate projects have optimized LLM performance on the CIX P1 12-core Armv9 processor found in products such as the Orion O6/O6N boards, Orange Pi 6/6+ SBCs, and Minisforum MS-R1 mini PC. One of the projects also worked on the VPU and further improved hardware video decoding and encoding performance. I more or less thought the CIX P1 was abandoned, with people often commenting on overhyped software support and high idle power consumption, but it looks like I was wrong. Some developers are still working to improve hardware platforms based on the 12-core Cortex-A720/A520 processor, as these are some of the most powerful (non-server) Arm boards around. Let&#8217;s have a closer look at both projects. Masta10&#8217;s orion-o6n-linux &#8211; Faster LLM inference and hardware video decoding/encoding Masta10 spent some time getting the Radxa Orion O6N closer to mainline Linux and tested a Linux 7.3.6 image with 86 CIX and 15 Armbian [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/24/cix-p1-soc-gets-faster-llm-inference-improved-hardware-video-decoding-encoding-performance/\">CIX P1 SoC gets faster LLM inference, improved hardware video decoding/encoding performance</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+    "summary": "<div><img alt=\"CIX P1 LLM acceleration\" class=\"attachment-medium size-medium wp-post-image\" height=\"367\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/CIX-P1-LLM-acceleration-720x367.webp\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Two separate projects have optimized LLM performance on the CIX P1 12-core Armv9 processor found in products such as the Orion O6/O6N boards, Orange Pi 6/6+ SBCs, and Minisforum MS-R1 mini PC. One of the projects also worked on the VPU and further improved hardware video decoding and encoding performance. I thought the CIX P1 was more or less abandoned, with people often commenting on overhyped software support and high idle power consumption, but it looks like I was wrong. Some developers are still working to improve hardware platforms based on the 12-core Cortex-A720/A520 AI processor, as these are some of the most powerful (non-server) Arm boards around. Let&#8217;s have a closer look at both projects. Masta10&#8217;s orion-o6n-linux &#8211; Faster LLM inference and hardware video decoding/encoding Masta10 spent some time getting the Radxa Orion O6N closer to mainline Linux and tested a Linux 7.3.6 image with 86 CIX and 15 [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/24/cix-p1-soc-gets-faster-llm-inference-improved-hardware-video-decoding-encoding-performance/\">CIX P1 SoC gets faster LLM inference, improved hardware video decoding/encoding performance</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "Renesas and Atom hook up for humanoid robot ICs",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
+    "summary": "<p>Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/\">Renesas and Atom hook up for humanoid robot ICs</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "USA confronting electricity shortages",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
+    "summary": "<p>PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/\">USA confronting electricity shortages</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "The role of MRSS in 6G",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
+    "summary": "<p>Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/\">The role of MRSS in 6G</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Qubits running on photons",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
+    "summary": "<p>In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/\">Qubits running on photons</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "EPC in mass production of eGaN FET for power conversion applications",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/news/business/epc-in-mass-production-for-versatile-egan-fet-for-power-conversion-applications-2026-12/",
+    "summary": "<p>Efficient Power Conversion (EPC) has announced the start of mass production of the EPC2375, a 100 V eGaN FET that for high-current power conversion applications, including AI data centre power [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/epc-in-mass-production-for-versatile-egan-fet-for-power-conversion-applications-2026-12/\">EPC in mass production of eGaN FET for power conversion applications</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Panmesia hooks up with AMD on CXL",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/news/business/panmesia-hooks-up-with-amd-on-cxl-2026-12/",
+    "summary": "<p>Panmnesia, the Korean CXL specialist, is to collaborate with AMD on CXL-based memory expansion for AI datacentres. The two companies will explore various opportunities for collaboration involving Panmnesia&#8217;s PCIe 6.4-CXL [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/panmesia-hooks-up-with-amd-on-cxl-2026-12/\">Panmesia hooks up with AMD on CXL</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
     "title": "European Tourism Out-Growing the Economy",
@@ -26,6 +96,13 @@
     "date": "2026-12-24",
     "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/european-tourism-out-growing-the-economy-2026-12/",
     "summary": "<p>In spring 2020, hotels across the world had few guests, fewer bookings and no idea when, or if, business would ever return to the heights of 2019. Six years on, [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/consumer/european-tourism-out-growing-the-economy-2026-12/\">European Tourism Out-Growing the Economy</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "From the mail bag…",
+    "source": "Adafruit",
+    "date": "2026-12-24",
+    "url": "https://blog.adafruit.com/2026/12/24/from-the-mail-bag-819/",
+    "summary": "From the mail bag! &#8230;Thanks for making great products, and fantastic libraries, programming it was wonderful! Also fell in love with your RP2040 SCORPIO board &#8230;the built in 5V level converters let me interface with my multi channel 5V Fet board for external lights amazingly simple! Keep making awesome! Best regards"
   },
   {
     "title": "The Pregnancy Test Actually IS Positive for DOOM This Time",
@@ -47,20 +124,6 @@
     "date": "2026-12-23",
     "url": "https://hackaday.com/2026/12/23/2026-supercon-talks-thin-films-for-science/",
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>It’s no secret that Hackaday readers are a diverse bunch, with many different projects and problems before them. Even by our standards, though, [Baird Bankovich]’s application is unique: his lab <a class=\"read-more\" href=\"https://hackaday.com/2026/12/23/2026-supercon-talks-thin-films-for-science/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Beating Minecraft via LLM",
-    "source": "Hackaday",
-    "date": "2026-12-23",
-    "url": "https://hackaday.com/2026/12/23/beating-minecraft-via-llm/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"375\" src=\"https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>We’ve all heard about the AI escapes by now, causing chaos by breaking out of sandboxes and into other companies. But what about the real benchmarks &#8212; if these new <a class=\"read-more\" href=\"https://hackaday.com/2026/12/23/beating-minecraft-via-llm/\">&#8230;read more</a>"
-  },
-  {
-    "title": "A Flying Whale, Some Strings Attached",
-    "source": "Hackaday",
-    "date": "2026-12-23",
-    "url": "https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"600\" src=\"https://hackaday.com/wp-content/uploads/2026/12/painted-whale.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>We expect animatronics to be machines that normally fit on the workbench, or at least beside the bench, but [uzupan] created a slick, sinuous cetacean 3.5 meters long. It&#8217;s mostly <a class=\"read-more\" href=\"https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/\">&#8230;read more</a>"
   },
   {
     "title": "LILYGO T-Deck Max – A BlackBerry-like handheld with ESP32-S3, LoRa, e-paper touchscreen, and 4G LTE support",
@@ -117,34 +180,6 @@
     "date": "2026-12-23",
     "url": "https://www.electronicsweekly.com/news/business/infineon-secures-200mm-sic-supply-2026-12/",
     "summary": "<p>Infineon and Resonac Corporation have signed a new multi-year supply agreement for 200mm SiC epitaxial materials, supporting Infineon&#8217;s transition to 200mm SiC manufacturing. “Silicon carbide is a key technology for [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/infineon-secures-200mm-sic-supply-2026-12/\">Infineon secures 200mm SiC supply</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Japanese satellite to monitor killer satellites",
-    "source": "Electronics Weekly",
-    "date": "2026-12-23",
-    "url": "https://www.electronicsweekly.com/news/business/japan-to-monitor-killer-satellites-2026-12/",
-    "summary": "<p>Japan is to take on the task of keeping an eye on Chinese and Russian killer satellites. Next February, Japan intends to launch a “space domain awareness satellite“ for surveillance [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/japan-to-monitor-killer-satellites-2026-12/\">Japanese satellite to monitor killer satellites</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Accelerated transition to PQC",
-    "source": "Electronics Weekly",
-    "date": "2026-12-23",
-    "url": "https://www.electronicsweekly.com/news/business/accelerated-transition-to-pqc-2026-12/",
-    "summary": "<p>AI advances have prompted cybersecurity authorities such as the UK&#8217;s National Cyber Security Centre (NCSC), the US National Institute of Standards and Technology (NIST) and Germany’s Federal Office for Information [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/accelerated-transition-to-pqc-2026-12/\">Accelerated transition to PQC</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Upgraded PQC certification for Marvell module",
-    "source": "Electronics Weekly",
-    "date": "2026-12-23",
-    "url": "https://www.electronicsweekly.com/news/business/upgraded-pqc-certification-for-marvell-module-2026-12/",
-    "summary": "<p>The Marvell LiquidSecurity 2 (LS2) hardware security module (HSM) has been certified by the US National Institute of Standards and Technology (NIST) for two post-quantum cryptography (PQC) algorithms through its [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/upgraded-pqc-certification-for-marvell-module-2026-12/\">Upgraded PQC certification for Marvell module</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Top Ten PC  Vendors In Q3",
-    "source": "Electronics Weekly",
-    "date": "2026-12-23",
-    "url": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-pc-cendors-in-q3-2026-12/",
-    "summary": "<p>Thanks to AGS Devices for this one &#8211; the top ten PC vendors in Q3 2026: Lenovo Lenovo HP Dell Apple Apple Asus Saver Microsoft Samsung MSI Huawei</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-pc-cendors-in-q3-2026-12/\">Top Ten PC  Vendors In Q3</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
     "title": "How to Make Your Christmas Stockings Glow",
@@ -210,20 +245,6 @@
     "summary": "<p>Solving GPS-denied positioning with wireless synchronization</p>\n<p>The post <a href=\"https://www.embedded.com/case-study-lora-based-search-and-rescue-system/\">Case Study: LoRa-Based Search and Rescue System</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   },
   {
-    "title": "Picture of the Day: Nasa brings the universe’s history to Piccadilly Circus",
-    "source": "Electronics Weekly",
-    "date": "2026-12-22",
-    "url": "https://www.electronicsweekly.com/blogs/gadget-master/picture-of-the-day/picture-of-the-day-nasa-brings-the-universes-history-to-piccadilly-circus-2026-12/",
-    "summary": "<p>Cool. The first seven images from Nasa&#8217;s Nancy Grace Roman Space Telescope were recently beaming across London&#8217;s Piccadilly Circus. The DOOH (Digital Out of Home) screen, on the north-east side, [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/gadget-master/picture-of-the-day/picture-of-the-day-nasa-brings-the-universes-history-to-piccadilly-circus-2026-12/\">Picture of the Day: Nasa brings the universe&#8217;s history to Piccadilly Circus</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Rigol DM5068 Digital Multimeter measures smart manufacturing",
-    "source": "Electronics Weekly",
-    "date": "2026-12-22",
-    "url": "https://www.electronicsweekly.com/news/products/test-measurement-products/rigol-dm5068-digital-multimeter-measures-smart-manufacturing-2026-12/",
-    "summary": "<p>Saelig is distributing the Rigol DM5068 6½-Digit Digital Multimeter, built on Rigol’s DM5000 platform. It&#8217;s aimed at R&#38;D, smart manufacturing, system integration, and new-energy applications. The DM5068 pairs 30 ppm [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/products/test-measurement-products/rigol-dm5068-digital-multimeter-measures-smart-manufacturing-2026-12/\">Rigol DM5068 Digital Multimeter measures smart manufacturing</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
     "title": "The Python on Microcontrollers Newsletter: subscribe for free",
     "source": "Adafruit",
     "date": "2026-12-22",
@@ -273,13 +294,6 @@
     "summary": "James H Ball, the developer of osci-render and sosci, has released osci-motion. It&#8217;s a standalone application for making animated visuals and music videos that play on an oscilloscope. Synthtopia covered the release. The software turns animated scenes into stereo audio signals that draw the image on a scope. A built-in oscilloscope simulator shows the result [&#8230;]"
   },
   {
-    "title": "Official Trailer for Live Action Zelda Movie",
-    "source": "Adafruit",
-    "date": "2026-12-22",
-    "url": "https://blog.adafruit.com/2026/12/22/official-trailer-for-live-action-zelda-movie/",
-    "summary": "Earlier today Nintendo dropped the first trailer for the live-action The Legend of Zelda, set to release in April 2027. The franchise is hoping to ride the wave of success from the Switch 2 remake of Ocarina of Time. The trailer is jam packed with familiar characters and settings. Visually, the movie seems to pull [&#8230;]"
-  },
-  {
     "title": "Bourns Releases SSD Series Digital Current Sensors with AEC‑Q Compliant Assembly Option for High‑Current Battery and Power Systems",
     "source": "EE Journal",
     "date": "2026-12-22",
@@ -320,13 +334,6 @@
     "date": "2026-12-21",
     "url": "https://www.cnx-software.com/2026/12/21/linux-7-4-release-main-changes-arm-risc-v-and-mips-architectures/",
     "summary": "<div><img alt=\"Linux 7.4 Arm RISC V MIPS\" class=\"attachment-medium size-medium wp-post-image\" height=\"450\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Linux-7.4-Arm-RISC-V-MIPS-720x450.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Linus Torvalds has just announced the release of Linux 7.4 on the Linux Kernel Mailing List (LKML). If history is any guide, it is likely to become the next LTS kernel. Released about two months ago, Linux 7.3 improved VRAM management for low-end GPUs, enhanced Btrfs and Ext4 performance, improved FUSE io_uring performance, and added support for cgroup sub-schedulers (sched_ext), among many other changes. However, now that Linux 7.4 has been released, it&#8217;s time to check a list of notable changes and look into Arm, RISC-V, and MIPS architecture updates in more detail. Linux 7.4 notable changes HDMI 2.1 enabled by default on AMD GPUs &#8211; Linux 7.4 enables HDMI 2.1 Fixed Rate Link (FRL) by default in the AMDGPU driver, allowing higher resolutions and refresh rates, such as 4K at 120 Hz, on compatible hardware, as well as HDMI 2.1 features such as Variable Refresh Rate (VRR), FreeSync, and [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/21/linux-7-4-release-main-changes-arm-risc-v-and-mips-architectures/\">Linux 7.4 release &#8211; Main changes, Arm, RISC-V, and MIPS architectures</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
-  },
-  {
-    "title": "Mini Pupper 4 – A 12-DoF robot dog with ESP32-S3, Arduino UNO Q, or Raspberry Pi 5 (Crowdfunding)",
-    "source": "CNX Software",
-    "date": "2026-12-21",
-    "url": "https://www.cnx-software.com/2026/12/21/mini-pupper-4-a-12-dof-robot-dog-with-esp32-s3-arduino-uno-q-or-raspberry-pi-5/",
-    "summary": "<div><img alt=\"Mini Pupper 4 – MangDang’s open source 12 DoF quadruped robot for robotics education and reinforcement learning\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Mini-Pupper-4-–-MangDangs-open-source-12-DoF-quadruped-robot-for-robotics-education-and-reinforcement-learning-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>MangDang&#8217;s Mini Pupper 4 is an open-source quadruped robot dog designed for robotics education, reinforcement learning (RL), and physical AI development. The robot is available in three configurations with either an ESP32-S3 board, an Arduino UNO Q, or a Raspberry Pi 5 SBC. Unlike the previous versions, the Mini Pupper 4 features four custom MD-300-150 smart actuators, each with three independently controlled coreless motors, providing a total of 12 degrees of freedom (DoF). The robot supports ROS 2, micro-ROS, and simulation-to-real (Sim2Real) reinforcement learning, meaning it can walk on uneven terrain, climb stairs, perform backflips, and recover from falls. Mini Pupper 4 specifications: Processing platform – Three configurations with interchangeable central chassis Mini Pupper 4 Espressif ESP32-S3-WROOM-1-N16R8 wireless module CPU &#8211; Dual-core Xtensa LX7 processor @ up to 240 MHz Memory/Storage &#8211; 512KB internal SRAM, 8MB PSRAM, and 16MB flash Wireless &#8211; 2.4 GHz 802.11 b/g/n WiFi 4 and Bluetooth [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/21/mini-pupper-4-a-12-dof-robot-dog-with-esp32-s3-arduino-uno-q-or-raspberry-pi-5/\">Mini Pupper 4 – A 12-DoF robot dog with ESP32-S3, Arduino UNO Q, or Raspberry Pi 5 (Crowdfunding)</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "Kudelski, Axelera Advance Quantum-Resilient AI Security",
@@ -376,13 +383,6 @@
     "date": "2026-12-21",
     "url": "https://www.eejournal.com/industry_news/lumotive-introduces-evaluation-kit-for-long-range-high-resolution-3d-sensing-in-autonomous-robots/",
     "summary": "REDMOND, Wash. — December 21, 2026 — Lumotive today announced a 3D sensing evaluation kit, developed in collaboration with onsemi, that combines Lumotive&#8217;s Light Control Metasurface (LCM™) with onsemi&#8217;s Hyperlux™ ID AF0130 sensor. The kit enables developers of warehouse robots, humanoids and other autonomous robots to evaluate navigation, localization, mapping and ground plane detection using a single [&#8230;]"
-  },
-  {
-    "title": "Laservii M1s review – A 24W blue diode fully enclosed laser engraver with USB camera tested using Lightburn",
-    "source": "CNX Software",
-    "date": "2026-12-20",
-    "url": "https://www.cnx-software.com/2026/12/20/laservii-m1s-review-a-24w-blue-diode-fully-enclosed-laser-engraver-with-usb-camera-tested-using-lightburn/",
-    "summary": "<div><img alt=\"Laservii M1s laser engraver review\" class=\"attachment-medium size-medium wp-post-image\" height=\"477\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Laservii-M1s-laser-engraver-review-720x477.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>We&#8217;ve received the Laservii M1s fully enclosed 24W blue diode laser engraver and cutter for review. The machine features a CoreXY drive system with a maximum speed of 36,000 mm/min, along with a smoke extraction system and Safety Door Control that stops the laser when the cover is opened. It is suitable for engraving and cutting materials such as wood, MDF, paper, leather, and certain types of acrylic, The laser engraver supports interchangeable laser modules via a one-click system, available in three models: 12W blue diode, 24W blue diode, and 2W infrared. The 24W model we received can cut up to 15 mm thick pine wood, while the 12W model can handle up to 8 mm, and the Infrared 2W is suitable for engraving on metal and plastic surfaces. Our kit includes the M1s laser engraver with the 24W blue diode laser module, a camera kit, an air assist pump, [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/20/laservii-m1s-review-a-24w-blue-diode-fully-enclosed-laser-engraver-with-usb-camera-tested-using-lightburn/\">Laservii M1s review &#8211; A 24W blue diode fully enclosed laser engraver with USB camera tested using Lightburn</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "MPUs Protect Safety-Critical Tasks but Struggle With AI Accelerators, AI-Generated Code Cuts MISRA C Violations: Embedded Week Insights",
