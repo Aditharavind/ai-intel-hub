@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-12-25 16:54 UTC
+Last Updated: 2026-12-25 21:42 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -21,6 +21,7 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Physical AI News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-25 | Video Friday: Happy Robot Holidays 2026! | IEEE Spectrum Robotics | [link](https://spectrum.ieee.org/video-friday-christmas-robot-2026) |
 | 2026-12-24 | Humanoid Robots Take a Step Back From Legs | IEEE Spectrum Robotics | [link](https://spectrum.ieee.org/wheeled-humanoid-robot) |
 | 2026-12-23 | The Top 5 Robotics Stories of 2026 | IEEE Spectrum Robotics | [link](https://spectrum.ieee.org/top-robots-stories-2026) |
 | 2026-12-18 | Boston Dynamics targets 2x speed improvement after Atlas pilot | Robotics Business Review | [link](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/) |
@@ -30,11 +31,11 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-12-15 | How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors | IEEE Spectrum Robotics | [link](https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots) |
 | 2026-12-15 | Human delivery drivers are showing Spot the way | Robotics Business Review | [link](https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/) |
 | 2026-12-04 | Video Friday: The Robot You’ll Want to Hug | IEEE Spectrum Robotics | [link](https://spectrum.ieee.org/video-friday-general-purpose-robot) |
-| 2026-11-25 | How DARPA Challenged Teams to Bring Robots Into Disaster Triage | IEEE Spectrum Robotics | [link](https://spectrum.ieee.org/darpa-triage-challenge-final-robots) |
 
 ## Robotics News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-25 | Video Friday: Happy Robot Holidays 2026! | IEEE Spectrum Robotics | [link](https://spectrum.ieee.org/video-friday-christmas-robot-2026) |
 | 2026-12-24 | Humanoid Robots Take a Step Back From Legs | IEEE Spectrum Robotics | [link](https://spectrum.ieee.org/wheeled-humanoid-robot) |
 | 2026-12-23 | The Top 5 Robotics Stories of 2026 | IEEE Spectrum Robotics | [link](https://spectrum.ieee.org/top-robots-stories-2026) |
 | 2026-12-18 | Boston Dynamics targets 2x speed improvement after Atlas pilot | Robotics Business Review | [link](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/) |
@@ -44,21 +45,20 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-12-17 | Intel’s VP of robotics on how physical AI can move from demos to deployments | Robotics Business Review | [link](https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/) |
 | 2026-12-17 | How to win your first customers in robotics | Robotics Business Review | [link](https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/) |
 | 2026-12-16 | Ping-Pong Robot Is a Breakthrough for Humanoids | IEEE Spectrum Robotics | [link](https://spectrum.ieee.org/ping-pong-humanoid-robot) |
-| 2026-12-16 | Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT | Robotics Business Review | [link](https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/) |
 
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-25 | It’s a Christmas E-ink Bauble Miracle! | Hackaday | [link](https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/) |
+| 2026-12-25 | The Curiosity Rover Becomes Longest Operating Mars Surface Mission | Hackaday | [link](https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/) |
 | 2026-12-25 | Egg Boy Color Was Designed to Crack a Smile No Matter the Size | Hackaday | [link](https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/) |
 | 2026-12-25 | MASS-ively Skeumorphic Interface Makes Digital Music Fun Again | Hackaday | [link](https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/) |
 | 2026-12-25 | Experimental Demonstration of Electron–Photon Entanglement | Hackaday | [link](https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/) |
 | 2026-12-25 | Clamshell iBook G3 Gets Display Upgrade | Hackaday | [link](https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/) |
 | 2026-12-25 | Extracting Time From Broadcast TV | Hackaday | [link](https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv/) |
-| 2026-12-25 | C-Portify: USB-B Replacement That Fits | Hackaday | [link](https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/) |
-| 2026-12-24 | One of the Last CRT Televisions, Modded with European SCART Flair | Hackaday | [link](https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/) |
+| 2026-12-25 | Build Some Circuit Playground Christmas Trees | Adafruit | [link](https://blog.adafruit.com/2026/12/25/build-some-circuit-playground-christmas-trees/) |
 | 2026-12-24 | Avalue RIPAC-1039 – An Intel N150 mini POS terminal with dual display, built-in thermal printer | CNX Software | [link](https://www.cnx-software.com/2026/12/24/avalue-ripac-1039-an-intel-n150-mini-pos-terminal-with-dual-display-built-in-thermal-printer/) |
 | 2026-12-24 | BeagleY-AI TI AM67A SBC gains Thames open-source NPU driver | CNX Software | [link](https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/) |
-| 2026-12-24 | Creality Falcon T1C review – A dual laser (15W Diode + 5.5W IR) engraver with a high-speed galvo system | CNX Software | [link](https://www.cnx-software.com/2026/12/24/creality-falcon-t1c-review-a-dual-laser-15w-diode-5-5w-ir-engraver-with-a-high-speed-galvo-system/) |
 
 ## New Research Papers
 | Published | Title | PDF |
@@ -77,37 +77,37 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Hugging Face Models
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
-| 2026-12-25 | jaeikkim/robotwin2-vlanext-paired-20261224 | 0 | 0 | [link](https://huggingface.co/jaeikkim/robotwin2-vlanext-paired-20261224) |
 | 2026-12-25 | robot-midtraining2/recovery-checkpoint | 0 | 0 | [link](https://huggingface.co/robot-midtraining2/recovery-checkpoint) |
+| 2026-12-25 | jaeikkim/robotwin2-vlanext-paired-20261224 | 0 | 0 | [link](https://huggingface.co/jaeikkim/robotwin2-vlanext-paired-20261224) |
+| 2026-12-25 | RobotoDS/gemma-4-E4B-it-book-agent-4bit-mlx | 0 | 0 | [link](https://huggingface.co/RobotoDS/gemma-4-E4B-it-book-agent-4bit-mlx) |
+| 2026-12-25 | anatolicvs/film-to-robot | 0 | 0 | [link](https://huggingface.co/anatolicvs/film-to-robot) |
+| 2026-12-25 | jaeikkim/robotwin2-lightwam-paired-20261225 | 0 | 0 | [link](https://huggingface.co/jaeikkim/robotwin2-lightwam-paired-20261225) |
 | 2026-12-25 | roboterax/Era0-5B-RoboDojo | 263 | 1 | [link](https://huggingface.co/roboterax/Era0-5B-RoboDojo) |
 | 2026-12-25 | berkimren/tuta-absoluta-robotic-traps-yolo11s-640-v1 | 0 | 0 | [link](https://huggingface.co/berkimren/tuta-absoluta-robotic-traps-yolo11s-640-v1) |
 | 2026-12-25 | roboterax/Era0-5B-Preview-RoboDojo | 208 | 1 | [link](https://huggingface.co/roboterax/Era0-5B-Preview-RoboDojo) |
 | 2026-12-25 | LehongWu/async_long_plain-aux_spar-abc_cotrain-Qwen4_35B_A3B-TextWP-robot6_aux2-261224_065625 | 0 | 0 | [link](https://huggingface.co/LehongWu/async_long_plain-aux_spar-abc_cotrain-Qwen4_35B_A3B-TextWP-robot6_aux2-261224_065625) |
-| 2026-12-25 | anatolicvs/film-to-robot | 0 | 0 | [link](https://huggingface.co/anatolicvs/film-to-robot) |
 | 2026-12-25 | LoongForge/Loongforge-pi05-RoboTwin | 26 | 0 | [link](https://huggingface.co/LoongForge/Loongforge-pi05-RoboTwin) |
-| 2026-12-25 | HorizonRobotics/HWM-0-RoboTwin | 73 | 0 | [link](https://huggingface.co/HorizonRobotics/HWM-0-RoboTwin) |
-| 2026-12-25 | xpeng-robotics/FlexVLM-9B-SFT | 0 | 1 | [link](https://huggingface.co/xpeng-robotics/FlexVLM-9B-SFT) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
 | babysor/UniversalThroat | 36837 | Rust | 14734.9 | [link](https://github.com/babysor/UniversalThroat) |
-| harvard-edge/cs249r_book | 30612 | Python | 12244.9 | [link](https://github.com/harvard-edge/cs249r_book) |
+| harvard-edge/cs249r_book | 30613 | Python | 12245.3 | [link](https://github.com/harvard-edge/cs249r_book) |
 | PetoiCamp/OpenCat-Quadruped-Robot | 5679 | C++ | 2271.7 | [link](https://github.com/PetoiCamp/OpenCat-Quadruped-Robot) |
-| dimensionalOS/dimos | 4896 | Python | 1958.5 | [link](https://github.com/dimensionalOS/dimos) |
+| dimensionalOS/dimos | 4897 | Python | 1958.9 | [link](https://github.com/dimensionalOS/dimos) |
 | copper-project/copper-rs | 1581 | Rust | 632.5 | [link](https://github.com/copper-project/copper-rs) |
 | mosaico-labs/mosaico | 1248 | Python | 499.3 | [link](https://github.com/mosaico-labs/mosaico) |
-| commaai/openpilot | 66794 | Python | 26717.7 | [link](https://github.com/commaai/openpilot) |
-| questdb/questdb | 17618 | Java | 7047.3 | [link](https://github.com/questdb/questdb) |
-| ArduPilot/ardupilot | 16655 | C++ | 6662.1 | [link](https://github.com/ArduPilot/ardupilot) |
-| zauberzeug/nicegui | 16421 | Python | 6568.5 | [link](https://github.com/zauberzeug/nicegui) |
+| Developer-Y/cs-video-courses | 85263 |  | 34105.3 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 66799 | Python | 26719.7 | [link](https://github.com/commaai/openpilot) |
+| questdb/questdb | 17619 | Java | 7047.7 | [link](https://github.com/questdb/questdb) |
+| ArduPilot/ardupilot | 16656 | C++ | 6662.5 | [link](https://github.com/ArduPilot/ardupilot) |
 
 ## Startup Funding
 | Date | Company | Round | Amount | Source |
 | --- | --- | --- | --- | --- |
+| 2026-12-23 | Figure AI |  |  | [link](https://news.google.com/rss/articles/CBMijgFBVV95cUxONnl1TnBNUHlNQXVLall4a2tLVFpZMzlsSHBnSV84M1hjWFRNeDNuaXpFdHRuQW5FQ1ZXdnlvUUpYSTN2ZzBlSlJodng0enc1THpvaFFtWld4enpyMml5ZXBwYnBXMVFCa3o3dXlScG03dE1YU1JyTWhzWVRDSDV5aGVtRXBtdlMyeGNMTGpn?oc=5) |
 | 2026-12-23 | Skild AI |  |  | [link](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMW80c1pWYmFZYURNWXZDRFhHdTFFVEpkMm5mZzg4NHdFQkZiNmFLb2FYQnh2enY4RERLMUZwMXRBVGc4a2lza0xkVTIzaHhWSTk0aHI2T2psVzNOWElkM3BNR3QzVHI3bERFVGdaZGwzRGNPd2d1MGdFRUVjRk1QMS16bndkWFBfbV9MdEhDUkVDSjFua2k0ZjI5UEcyQ0hJYjVlVmZsb2pnZ0d1LWYta2ZYbURVcU8wTE1vVndZSVhGMXc3NXA4Z2pSTlM3OW1DaEt5WXI1dElwZ9IB3wFBVV95cUxNQ21xeEktS0xFc0VNR0I0TF9rSHlIbzVTR1Z1bVdWbi0xM3Jaby1yX2hwamlhOE4tTnFLa1oxOUdQU3IyZDIyaVdXYWpOQzdHbmJqTDRYcnJ3RUVoeVVISnpDSm0xR2dWUDQzb2V3RkFSNDlXV3Z4NnBCa25UVktvRm1qODBSdEtMaVVrSEZVaW94bDJnaGFuQWdZV3pfdXA5dXNCZEtYMml3QnJsaTZHRTBCbEI5SzZOX0NGWEhQRnM5UlctZFNmMnRBR0xYMEcwUks1MUpfZGJXRDN3SV93?oc=5) |
 | 2026-12-21 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHFBS1FTVUFMOV8wZnhLWmh0akVMbjFiNTJhbUgyMG03ZDRoaUpVRW8tWFVVR3hSc3BudnM3SkxGbmExOGRIMnRWUVltMVN0ZkIxdmFsTEVkX25BLUt2R1BvWGdac1pZc3U5bUhuQjRlRWxuMTl5V0JFdlRzOUppNGc1ekFFMGJRZ3VuV1lZb3JwNGpUalFhWWpwZ1BkclR5a09XTEsxWmxoRjQ?oc=5) |
-| 2026-12-21 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMikgJBVV95cUxPSk1kekZqQmZfOW05ZlZUcHJFZkxleWdycGRQdUNtNnFHNFBjcGQ2YUtERmlIV1NhSEg0OEhsNkM4SFlKTmxKMl9sRDBjbWl3U1dGZklndndjWXhoelc2SHRUUVI0d2xBM3JQSklXcWdPNXhpZ243MElKSWw1TnZwbWNTTkJXYlpCZVM2SHNVT1NrRnFfcGVSN3ZUQVdpVXNUTEhYMnJ5SnpRVmcxWVlMQ21GRXJvcW1qdjlDZVBEbTVPeU9yUXN6VDJzbzNqR0xHa1RvU3dHUGMwcmhIcFJDdjRFUkZ6c1FLcEZTdmdXU2xTMkpOOV9abXpqQ2JQOXBTWEdfVzZZb3B2VTNOdl9PY3Z3?oc=5) |
 | 2026-12-21 | Agility Robotics |  |  | [link](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbThRWkJDcHNXbFVmQ0xrdFVreElpZDlQTlZDSi1GOVdEX0dVR1FXenFyTFdEa2dYMGxxZkZzMm9WQk8zazlheXJkak9aMDJPVEk3cnVhWGxpSFRsQkFqSDBkWGZLc2xSTGM5dDlqNk9LWkJlOEd6NjJCMFJLaGw0aU5iLVhHUWZUT2liNG50d0RqVGNxYVhEZVRXTVdfYnAydlVDZThn?oc=5) |
 | 2026-12-20 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTE12OGhmbTFxS0c3Tjk4b2V0ckpyY3JDalQ5SGoyWUJkcDV4eTBoalN1Zm1faVZaazZPeV9zSzdQaTVhRjlseF81TmhwNTlyX2hGdVZ3?oc=5) |
 | 2026-12-20 | Boston Dynamics |  |  | [link](https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yU0lvc09FWjFEMFdQaFhYeFQwbUE0bmNYTjRQZEJ5ZmhhTE1QZlNKNko5bzZVM0VmTXVvRlpEQi15MDUxSmtvcHl6Q3J4cVRReXhSVnNhRkZTOHhVS19uZg?oc=5) |
