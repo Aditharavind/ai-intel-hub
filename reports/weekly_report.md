@@ -1,32 +1,32 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-25 02:48 UTC
+Generated: 2026-12-25 09:35 UTC
 
 ## Top Papers
 | Published | Title | PDF |
 | --- | --- | --- |
-| 2026-12-24 | Should You Train Your Surgical VFM? An Empirical Study of Freezing, Finetuning, and In-Domain Pretraining | [link](https://arxiv.org/pdf/2612.40294v1) |
-| 2026-12-24 | The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming | [link](https://arxiv.org/pdf/2612.40286v1) |
-| 2026-12-24 | Physics-informed Anomaly Detection for Unmanned Aerial Vehicles | [link](https://arxiv.org/pdf/2612.40285v1) |
-| 2026-12-24 | Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving | [link](https://arxiv.org/pdf/2612.40282v1) |
-| 2026-12-24 | From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools | [link](https://arxiv.org/pdf/2612.40264v1) |
+| 2026-12-24 | Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions | [link](https://arxiv.org/pdf/2612.41457v1) |
+| 2026-12-24 | WorldShop: Training-Free Scene Editing for Interactive World Models | [link](https://arxiv.org/pdf/2612.41455v1) |
+| 2026-12-24 | WAM Beats VLA on Most Tasks in a Controlled Comparison | [link](https://arxiv.org/pdf/2612.41454v1) |
+| 2026-12-24 | Motion World Models for Robot Control | [link](https://arxiv.org/pdf/2612.41448v1) |
+| 2026-12-24 | Strongly Language-Centric Causal World Models | [link](https://arxiv.org/pdf/2612.41447v1) |
 
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85255 | 34102.1 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66759 | 26703.7 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44861 | 17944.5 | [link](https://github.com/NaiboWang/EasySpider) |
+| Developer-Y/cs-video-courses | 85257 | 34102.9 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 66782 | 26712.9 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44862 | 17944.9 | [link](https://github.com/NaiboWang/EasySpider) |
 | babysor/UniversalThroat | 36837 | 14734.9 | [link](https://github.com/babysor/UniversalThroat) |
-| AtsushiSakai/PythonRobotics | 31186 | 12474.5 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| AtsushiSakai/PythonRobotics | 31188 | 12475.3 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
-| mradermacher/stackexchange_robotics-GGUF | 1497 | 449.2 | [link](https://huggingface.co/mradermacher/stackexchange_robotics-GGUF) |
+| mradermacher/stackexchange_robotics-GGUF | 1532 | 459.7 | [link](https://huggingface.co/mradermacher/stackexchange_robotics-GGUF) |
 | MYJ-World/myj-assistant-models | 944 | 283.3 | [link](https://huggingface.co/MYJ-World/myj-assistant-models) |
-| mradermacher/VLAA-Thinker-Qwen2.5VL-7B-GGUF | 728 | 218.7 | [link](https://huggingface.co/mradermacher/VLAA-Thinker-Qwen2.5VL-7B-GGUF) |
-| yanshi-robotics/so101-qwen35-9b-action-block-sort-v1 | 552 | 165.7 | [link](https://huggingface.co/yanshi-robotics/so101-qwen35-9b-action-block-sort-v1) |
+| allenai/RobotDLSS | 828 | 250.9 | [link](https://huggingface.co/allenai/RobotDLSS) |
+| mradermacher/VLAA-Thinker-Qwen2.5VL-7B-GGUF | 771 | 231.6 | [link](https://huggingface.co/mradermacher/VLAA-Thinker-Qwen2.5VL-7B-GGUF) |
 | litert-community/LFM2.5-Encoder-350M-Policy-Linter | 443 | 133.0 | [link](https://huggingface.co/litert-community/LFM2.5-Encoder-350M-Policy-Linter) |
 
 ## Top Funding Rounds
@@ -41,8 +41,8 @@ Generated: 2026-12-25 02:48 UTC
 ## Most Active Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
+| 2026-12-25 | Japan puts ¥857.7 billion behind Noetra's AI model for robots and factories - Startup Fortune | physical ai startup | [link](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXNQMUpLdk5MMk5saTJSam1WWjNWQWYxeDN5QjZmZWVRZFJ5Z2wwMkdMQkhKRDduQk02VTZqMHFLQVU5RWVheHBBajZDUS1FMlZBeDZUaF9mM2tBYURNTXpCY09WLTBUeVNSMmJEVDAyVEZSLUlZbXNFcGJZM2Z6N1E2N2ZjQ0lLMjZFY3U4RzlYMVFQYjZxRUp5bXB5UGZxZGc?oc=5) |
+| 2026-12-25 | Europe bets on factory know-how in AI robot race against US, China - Awani International | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDdSUmF4akRMSEFtZkt6bFh2VC1haDRsVGdIQTRDcHBlSHh6d3QwZ2ZocHR0SDVTV3M1eHNyRXBILUNSSWFfcXMwUXJFR1dRSjFEZDB6aFhhcXFMTFp2a2FSd0pISXVoYlNZMGtfbXFYbVJtV2lmak4xT184MWVxOGdLRTFyWkZwTVdiczM3aW96a0dfa0U3MVpWaFExX2o4ekJmWk8wZU52N2hFZDUzVU53?oc=5) |
 | 2026-12-24 | Physical AI Robotics Startup CMES Robotics Raises USD 22.8M to Expand Dark Factory Business - Wowtale | physical ai startup | [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YanhvclBvX1d3N3Vodmp6M19aalBKX1VhNXprNVJnQmxUMnlEdDZ6SE5VNTlqVUtkWDBBeC02aWlrMDFGdmtvSjRWTVp1YnBPR2FN?oc=5) |
-| 2026-12-24 | Renesas to Develop Humanoid Chips With Robotics Startup Atom - Bloomberg.com | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXVqUHJXU3pGMUd1VmFIR1VxbWpfdGNjVXlsRUtpN0cxQ3JLS2p0R3lGam9xeENSNTFTM3ZmRGlVYk9ZR0Zwc0Vnc1ZDLUZGbWw4bzBOSmRyRGtIVzdPSlFqRGVNZTJFUFVDWUNhTGVBVzkzcHBuZk5GMklSTld0Z3dGR3o4Q1phUXJKU2VCZDBVNU5POEF0Nnk4TFJwVmFCVjBGaGRaY0ptWmlBQ0VxWg?oc=5) |
-| 2026-12-24 | Does Eric Trump-backed startup plan to send humanoid robots to Gaza? - Snopes.com | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMie0FVX3lxTE01cTZ6bE85UmhWRUxXVzl6WGRxUzM4eDNTNi12N2xHSGM0V0hKVjVvSTk5c29QYlBQOGJWdTllZVR6UFlMUVRjSzRkOFhacWMzblY0Z19keEFmcjRpWXR5c09WeGNvWDVjU1hfOEZrQW9XaW5hcUxEQ0Yxcw?oc=5) |
+| 2026-12-24 | Renesas will develop humanoid robot chips with Japanese startup Atom - The Next Web | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMic0FVX3lxTFBONTYyTkJ4dzFRTXVPM1B3ZnB0V0U0NWthbFJuVGNrR2Q3ejFqNzg5NGh4WlFaemFnOGNPdTZXRjM2V2NpeUw5TlRpTXZ1YVdieElpTjZzSEdMY2dFa1RrbWFxZG9Yc2NjcFE5dzFEcGR3b2c?oc=5) |
 | 2026-12-24 | Renesas and robotics startup Atom agree to develop humanoid robot chips - Reuters | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMisAFBVV95cUxNR3ozQmRMS0x6ay0xLWt6RFA0aFl5THB1a0VydTVxNDFZM1MxLUU5RnZQRkh1VFVwaENlei11OENSQ1cxNWhDNzNocmpHRndrXy1tb09TWXlDYjhOMUJ5UVlkTjdkRXBsYXdBcDFWa1VpNzMza1dtQS1DT192VFVlMlljU0RsOG5aZ19uU1BkMmJaNDVCV2xpb1VLN0dwWWV0WWZZaVJwYUhFN25yQ2hOMA?oc=5) |
-| 2026-12-24 | How Europe’s auto industry fuels humanoid robot growth - Automotive News | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMingFBVV95cUxNdXRHdURaQ2piaXVHU2N6MV80enM0RG9NRUpFaVNrWEVRRHJPWXYwTFRIc1pZNE9oQUc4bjJLUDU1NUpzdWVzYUJEaC1FOHFKdF80TFU0ZFBLX1BaanZXcE9GQmFsRFRpRWl3a2pnNzdGQXJOc1BnVmRrYjFHRDhXNGIyZ1FULVdZUGZVSVgxMDFMZllGbHRXT3J2LWdUdw?oc=5) |
