@@ -1,22 +1,22 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-24 22:14 UTC
+Generated: 2026-12-25 02:48 UTC
 
 ## Top Papers
 | Published | Title | PDF |
 | --- | --- | --- |
-| 2026-12-23 | MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula | [link](https://arxiv.org/pdf/2612.39768v1) |
-| 2026-12-23 | SolarWM-Lite: Less Is More for Interactive World Models | [link](https://arxiv.org/pdf/2612.39765v1) |
-| 2026-12-23 | Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses | [link](https://arxiv.org/pdf/2612.39744v1) |
-| 2026-12-23 | The Harness: One Agent Harness for Anything that Acts | [link](https://arxiv.org/pdf/2612.39739v1) |
-| 2026-12-23 | Design of microstructure families with targeted homogenized properties from few-shot low-rank adaptation of pretrained foundation models | [link](https://arxiv.org/pdf/2612.39738v1) |
+| 2026-12-24 | Should You Train Your Surgical VFM? An Empirical Study of Freezing, Finetuning, and In-Domain Pretraining | [link](https://arxiv.org/pdf/2612.40294v1) |
+| 2026-12-24 | The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming | [link](https://arxiv.org/pdf/2612.40286v1) |
+| 2026-12-24 | Physics-informed Anomaly Detection for Unmanned Aerial Vehicles | [link](https://arxiv.org/pdf/2612.40285v1) |
+| 2026-12-24 | Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving | [link](https://arxiv.org/pdf/2612.40282v1) |
+| 2026-12-24 | From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools | [link](https://arxiv.org/pdf/2612.40264v1) |
 
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85253 | 34101.3 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66742 | 26696.9 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44862 | 17944.9 | [link](https://github.com/NaiboWang/EasySpider) |
+| Developer-Y/cs-video-courses | 85255 | 34102.1 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 66759 | 26703.7 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44861 | 17944.5 | [link](https://github.com/NaiboWang/EasySpider) |
 | babysor/UniversalThroat | 36837 | 14734.9 | [link](https://github.com/babysor/UniversalThroat) |
 | AtsushiSakai/PythonRobotics | 31186 | 12474.5 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
 
@@ -45,4 +45,4 @@ Generated: 2026-12-24 22:14 UTC
 | 2026-12-24 | Renesas to Develop Humanoid Chips With Robotics Startup Atom - Bloomberg.com | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXVqUHJXU3pGMUd1VmFIR1VxbWpfdGNjVXlsRUtpN0cxQ3JLS2p0R3lGam9xeENSNTFTM3ZmRGlVYk9ZR0Zwc0Vnc1ZDLUZGbWw4bzBOSmRyRGtIVzdPSlFqRGVNZTJFUFVDWUNhTGVBVzkzcHBuZk5GMklSTld0Z3dGR3o4Q1phUXJKU2VCZDBVNU5POEF0Nnk4TFJwVmFCVjBGaGRaY0ptWmlBQ0VxWg?oc=5) |
 | 2026-12-24 | Does Eric Trump-backed startup plan to send humanoid robots to Gaza? - Snopes.com | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMie0FVX3lxTE01cTZ6bE85UmhWRUxXVzl6WGRxUzM4eDNTNi12N2xHSGM0V0hKVjVvSTk5c29QYlBQOGJWdTllZVR6UFlMUVRjSzRkOFhacWMzblY0Z19keEFmcjRpWXR5c09WeGNvWDVjU1hfOEZrQW9XaW5hcUxEQ0Yxcw?oc=5) |
 | 2026-12-24 | Renesas and robotics startup Atom agree to develop humanoid robot chips - Reuters | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMisAFBVV95cUxNR3ozQmRMS0x6ay0xLWt6RFA0aFl5THB1a0VydTVxNDFZM1MxLUU5RnZQRkh1VFVwaENlei11OENSQ1cxNWhDNzNocmpHRndrXy1tb09TWXlDYjhOMUJ5UVlkTjdkRXBsYXdBcDFWa1VpNzMza1dtQS1DT192VFVlMlljU0RsOG5aZ19uU1BkMmJaNDVCV2xpb1VLN0dwWWV0WWZZaVJwYUhFN25yQ2hOMA?oc=5) |
-| 2026-12-24 | San Jose robotics startup builds facility where 400 humanoid robots work around the clock - The Business Journals | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGdFbVEzczN6ZG9BcGdzVWdDa0o2ZHQ4bWZKcW93MXgtQTlaNk9KVVFkTHd6TlF2TXZhQ0gxcFRXS1FCdlF4blFNX0lCRG1mMVNsOGpYWU5RdjFycXVMeU5FdUx6SU05cUs2dUNiNkQ0czdqWWhWWHlqM0MtSV9ocnF4amtPR3pQWUkxcy1tWHhPYWdUUUE?oc=5) |
+| 2026-12-24 | How Europe’s auto industry fuels humanoid robot growth - Automotive News | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMingFBVV95cUxNdXRHdURaQ2piaXVHU2N6MV80enM0RG9NRUpFaVNrWEVRRHJPWXYwTFRIc1pZNE9oQUc4bjJLUDU1NUpzdWVzYUJEaC1FOHFKdF80TFU0ZFBLX1BaanZXcE9GQmFsRFRpRWl3a2pnNzdGQXJOc1BnVmRrYjFHRDhXNGIyZ1FULVdZUGZVSVgxMDFMZllGbHRXT3J2LWdUdw?oc=5) |
