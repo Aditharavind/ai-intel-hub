@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-26 01:52 UTC
+Generated: 2026-12-26 07:53 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,20 +14,20 @@ Generated: 2026-12-26 01:52 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85265 | 34106.1 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66803 | 26721.3 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44865 | 17946.1 | [link](https://github.com/NaiboWang/EasySpider) |
+| Developer-Y/cs-video-courses | 85264 | 34105.7 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 66808 | 26723.3 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44867 | 17946.9 | [link](https://github.com/NaiboWang/EasySpider) |
 | babysor/UniversalThroat | 36838 | 14735.3 | [link](https://github.com/babysor/UniversalThroat) |
-| AtsushiSakai/PythonRobotics | 31193 | 12477.3 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| AtsushiSakai/PythonRobotics | 31196 | 12478.5 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
 | mradermacher/stackexchange_robotics-GGUF | 1532 | 459.7 | [link](https://huggingface.co/mradermacher/stackexchange_robotics-GGUF) |
 | MYJ-World/myj-assistant-models | 945 | 283.6 | [link](https://huggingface.co/MYJ-World/myj-assistant-models) |
-| allenai/RobotDLSS | 882 | 267.5 | [link](https://huggingface.co/allenai/RobotDLSS) |
 | siliconperception/vla | 407 | 122.2 | [link](https://huggingface.co/siliconperception/vla) |
 | roboterax/Era0-5B-RoboDojo | 263 | 79.2 | [link](https://huggingface.co/roboterax/Era0-5B-RoboDojo) |
+| ambitionmagician/drbrentallenjensen-robotics-automation | 256 | 76.9 | [link](https://huggingface.co/ambitionmagician/drbrentallenjensen-robotics-automation) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |
@@ -35,8 +35,8 @@ Generated: 2026-12-26 01:52 UTC
 | 2026-12-23 | Figure AI |  | [link](https://news.google.com/rss/articles/CBMijgFBVV95cUxONnl1TnBNUHlNQXVLall4a2tLVFpZMzlsSHBnSV84M1hjWFRNeDNuaXpFdHRuQW5FQ1ZXdnlvUUpYSTN2ZzBlSlJodng0enc1THpvaFFtWld4enpyMml5ZXBwYnBXMVFCa3o3dXlScG03dE1YU1JyTWhzWVRDSDV5aGVtRXBtdlMyeGNMTGpn?oc=5) |
 | 2026-12-23 | Skild AI |  | [link](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMW80c1pWYmFZYURNWXZDRFhHdTFFVEpkMm5mZzg4NHdFQkZiNmFLb2FYQnh2enY4RERLMUZwMXRBVGc4a2lza0xkVTIzaHhWSTk0aHI2T2psVzNOWElkM3BNR3QzVHI3bERFVGdaZGwzRGNPd2d1MGdFRUVjRk1QMS16bndkWFBfbV9MdEhDUkVDSjFua2k0ZjI5UEcyQ0hJYjVlVmZsb2pnZ0d1LWYta2ZYbURVcU8wTE1vVndZSVhGMXc3NXA4Z2pSTlM3OW1DaEt5WXI1dElwZ9IB3wFBVV95cUxNQ21xeEktS0xFc0VNR0I0TF9rSHlIbzVTR1Z1bVdWbi0xM3Jaby1yX2hwamlhOE4tTnFLa1oxOUdQU3IyZDIyaVdXYWpOQzdHbmJqTDRYcnJ3RUVoeVVISnpDSm0xR2dWUDQzb2V3RkFSNDlXV3Z4NnBCa25UVktvRm1qODBSdEtMaVVrSEZVaW94bDJnaGFuQWdZV3pfdXA5dXNCZEtYMml3QnJsaTZHRTBCbEI5SzZOX0NGWEhQRnM5UlctZFNmMnRBR0xYMEcwUks1MUpfZGJXRDN3SV93?oc=5) |
 | 2026-12-21 | Physical Intelligence |  | [link](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHFBS1FTVUFMOV8wZnhLWmh0akVMbjFiNTJhbUgyMG03ZDRoaUpVRW8tWFVVR3hSc3BudnM3SkxGbmExOGRIMnRWUVltMVN0ZkIxdmFsTEVkX25BLUt2R1BvWGdac1pZc3U5bUhuQjRlRWxuMTl5V0JFdlRzOUppNGc1ekFFMGJRZ3VuV1lZb3JwNGpUalFhWWpwZ1BkclR5a09XTEsxWmxoRjQ?oc=5) |
-| 2026-12-21 | Physical Intelligence |  | [link](https://news.google.com/rss/articles/CBMikgJBVV95cUxPSk1kekZqQmZfOW05ZlZUcHJFZkxleWdycGRQdUNtNnFHNFBjcGQ2YUtERmlIV1NhSEg0OEhsNkM4SFlKTmxKMl9sRDBjbWl3U1dGZklndndjWXhoelc2SHRUUVI0d2xBM3JQSklXcWdPNXhpZ243MElKSWw1TnZwbWNTTkJXYlpCZVM2SHNVT1NrRnFfcGVSN3ZUQVdpVXNUTEhYMnJ5SnpRVmcxWVlMQ21GRXJvcW1qdjlDZVBEbTVPeU9yUXN6VDJzbzNqR0xHa1RvU3dHUGMwcmhIcFJDdjRFUkZ6c1FLcEZTdmdXU2xTMkpOOV9abXpqQ2JQOXBTWEdfVzZZb3B2VTNOdl9PY3Z3?oc=5) |
 | 2026-12-21 | Agility Robotics |  | [link](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbThRWkJDcHNXbFVmQ0xrdFVreElpZDlQTlZDSi1GOVdEX0dVR1FXenFyTFdEa2dYMGxxZkZzMm9WQk8zazlheXJkak9aMDJPVEk3cnVhWGxpSFRsQkFqSDBkWGZLc2xSTGM5dDlqNk9LWkJlOEd6NjJCMFJLaGw0aU5iLVhHUWZUT2liNG50d0RqVGNxYVhEZVRXTVdfYnAydlVDZThn?oc=5) |
+| 2026-12-20 | Physical Intelligence |  | [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTE12OGhmbTFxS0c3Tjk4b2V0ckpyY3JDalQ5SGoyWUJkcDV4eTBoalN1Zm1faVZaazZPeV9zSzdQaTVhRjlseF81TmhwNTlyX2hGdVZ3?oc=5) |
 
 ## Most Active Companies
 | Date | Signal | Category | Source |

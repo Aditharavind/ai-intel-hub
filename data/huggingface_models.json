@@ -1,12 +1,21 @@
 [
   {
-    "model": "anatolicvs/film-to-robot",
+    "model": "jaeikkim/robotwin2-vlanext-paired-20261224",
     "downloads": 0,
     "likes": 0,
+    "url": "https://huggingface.co/jaeikkim/robotwin2-vlanext-paired-20261224",
+    "date": "2026-12-26",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "anatolicvs/film-to-robot",
+    "downloads": 0,
+    "likes": 1,
     "url": "https://huggingface.co/anatolicvs/film-to-robot",
     "date": "2026-12-26",
     "keyword": "robot",
-    "score": 0.1
+    "score": 0.3
   },
   {
     "model": "jaeikkim/robotwin2-lightwam-paired-20261225",
@@ -15,6 +24,15 @@
     "url": "https://huggingface.co/jaeikkim/robotwin2-lightwam-paired-20261225",
     "date": "2026-12-26",
     "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "VladShash/qwen3-4b-classic",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/VladShash/qwen3-4b-classic",
+    "date": "2026-12-26",
+    "keyword": "vla",
     "score": 0.1
   },
   {
@@ -36,21 +54,39 @@
     "score": 0.1
   },
   {
+    "model": "MakinoKF/rebot_push_pick_nut_relative_dataset_20261225_161806_wrist_cam_groot-n1.7-policy-v1",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/MakinoKF/rebot_push_pick_nut_relative_dataset_20261225_161806_wrist_cam_groot-n1.7-policy-v1",
+    "date": "2026-12-26",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "dheeru4646/ecm037-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/dheeru4646/ecm037-policy",
+    "date": "2026-12-26",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "sydai/chamber-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/sydai/chamber-policy",
+    "date": "2026-12-26",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
     "model": "RobotoDS/gemma-4-E4B-it-book-agent-4bit-mlx",
     "downloads": 0,
     "likes": 0,
     "url": "https://huggingface.co/RobotoDS/gemma-4-E4B-it-book-agent-4bit-mlx",
     "date": "2026-12-25",
     "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "jaeikkim/robotwin2-vlanext-paired-20261224",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/jaeikkim/robotwin2-vlanext-paired-20261224",
-    "date": "2026-12-25",
-    "keyword": "vla",
     "score": 0.1
   },
   {
@@ -90,6 +126,15 @@
     "score": 0.1
   },
   {
+    "model": "xpeng-robotics/FlexVLM-9B-Forward-KL",
+    "downloads": 0,
+    "likes": 1,
+    "url": "https://huggingface.co/xpeng-robotics/FlexVLM-9B-Forward-KL",
+    "date": "2026-12-25",
+    "keyword": "robotics",
+    "score": 0.3
+  },
+  {
     "model": "LoongForge/Loongforge-pi05-RoboTwin",
     "downloads": 26,
     "likes": 0,
@@ -115,15 +160,6 @@
     "date": "2026-12-25",
     "keyword": "robotics",
     "score": 0.3
-  },
-  {
-    "model": "allenai/RobotDLSS",
-    "downloads": 882,
-    "likes": 14,
-    "url": "https://huggingface.co/allenai/RobotDLSS",
-    "date": "2026-12-25",
-    "keyword": "robot",
-    "score": 267.5
   },
   {
     "model": "VladShash/Qwen3-APE-hinted-GRPO-275",
@@ -196,15 +232,6 @@
     "date": "2026-12-25",
     "keyword": "vla",
     "score": 20.8
-  },
-  {
-    "model": "devhyun6318/Carrot_VLA",
-    "downloads": 52,
-    "likes": 0,
-    "url": "https://huggingface.co/devhyun6318/Carrot_VLA",
-    "date": "2026-12-25",
-    "keyword": "vla",
-    "score": 15.7
   },
   {
     "model": "mark000071/World_model_ship_traj_pred_Framework",
@@ -349,33 +376,6 @@
     "date": "2026-12-25",
     "keyword": "policy",
     "score": 0.1
-  },
-  {
-    "model": "brotherkiki/my_policy",
-    "downloads": 10,
-    "likes": 0,
-    "url": "https://huggingface.co/brotherkiki/my_policy",
-    "date": "2026-12-25",
-    "keyword": "policy",
-    "score": 3.1
-  },
-  {
-    "model": "winston-junjie-feng/orange-stressball_var_box_ball_2cam_50_20261217_171130_smolvla_2cam_60eps_policy",
-    "downloads": 2,
-    "likes": 0,
-    "url": "https://huggingface.co/winston-junjie-feng/orange-stressball_var_box_ball_2cam_50_20261217_171130_smolvla_2cam_60eps_policy",
-    "date": "2026-12-25",
-    "keyword": "policy",
-    "score": 0.7
-  },
-  {
-    "model": "3cda2225/record-ChangeSize_act_policy",
-    "downloads": 6,
-    "likes": 0,
-    "url": "https://huggingface.co/3cda2225/record-ChangeSize_act_policy",
-    "date": "2026-12-25",
-    "keyword": "policy",
-    "score": 1.9
   },
   {
     "model": "xpeng-robotics/FlexVLM-9B",
@@ -574,15 +574,6 @@
     "date": "2026-12-22",
     "keyword": "robotics",
     "score": 459.7
-  },
-  {
-    "model": "yanshi-robotics/so101-qwen35-9b-action-block-sort-v1-runs",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/yanshi-robotics/so101-qwen35-9b-action-block-sort-v1-runs",
-    "date": "2026-12-22",
-    "keyword": "robotics",
-    "score": 0.1
   },
   {
     "model": "Appendix41/AS2-World-Model",
