@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-12-26 07:53 UTC
+Last Updated: 2026-12-26 14:29 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,14 +49,14 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-26 | Improving Atari Video Output By Several Decades | Hackaday | [link](https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/) |
+| 2026-12-26 | Investigating the Purpose of Vertical Pupils in Nocturnal Mammals | Hackaday | [link](https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/) |
 | 2026-12-26 | Sunset Vibes with a Camper Van Night Light | Hackaday | [link](https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/) |
 | 2026-12-26 | WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need | Hackaday | [link](https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/) |
 | 2026-12-26 | ESP8266 DNS Blocker Makes a Hash of Ads | Hackaday | [link](https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/) |
 | 2026-12-26 | VIEWE DeskNob – A $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee, and Thread | CNX Software | [link](https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/) |
 | 2026-12-25 | It’s a Christmas E-ink Bauble Miracle! | Hackaday | [link](https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/) |
 | 2026-12-25 | The Curiosity Rover Becomes Longest Operating Mars Surface Mission | Hackaday | [link](https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/) |
-| 2026-12-25 | Egg Boy Color Was Designed to Crack a Smile No Matter the Size | Hackaday | [link](https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/) |
-| 2026-12-25 | MASS-ively Skeumorphic Interface Makes Digital Music Fun Again | Hackaday | [link](https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/) |
 | 2026-12-25 | The Python on Microcontrollers Newsletter: subscribe for free | Adafruit | [link](https://blog.adafruit.com/2026/12/25/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-25/) |
 | 2026-12-25 | Build Some Circuit Playground Christmas Trees | Adafruit | [link](https://blog.adafruit.com/2026/12/25/build-some-circuit-playground-christmas-trees/) |
 
@@ -77,30 +77,30 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Hugging Face Models
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
+| 2026-12-26 | Midory568/bachelor-thesis-robotwin | 0 | 0 | [link](https://huggingface.co/Midory568/bachelor-thesis-robotwin) |
 | 2026-12-26 | jaeikkim/robotwin2-vlanext-paired-20261224 | 0 | 0 | [link](https://huggingface.co/jaeikkim/robotwin2-vlanext-paired-20261224) |
 | 2026-12-26 | anatolicvs/film-to-robot | 0 | 1 | [link](https://huggingface.co/anatolicvs/film-to-robot) |
 | 2026-12-26 | jaeikkim/robotwin2-lightwam-paired-20261225 | 0 | 0 | [link](https://huggingface.co/jaeikkim/robotwin2-lightwam-paired-20261225) |
-| 2026-12-26 | VladShash/qwen3-4b-classic | 0 | 0 | [link](https://huggingface.co/VladShash/qwen3-4b-classic) |
+| 2026-12-26 | Dexverse-CSI/DexJoCo-X_combined_XL-VLA_smolvla_held-out | 0 | 0 | [link](https://huggingface.co/Dexverse-CSI/DexJoCo-X_combined_XL-VLA_smolvla_held-out) |
+| 2026-12-26 | changh95/vla-jepa-base-p150 | 0 | 0 | [link](https://huggingface.co/changh95/vla-jepa-base-p150) |
+| 2026-12-26 | changh95/lingbot-vla-v2-base-p150 | 0 | 0 | [link](https://huggingface.co/changh95/lingbot-vla-v2-base-p150) |
+| 2026-12-26 | changh95/nat-vla-base-p150 | 0 | 0 | [link](https://huggingface.co/changh95/nat-vla-base-p150) |
+| 2026-12-26 | changh95/fineart-vla-base-p150 | 0 | 0 | [link](https://huggingface.co/changh95/fineart-vla-base-p150) |
 | 2026-12-26 | Shiki42/a2r-vla-eval-models | 0 | 0 | [link](https://huggingface.co/Shiki42/a2r-vla-eval-models) |
-| 2026-12-26 | mrpero23/vla_jepa_plus_sort1 | 0 | 0 | [link](https://huggingface.co/mrpero23/vla_jepa_plus_sort1) |
-| 2026-12-26 | MakinoKF/rebot_push_pick_nut_relative_dataset_20261225_161806_wrist_cam_groot-n1.7-policy-v1 | 0 | 0 | [link](https://huggingface.co/MakinoKF/rebot_push_pick_nut_relative_dataset_20261225_161806_wrist_cam_groot-n1.7-policy-v1) |
-| 2026-12-26 | dheeru4646/ecm037-policy | 0 | 0 | [link](https://huggingface.co/dheeru4646/ecm037-policy) |
-| 2026-12-26 | sydai/chamber-policy | 0 | 0 | [link](https://huggingface.co/sydai/chamber-policy) |
-| 2026-12-25 | RobotoDS/gemma-4-E4B-it-book-agent-4bit-mlx | 0 | 0 | [link](https://huggingface.co/RobotoDS/gemma-4-E4B-it-book-agent-4bit-mlx) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
-| harvard-edge/cs249r_book | 30615 | Python | 12246.1 | [link](https://github.com/harvard-edge/cs249r_book) |
+| harvard-edge/cs249r_book | 30619 | Python | 12247.7 | [link](https://github.com/harvard-edge/cs249r_book) |
 | dimensionalOS/dimos | 4897 | Python | 1958.9 | [link](https://github.com/dimensionalOS/dimos) |
-| commaai/openpilot | 66808 | Python | 26723.3 | [link](https://github.com/commaai/openpilot) |
+| commaai/openpilot | 66821 | Python | 26728.5 | [link](https://github.com/commaai/openpilot) |
 | questdb/questdb | 17620 | Java | 7048.1 | [link](https://github.com/questdb/questdb) |
-| zauberzeug/nicegui | 16423 | Python | 6569.3 | [link](https://github.com/zauberzeug/nicegui) |
-| RLinf/RLinf | 5861 | Python | 2344.5 | [link](https://github.com/RLinf/RLinf) |
+| zauberzeug/nicegui | 16425 | Python | 6570.1 | [link](https://github.com/zauberzeug/nicegui) |
+| RLinf/RLinf | 5862 | Python | 2344.9 | [link](https://github.com/RLinf/RLinf) |
 | dora-rs/dora | 4152 | Rust | 1660.9 | [link](https://github.com/dora-rs/dora) |
 | sou350121/VLA-Handbook | 830 | HTML | 332.1 | [link](https://github.com/sou350121/VLA-Handbook) |
-| vllm-project/vllm-omni | 8594 | Python | 3437.7 | [link](https://github.com/vllm-project/vllm-omni) |
-| deeplethe/utopia | 7213 | Rust | 2885.3 | [link](https://github.com/deeplethe/utopia) |
+| vllm-project/vllm-omni | 8603 | Python | 3441.3 | [link](https://github.com/vllm-project/vllm-omni) |
+| deeplethe/utopia | 7332 | Rust | 2932.9 | [link](https://github.com/deeplethe/utopia) |
 
 ## Startup Funding
 | Date | Company | Round | Amount | Source |
@@ -114,21 +114,21 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-12-20 | Unitree |  |  | [link](https://news.google.com/rss/articles/CBMidkFVX3lxTFA4blhzd3MyR3dBSFVMSmVnbDF0VWxoUFk3cVIxU3dYWWk5clg5X3d6VjZ2eEEzMXNiNElONDRUOFBYbGhBUFRqU2l1YkFLSU5hLWN5NHNWS0Zha09Vd0E2TFMyam9qUEZ6NUtPR3RrSF84MTBQOUE?oc=5) |
 | 2026-12-18 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMickFVX3lxTE5mc0FBLS1nd29ocW9FcUJ4dlkwVll3T3pNZUEteVZrdWx0X2MtSkUtUTRaVWdUYWNnSDZCRUU5d0VXRGZvTXdDOUwxNHZtdjhLbFhNMmtnQVhmMW9IM3FSV3ZsVDhkU1VONnluc3VhRjd0UQ?oc=5) |
 | 2026-12-18 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNm40aUQ2RnJqeWFlVEVaUFZrNzJXei1PWFlMc0FDQjhTMmhaOFdJel8xeTJ2TnFYWnl4eTJfeDJyQkEzQjNzLS1yenR3aVBkaEFBZjFoOFlVX2JTZXJETUlBQzhlODY4M0p4U1U5dnV2cWVRMEYxdG1XOUZBV002dU1jSk1SMHJJSDQ3WExaNlg0UmpfektmRUV0WkV6TG41dHc3cXNPdnFwY3NfblEtV25LUDZSMEMxVFBERm9VS0JxeElU?oc=5) |
-| 2026-12-17 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxPR3NCTkZHajVHeGYtNTBTeXRVVkstRi1qcWNCMVR1NU1VbkxjSDZPVzh3aTAtNElEdXBiR0h1VG5ITTV2aGo1T1RfbHVCdVF1cm5reUJqOGVHVGp4Y2F4ai1CWDRpRDlkajF5UndoSHFzLWxNSWtyQTNhX245dnM3ZEkyc0V0NGpUUFhDRg?oc=5) |
+| 2026-12-17 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMiggFBVV95cUxOclpacEFiWHpyOGhrUVZ6VWN4NXNRZnM2bGNPWUtjWXBJNWZhM0sxSnlpd0tFMkxIeklGSmFUSnlxR2tNNGROakhOMVktWmtEUEtjamVYX0FmVEpOQmJLVUVLeVdXY3hvZTJFa1RUWGpYREpGcFV4TXFxUWNEMlI0Qmxn?oc=5) |
 
 ## New Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
+| 2026-12-26 | Renesas and humanoid startup Atom agree to co-develop robot chips - MLQ.ai | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNVItWnExOVMxaFc2bDFkTWRIdmZlX2MwYzhqR2liZXhJN1lGUlZoMlZrOGdGRHAxRXNub2NhQW5WdldTZ2IzcWEyekI1WEx6bVVMZkJhdExVd0xvbXh4V2luZUg1Nk5BbEhoX3p0Nnd0Nm92TFZzU2ZpbFBfdFBBWDFOcDRRbDA5R3poRGczdw?oc=5) |
 | 2026-12-25 | Sakana AI Selected for NEDO’s Physical AI Model Development Project - Unite.AI | physical ai startup | [link](https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXZjS3hkSlgwanFvdkFrWVpQaUdyVGJIaGI1ZlY0Uy1NWjZKY0FXRXF5UGgtSFBpcFI5ZU91S3NyRHBwblkxcGY0NFBBQXhTRUx2YXZTTnRyYnNvRE1NMHVpb3hDOHV2dlVWcmNja2NhWWhMdmo3RFBYWjJPLVdUMmxhWDdCS001d1F6ZmZFTWFoQQ?oc=5) |
 | 2026-12-25 | Japan backs Sakana AI with up to $136M for physical AI research - Dealroom | physical ai startup | [link](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeDJQSWZUSmJKWkw4NDhVY0NrRC1nM2dUTjNKSzlGRkE5ZnpLb1dSam14NnBPZ2R2RkQ1SHlGM2FnUDYwbExrUmFFV3EyZHdBMVhDN2psN2xsRHF6ekltVjVmeGFjbHBmZkN2N1JibEJnY0ZBMGp4ZVdHM3k0YVc0V0o0UEhMTjduNXMxSVk1UjRXMnQ4ZVprRjFBVGs?oc=5) |
-| 2026-12-25 | Physical AI Fellowship 2027 Offers Robotics Startups Up To $200,000 In AWS Credits - Tech Build Africa | physical ai startup | [link](https://news.google.com/rss/articles/CBMieEFVX3lxTE94azhrNWdQVm9PSndrY3liV3VIZlVZaTkzRWlDVnY2Rnk0U3liWDRWTDB4SXphbHNlcnM2NUs0MGM5TGlMaEFBVmp2d3Q5MnlrUXBGNnBxMG5fODlIZjUybVI3MUdzZzVXRkJIdXVscEtTM3hlaW5obg?oc=5) |
-| 2026-12-25 | Japan picks Sakana AI to build self-improving AI for robots and drones - Arageek | physical ai startup | [link](https://news.google.com/rss/articles/CBMingFBVV95cUxNRjN2NXdCc3F1XzFhNVRTQjVsREpFX0d4UHVDTVp0YnU4MEV6Rm1iZWdaZ1F5VjBZMVhxRXBEcmFHUUVaY0pqY0h1dGQ0SEFkSXVPc1lKbkV2cGFUTzktVW5pMnl6ME95ZnRyb1V3eDFHZHZYODB6VzBTTlZNTTFGNGtvYXhNZ1JuQnhmeGV2NFV5RlEwcjRSY21WWVlvZw?oc=5) |
 | 2026-12-25 | Japan puts ¥857.7 billion behind Noetra's AI model for robots and factories - Startup Fortune | physical ai startup | [link](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXNQMUpLdk5MMk5saTJSam1WWjNWQWYxeDN5QjZmZWVRZFJ5Z2wwMkdMQkhKRDduQk02VTZqMHFLQVU5RWVheHBBajZDUS1FMlZBeDZUaF9mM2tBYURNTXpCY09WLTBUeVNSMmJEVDAyVEZSLUlZbXNFcGJZM2Z6N1E2N2ZjQ0lLMjZFY3U4RzlYMVFQYjZxRUp5bXB5UGZxZGc?oc=5) |
+| 2026-12-25 | Japan picks Sakana AI to build self-improving AI for robots and drones - Arageek | physical ai startup | [link](https://news.google.com/rss/articles/CBMingFBVV95cUxNRjN2NXdCc3F1XzFhNVRTQjVsREpFX0d4UHVDTVp0YnU4MEV6Rm1iZWdaZ1F5VjBZMVhxRXBEcmFHUUVaY0pqY0h1dGQ0SEFkSXVPc1lKbkV2cGFUTzktVW5pMnl6ME95ZnRyb1V3eDFHZHZYODB6VzBTTlZNTTFGNGtvYXhNZ1JuQnhmeGV2NFV5RlEwcjRSY21WWVlvZw?oc=5) |
+| 2026-12-25 | Physical AI Fellowship 2027 Offers Robotics Startups Up To $200,000 In AWS Credits - Tech Build Africa | physical ai startup | [link](https://news.google.com/rss/articles/CBMieEFVX3lxTE94azhrNWdQVm9PSndrY3liV3VIZlVZaTkzRWlDVnY2Rnk0U3liWDRWTDB4SXphbHNlcnM2NUs0MGM5TGlMaEFBVmp2d3Q5MnlrUXBGNnBxMG5fODlIZjUybVI3MUdzZzVXRkJIdXVscEtTM3hlaW5obg?oc=5) |
 | 2026-12-25 | Moke Robotics Funding: Angel-Plus Round of Hundreds of Millions of Yuan for Embodied AI - AI Funding Tracker | embodied ai startup | [link](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlbGlUZjZabHJaUF9jakhhbXMxUW1SdGFxWFZUQ0xQMWpJRXF6MjlQN0kzSms1aFNQYkNZRko2RmhTWmlJN24xY2RsQ3VScFRhQ0xPdEZVc3NqN3JaYUFWaw?oc=5) |
 | 2026-12-25 | Tesla Optimus humanoid robot learns from watching humans - Startup Fortune | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaVBxZ3ZNMVlVY1duSlotX3huMXI3TEdGV2tOQzREZjBjYlVsZi1ESkZGbl9oN3VvbkoyQXRyMFhKR2VTZS1RTi1Fa3VfdlA5WWtiZXFUTFRBaHpaMHFWMDFoWHRlQVZJTGdMdXVVVDgwQXNIOUdPeVdRTGNBZTUzRHBCaHN2cDUxMFBabC1qX3BHUQ?oc=5) |
 | 2026-12-24 | Renesas and robotics startup Atom agree to develop humanoid robot chips - Reuters | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMisAFBVV95cUxNR3ozQmRMS0x6ay0xLWt6RFA0aFl5THB1a0VydTVxNDFZM1MxLUU5RnZQRkh1VFVwaENlei11OENSQ1cxNWhDNzNocmpHRndrXy1tb09TWXlDYjhOMUJ5UVlkTjdkRXBsYXdBcDFWa1VpNzMza1dtQS1DT192VFVlMlljU0RsOG5aZ19uU1BkMmJaNDVCV2xpb1VLN0dwWWV0WWZZaVJwYUhFN25yQ2hOMA?oc=5) |
 | 2026-12-24 | Renesas will develop humanoid robot chips with Japanese startup Atom - The Next Web | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMic0FVX3lxTFBONTYyTkJ4dzFRTXVPM1B3ZnB0V0U0NWthbFJuVGNrR2Q3ejFqNzg5NGh4WlFaemFnOGNPdTZXRjM2V2NpeUw5TlRpTXZ1YVdieElpTjZzSEdMY2dFa1RrbWFxZG9Yc2NjcFE5dzFEcGR3b2c?oc=5) |
-| 2026-12-24 | How Europe’s auto industry fuels humanoid robot growth - Automotive News | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMingFBVV95cUxNdXRHdURaQ2piaXVHU2N6MV80enM0RG9NRUpFaVNrWEVRRHJPWXYwTFRIc1pZNE9oQUc4bjJLUDU1NUpzdWVzYUJEaC1FOHFKdF80TFU0ZFBLX1BaanZXcE9GQmFsRFRpRWl3a2pnNzdGQXJOc1BnVmRrYjFHRDhXNGIyZ1FULVdZUGZVSVgxMDFMZllGbHRXT3J2LWdUdw?oc=5) |
 
 ## Jobs
 | Posted | Title | Company | Location | URL |

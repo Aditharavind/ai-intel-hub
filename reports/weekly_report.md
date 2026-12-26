@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-26 07:53 UTC
+Generated: 2026-12-26 14:29 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,20 +14,20 @@ Generated: 2026-12-26 07:53 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85264 | 34105.7 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66808 | 26723.3 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44867 | 17946.9 | [link](https://github.com/NaiboWang/EasySpider) |
-| babysor/UniversalThroat | 36838 | 14735.3 | [link](https://github.com/babysor/UniversalThroat) |
-| AtsushiSakai/PythonRobotics | 31196 | 12478.5 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| Developer-Y/cs-video-courses | 85265 | 34106.1 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 66821 | 26728.5 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44868 | 17947.3 | [link](https://github.com/NaiboWang/EasySpider) |
+| babysor/UniversalThroat | 36837 | 14734.9 | [link](https://github.com/babysor/UniversalThroat) |
+| AtsushiSakai/PythonRobotics | 31197 | 12478.9 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
-| mradermacher/stackexchange_robotics-GGUF | 1532 | 459.7 | [link](https://huggingface.co/mradermacher/stackexchange_robotics-GGUF) |
-| MYJ-World/myj-assistant-models | 945 | 283.6 | [link](https://huggingface.co/MYJ-World/myj-assistant-models) |
-| siliconperception/vla | 407 | 122.2 | [link](https://huggingface.co/siliconperception/vla) |
-| roboterax/Era0-5B-RoboDojo | 263 | 79.2 | [link](https://huggingface.co/roboterax/Era0-5B-RoboDojo) |
-| ambitionmagician/drbrentallenjensen-robotics-automation | 256 | 76.9 | [link](https://huggingface.co/ambitionmagician/drbrentallenjensen-robotics-automation) |
+| mradermacher/stackexchange_robotics-GGUF | 1635 | 490.6 | [link](https://huggingface.co/mradermacher/stackexchange_robotics-GGUF) |
+| MYJ-World/myj-assistant-models | 951 | 285.4 | [link](https://huggingface.co/MYJ-World/myj-assistant-models) |
+| roboterax/Era0-5B-RoboDojo | 284 | 85.5 | [link](https://huggingface.co/roboterax/Era0-5B-RoboDojo) |
+| ambitionmagician/drbrentallenjensen-marine-navigation | 272 | 81.7 | [link](https://huggingface.co/ambitionmagician/drbrentallenjensen-marine-navigation) |
+| ambitionmagician/drbrentallenjensen-robotics-automation | 257 | 77.2 | [link](https://huggingface.co/ambitionmagician/drbrentallenjensen-robotics-automation) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |
@@ -41,8 +41,8 @@ Generated: 2026-12-26 07:53 UTC
 ## Most Active Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
+| 2026-12-26 | Renesas and humanoid startup Atom agree to co-develop robot chips - MLQ.ai | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNVItWnExOVMxaFc2bDFkTWRIdmZlX2MwYzhqR2liZXhJN1lGUlZoMlZrOGdGRHAxRXNub2NhQW5WdldTZ2IzcWEyekI1WEx6bVVMZkJhdExVd0xvbXh4V2luZUg1Nk5BbEhoX3p0Nnd0Nm92TFZzU2ZpbFBfdFBBWDFOcDRRbDA5R3poRGczdw?oc=5) |
 | 2026-12-25 | Sakana AI Selected for NEDO’s Physical AI Model Development Project - Unite.AI | physical ai startup | [link](https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXZjS3hkSlgwanFvdkFrWVpQaUdyVGJIaGI1ZlY0Uy1NWjZKY0FXRXF5UGgtSFBpcFI5ZU91S3NyRHBwblkxcGY0NFBBQXhTRUx2YXZTTnRyYnNvRE1NMHVpb3hDOHV2dlVWcmNja2NhWWhMdmo3RFBYWjJPLVdUMmxhWDdCS001d1F6ZmZFTWFoQQ?oc=5) |
 | 2026-12-25 | Japan backs Sakana AI with up to $136M for physical AI research - Dealroom | physical ai startup | [link](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeDJQSWZUSmJKWkw4NDhVY0NrRC1nM2dUTjNKSzlGRkE5ZnpLb1dSam14NnBPZ2R2RkQ1SHlGM2FnUDYwbExrUmFFV3EyZHdBMVhDN2psN2xsRHF6ekltVjVmeGFjbHBmZkN2N1JibEJnY0ZBMGp4ZVdHM3k0YVc0V0o0UEhMTjduNXMxSVk1UjRXMnQ4ZVprRjFBVGs?oc=5) |
-| 2026-12-25 | Physical AI Fellowship 2027 Offers Robotics Startups Up To $200,000 In AWS Credits - Tech Build Africa | physical ai startup | [link](https://news.google.com/rss/articles/CBMieEFVX3lxTE94azhrNWdQVm9PSndrY3liV3VIZlVZaTkzRWlDVnY2Rnk0U3liWDRWTDB4SXphbHNlcnM2NUs0MGM5TGlMaEFBVmp2d3Q5MnlrUXBGNnBxMG5fODlIZjUybVI3MUdzZzVXRkJIdXVscEtTM3hlaW5obg?oc=5) |
-| 2026-12-25 | Japan picks Sakana AI to build self-improving AI for robots and drones - Arageek | physical ai startup | [link](https://news.google.com/rss/articles/CBMingFBVV95cUxNRjN2NXdCc3F1XzFhNVRTQjVsREpFX0d4UHVDTVp0YnU4MEV6Rm1iZWdaZ1F5VjBZMVhxRXBEcmFHUUVaY0pqY0h1dGQ0SEFkSXVPc1lKbkV2cGFUTzktVW5pMnl6ME95ZnRyb1V3eDFHZHZYODB6VzBTTlZNTTFGNGtvYXhNZ1JuQnhmeGV2NFV5RlEwcjRSY21WWVlvZw?oc=5) |
 | 2026-12-25 | Japan puts ¥857.7 billion behind Noetra's AI model for robots and factories - Startup Fortune | physical ai startup | [link](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXNQMUpLdk5MMk5saTJSam1WWjNWQWYxeDN5QjZmZWVRZFJ5Z2wwMkdMQkhKRDduQk02VTZqMHFLQVU5RWVheHBBajZDUS1FMlZBeDZUaF9mM2tBYURNTXpCY09WLTBUeVNSMmJEVDAyVEZSLUlZbXNFcGJZM2Z6N1E2N2ZjQ0lLMjZFY3U4RzlYMVFQYjZxRUp5bXB5UGZxZGc?oc=5) |
+| 2026-12-25 | Japan picks Sakana AI to build self-improving AI for robots and drones - Arageek | physical ai startup | [link](https://news.google.com/rss/articles/CBMingFBVV95cUxNRjN2NXdCc3F1XzFhNVRTQjVsREpFX0d4UHVDTVp0YnU4MEV6Rm1iZWdaZ1F5VjBZMVhxRXBEcmFHUUVaY0pqY0h1dGQ0SEFkSXVPc1lKbkV2cGFUTzktVW5pMnl6ME95ZnRyb1V3eDFHZHZYODB6VzBTTlZNTTFGNGtvYXhNZ1JuQnhmeGV2NFV5RlEwcjRSY21WWVlvZw?oc=5) |
