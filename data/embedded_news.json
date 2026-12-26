@@ -1,5 +1,19 @@
 [
   {
+    "title": "Excuse Me While I Boot My Font",
+    "source": "Hackaday",
+    "date": "2026-12-26",
+    "url": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"252\" src=\"https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Want a portable Unix-like OS? You could download Shellvetica, which, as the name suggests, is only a font. As you might expect, there are some limitations. You can&#8217;t type Enter, <a class=\"read-more\" href=\"https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/\">&#8230;read more</a>"
+  },
+  {
+    "title": "Hiding DOOM Inside a .GIF of DOOM is Pretty Dope",
+    "source": "Hackaday",
+    "date": "2026-12-26",
+    "url": "https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"475\" src=\"https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Once upon a time, bestselling games fit on a floppy disk or two &#8212; now we regularly share images that&#8217;d need half a box of floppies. [ProgrammingAllar] may have been <a class=\"read-more\" href=\"https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/\">&#8230;read more</a>"
+  },
+  {
     "title": "Improving Atari Video Output By Several Decades",
     "source": "Hackaday",
     "date": "2026-12-26",
@@ -42,18 +56,18 @@
     "summary": "<div><img alt=\"DeskNob sample interfaces for music playback, temperature control, timers, and weather monitoring\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/DeskNob-sample-interfaces-for-music-playback-temperature-control-timers-and-weather-monitoring-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>After introducing one of the first ESP32-S31-based display development boards, VIEWE has now launched the DeskNob, a battery-powered programmable rotary knob also based on the Espressif ESP32-S31. It features a 2.1-inch 360×360 round IPS touchscreen, Wi-Fi 6, Bluetooth 5.4, and 802.15.4  (Zigbee/Thread) connectivity. The device also features 16MB of PSRAM, 16MB of flash, a microSD card slot, a built-in microphone and speaker, twelve addressable RGB LEDs, a 750 mAh rechargeable battery, and a USB Type-C port for power and programming. It is designed for smart home automation, desktop multimedia controllers, voice assistants, and custom human-machine interface (HMI) applications. VIEWE DeskNob specifications: SoC – Espressif ESP32-S31NRV16 CPU Dual-core 32-bit RISC-V processor @ up to 320 MHz with a single-precision FPU on each core and SIMD instructions on one core Low-power 32-bit RISC-V core @ up to 40 MHz Memory &#8211; 512KB HP SRAM, 32KB LP SRAM, 16MB PSRAM Storage &#8211; 320KB [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/\">VIEWE DeskNob – A $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee, and Thread</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
-    "title": "It’s a Christmas E-ink Bauble Miracle!",
-    "source": "Hackaday",
-    "date": "2026-12-25",
-    "url": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
-    "summary": "<div><img alt=\"An e-ink ornament on a Christmas tree, enclosed in an aluminum teardrop shape enclosure\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>[Carl Bugeja] was on the quest to make a Christmas bauble for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series <a class=\"read-more\" href=\"https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/\">&#8230;read more</a>"
+    "title": "Turning an ESP32 into a software-defined radio",
+    "source": "Adafruit",
+    "date": "2026-12-26",
+    "url": "https://blog.adafruit.com/2026/12/26/turning-an-esp32-into-a-software-defined-radio/",
+    "summary": "cgwaltney Christopher has posted an ESP32 software-defined radio project in the Highlight Projects section of the Seeed Studio forum. A software-defined radio does in code what older radios did with tuned circuits and filters. The ESP32 handles the signal processing. See the video below and more on forum.seeedstudio.com."
   },
   {
-    "title": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission",
-    "source": "Hackaday",
-    "date": "2026-12-25",
-    "url": "https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"428\" src=\"https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Although the Perseverance rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its Ingenuity helicopter buddy, the Curiosity rover is still going strong <a class=\"read-more\" href=\"https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/\">&#8230;read more</a>"
+    "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+    "source": "Adafruit",
+    "date": "2026-12-26",
+    "url": "https://blog.adafruit.com/2026/12/26/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-26/",
+    "summary": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no [&#8230;]"
   },
   {
     "title": "The Python on Microcontrollers Newsletter: subscribe for free",
@@ -306,20 +320,6 @@
     "date": "2026-12-22",
     "url": "https://blog.adafruit.com/2026/12/22/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio/",
     "summary": "Iván Palomares Carrascosa has written a guide for KDnuggets that builds the same batch URL checker in Python four ways and times them The task is I/O-bound, and the program waits on the network and not the processor. The first version is a plain sequential loop that checks URLs one at a time. It&#8217;s the [&#8230;]"
-  },
-  {
-    "title": "Farey fractions create beautiful fractal images",
-    "source": "Adafruit",
-    "date": "2026-12-22",
-    "url": "https://blog.adafruit.com/2026/12/22/farey-fractions-create-beautiful-fractal-images/",
-    "summary": "Manon Bischoff writes at Scientific American about Farey sequences and the fractals that come out of them. A Farey sequence lists the reduced fractions from 0 to 1 in order, with the denominators go up to n. Farey addition, also called the freshman sum, adds the numerators and the denominators. Each sequence comes from the [&#8230;]"
-  },
-  {
-    "title": "Open City: a 2.5D open-city game on the ESP32-S3",
-    "source": "Adafruit",
-    "date": "2026-12-22",
-    "url": "https://blog.adafruit.com/2026/12/22/open-city-a-2-5d-open-city-game-on-the-esp32-s3/",
-    "summary": "David has written Open City, an open-city action game for a Seeed Studio XIAO ESP32-S3 handheld, posted on Hackster. The player walks through the city and climbs into parked cars or pulls drivers out of traffic. Then he drives through the streets and tries to escape the police. The world is drawn in 2.5D. It [&#8230;]"
   },
   {
     "title": "Bourns Releases SSD Series Digital Current Sensors with AEC‑Q Compliant Assembly Option for High‑Current Battery and Power Systems",
