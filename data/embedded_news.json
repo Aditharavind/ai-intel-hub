@@ -1,5 +1,12 @@
 [
   {
+    "title": "Open Source, Modern Vehicle Tracking",
+    "source": "Hackaday",
+    "date": "2026-12-26",
+    "url": "https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been expensive, complicated, or impractical without such a microcontroller. But, <a class=\"read-more\" href=\"https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/\">&#8230;read more</a>"
+  },
+  {
     "title": "Excuse Me While I Boot My Font",
     "source": "Hackaday",
     "date": "2026-12-26",
@@ -42,18 +49,18 @@
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"398\" src=\"https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty trivial for modern hardware, to <a class=\"read-more\" href=\"https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/\">&#8230;read more</a>"
   },
   {
-    "title": "ESP8266 DNS Blocker Makes a Hash of Ads",
-    "source": "Hackaday",
-    "date": "2026-12-26",
-    "url": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>There&#8217;s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers. That apparently holds true for the pi-Hole style <a class=\"read-more\" href=\"https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/\">&#8230;read more</a>"
-  },
-  {
     "title": "VIEWE DeskNob – A $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee, and Thread",
     "source": "CNX Software",
     "date": "2026-12-26",
     "url": "https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/",
     "summary": "<div><img alt=\"DeskNob sample interfaces for music playback, temperature control, timers, and weather monitoring\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/DeskNob-sample-interfaces-for-music-playback-temperature-control-timers-and-weather-monitoring-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>After introducing one of the first ESP32-S31-based display development boards, VIEWE has now launched the DeskNob, a battery-powered programmable rotary knob also based on the Espressif ESP32-S31. It features a 2.1-inch 360×360 round IPS touchscreen, Wi-Fi 6, Bluetooth 5.4, and 802.15.4  (Zigbee/Thread) connectivity. The device also features 16MB of PSRAM, 16MB of flash, a microSD card slot, a built-in microphone and speaker, twelve addressable RGB LEDs, a 750 mAh rechargeable battery, and a USB Type-C port for power and programming. It is designed for smart home automation, desktop multimedia controllers, voice assistants, and custom human-machine interface (HMI) applications. VIEWE DeskNob specifications: SoC – Espressif ESP32-S31NRV16 CPU Dual-core 32-bit RISC-V processor @ up to 320 MHz with a single-precision FPU on each core and SIMD instructions on one core Low-power 32-bit RISC-V core @ up to 40 MHz Memory &#8211; 512KB HP SRAM, 32KB LP SRAM, 16MB PSRAM Storage &#8211; 320KB [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/\">VIEWE DeskNob – A $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee, and Thread</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "The History of Boxing Day",
+    "source": "Adafruit",
+    "date": "2026-12-26",
+    "url": "https://blog.adafruit.com/2026/12/26/the-history-of-boxing-day/",
+    "summary": "Old Farmer&#8217;s Almanac shares the history of Boxing Day and how it&#8217;s celebrated today. Whether you’re spending Boxing Day relaxing with family, cheering on your favorite team, or giving back to those in need, this holiday is all about generosity and gratitude. Embrace the true meaning of the season—share, give, and celebrate kindness."
   },
   {
     "title": "Turning an ESP32 into a software-defined radio",
@@ -313,13 +320,6 @@
     "date": "2026-12-22",
     "url": "https://blog.adafruit.com/2026/12/22/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-22/",
     "summary": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no [&#8230;]"
-  },
-  {
-    "title": "Speeding up I/O-bound Python: from sequential loops to production-ready asyncio",
-    "source": "Adafruit",
-    "date": "2026-12-22",
-    "url": "https://blog.adafruit.com/2026/12/22/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio/",
-    "summary": "Iván Palomares Carrascosa has written a guide for KDnuggets that builds the same batch URL checker in Python four ways and times them The task is I/O-bound, and the program waits on the network and not the processor. The first version is a plain sequential loop that checks URLs one at a time. It&#8217;s the [&#8230;]"
   },
   {
     "title": "Bourns Releases SSD Series Digital Current Sensors with AEC‑Q Compliant Assembly Option for High‑Current Battery and Power Systems",
