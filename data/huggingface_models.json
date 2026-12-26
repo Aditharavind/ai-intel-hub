@@ -1,19 +1,37 @@
 [
   {
-    "model": "robot-midtraining2/recovery-checkpoint",
+    "model": "anatolicvs/film-to-robot",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/robot-midtraining2/recovery-checkpoint",
-    "date": "2026-12-25",
+    "url": "https://huggingface.co/anatolicvs/film-to-robot",
+    "date": "2026-12-26",
     "keyword": "robot",
     "score": 0.1
   },
   {
-    "model": "jaeikkim/robotwin2-vlanext-paired-20261224",
+    "model": "jaeikkim/robotwin2-lightwam-paired-20261225",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/jaeikkim/robotwin2-vlanext-paired-20261224",
-    "date": "2026-12-25",
+    "url": "https://huggingface.co/jaeikkim/robotwin2-lightwam-paired-20261225",
+    "date": "2026-12-26",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "Shiki42/a2r-vla-eval-models",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Shiki42/a2r-vla-eval-models",
+    "date": "2026-12-26",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "mrpero23/vla_jepa_plus_sort1",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/mrpero23/vla_jepa_plus_sort1",
+    "date": "2026-12-26",
     "keyword": "vla",
     "score": 0.1
   },
@@ -27,21 +45,12 @@
     "score": 0.1
   },
   {
-    "model": "anatolicvs/film-to-robot",
+    "model": "jaeikkim/robotwin2-vlanext-paired-20261224",
     "downloads": 0,
     "likes": 0,
-    "url": "https://huggingface.co/anatolicvs/film-to-robot",
+    "url": "https://huggingface.co/jaeikkim/robotwin2-vlanext-paired-20261224",
     "date": "2026-12-25",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "jaeikkim/robotwin2-lightwam-paired-20261225",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/jaeikkim/robotwin2-lightwam-paired-20261225",
-    "date": "2026-12-25",
-    "keyword": "robot",
+    "keyword": "vla",
     "score": 0.1
   },
   {
@@ -108,13 +117,13 @@
     "score": 0.3
   },
   {
-    "model": "mrpero23/vla_jepa_plus_sort1",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/mrpero23/vla_jepa_plus_sort1",
+    "model": "allenai/RobotDLSS",
+    "downloads": 882,
+    "likes": 14,
+    "url": "https://huggingface.co/allenai/RobotDLSS",
     "date": "2026-12-25",
-    "keyword": "vla",
-    "score": 0.1
+    "keyword": "robot",
+    "score": 267.5
   },
   {
     "model": "VladShash/Qwen3-APE-hinted-GRPO-275",
@@ -261,6 +270,15 @@
     "score": 0.1
   },
   {
+    "model": "RoboWonsuhk/bilinear-flow-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/RoboWonsuhk/bilinear-flow-policy",
+    "date": "2026-12-25",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
     "model": "VTJiang/smolvla-pick-place-policy",
     "downloads": 0,
     "likes": 0,
@@ -360,15 +378,6 @@
     "score": 1.9
   },
   {
-    "model": "Vishnu-3727/ecm27-policy",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Vishnu-3727/ecm27-policy",
-    "date": "2026-12-25",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
     "model": "xpeng-robotics/FlexVLM-9B",
     "downloads": 1,
     "likes": 1,
@@ -376,15 +385,6 @@
     "date": "2026-12-25",
     "keyword": "robotics",
     "score": 0.6
-  },
-  {
-    "model": "Dexverse-CSI/DexJoCo-X_XL-VLA_space_combined_left_held-out",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Dexverse-CSI/DexJoCo-X_XL-VLA_space_combined_left_held-out",
-    "date": "2026-12-24",
-    "keyword": "vla",
-    "score": 0.1
   },
   {
     "model": "Xylolabs/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin-Tenstorrent-Tensix",
