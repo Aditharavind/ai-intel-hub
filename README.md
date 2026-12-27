@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-12-26 23:09 UTC
+Last Updated: 2026-12-27 02:56 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,13 +49,13 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-27 | Vape breathes New Life as Metronome | Hackaday | [link](https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/) |
 | 2026-12-26 | Open Source, Modern Vehicle Tracking | Hackaday | [link](https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/) |
 | 2026-12-26 | Excuse Me While I Boot My Font | Hackaday | [link](https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/) |
 | 2026-12-26 | Hiding DOOM Inside a .GIF of DOOM is Pretty Dope | Hackaday | [link](https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/) |
 | 2026-12-26 | Improving Atari Video Output By Several Decades | Hackaday | [link](https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/) |
 | 2026-12-26 | Investigating the Purpose of Vertical Pupils in Nocturnal Mammals | Hackaday | [link](https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/) |
 | 2026-12-26 | Sunset Vibes with a Camper Van Night Light | Hackaday | [link](https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/) |
-| 2026-12-26 | WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need | Hackaday | [link](https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/) |
 | 2026-12-26 | VIEWE DeskNob – A $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee, and Thread | CNX Software | [link](https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/) |
 | 2026-12-26 | The History of Boxing Day | Adafruit | [link](https://blog.adafruit.com/2026/12/26/the-history-of-boxing-day/) |
 | 2026-12-26 | Turning an ESP32 into a software-defined radio | Adafruit | [link](https://blog.adafruit.com/2026/12/26/turning-an-esp32-into-a-software-defined-radio/) |
@@ -77,38 +77,38 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Hugging Face Models
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
-| 2026-12-26 | hf-intelligence-index/robot-policy-r63b46092 | 0 | 0 | [link](https://huggingface.co/hf-intelligence-index/robot-policy-r63b46092) |
+| 2026-12-27 | berkimren/tuta-absoluta-robotic-traps-yolo26n-320-v1 | 0 | 0 | [link](https://huggingface.co/berkimren/tuta-absoluta-robotic-traps-yolo26n-320-v1) |
+| 2026-12-27 | Shiki42/a2r-vla-eval-models | 0 | 0 | [link](https://huggingface.co/Shiki42/a2r-vla-eval-models) |
+| 2026-12-27 | siliconperception/vla | 470 | 0 | [link](https://huggingface.co/siliconperception/vla) |
+| 2026-12-27 | mrpero23/vla_jepa_minus_sort1 | 0 | 0 | [link](https://huggingface.co/mrpero23/vla_jepa_minus_sort1) |
+| 2026-12-27 | dafrost22/microduck-rosscomp-hill-get-your-own-policy | 0 | 0 | [link](https://huggingface.co/dafrost22/microduck-rosscomp-hill-get-your-own-policy) |
 | 2026-12-26 | Midory568/bachelor-thesis-robotwin | 0 | 0 | [link](https://huggingface.co/Midory568/bachelor-thesis-robotwin) |
 | 2026-12-26 | jaeikkim/robotwin2-vlanext-paired-20261224 | 0 | 0 | [link](https://huggingface.co/jaeikkim/robotwin2-vlanext-paired-20261224) |
 | 2026-12-26 | anatolicvs/film-to-robot | 0 | 1 | [link](https://huggingface.co/anatolicvs/film-to-robot) |
 | 2026-12-26 | jaeikkim/robotwin2-lightwam-paired-20261225 | 0 | 0 | [link](https://huggingface.co/jaeikkim/robotwin2-lightwam-paired-20261225) |
-| 2026-12-26 | Shiki42/a2r-vla-eval-models | 0 | 0 | [link](https://huggingface.co/Shiki42/a2r-vla-eval-models) |
-| 2026-12-26 | mrpero23/vla_jepa_minus_sort1 | 0 | 0 | [link](https://huggingface.co/mrpero23/vla_jepa_minus_sort1) |
 | 2026-12-26 | changh95/vla-jepa-base-p150 | 0 | 0 | [link](https://huggingface.co/changh95/vla-jepa-base-p150) |
-| 2026-12-26 | changh95/lingbot-vla-v2-base-p150 | 0 | 0 | [link](https://huggingface.co/changh95/lingbot-vla-v2-base-p150) |
-| 2026-12-26 | changh95/nat-vla-base-p150 | 0 | 0 | [link](https://huggingface.co/changh95/nat-vla-base-p150) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
-| harvard-edge/cs249r_book | 30621 | Python | 12248.5 | [link](https://github.com/harvard-edge/cs249r_book) |
-| dimensionalOS/dimos | 4897 | Python | 1958.9 | [link](https://github.com/dimensionalOS/dimos) |
+| babysor/UniversalThroat | 36836 | Rust | 14734.5 | [link](https://github.com/babysor/UniversalThroat) |
+| dimensionalOS/dimos | 4898 | Python | 1959.3 | [link](https://github.com/dimensionalOS/dimos) |
 | copper-project/copper-rs | 1582 | Rust | 632.9 | [link](https://github.com/copper-project/copper-rs) |
-| pnoker/iot-dc3 | 1279 | Java | 511.7 | [link](https://github.com/pnoker/iot-dc3) |
-| commaai/openpilot | 66833 | Python | 26733.3 | [link](https://github.com/commaai/openpilot) |
-| questdb/questdb | 17619 | Java | 7047.7 | [link](https://github.com/questdb/questdb) |
-| ArduPilot/ardupilot | 16669 | C++ | 6667.7 | [link](https://github.com/ArduPilot/ardupilot) |
+| commaai/openpilot | 66838 | Python | 26735.3 | [link](https://github.com/commaai/openpilot) |
+| ArduPilot/ardupilot | 16671 | C++ | 6668.5 | [link](https://github.com/ArduPilot/ardupilot) |
 | zauberzeug/nicegui | 16426 | Python | 6570.5 | [link](https://github.com/zauberzeug/nicegui) |
-| RLinf/RLinf | 5863 | Python | 2345.3 | [link](https://github.com/RLinf/RLinf) |
-| dora-rs/dora | 4151 | Rust | 1660.5 | [link](https://github.com/dora-rs/dora) |
+| sou350121/VLA-Handbook | 831 | HTML | 332.5 | [link](https://github.com/sou350121/VLA-Handbook) |
+| deeplethe/utopia | 7446 | Rust | 2978.5 | [link](https://github.com/deeplethe/utopia) |
+| PKU-YuanGroup/Helios | 2322 | Python | 928.9 | [link](https://github.com/PKU-YuanGroup/Helios) |
+| NucleoidAI/Nucleoid | 776 | Rust | 310.5 | [link](https://github.com/NucleoidAI/Nucleoid) |
 
 ## Startup Funding
 | Date | Company | Round | Amount | Source |
 | --- | --- | --- | --- | --- |
 | 2026-12-23 | Figure AI |  |  | [link](https://news.google.com/rss/articles/CBMijgFBVV95cUxONnl1TnBNUHlNQXVLall4a2tLVFpZMzlsSHBnSV84M1hjWFRNeDNuaXpFdHRuQW5FQ1ZXdnlvUUpYSTN2ZzBlSlJodng0enc1THpvaFFtWld4enpyMml5ZXBwYnBXMVFCa3o3dXlScG03dE1YU1JyTWhzWVRDSDV5aGVtRXBtdlMyeGNMTGpn?oc=5) |
 | 2026-12-23 | Skild AI |  |  | [link](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMW80c1pWYmFZYURNWXZDRFhHdTFFVEpkMm5mZzg4NHdFQkZiNmFLb2FYQnh2enY4RERLMUZwMXRBVGc4a2lza0xkVTIzaHhWSTk0aHI2T2psVzNOWElkM3BNR3QzVHI3bERFVGdaZGwzRGNPd2d1MGdFRUVjRk1QMS16bndkWFBfbV9MdEhDUkVDSjFua2k0ZjI5UEcyQ0hJYjVlVmZsb2pnZ0d1LWYta2ZYbURVcU8wTE1vVndZSVhGMXc3NXA4Z2pSTlM3OW1DaEt5WXI1dElwZ9IB3wFBVV95cUxNQ21xeEktS0xFc0VNR0I0TF9rSHlIbzVTR1Z1bVdWbi0xM3Jaby1yX2hwamlhOE4tTnFLa1oxOUdQU3IyZDIyaVdXYWpOQzdHbmJqTDRYcnJ3RUVoeVVISnpDSm0xR2dWUDQzb2V3RkFSNDlXV3Z4NnBCa25UVktvRm1qODBSdEtMaVVrSEZVaW94bDJnaGFuQWdZV3pfdXA5dXNCZEtYMml3QnJsaTZHRTBCbEI5SzZOX0NGWEhQRnM5UlctZFNmMnRBR0xYMEcwUks1MUpfZGJXRDN3SV93?oc=5) |
+| 2026-12-22 | Agility Robotics |  |  | [link](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zOTR3aDZDVXNWbnR2MTl0V3lOdkRfMWxLREk4TTFrQWNUSmJna3FZaFVLOTlsN1FWbFpNSmV5MVBzTmJRM1NEZnpYQWJ0Um1ycTlZVWd2aFU?oc=5) |
 | 2026-12-21 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHFBS1FTVUFMOV8wZnhLWmh0akVMbjFiNTJhbUgyMG03ZDRoaUpVRW8tWFVVR3hSc3BudnM3SkxGbmExOGRIMnRWUVltMVN0ZkIxdmFsTEVkX25BLUt2R1BvWGdac1pZc3U5bUhuQjRlRWxuMTl5V0JFdlRzOUppNGc1ekFFMGJRZ3VuV1lZb3JwNGpUalFhWWpwZ1BkclR5a09XTEsxWmxoRjQ?oc=5) |
-| 2026-12-21 | Agility Robotics |  |  | [link](https://news.google.com/rss/articles/CBMipgFBVV95cUxQbThRWkJDcHNXbFVmQ0xrdFVreElpZDlQTlZDSi1GOVdEX0dVR1FXenFyTFdEa2dYMGxxZkZzMm9WQk8zazlheXJkak9aMDJPVEk3cnVhWGxpSFRsQkFqSDBkWGZLc2xSTGM5dDlqNk9LWkJlOEd6NjJCMFJLaGw0aU5iLVhHUWZUT2liNG50d0RqVGNxYVhEZVRXTVdfYnAydlVDZThn?oc=5) |
 | 2026-12-20 | Boston Dynamics |  |  | [link](https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yU0lvc09FWjFEMFdQaFhYeFQwbUE0bmNYTjRQZEJ5ZmhhTE1QZlNKNko5bzZVM0VmTXVvRlpEQi15MDUxSmtvcHl6Q3J4cVRReXhSVnNhRkZTOHhVS19uZg?oc=5) |
 | 2026-12-20 | Unitree |  |  | [link](https://news.google.com/rss/articles/CBMidkFVX3lxTFA4blhzd3MyR3dBSFVMSmVnbDF0VWxoUFk3cVIxU3dYWWk5clg5X3d6VjZ2eEEzMXNiNElONDRUOFBYbGhBUFRqU2l1YkFLSU5hLWN5NHNWS0Zha09Vd0E2TFMyam9qUEZ6NUtPR3RrSF84MTBQOUE?oc=5) |
 | 2026-12-18 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMickFVX3lxTE5mc0FBLS1nd29ocW9FcUJ4dlkwVll3T3pNZUEteVZrdWx0X2MtSkUtUTRaVWdUYWNnSDZCRUU5d0VXRGZvTXdDOUwxNHZtdjhLbFhNMmtnQVhmMW9IM3FSV3ZsVDhkU1VONnluc3VhRjd0UQ?oc=5) |
@@ -119,7 +119,6 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
-| 2026-12-26 | India physical AI market projected to reach $8.8 bn by 2030 - TechGig | physical ai startup | [link](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcENzdWdienN2SWpzSzlvbVBwMTFKVTl6bTM3dEIzaFdRQ1RFUGpLNkZqNUhTcFF5b3AzVnlELUFjOGNUT1cwTEN2M3NYblFYQWc2cEJFWlY5c2tSY092aUpkOHZ6azZlOXhYQU9IWjNkMHNGNUkzQW5XbHBCVkV2d2I5MHdzbmZibGVGV3dLQm1nS2xiTFQxem9ZOFRPZll5Y3FZeNIBqgFBVV95cUxQVFdvNVN6SlYxWUZVZzQ0djAyM0tTczZEMzNWQzgzazNOX0ZXTVBpOFhkY2NZSlBpei1FSWRnNGhSTHZMWGZXZ2ljSWZxUGJ3OF8zelZfLVQwdktOQWdyUF82cmo3Yy1xVW9GV181WVZhTmh3cnlPOXR6MnMwekdPbkxOaGlGNTlSZWszWTUxVGZEeVBLRGdtU08wdDVrMTNEZ1Jpa2l3aXZqZw?oc=5) |
 | 2026-12-26 | Renesas and humanoid startup Atom agree to co-develop robot chips - MLQ.ai | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNVItWnExOVMxaFc2bDFkTWRIdmZlX2MwYzhqR2liZXhJN1lGUlZoMlZrOGdGRHAxRXNub2NhQW5WdldTZ2IzcWEyekI1WEx6bVVMZkJhdExVd0xvbXh4V2luZUg1Nk5BbEhoX3p0Nnd0Nm92TFZzU2ZpbFBfdFBBWDFOcDRRbDA5R3poRGczdw?oc=5) |
 | 2026-12-25 | Sakana AI Selected for NEDO’s Physical AI Model Development Project - Unite.AI | physical ai startup | [link](https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXZjS3hkSlgwanFvdkFrWVpQaUdyVGJIaGI1ZlY0Uy1NWjZKY0FXRXF5UGgtSFBpcFI5ZU91S3NyRHBwblkxcGY0NFBBQXhTRUx2YXZTTnRyYnNvRE1NMHVpb3hDOHV2dlVWcmNja2NhWWhMdmo3RFBYWjJPLVdUMmxhWDdCS001d1F6ZmZFTWFoQQ?oc=5) |
 | 2026-12-25 | Japan puts ¥857.7 billion behind Noetra's AI model for robots and factories - Startup Fortune | physical ai startup | [link](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXNQMUpLdk5MMk5saTJSam1WWjNWQWYxeDN5QjZmZWVRZFJ5Z2wwMkdMQkhKRDduQk02VTZqMHFLQVU5RWVheHBBajZDUS1FMlZBeDZUaF9mM2tBYURNTXpCY09WLTBUeVNSMmJEVDAyVEZSLUlZbXNFcGJZM2Z6N1E2N2ZjQ0lLMjZFY3U4RzlYMVFQYjZxRUp5bXB5UGZxZGc?oc=5) |
@@ -127,6 +126,7 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-12-25 | Japan backs Sakana AI with up to $136M for physical AI research - Dealroom | physical ai startup | [link](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeDJQSWZUSmJKWkw4NDhVY0NrRC1nM2dUTjNKSzlGRkE5ZnpLb1dSam14NnBPZ2R2RkQ1SHlGM2FnUDYwbExrUmFFV3EyZHdBMVhDN2psN2xsRHF6ekltVjVmeGFjbHBmZkN2N1JibEJnY0ZBMGp4ZVdHM3k0YVc0V0o0UEhMTjduNXMxSVk1UjRXMnQ4ZVprRjFBVGs?oc=5) |
 | 2026-12-25 | Moke Robotics Funding: Angel-Plus Round of Hundreds of Millions of Yuan for Embodied AI - AI Funding Tracker | embodied ai startup | [link](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlbGlUZjZabHJaUF9jakhhbXMxUW1SdGFxWFZUQ0xQMWpJRXF6MjlQN0kzSms1aFNQYkNZRko2RmhTWmlJN24xY2RsQ3VScFRhQ0xPdEZVc3NqN3JaYUFWaw?oc=5) |
 | 2026-12-25 | F.02 humanoid robot safety - Startup Fortune | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiaEFVX3lxTE05Tk1nQXBZZ1g1NVZ6LTNTbjFQdjBIR2xLRjJNR1kwZkpzc3E2ME5zYmYzU2pPdEZwaUVXV0VUSWtzTnRJc2tmZ2huVFN1TTNOTEViYlNEa0xrMDYwbEFnT29vNUpHdWtz?oc=5) |
+| 2026-12-24 | Physical AI Robotics Startup CMES Robotics Raises USD 22.8M to Expand Dark Factory Business - Wowtale | physical ai startup | [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YanhvclBvX1d3N3Vodmp6M19aalBKX1VhNXprNVJnQmxUMnlEdDZ6SE5VNTlqVUtkWDBBeC02aWlrMDFGdmtvSjRWTVp1YnBPR2FN?oc=5) |
 | 2026-12-24 | Renesas will develop humanoid robot chips with Japanese startup Atom - The Next Web | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMic0FVX3lxTFBONTYyTkJ4dzFRTXVPM1B3ZnB0V0U0NWthbFJuVGNrR2Q3ejFqNzg5NGh4WlFaemFnOGNPdTZXRjM2V2NpeUw5TlRpTXZ1YVdieElpTjZzSEdMY2dFa1RrbWFxZG9Yc2NjcFE5dzFEcGR3b2c?oc=5) |
 | 2026-12-24 | How Europe’s auto industry fuels humanoid robot growth - Automotive News | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMingFBVV95cUxNdXRHdURaQ2piaXVHU2N6MV80enM0RG9NRUpFaVNrWEVRRHJPWXYwTFRIc1pZNE9oQUc4bjJLUDU1NUpzdWVzYUJEaC1FOHFKdF80TFU0ZFBLX1BaanZXcE9GQmFsRFRpRWl3a2pnNzdGQXJOc1BnVmRrYjFHRDhXNGIyZ1FULVdZUGZVSVgxMDFMZllGbHRXT3J2LWdUdw?oc=5) |
 

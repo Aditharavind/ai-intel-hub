@@ -1,23 +1,23 @@
 [
   {
-    "repo": "harvard-edge/cs249r_book",
-    "stars": 30621,
-    "language": "Python",
-    "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
-    "url": "https://github.com/harvard-edge/cs249r_book",
-    "date": "2026-12-26",
-    "topic": "embodied-ai",
-    "score": 12248.5
+    "repo": "babysor/UniversalThroat",
+    "stars": 36836,
+    "language": "Rust",
+    "description": "🚀 Mock a throat to speak, in real-time",
+    "url": "https://github.com/babysor/UniversalThroat",
+    "date": "2026-12-27",
+    "topic": "physical-ai",
+    "score": 14734.5
   },
   {
     "repo": "dimensionalOS/dimos",
-    "stars": 4897,
+    "stars": 4898,
     "language": "Python",
     "description": "Dimensional is the agentic operating system for physical space. Command humanoids, quadrupeds, drones, and other hardware platforms in natural language and build multi-agent systems that work seamlessly with physical input (cameras, lidar, actuators).",
     "url": "https://github.com/dimensionalOS/dimos",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "topic": "humanoid",
-    "score": 1958.9
+    "score": 1959.3
   },
   {
     "repo": "copper-project/copper-rs",
@@ -25,9 +25,109 @@
     "language": "Rust",
     "description": "Copper is an operating system for autonomous robots -  build, run, and replay your entire robot deterministically.",
     "url": "https://github.com/copper-project/copper-rs",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "topic": "physical-ai",
     "score": 632.9
+  },
+  {
+    "repo": "commaai/openpilot",
+    "stars": 66838,
+    "language": "Python",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "url": "https://github.com/commaai/openpilot",
+    "date": "2026-12-27",
+    "topic": "robotics",
+    "score": 26735.3
+  },
+  {
+    "repo": "ArduPilot/ardupilot",
+    "stars": 16671,
+    "language": "C++",
+    "description": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
+    "url": "https://github.com/ArduPilot/ardupilot",
+    "date": "2026-12-27",
+    "topic": "robotics",
+    "score": 6668.5
+  },
+  {
+    "repo": "zauberzeug/nicegui",
+    "stars": 16426,
+    "language": "Python",
+    "description": "Create web-based user interfaces with Python. The nice way.",
+    "url": "https://github.com/zauberzeug/nicegui",
+    "date": "2026-12-27",
+    "topic": "robotics",
+    "score": 6570.5
+  },
+  {
+    "repo": "sou350121/VLA-Handbook",
+    "stars": 831,
+    "language": "HTML",
+    "description": "本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。  不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战",
+    "url": "https://github.com/sou350121/VLA-Handbook",
+    "date": "2026-12-27",
+    "topic": "robot-learning",
+    "score": 332.5
+  },
+  {
+    "repo": "deeplethe/utopia",
+    "stars": 7446,
+    "language": "Rust",
+    "description": "World's first open-source enterprise world model.",
+    "url": "https://github.com/deeplethe/utopia",
+    "date": "2026-12-27",
+    "topic": "world-model",
+    "score": 2978.5
+  },
+  {
+    "repo": "PKU-YuanGroup/Helios",
+    "stars": 2322,
+    "language": "Python",
+    "description": "[TPAMI 2026🔥] Helios: Real Real-Time Long Video Generation Model",
+    "url": "https://github.com/PKU-YuanGroup/Helios",
+    "date": "2026-12-27",
+    "topic": "world-model",
+    "score": 928.9
+  },
+  {
+    "repo": "NucleoidAI/Nucleoid",
+    "stars": 776,
+    "language": "Rust",
+    "description": "Logic Language 🌱🐋🌍",
+    "url": "https://github.com/NucleoidAI/Nucleoid",
+    "date": "2026-12-27",
+    "topic": "world-model",
+    "score": 310.5
+  },
+  {
+    "repo": "Hebbian-Robotics/rua",
+    "stars": 195,
+    "language": "Rust",
+    "description": "Hebbian Robot-Use Agents (RUA)",
+    "url": "https://github.com/Hebbian-Robotics/rua",
+    "date": "2026-12-27",
+    "topic": "lerobot",
+    "score": 78.1
+  },
+  {
+    "repo": "arpitg1304/forge",
+    "stars": 184,
+    "language": "Python",
+    "description": "Open-source robotics dataset curation and conversion for imitation learning. Stream LeRobot v3 from Hugging Face, check data quality, deduplicate demonstrations and convert RLDS, HDF5, Zarr and MCAP.",
+    "url": "https://github.com/arpitg1304/forge",
+    "date": "2026-12-27",
+    "topic": "lerobot",
+    "score": 73.7
+  },
+  {
+    "repo": "harvard-edge/cs249r_book",
+    "stars": 30624,
+    "language": "Python",
+    "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
+    "url": "https://github.com/harvard-edge/cs249r_book",
+    "date": "2026-12-26",
+    "topic": "embodied-ai",
+    "score": 12249.7
   },
   {
     "repo": "pnoker/iot-dc3",
@@ -40,54 +140,24 @@
     "score": 511.7
   },
   {
-    "repo": "commaai/openpilot",
-    "stars": 66833,
-    "language": "Python",
-    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-    "url": "https://github.com/commaai/openpilot",
-    "date": "2026-12-26",
-    "topic": "robotics",
-    "score": 26733.3
-  },
-  {
     "repo": "questdb/questdb",
-    "stars": 17619,
+    "stars": 17622,
     "language": "Java",
     "description": "QuestDB is a high performance, open-source, time-series database",
     "url": "https://github.com/questdb/questdb",
     "date": "2026-12-26",
     "topic": "robotics",
-    "score": 7047.7
-  },
-  {
-    "repo": "ArduPilot/ardupilot",
-    "stars": 16669,
-    "language": "C++",
-    "description": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
-    "url": "https://github.com/ArduPilot/ardupilot",
-    "date": "2026-12-26",
-    "topic": "robotics",
-    "score": 6667.7
-  },
-  {
-    "repo": "zauberzeug/nicegui",
-    "stars": 16426,
-    "language": "Python",
-    "description": "Create web-based user interfaces with Python. The nice way.",
-    "url": "https://github.com/zauberzeug/nicegui",
-    "date": "2026-12-26",
-    "topic": "robotics",
-    "score": 6570.5
+    "score": 7048.9
   },
   {
     "repo": "RLinf/RLinf",
-    "stars": 5863,
+    "stars": 5864,
     "language": "Python",
     "description": "RLinf: Reinforcement Learning Infrastructure for Embodied and Agentic AI",
     "url": "https://github.com/RLinf/RLinf",
     "date": "2026-12-26",
     "topic": "embodied-ai",
-    "score": 2345.3
+    "score": 2345.7
   },
   {
     "repo": "dora-rs/dora",
@@ -98,16 +168,6 @@
     "date": "2026-12-26",
     "topic": "embodied-ai",
     "score": 1660.5
-  },
-  {
-    "repo": "sou350121/VLA-Handbook",
-    "stars": 831,
-    "language": "HTML",
-    "description": "本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。  不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战",
-    "url": "https://github.com/sou350121/VLA-Handbook",
-    "date": "2026-12-26",
-    "topic": "robot-learning",
-    "score": 332.5
   },
   {
     "repo": "luohongk/Embodied-AI-Daily",
@@ -121,23 +181,13 @@
   },
   {
     "repo": "vllm-project/vllm-omni",
-    "stars": 8607,
+    "stars": 8613,
     "language": "Python",
     "description": "A framework for efficient model inference with omni-modality models",
     "url": "https://github.com/vllm-project/vllm-omni",
     "date": "2026-12-26",
     "topic": "world-model",
-    "score": 3442.9
-  },
-  {
-    "repo": "deeplethe/utopia",
-    "stars": 7397,
-    "language": "Rust",
-    "description": "World's first open-source enterprise world model.",
-    "url": "https://github.com/deeplethe/utopia",
-    "date": "2026-12-26",
-    "topic": "world-model",
-    "score": 2958.9
+    "score": 3445.3
   },
   {
     "repo": "LMD0311/Awesome-World-Model",
@@ -148,16 +198,6 @@
     "date": "2026-12-26",
     "topic": "world-model",
     "score": 928.9
-  },
-  {
-    "repo": "NucleoidAI/Nucleoid",
-    "stars": 776,
-    "language": "Rust",
-    "description": "Logic Language 🌱🐋🌍",
-    "url": "https://github.com/NucleoidAI/Nucleoid",
-    "date": "2026-12-26",
-    "topic": "world-model",
-    "score": 310.5
   },
   {
     "repo": "OpenHUTB/hutb",
@@ -171,13 +211,13 @@
   },
   {
     "repo": "AgentExams/OlympicBench",
-    "stars": 320,
+    "stars": 321,
     "language": "Python",
     "description": "OlympicBench: Can Agents Win Olympic Events? 19 MuJoCo events for a Unitree G1 humanoid, scored against human world records.",
     "url": "https://github.com/AgentExams/OlympicBench",
     "date": "2026-12-26",
     "topic": "humanoid",
-    "score": 128.1
+    "score": 128.5
   },
   {
     "repo": "Farama-Foundation/Gymnasium-Robotics",
@@ -240,26 +280,6 @@
     "score": 95.7
   },
   {
-    "repo": "Hebbian-Robotics/rua",
-    "stars": 195,
-    "language": "Rust",
-    "description": "Hebbian Robot-Use Agents (RUA)",
-    "url": "https://github.com/Hebbian-Robotics/rua",
-    "date": "2026-12-26",
-    "topic": "lerobot",
-    "score": 78.1
-  },
-  {
-    "repo": "babysor/UniversalThroat",
-    "stars": 36836,
-    "language": "Rust",
-    "description": "🚀 Mock a throat to speak, in real-time",
-    "url": "https://github.com/babysor/UniversalThroat",
-    "date": "2026-12-25",
-    "topic": "physical-ai",
-    "score": 14734.5
-  },
-  {
     "repo": "PetoiCamp/OpenCat-Quadruped-Robot",
     "stars": 5683,
     "language": "C++",
@@ -271,13 +291,13 @@
   },
   {
     "repo": "mosaico-labs/mosaico",
-    "stars": 1250,
+    "stars": 1251,
     "language": "Python",
     "description": "Mosaico - The Data Platform for Physical AI",
     "url": "https://github.com/mosaico-labs/mosaico",
     "date": "2026-12-25",
     "topic": "physical-ai",
-    "score": 500.1
+    "score": 500.5
   },
   {
     "repo": "Developer-Y/cs-video-courses",
@@ -331,23 +351,13 @@
   },
   {
     "repo": "isaac-sim/IsaacLab",
-    "stars": 8972,
+    "stars": 8973,
     "language": "Python",
     "description": "Unified framework for robot learning with multi-physics/renderer support",
     "url": "https://github.com/isaac-sim/IsaacLab",
     "date": "2026-12-25",
     "topic": "robot-learning",
-    "score": 3588.9
-  },
-  {
-    "repo": "arpitg1304/forge",
-    "stars": 184,
-    "language": "Python",
-    "description": "Open-source robotics dataset curation and conversion for imitation learning. Stream LeRobot v3 from Hugging Face, check data quality, deduplicate demonstrations and convert RLDS, HDF5, Zarr and MCAP.",
-    "url": "https://github.com/arpitg1304/forge",
-    "date": "2026-12-25",
-    "topic": "lerobot",
-    "score": 73.7
+    "score": 3589.3
   },
   {
     "repo": "rerun-io/rerun",
@@ -361,23 +371,23 @@
   },
   {
     "repo": "earthtojake/text-to-cad",
-    "stars": 29399,
+    "stars": 29405,
     "language": "Python",
     "description": "Design physical products with AI",
     "url": "https://github.com/earthtojake/text-to-cad",
     "date": "2026-12-24",
     "topic": "robotics",
-    "score": 11759.7
+    "score": 11762.1
   },
   {
     "repo": "Octoday-Hub/Embodied-AI",
-    "stars": 3416,
+    "stars": 3418,
     "language": "",
     "description": "「Octoday Hub 星期八具身智能生态社区」聚合论文、项目、课程、工具、数据集、招聘等资源，连接全球开发者、研究者与产业伙伴。",
     "url": "https://github.com/Octoday-Hub/Embodied-AI",
     "date": "2026-12-24",
     "topic": "robot-learning",
-    "score": 1366.5
+    "score": 1367.3
   },
   {
     "repo": "robocurve/inspect-robots",
@@ -421,13 +431,13 @@
   },
   {
     "repo": "google-deepmind/mujoco",
-    "stars": 19296,
+    "stars": 19302,
     "language": "C++",
     "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
     "url": "https://github.com/google-deepmind/mujoco",
     "date": "2026-12-23",
     "topic": "robotics",
-    "score": 7718.5
+    "score": 7720.9
   },
   {
     "repo": "OpenDCAI/OpenWorldLib",
@@ -458,16 +468,6 @@
     "date": "2026-12-23",
     "topic": "world-model",
     "score": 500.9
-  },
-  {
-    "repo": "zli12321/Vision-Language-Models-Overview",
-    "stars": 741,
-    "language": "HTML",
-    "description": "A most Frontend Collection and survey of vision-language model papers, and models GitHub repository. Continuous updates.",
-    "url": "https://github.com/zli12321/Vision-Language-Models-Overview",
-    "date": "2026-12-23",
-    "topic": "world-model",
-    "score": 296.5
   },
   {
     "repo": "sailab-ai/NablaMimic",
@@ -531,23 +531,23 @@
   },
   {
     "repo": "roboninecom/SO-ARM102",
-    "stars": 460,
+    "stars": 461,
     "language": "Python",
     "description": "An open-source SO-ARM102 robot arm, successor to SO-ARM100 and SO-ARM101. LeRobot-compatible leader-follower kit for teleoperation and imitation learning, with improved rigidity, parallel gripper, STEP/STL files and BOM.",
     "url": "https://github.com/roboninecom/SO-ARM102",
     "date": "2026-12-22",
     "topic": "lerobot",
-    "score": 184.1
+    "score": 184.5
   },
   {
     "repo": "NVIDIA/skills",
-    "stars": 4631,
+    "stars": 4632,
     "language": "Python",
     "description": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
     "url": "https://github.com/NVIDIA/skills",
     "date": "2026-12-21",
     "topic": "physical-ai",
-    "score": 1852.5
+    "score": 1852.9
   },
   {
     "repo": "Edgenesis/shifu",
@@ -601,23 +601,23 @@
   },
   {
     "repo": "NVlabs/LongLive",
-    "stars": 2988,
+    "stars": 2989,
     "language": "Python",
     "description": "Agentic, Robotic, Transferable, Infra-native, Interactive Long Video Gen",
     "url": "https://github.com/NVlabs/LongLive",
     "date": "2026-12-20",
     "topic": "world-model",
-    "score": 1195.3
+    "score": 1195.7
   },
   {
     "repo": "zju3dv/INTACT-JEPA",
-    "stars": 1662,
+    "stars": 1664,
     "language": "Python",
     "description": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models.",
     "url": "https://github.com/zju3dv/INTACT-JEPA",
     "date": "2026-12-19",
     "topic": "robot-learning",
-    "score": 664.9
+    "score": 665.7
   },
   {
     "repo": "Thinklab-SJTU/Awesome-LLM4AD",
@@ -631,23 +631,23 @@
   },
   {
     "repo": "LongOnline872/rob-papen-raw-kick-3",
-    "stars": 525,
+    "stars": 545,
     "language": "Rust",
     "description": "Synthesizes and shapes kick drums with layered samples, EQ and transient controls in the Windows plugin Rob Papen Raw Kick 3.",
     "url": "https://github.com/LongOnline872/rob-papen-raw-kick-3",
     "date": "2026-12-17",
     "topic": "robot-learning",
-    "score": 210.1
+    "score": 218.1
   },
   {
     "repo": "Lokesh-systems/rob-papen-rp-verb-2",
-    "stars": 516,
+    "stars": 539,
     "language": "Rust",
     "description": "For sound designers and mix engineers, Rob Papen RP Verb 2 is the effects plugin that builds reverb and modulation spaces on Windows tracks.",
     "url": "https://github.com/Lokesh-systems/rob-papen-rp-verb-2",
     "date": "2026-12-17",
     "topic": "robot-learning",
-    "score": 206.5
+    "score": 215.7
   },
   {
     "repo": "black-forest-labs/flux-action",
@@ -711,13 +711,13 @@
   },
   {
     "repo": "MassLab-SII/WorldAAKit",
-    "stars": 800,
+    "stars": 812,
     "language": "Python",
     "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
     "url": "https://github.com/MassLab-SII/WorldAAKit",
     "date": "2026-12-14",
     "topic": "world-model",
-    "score": 320.1
+    "score": 324.9
   },
   {
     "repo": "ARISE-Initiative/robosuite",
@@ -731,13 +731,13 @@
   },
   {
     "repo": "DLR-RM/stable-baselines3",
-    "stars": 14158,
+    "stars": 14159,
     "language": "Python",
     "description": "PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms. ",
     "url": "https://github.com/DLR-RM/stable-baselines3",
     "date": "2026-12-11",
     "topic": "robotics",
-    "score": 5663.3
+    "score": 5663.7
   },
   {
     "repo": "knightnemo/Awesome-World-Models",
@@ -801,13 +801,13 @@
   },
   {
     "repo": "Source-Robotics/PAROL6-Desktop-robot-arm",
-    "stars": 3755,
+    "stars": 3757,
     "language": "HTML",
     "description": "PAROL6: open-source 3D-printed 6-axis desktop robot arm. BOM, STL files, firmware and build instructions.",
     "url": "https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm",
     "date": "2026-12-01",
     "topic": "lerobot",
-    "score": 1502.1
+    "score": 1502.9
   },
   {
     "repo": "RoboTwin-Platform/RoboTwin",
@@ -821,13 +821,13 @@
   },
   {
     "repo": "NVlabs/ProtoMotions",
-    "stars": 2540,
+    "stars": 2541,
     "language": "Python",
     "description": "ProtoMotions is a GPU-accelerated simulation and learning framework for training physically simulated digital humans and humanoid robots.",
     "url": "https://github.com/NVlabs/ProtoMotions",
     "date": "2026-12-01",
     "topic": "humanoid",
-    "score": 1016.1
+    "score": 1016.5
   },
   {
     "repo": "sparolab/SOLiD",
