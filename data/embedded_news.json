@@ -1,5 +1,19 @@
 [
   {
+    "title": "Building a Rover to Explore a Collapsed Tunnel",
+    "source": "Hackaday",
+    "date": "2026-12-27",
+    "url": "https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/",
+    "summary": "<div><img alt=\"tunnel entrances in the forest\" class=\"attachment-large size-large wp-post-image\" height=\"332\" src=\"https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Frank Borman, Commander of the Apollo 8 Mission, is quoted as saying, &#8220;Exploration is really the essence of the human spirit&#8220;. There are plenty of exploration opportunities in your own <a class=\"read-more\" href=\"https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/\">&#8230;read more</a>"
+  },
+  {
+    "title": "Overbuilding a Tape Dispenser with Hand Tools",
+    "source": "Hackaday",
+    "date": "2026-12-27",
+    "url": "https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Of all the many kinds of tape in a hacker&#8217;s tool bag, duck tape remains the most versatile. We all have a repair or two bodged together with duck tape <a class=\"read-more\" href=\"https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/\">&#8230;read more</a>"
+  },
+  {
     "title": "Emulating the Fairchild F8 processor with an AVR",
     "source": "Hackaday",
     "date": "2026-12-27",
@@ -35,25 +49,25 @@
     "summary": "<div><img alt=\"XIAO CH32X035\" class=\"attachment-medium size-medium wp-post-image\" height=\"466\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/XIAO-CH32X035-720x466.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Seeed Studio has just launched its cheapest XIAO board so far: the XIAO CH32X035. The one-dollar board features a 48 MHz WCH CH32X035 RISC-V microcontroller, 18 GPIOs, a native USB-C port, battery voltage monitoring, and a programmable RGB LED. It lacks wireless connectivity found in ESP32 or nRF52/54 variants, but like the XIAO RP2350 or XIAO STM32C5, the board can be used for embedded programming, sensor data collection, portable prototypes, or as a system-on-module (SoM) in custom PCBs. It just offers fewer resources, with only 20 KB of SRAM and 62KB flash, of which 46 KB available for applications with the default TinyUF2 layout. XIAO CH32X035 specifications: Microcontroller – WCH CH32X035G8U6 CPU core &#8211;  QingKe V4C 32-bit RISC-V (RV32IMAC + &#8220;self-extending instructions&#8221;) core up to 48 MHz Memory &#8211; 20 KB SRAM Storage &#8211; 62 KB flash; 46 KB available for applications with the default TinyUF2 layout USB – USB [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/\">XIAO CH32X035 &#8211; A tiny, one-dollar USB-C RISC-V development board</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
+    "title": "Turning a stock PlutoSDR-style board into a DECT NR+ radio",
+    "source": "Adafruit",
+    "date": "2026-12-27",
+    "url": "https://blog.adafruit.com/2026/12/27/turning-a-stock-plutosdr-style-board-into-a-dect-nr-radio/",
+    "summary": "HenVanGogh has published DECT NR+ Open Stack on GitHub. The code turns a stock PlutoSDR-style board into a DECT NR+ radio. That board is sold as the PlutoSky 7020. It talks to commercial Nordic nRF9151 modems, first as a client and later as the base station. The PHY and MAC run on a patched copy [&#8230;]"
+  },
+  {
+    "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+    "source": "Adafruit",
+    "date": "2026-12-27",
+    "url": "https://blog.adafruit.com/2026/12/27/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-27/",
+    "summary": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no [&#8230;]"
+  },
+  {
     "title": "Open Source, Modern Vehicle Tracking",
     "source": "Hackaday",
     "date": "2026-12-26",
     "url": "https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/",
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been expensive, complicated, or impractical without such a microcontroller. But, <a class=\"read-more\" href=\"https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Excuse Me While I Boot My Font",
-    "source": "Hackaday",
-    "date": "2026-12-26",
-    "url": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"252\" src=\"https://hackaday.com/wp-content/uploads/2026/12/fontsh.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Want a portable Unix-like OS? You could download Shellvetica, which, as the name suggests, is only a font. As you might expect, there are some limitations. You can&#8217;t type Enter, <a class=\"read-more\" href=\"https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Hiding DOOM Inside a .GIF of DOOM is Pretty Dope",
-    "source": "Hackaday",
-    "date": "2026-12-26",
-    "url": "https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"475\" src=\"https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Once upon a time, bestselling games fit on a floppy disk or two &#8212; now we regularly share images that&#8217;d need half a box of floppies. [ProgrammingAllar] may have been <a class=\"read-more\" href=\"https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/\">&#8230;read more</a>"
   },
   {
     "title": "VIEWE DeskNob – A $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee, and Thread",
@@ -140,6 +154,69 @@
     "summary": "<p>Synaptics Inc. has introduced the SYN4780, a dual-frequency global navigation satellite system (GNSS) IC designed for wearables and other battery-powered devices. Manufactured using a 5-nm process, the device combines L1 and L5 positioning capabilities in a 2.0 × 2.2-mm package. It consumes as little as 2.5 mW during continuous L1 location tracking in very-low-power mode. [...]</p>\n<p>The post <a href=\"https://www.embedded.com/synaptics-launches-ultra-low-power-dual-frequency-gnss-ic/\">Synaptics Launches Ultra-Low-Power Dual-Frequency GNSS IC</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   },
   {
+    "title": "Fable: Lincolnshire Logic",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
+    "summary": "<p>179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/\">Fable: Lincolnshire Logic</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Merry Christmas! But the Web never sleeps…",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
+    "summary": "<p>A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. </p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/\">Merry Christmas! But the Web never sleeps&#8230;</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Renesas and Atom hook up for humanoid robot ICs",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
+    "summary": "<p>Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/\">Renesas and Atom hook up for humanoid robot ICs</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "USA confronting electricity shortages",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
+    "summary": "<p>PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/\">USA confronting electricity shortages</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "The role of MRSS in 6G",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/",
+    "summary": "<p>Multi-Radio Spectrum Sharing (MRSS), with spectrum in the 6.4–8.4 GHz range, is expected to play a similar role in 6G as the C-band did in 5G, says Dell’Oro. “While MRSS [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/the-role-of-mrss-in-6g-2026-12/\">The role of MRSS in 6G</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Qubits running on photons",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/",
+    "summary": "<p>In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate efficiently at the single photon level is an important research goal. [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/qubits-running-on-photons-2026-12/\">Qubits running on photons</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "EPC in mass production of eGaN FET for power conversion applications",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/news/business/epc-in-mass-production-for-versatile-egan-fet-for-power-conversion-applications-2026-12/",
+    "summary": "<p>Efficient Power Conversion (EPC) has announced the start of mass production of the EPC2375, a 100 V eGaN FET that for high-current power conversion applications, including AI data centre power [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/epc-in-mass-production-for-versatile-egan-fet-for-power-conversion-applications-2026-12/\">EPC in mass production of eGaN FET for power conversion applications</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Panmesia hooks up with AMD on CXL",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/news/business/panmesia-hooks-up-with-amd-on-cxl-2026-12/",
+    "summary": "<p>Panmnesia, the Korean CXL specialist, is to collaborate with AMD on CXL-based memory expansion for AI datacentres. The two companies will explore various opportunities for collaboration involving Panmnesia&#8217;s PCIe 6.4-CXL [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/panmesia-hooks-up-with-amd-on-cxl-2026-12/\">Panmesia hooks up with AMD on CXL</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "European Tourism Out-Growing the Economy",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/european-tourism-out-growing-the-economy-2026-12/",
+    "summary": "<p>In spring 2020, hotels across the world had few guests, fewer bookings and no idea when, or if, business would ever return to the heights of 2019. Six years on, [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/consumer/european-tourism-out-growing-the-economy-2026-12/\">European Tourism Out-Growing the Economy</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
     "title": "NORAD Santa Tracker",
     "source": "Adafruit",
     "date": "2026-12-24",
@@ -189,6 +266,13 @@
     "summary": "<p>Congatec is expanding its aReady.IOT portfolio with conga-connect Core, a software platform designed to manage secure remote BIOS updates across distributed embedded systems. The solution targets OEMs and system integrators using supported aReady.COM computer-on-modules (COMs), enabling centralized maintenance throughout the product lifecycle while reducing on-site service requirements and operating costs. Developed in accordance with IEC [...]</p>\n<p>The post <a href=\"https://www.embedded.com/congatec-launches-secure-remote-bios-update-platform/\">Congatec Launches Secure Remote BIOS Update Platform</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   },
   {
+    "title": "Coal Use Rising",
+    "source": "Electronics Weekly",
+    "date": "2026-12-23",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/markets/coal-use-rising-2026-12/",
+    "summary": "<p>Coal consumption will rise globally in 2026 despite earlier projections to the contrary, says the International Energy Agency Coal 2026 report. At the end of 2025, the IEA had still [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/markets/coal-use-rising-2026-12/\">Coal Use Rising</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
     "title": "How to Make Your Christmas Stockings Glow",
     "source": "Adafruit",
     "date": "2026-12-23",
@@ -208,13 +292,6 @@
     "date": "2026-12-23",
     "url": "https://blog.adafruit.com/2026/12/23/new-product-w-fl-to-w-fl-rf-jumper-cable-3-cm-long-wfl-mhf3-ipex3/",
     "summary": "NEW Product &#8211; w.FL to w.FL RF Jumper Cable &#8211; 3 cm Long &#8211; wFL / MHF3 / IPEX3 __________________________________________________________________________________________________ This adapter cable is super handy for anyone doing RF work with modules that have w.FL connectors. It has a tiny MHF3/ IPEX3 / wFL / w.FL connector on both ends &#8211; not a uFL connector. This [&#8230;]"
-  },
-  {
-    "title": "NEW PRODUCTS – Various USB Plugs to 4-pin XH 2.5mm Cables",
-    "source": "Adafruit",
-    "date": "2026-12-23",
-    "url": "https://blog.adafruit.com/2026/12/23/new-products-various-usb-plugs-to-4-pin-xh-2-5mm-cables/",
-    "summary": "NEW PRODUCTS &#8211; USB C Plug to 4-pin XH 2.5mm Cable __________________________________________________________________________________________________ For some semi-permanent setups, having a USB cable for connectivity is asking for trouble: they can pull out easily and vibrate loose. That&#8217;s good for every-day uses but can be trouble for robots, or compact configurations where we want to avoid bulk. This USB [&#8230;]"
   },
   {
     "title": "µPLS jointly developed by Infineon and Nichia is used in Koito’s ADB headlamps for LEXUS ES",
@@ -243,13 +320,6 @@
     "date": "2026-12-22",
     "url": "https://www.embedded.com/case-study-lora-based-search-and-rescue-system/",
     "summary": "<p>Solving GPS-denied positioning with wireless synchronization</p>\n<p>The post <a href=\"https://www.embedded.com/case-study-lora-based-search-and-rescue-system/\">Case Study: LoRa-Based Search and Rescue System</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
-  },
-  {
-    "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-    "source": "Adafruit",
-    "date": "2026-12-22",
-    "url": "https://blog.adafruit.com/2026/12/22/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-22/",
-    "summary": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no [&#8230;]"
   },
   {
     "title": "Bourns Releases SSD Series Digital Current Sensors with AEC‑Q Compliant Assembly Option for High‑Current Battery and Power Systems",

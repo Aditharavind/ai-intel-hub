@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-12-27 09:38 UTC
+Last Updated: 2026-12-27 16:41 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,16 +49,16 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-27 | Building a Rover to Explore a Collapsed Tunnel | Hackaday | [link](https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/) |
+| 2026-12-27 | Overbuilding a Tape Dispenser with Hand Tools | Hackaday | [link](https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/) |
 | 2026-12-27 | Emulating the Fairchild F8 processor with an AVR | Hackaday | [link](https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/) |
 | 2026-12-27 | Portable 64 is Getting Real Hardware | Hackaday | [link](https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/) |
 | 2026-12-27 | Almighty Magnet Leads The Field | Hackaday | [link](https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/) |
 | 2026-12-27 | Vape breathes New Life as Metronome | Hackaday | [link](https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/) |
 | 2026-12-27 | XIAO CH32X035 – A tiny, one-dollar USB-C RISC-V development board | CNX Software | [link](https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/) |
+| 2026-12-27 | Turning a stock PlutoSDR-style board into a DECT NR+ radio | Adafruit | [link](https://blog.adafruit.com/2026/12/27/turning-a-stock-plutosdr-style-board-into-a-dect-nr-radio/) |
+| 2026-12-27 | The Python on Microcontrollers Newsletter: subscribe for free | Adafruit | [link](https://blog.adafruit.com/2026/12/27/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-27/) |
 | 2026-12-26 | Open Source, Modern Vehicle Tracking | Hackaday | [link](https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/) |
-| 2026-12-26 | Excuse Me While I Boot My Font | Hackaday | [link](https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/) |
-| 2026-12-26 | Hiding DOOM Inside a .GIF of DOOM is Pretty Dope | Hackaday | [link](https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/) |
-| 2026-12-26 | VIEWE DeskNob – A $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee, and Thread | CNX Software | [link](https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/) |
-| 2026-12-26 | The History of Boxing Day | Adafruit | [link](https://blog.adafruit.com/2026/12/26/the-history-of-boxing-day/) |
 
 ## New Research Papers
 | Published | Title | PDF |
@@ -77,30 +77,30 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Hugging Face Models
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
+| 2026-12-27 | ThinkingLabs/robotic-1 | 0 | 1 | [link](https://huggingface.co/ThinkingLabs/robotic-1) |
+| 2026-12-27 | tanu-shree06/RL_Pusher_Robotic_Arm_ppo_Custom_Reward_Function | 0 | 0 | [link](https://huggingface.co/tanu-shree06/RL_Pusher_Robotic_Arm_ppo_Custom_Reward_Function) |
+| 2026-12-27 | OraSim/ora_robotwin | 0 | 0 | [link](https://huggingface.co/OraSim/ora_robotwin) |
+| 2026-12-27 | OraSim/ora_robotwin_codec | 2 | 0 | [link](https://huggingface.co/OraSim/ora_robotwin_codec) |
+| 2026-12-27 | ethanCSL/robotwin_stack_bowls_two_recorded_1_sfagen_48_smolvla_b32 | 0 | 0 | [link](https://huggingface.co/ethanCSL/robotwin_stack_bowls_two_recorded_1_sfagen_48_smolvla_b32) |
+| 2026-12-27 | Ishtiaqdev/Nova-Humanoid-Robot | 0 | 0 | [link](https://huggingface.co/Ishtiaqdev/Nova-Humanoid-Robot) |
+| 2026-12-27 | Ishtiaqdev/Oryx-Robot-Dog | 38 | 0 | [link](https://huggingface.co/Ishtiaqdev/Oryx-Robot-Dog) |
 | 2026-12-27 | digi-the-robot/neuralese-forest | 0 | 0 | [link](https://huggingface.co/digi-the-robot/neuralese-forest) |
-| 2026-12-27 | berkimren/tuta-absoluta-robotic-traps-yolo26n-320-v1 | 0 | 0 | [link](https://huggingface.co/berkimren/tuta-absoluta-robotic-traps-yolo26n-320-v1) |
-| 2026-12-27 | Shiki42/a2r-vla-eval-models | 0 | 0 | [link](https://huggingface.co/Shiki42/a2r-vla-eval-models) |
-| 2026-12-27 | siliconperception/vla | 470 | 0 | [link](https://huggingface.co/siliconperception/vla) |
-| 2026-12-27 | mrpero23/vla_jepa_minus_sort1 | 0 | 0 | [link](https://huggingface.co/mrpero23/vla_jepa_minus_sort1) |
-| 2026-12-27 | NeelContractor/lightroom-world-model | 0 | 0 | [link](https://huggingface.co/NeelContractor/lightroom-world-model) |
-| 2026-12-27 | tinyopsec/PolicyGuard-4B-GGUF | 0 | 0 | [link](https://huggingface.co/tinyopsec/PolicyGuard-4B-GGUF) |
-| 2026-12-27 | Chaenn/act_policy_so101_onecube_sim_drphysv2_low_450_real_50 | 0 | 0 | [link](https://huggingface.co/Chaenn/act_policy_so101_onecube_sim_drphysv2_low_450_real_50) |
-| 2026-12-27 | jrubiosainz/microduck-sprint-d61-own-policy-3c183e89 | 0 | 0 | [link](https://huggingface.co/jrubiosainz/microduck-sprint-d61-own-policy-3c183e89) |
-| 2026-12-27 | Eurong2/cosmos-policy-openarm-simonly | 0 | 0 | [link](https://huggingface.co/Eurong2/cosmos-policy-openarm-simonly) |
+| 2026-12-27 | berkimren/tuta-absoluta-robotic-traps-yolo26n-320-v1 | 12 | 0 | [link](https://huggingface.co/berkimren/tuta-absoluta-robotic-traps-yolo26n-320-v1) |
+| 2026-12-27 | deepfakehiddenlayer/vla-quarry-smolvla | 0 | 0 | [link](https://huggingface.co/deepfakehiddenlayer/vla-quarry-smolvla) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
-| babysor/UniversalThroat | 36834 | Rust | 14733.7 | [link](https://github.com/babysor/UniversalThroat) |
-| harvard-edge/cs249r_book | 30637 | Python | 12254.9 | [link](https://github.com/harvard-edge/cs249r_book) |
-| dimensionalOS/dimos | 4899 | Python | 1959.7 | [link](https://github.com/dimensionalOS/dimos) |
-| copper-project/copper-rs | 1582 | Rust | 632.9 | [link](https://github.com/copper-project/copper-rs) |
-| commaai/openpilot | 66847 | Python | 26738.9 | [link](https://github.com/commaai/openpilot) |
-| questdb/questdb | 17620 | Java | 7048.1 | [link](https://github.com/questdb/questdb) |
-| ArduPilot/ardupilot | 16672 | C++ | 6668.9 | [link](https://github.com/ArduPilot/ardupilot) |
-| zauberzeug/nicegui | 16427 | Python | 6570.9 | [link](https://github.com/zauberzeug/nicegui) |
-| sou350121/VLA-Handbook | 831 | HTML | 332.5 | [link](https://github.com/sou350121/VLA-Handbook) |
-| RealXiaoze/humanoid-motion-intelligence | 753 |  | 301.3 | [link](https://github.com/RealXiaoze/humanoid-motion-intelligence) |
+| babysor/UniversalThroat | 36835 | Rust | 14734.1 | [link](https://github.com/babysor/UniversalThroat) |
+| harvard-edge/cs249r_book | 30652 | Python | 12260.9 | [link](https://github.com/harvard-edge/cs249r_book) |
+| dimensionalOS/dimos | 4900 | Python | 1960.1 | [link](https://github.com/dimensionalOS/dimos) |
+| copper-project/copper-rs | 1581 | Rust | 632.5 | [link](https://github.com/copper-project/copper-rs) |
+| commaai/openpilot | 66859 | Python | 26743.7 | [link](https://github.com/commaai/openpilot) |
+| questdb/questdb | 17619 | Java | 7047.7 | [link](https://github.com/questdb/questdb) |
+| ArduPilot/ardupilot | 16674 | C++ | 6669.7 | [link](https://github.com/ArduPilot/ardupilot) |
+| zauberzeug/nicegui | 16428 | Python | 6571.3 | [link](https://github.com/zauberzeug/nicegui) |
+| dora-rs/dora | 4151 | Rust | 1660.5 | [link](https://github.com/dora-rs/dora) |
+| knightnemo/Awesome-World-Models | 3578 |  | 1431.3 | [link](https://github.com/knightnemo/Awesome-World-Models) |
 
 ## Startup Funding
 | Date | Company | Round | Amount | Source |
@@ -111,15 +111,16 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-12-21 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHFBS1FTVUFMOV8wZnhLWmh0akVMbjFiNTJhbUgyMG03ZDRoaUpVRW8tWFVVR3hSc3BudnM3SkxGbmExOGRIMnRWUVltMVN0ZkIxdmFsTEVkX25BLUt2R1BvWGdac1pZc3U5bUhuQjRlRWxuMTl5V0JFdlRzOUppNGc1ekFFMGJRZ3VuV1lZb3JwNGpUalFhWWpwZ1BkclR5a09XTEsxWmxoRjQ?oc=5) |
 | 2026-12-20 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTE12OGhmbTFxS0c3Tjk4b2V0ckpyY3JDalQ5SGoyWUJkcDV4eTBoalN1Zm1faVZaazZPeV9zSzdQaTVhRjlseF81TmhwNTlyX2hGdVZ3?oc=5) |
 | 2026-12-20 | Boston Dynamics |  |  | [link](https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yU0lvc09FWjFEMFdQaFhYeFQwbUE0bmNYTjRQZEJ5ZmhhTE1QZlNKNko5bzZVM0VmTXVvRlpEQi15MDUxSmtvcHl6Q3J4cVRReXhSVnNhRkZTOHhVS19uZg?oc=5) |
-| 2026-12-20 | Unitree |  |  | [link](https://news.google.com/rss/articles/CBMidkFVX3lxTFA4blhzd3MyR3dBSFVMSmVnbDF0VWxoUFk3cVIxU3dYWWk5clg5X3d6VjZ2eEEzMXNiNElONDRUOFBYbGhBUFRqU2l1YkFLSU5hLWN5NHNWS0Zha09Vd0E2TFMyam9qUEZ6NUtPR3RrSF84MTBQOUE?oc=5) |
 | 2026-12-18 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMickFVX3lxTE5mc0FBLS1nd29ocW9FcUJ4dlkwVll3T3pNZUEteVZrdWx0X2MtSkUtUTRaVWdUYWNnSDZCRUU5d0VXRGZvTXdDOUwxNHZtdjhLbFhNMmtnQVhmMW9IM3FSV3ZsVDhkU1VONnluc3VhRjd0UQ?oc=5) |
 | 2026-12-18 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNm40aUQ2RnJqeWFlVEVaUFZrNzJXei1PWFlMc0FDQjhTMmhaOFdJel8xeTJ2TnFYWnl4eTJfeDJyQkEzQjNzLS1yenR3aVBkaEFBZjFoOFlVX2JTZXJETUlBQzhlODY4M0p4U1U5dnV2cWVRMEYxdG1XOUZBV002dU1jSk1SMHJJSDQ3WExaNlg0UmpfektmRUV0WkV6TG41dHc3cXNPdnFwY3NfblEtV25LUDZSMEMxVFBERm9VS0JxeElU?oc=5) |
 | 2026-12-17 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMiggFBVV95cUxOclpacEFiWHpyOGhrUVZ6VWN4NXNRZnM2bGNPWUtjWXBJNWZhM0sxSnlpd0tFMkxIeklGSmFUSnlxR2tNNGROakhOMVktWmtEUEtjamVYX0FmVEpOQmJLVUVLeVdXY3hvZTJFa1RUWGpYREpGcFV4TXFxUWNEMlI0Qmxn?oc=5) |
+| 2026-12-17 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxPR3NCTkZHajVHeGYtNTBTeXRVVkstRi1qcWNCMVR1NU1VbkxjSDZPVzh3aTAtNElEdXBiR0h1VG5ITTV2aGo1T1RfbHVCdVF1cm5reUJqOGVHVGp4Y2F4ai1CWDRpRDlkajF5UndoSHFzLWxNSWtyQTNhX245dnM3ZEkyc0V0NGpUUFhDRg?oc=5) |
 
 ## New Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
 | 2026-12-27 | Kawasaki CEO calls humanoid robots almost meaningless for mass production - Startup Fortune | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiowFBVV95cUxOd1JzaWx4aFRNekRfb050Z05QTFBtWkdMN01abVg4eDdDMkpyckQ2ZXNrNnpUeThNdGthWVJ4d1FjbFVRYzUtWnJ6NUNWcDRnaTFrMWpvTm1WOG5VQjM1NUJaYTZraGd2dVhRVXpPUnJyMTRtM2VpenFDZzQxVU9Fa3FmUm9xaU53dkU1OHlhQnFZdlplVUJScXlFNnllQ1BnWFhv?oc=5) |
+| 2026-12-26 | DIC invests in Swiss robotics startup Enact Intelligence to advance physical AI technology - Indian Chemical News | physical ai startup | [link](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdExhWU1XS1NtYjZQWWZiaDZVaC1JWHVUcVdyVHotY3JqX2dQUUt0S04zOUlEZEs4cUs0NFlmRl91Tjg2YVNNNFRhS0tNc1gtOTVHMzhDS1ZfWHlxQnlYT19kS2prLVZCd1ZYS3NQS2dpR2VuTU53Ri1oT2REZXVMMWRqOVRqXy1hTElQakJEMGRqeW5rN1BxR0g3bzFUVkVhX3BsTm9vNG50c0wtaTA3YktmSm5GR3BQQkFxRWkwdW5BTkk4VXpiU2R1Ui11MDJVZU56blp3N23SAd8BQVVfeXFMT0pTdkpEbjVONV9EQThxT3RGSlk1N0RoYjc2M2RCMTl1Zzg1Ump3VXRTekVwWHlha0VtcF9KbjFWRGdtT2ZxeTMwa19MemZra3NvZHFqQzdxZGNWMFJQdmV0a2FRVFZWUk0xdF9UUkxKYmF6c29PVE5jUU9VTFFac1NXclBqMjdUaU1qNDRwY2JvdW5qZ1hCeWtuRmxrdGdRbk9uZGxRV2dWd251LUxpMkNKbHdlNjQtM09LMXZIZ01qS0wzaTMtcE1KaGdrOU5YWE1ULXdwcWI4TG1oVE5fWQ?oc=5) |
 | 2026-12-25 | Sakana AI Selected for NEDO’s Physical AI Model Development Project - Unite.AI | physical ai startup | [link](https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXZjS3hkSlgwanFvdkFrWVpQaUdyVGJIaGI1ZlY0Uy1NWjZKY0FXRXF5UGgtSFBpcFI5ZU91S3NyRHBwblkxcGY0NFBBQXhTRUx2YXZTTnRyYnNvRE1NMHVpb3hDOHV2dlVWcmNja2NhWWhMdmo3RFBYWjJPLVdUMmxhWDdCS001d1F6ZmZFTWFoQQ?oc=5) |
 | 2026-12-25 | Japan puts ¥857.7 billion behind Noetra's AI model for robots and factories - Startup Fortune | physical ai startup | [link](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXNQMUpLdk5MMk5saTJSam1WWjNWQWYxeDN5QjZmZWVRZFJ5Z2wwMkdMQkhKRDduQk02VTZqMHFLQVU5RWVheHBBajZDUS1FMlZBeDZUaF9mM2tBYURNTXpCY09WLTBUeVNSMmJEVDAyVEZSLUlZbXNFcGJZM2Z6N1E2N2ZjQ0lLMjZFY3U4RzlYMVFQYjZxRUp5bXB5UGZxZGc?oc=5) |
 | 2026-12-25 | Physical AI Fellowship 2027 Offers Robotics Startups Up To $200,000 In AWS Credits - Tech Build Africa | physical ai startup | [link](https://news.google.com/rss/articles/CBMieEFVX3lxTE94azhrNWdQVm9PSndrY3liV3VIZlVZaTkzRWlDVnY2Rnk0U3liWDRWTDB4SXphbHNlcnM2NUs0MGM5TGlMaEFBVmp2d3Q5MnlrUXBGNnBxMG5fODlIZjUybVI3MUdzZzVXRkJIdXVscEtTM3hlaW5obg?oc=5) |
@@ -128,7 +129,6 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-12-24 | Physical AI Robotics Startup CMES Robotics Raises USD 22.8M to Expand Dark Factory Business - Wowtale | physical ai startup | [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YanhvclBvX1d3N3Vodmp6M19aalBKX1VhNXprNVJnQmxUMnlEdDZ6SE5VNTlqVUtkWDBBeC02aWlrMDFGdmtvSjRWTVp1YnBPR2FN?oc=5) |
 | 2026-12-24 | Renesas and robotics startup Atom agree to develop humanoid robot chips - Reuters | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMisAFBVV95cUxNR3ozQmRMS0x6ay0xLWt6RFA0aFl5THB1a0VydTVxNDFZM1MxLUU5RnZQRkh1VFVwaENlei11OENSQ1cxNWhDNzNocmpHRndrXy1tb09TWXlDYjhOMUJ5UVlkTjdkRXBsYXdBcDFWa1VpNzMza1dtQS1DT192VFVlMlljU0RsOG5aZ19uU1BkMmJaNDVCV2xpb1VLN0dwWWV0WWZZaVJwYUhFN25yQ2hOMA?oc=5) |
 | 2026-12-24 | Does Eric Trump-backed startup plan to send humanoid robots to Gaza? - Snopes | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMie0FVX3lxTE01cTZ6bE85UmhWRUxXVzl6WGRxUzM4eDNTNi12N2xHSGM0V0hKVjVvSTk5c29QYlBQOGJWdTllZVR6UFlMUVRjSzRkOFhacWMzblY0Z19keEFmcjRpWXR5c09WeGNvWDVjU1hfOEZrQW9XaW5hcUxEQ0Yxcw?oc=5) |
-| 2026-12-24 | How Europe’s auto industry fuels humanoid robot growth - Automotive News | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMingFBVV95cUxNdXRHdURaQ2piaXVHU2N6MV80enM0RG9NRUpFaVNrWEVRRHJPWXYwTFRIc1pZNE9oQUc4bjJLUDU1NUpzdWVzYUJEaC1FOHFKdF80TFU0ZFBLX1BaanZXcE9GQmFsRFRpRWl3a2pnNzdGQXJOc1BnVmRrYjFHRDhXNGIyZ1FULVdZUGZVSVgxMDFMZllGbHRXT3J2LWdUdw?oc=5) |
 
 ## Jobs
 | Posted | Title | Company | Location | URL |
