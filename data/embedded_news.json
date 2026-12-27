@@ -1,5 +1,19 @@
 [
   {
+    "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
+    "source": "Hackaday",
+    "date": "2026-12-27",
+    "url": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/",
+    "summary": "<div><img alt=\"Motorcycle with yaw, pitch, roll, up-down, left-right, forward-backward visually explained\" class=\"attachment-large size-large wp-post-image\" height=\"327\" src=\"https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>It&#8217;s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) &#8212; these precise near real-time measurements allow the vehicles computer to assist with traction control, braking, power <a class=\"read-more\" href=\"https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/\">&#8230;read more</a>"
+  },
+  {
+    "title": "How Computers Align 3D Scans With Iterative Closest Point",
+    "source": "Hackaday",
+    "date": "2026-12-27",
+    "url": "https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"423\" src=\"https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>When you have multiple scans that you wish to stitch together into a single 2D or 3D scan you have to somehow align these scans with each other. A common <a class=\"read-more\" href=\"https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/\">&#8230;read more</a>"
+  },
+  {
     "title": "Building a Rover to Explore a Collapsed Tunnel",
     "source": "Hackaday",
     "date": "2026-12-27",
@@ -35,18 +49,18 @@
     "summary": "<div><img alt=\"Satellite with single solar panel wing above the Earth\" class=\"attachment-large size-large wp-post-image\" height=\"516\" src=\"https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Zenno Astronautics are putting a new spin on satellite attitude control systems with their Almighty Magnet, the latest in their series of orbital superconducting testbeds [via IEEE Spectrum]. We&#8217;ve seen <a class=\"read-more\" href=\"https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/\">&#8230;read more</a>"
   },
   {
-    "title": "Vape breathes New Life as Metronome",
-    "source": "Hackaday",
-    "date": "2026-12-27",
-    "url": "https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/",
-    "summary": "<div><img alt=\"vape display, battery and encoder\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places. For [fernangus], a vapes board, display, battery and USB-C charging <a class=\"read-more\" href=\"https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/\">&#8230;read more</a>"
-  },
-  {
     "title": "XIAO CH32X035 – A tiny, one-dollar USB-C RISC-V development board",
     "source": "CNX Software",
     "date": "2026-12-27",
     "url": "https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/",
     "summary": "<div><img alt=\"XIAO CH32X035\" class=\"attachment-medium size-medium wp-post-image\" height=\"466\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/XIAO-CH32X035-720x466.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Seeed Studio has just launched its cheapest XIAO board so far: the XIAO CH32X035. The one-dollar board features a 48 MHz WCH CH32X035 RISC-V microcontroller, 18 GPIOs, a native USB-C port, battery voltage monitoring, and a programmable RGB LED. It lacks wireless connectivity found in ESP32 or nRF52/54 variants, but like the XIAO RP2350 or XIAO STM32C5, the board can be used for embedded programming, sensor data collection, portable prototypes, or as a system-on-module (SoM) in custom PCBs. It just offers fewer resources, with only 20 KB of SRAM and 62KB flash, of which 46 KB available for applications with the default TinyUF2 layout. XIAO CH32X035 specifications: Microcontroller – WCH CH32X035G8U6 CPU core &#8211;  QingKe V4C 32-bit RISC-V (RV32IMAC + &#8220;self-extending instructions&#8221;) core up to 48 MHz Memory &#8211; 20 KB SRAM Storage &#8211; 62 KB flash; 46 KB available for applications with the default TinyUF2 layout USB – USB [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/\">XIAO CH32X035 &#8211; A tiny, one-dollar USB-C RISC-V development board</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "Congratulations, it’s DOOM on a pregnancy test",
+    "source": "Adafruit",
+    "date": "2026-12-27",
+    "url": "https://blog.adafruit.com/2026/12/27/congratulations-its-doom-on-a-pregnancy-test/",
+    "summary": "Aaron Christophel runs DOOM on a digital pregnancy test, and he shows it in a video on his YouTube channel. The test is a consumer device with a small display. The game is the shooter from 1993. Christophel put the firmware and the source code for the port on GitHub. He reverse engineers small gadgets [&#8230;]"
   },
   {
     "title": "Turning a stock PlutoSDR-style board into a DECT NR+ radio",
@@ -61,13 +75,6 @@
     "date": "2026-12-27",
     "url": "https://blog.adafruit.com/2026/12/27/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-27/",
     "summary": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no [&#8230;]"
-  },
-  {
-    "title": "Open Source, Modern Vehicle Tracking",
-    "source": "Hackaday",
-    "date": "2026-12-26",
-    "url": "https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been expensive, complicated, or impractical without such a microcontroller. But, <a class=\"read-more\" href=\"https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/\">&#8230;read more</a>"
   },
   {
     "title": "VIEWE DeskNob – A $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee, and Thread",
@@ -285,13 +292,6 @@
     "date": "2026-12-23",
     "url": "https://blog.adafruit.com/2026/12/23/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-23-2/",
     "summary": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no [&#8230;]"
-  },
-  {
-    "title": "NEW Product – w.FL to w.FL RF Jumper Cable – 3 cm Long – wFL / MHF3 / IPEX3",
-    "source": "Adafruit",
-    "date": "2026-12-23",
-    "url": "https://blog.adafruit.com/2026/12/23/new-product-w-fl-to-w-fl-rf-jumper-cable-3-cm-long-wfl-mhf3-ipex3/",
-    "summary": "NEW Product &#8211; w.FL to w.FL RF Jumper Cable &#8211; 3 cm Long &#8211; wFL / MHF3 / IPEX3 __________________________________________________________________________________________________ This adapter cable is super handy for anyone doing RF work with modules that have w.FL connectors. It has a tiny MHF3/ IPEX3 / wFL / w.FL connector on both ends &#8211; not a uFL connector. This [&#8230;]"
   },
   {
     "title": "µPLS jointly developed by Infineon and Nichia is used in Koito’s ADB headlamps for LEXUS ES",
