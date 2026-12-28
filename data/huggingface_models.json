@@ -1,11 +1,101 @@
 [
   {
+    "model": "InternRobotics/InternW0-RoboTwin-clean",
+    "downloads": 53,
+    "likes": 3,
+    "url": "https://huggingface.co/InternRobotics/InternW0-RoboTwin-clean",
+    "date": "2026-12-28",
+    "keyword": "robot",
+    "score": 16.6
+  },
+  {
+    "model": "ethanCSL/robotwin_stack_bowls_two_recorded_1_sfagen_48_3cam_wristcopy_smolvla_b32",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/ethanCSL/robotwin_stack_bowls_two_recorded_1_sfagen_48_3cam_wristcopy_smolvla_b32",
+    "date": "2026-12-28",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "jaeikkim/robotwin2-vlanext-paired-20261224",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/jaeikkim/robotwin2-vlanext-paired-20261224",
+    "date": "2026-12-28",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "moxin-org/ImageWAM-FLUX.2-9B-RoboTwin",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/moxin-org/ImageWAM-FLUX.2-9B-RoboTwin",
+    "date": "2026-12-28",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "moxin-org/ImageWAM-Qwen-Image-2.1-RoboTwin",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/moxin-org/ImageWAM-Qwen-Image-2.1-RoboTwin",
+    "date": "2026-12-28",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "dd0chi/robotwin_model_pi05",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/dd0chi/robotwin_model_pi05",
+    "date": "2026-12-28",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "roboterax/Era0-5B-Preview-RoboDojo",
+    "downloads": 208,
+    "likes": 1,
+    "url": "https://huggingface.co/roboterax/Era0-5B-Preview-RoboDojo",
+    "date": "2026-12-28",
+    "keyword": "robot",
+    "score": 62.7
+  },
+  {
+    "model": "roboterax/Era0-5B-RoboDojo",
+    "downloads": 283,
+    "likes": 1,
+    "url": "https://huggingface.co/roboterax/Era0-5B-RoboDojo",
+    "date": "2026-12-28",
+    "keyword": "robot",
+    "score": 85.2
+  },
+  {
     "model": "Xylolabs/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin-Tenstorrent-Tensix",
     "downloads": 0,
     "likes": 0,
     "url": "https://huggingface.co/Xylolabs/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin-Tenstorrent-Tensix",
     "date": "2026-12-28",
     "keyword": "embodied",
+    "score": 0.1
+  },
+  {
+    "model": "cmrn-vla/tape_roll_wall_peg",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/cmrn-vla/tape_roll_wall_peg",
+    "date": "2026-12-28",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "funny-ice/ML-Final-Project-WidowX-VLA-Pi0-P3",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/funny-ice/ML-Final-Project-WidowX-VLA-Pi0-P3",
+    "date": "2026-12-28",
+    "keyword": "vla",
     "score": 0.1
   },
   {
@@ -45,6 +135,87 @@
     "score": 0.1
   },
   {
+    "model": "TwitchChego/physicalai26-act_cup_v3_100000",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/TwitchChego/physicalai26-act_cup_v3_100000",
+    "date": "2026-12-28",
+    "keyword": "physical ai",
+    "score": 0.1
+  },
+  {
+    "model": "urdfbase/quadruped-locomotion-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/urdfbase/quadruped-locomotion-policy",
+    "date": "2026-12-28",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "Eurong2/cosmos-policy-openarm-simonly",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Eurong2/cosmos-policy-openarm-simonly",
+    "date": "2026-12-28",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "di-omics/next-well-policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/di-omics/next-well-policy",
+    "date": "2026-12-28",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "X-Humanoid/Pelican-Unify-2.0-Policy",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/X-Humanoid/Pelican-Unify-2.0-Policy",
+    "date": "2026-12-28",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "Tamarillo/zeroshot-policy-guard-tiny-en",
+    "downloads": 135,
+    "likes": 0,
+    "url": "https://huggingface.co/Tamarillo/zeroshot-policy-guard-tiny-en",
+    "date": "2026-12-28",
+    "keyword": "policy",
+    "score": 40.6
+  },
+  {
+    "model": "Tamarillo/zeroshot-policy-guard-small",
+    "downloads": 195,
+    "likes": 0,
+    "url": "https://huggingface.co/Tamarillo/zeroshot-policy-guard-small",
+    "date": "2026-12-28",
+    "keyword": "policy",
+    "score": 58.6
+  },
+  {
+    "model": "JS1126/ecm2027-policy-v140g",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/JS1126/ecm2027-policy-v140g",
+    "date": "2026-12-28",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "DenRakEiw/microduck-quacktum-leap-v13-own-policy-0773",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/DenRakEiw/microduck-quacktum-leap-v13-own-policy-0773",
+    "date": "2026-12-28",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
     "model": "sydai/chamber-policy",
     "downloads": 0,
     "likes": 0,
@@ -81,24 +252,6 @@
     "score": 0.1
   },
   {
-    "model": "jrubiosainz/microduck-roller-d66-own-policy-8ffa3643",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/jrubiosainz/microduck-roller-d66-own-policy-8ffa3643",
-    "date": "2026-12-28",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "Tamarillo/zeroshot-policy-guard-base",
-    "downloads": 148,
-    "likes": 0,
-    "url": "https://huggingface.co/Tamarillo/zeroshot-policy-guard-base",
-    "date": "2026-12-28",
-    "keyword": "policy",
-    "score": 44.5
-  },
-  {
     "model": "ldn060904/RobotURDF",
     "downloads": 0,
     "likes": 0,
@@ -124,78 +277,6 @@
     "date": "2026-12-27",
     "keyword": "robotics",
     "score": 0.3
-  },
-  {
-    "model": "JasonYANG170/rk-robot-assistant",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/JasonYANG170/rk-robot-assistant",
-    "date": "2026-12-27",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "ambitionmagician/drbrentallenjensen-robotics-automation",
-    "downloads": 270,
-    "likes": 0,
-    "url": "https://huggingface.co/ambitionmagician/drbrentallenjensen-robotics-automation",
-    "date": "2026-12-27",
-    "keyword": "robotics",
-    "score": 81.1
-  },
-  {
-    "model": "ambitionmagician/drbrentallenjensen-robot-design",
-    "downloads": 382,
-    "likes": 0,
-    "url": "https://huggingface.co/ambitionmagician/drbrentallenjensen-robot-design",
-    "date": "2026-12-27",
-    "keyword": "robot",
-    "score": 114.7
-  },
-  {
-    "model": "ThinkingLabs/robotic-1",
-    "downloads": 0,
-    "likes": 2,
-    "url": "https://huggingface.co/ThinkingLabs/robotic-1",
-    "date": "2026-12-27",
-    "keyword": "robot",
-    "score": 0.5
-  },
-  {
-    "model": "tanu-shree06/RL_Pusher_Robotic_Arm_ppo_Custom_Reward_Function",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/tanu-shree06/RL_Pusher_Robotic_Arm_ppo_Custom_Reward_Function",
-    "date": "2026-12-27",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "OraSim/ora_robotwin",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/OraSim/ora_robotwin",
-    "date": "2026-12-27",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "OraSim/ora_robotwin_codec",
-    "downloads": 2,
-    "likes": 0,
-    "url": "https://huggingface.co/OraSim/ora_robotwin_codec",
-    "date": "2026-12-27",
-    "keyword": "robot",
-    "score": 0.7
-  },
-  {
-    "model": "ethanCSL/robotwin_stack_bowls_two_recorded_1_sfagen_48_smolvla_b32",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/ethanCSL/robotwin_stack_bowls_two_recorded_1_sfagen_48_smolvla_b32",
-    "date": "2026-12-27",
-    "keyword": "robot",
-    "score": 0.1
   },
   {
     "model": "deepfakehiddenlayer/vla-quarry-smolvla",
@@ -270,58 +351,31 @@
     "score": 0.1
   },
   {
-    "model": "DenRakEiw/microduck-quacktum-leap-v11-own-policy-0775",
-    "downloads": 0,
+    "model": "ambitionmagician/drbrentallenjensen-robotics-automation",
+    "downloads": 270,
     "likes": 0,
-    "url": "https://huggingface.co/DenRakEiw/microduck-quacktum-leap-v11-own-policy-0775",
+    "url": "https://huggingface.co/ambitionmagician/drbrentallenjensen-robotics-automation",
     "date": "2026-12-27",
-    "keyword": "policy",
-    "score": 0.1
+    "keyword": "robotics",
+    "score": 81.1
   },
   {
-    "model": "DenRakEiw/microduck-gradient-ascent-v15-own-policy-0702",
+    "model": "xpeng-robotics/FlexVLM-4B-SFT",
     "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/DenRakEiw/microduck-gradient-ascent-v15-own-policy-0702",
+    "likes": 1,
+    "url": "https://huggingface.co/xpeng-robotics/FlexVLM-4B-SFT",
     "date": "2026-12-27",
-    "keyword": "policy",
-    "score": 0.1
+    "keyword": "robotics",
+    "score": 0.3
   },
   {
-    "model": "DenRakEiw/microduck-gradient-ascent-v14-own-policy-0703",
+    "model": "xpeng-robotics/FlexVLM-4B",
     "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/DenRakEiw/microduck-gradient-ascent-v14-own-policy-0703",
+    "likes": 1,
+    "url": "https://huggingface.co/xpeng-robotics/FlexVLM-4B",
     "date": "2026-12-27",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "DenRakEiw/microduck-quacktum-leap-v10-own-policy-0776",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/DenRakEiw/microduck-quacktum-leap-v10-own-policy-0776",
-    "date": "2026-12-27",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "DenRakEiw/microduck-gradient-ascent-v13-own-policy-0704",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/DenRakEiw/microduck-gradient-ascent-v13-own-policy-0704",
-    "date": "2026-12-27",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "DenRakEiw/microduck-gradient-ascent-v12-own-policy-0705",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/DenRakEiw/microduck-gradient-ascent-v12-own-policy-0705",
-    "date": "2026-12-27",
-    "keyword": "policy",
-    "score": 0.1
+    "keyword": "robotics",
+    "score": 0.3
   },
   {
     "model": "changh95/vla-jepa-base-p150",
@@ -340,33 +394,6 @@
     "date": "2026-12-26",
     "keyword": "vla",
     "score": 0.1
-  },
-  {
-    "model": "changh95/nat-vla-base-p150",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/changh95/nat-vla-base-p150",
-    "date": "2026-12-26",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
-    "model": "changh95/fineart-vla-base-p150",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/changh95/fineart-vla-base-p150",
-    "date": "2026-12-26",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
-    "model": "Dexverse-CSI/DexJoCo-X_combined_XL-VLA_smolvla_held-out",
-    "downloads": 27,
-    "likes": 0,
-    "url": "https://huggingface.co/Dexverse-CSI/DexJoCo-X_combined_XL-VLA_smolvla_held-out",
-    "date": "2026-12-26",
-    "keyword": "vla",
-    "score": 8.2
   },
   {
     "model": "shuaigewei/physicalai26_act_desk_v4",
@@ -558,15 +585,6 @@
     "score": 0.1
   },
   {
-    "model": "nycu-physicalai26-g01/dp-drone-catch-s2",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/nycu-physicalai26-g01/dp-drone-catch-s2",
-    "date": "2026-12-23",
-    "keyword": "physical ai",
-    "score": 0.1
-  },
-  {
     "model": "anatolicvs/interndata-n1-small-navigation-policies",
     "downloads": 0,
     "likes": 0,
@@ -610,24 +628,6 @@
     "date": "2026-12-22",
     "keyword": "robotics",
     "score": 0.1
-  },
-  {
-    "model": "pollen-robotics/pose_landmarker_lite_noseg",
-    "downloads": 84,
-    "likes": 0,
-    "url": "https://huggingface.co/pollen-robotics/pose_landmarker_lite_noseg",
-    "date": "2026-12-22",
-    "keyword": "robotics",
-    "score": 25.3
-  },
-  {
-    "model": "pollen-robotics/gesture_recognizer_mediapipe",
-    "downloads": 60,
-    "likes": 0,
-    "url": "https://huggingface.co/pollen-robotics/gesture_recognizer_mediapipe",
-    "date": "2026-12-22",
-    "keyword": "robotics",
-    "score": 18.1
   },
   {
     "model": "Appendix41/AS2-World-Model",

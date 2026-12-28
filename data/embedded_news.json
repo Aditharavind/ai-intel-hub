@@ -1,5 +1,19 @@
 [
   {
+    "title": "Floptini: USB Floppy Controller on a Pico 2",
+    "source": "Hackaday",
+    "date": "2026-12-28",
+    "url": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/floptini.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The Floptini project by [Andrew Lynch] promises to be not just a way to connect typical 34-pin Shugart floppy disk drives via USB to PCs as a mass-storage device, but <a class=\"read-more\" href=\"https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/\">&#8230;read more</a>"
+  },
+  {
+    "title": "Hackaday Links: December 27, 2026",
+    "source": "Hackaday",
+    "date": "2026-12-28",
+    "url": "https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/",
+    "summary": "<div><img alt=\"Hackaday Links Column Banner\" class=\"attachment-large size-large wp-post-image\" height=\"430\" src=\"https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>If you&#8217;ve found yourself thinking that what they&#8217;re charging for storage these days is highway robbery, you may be more right than you realized: A group of well-organized thieves has <a class=\"read-more\" href=\"https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/\">&#8230;read more</a>"
+  },
+  {
     "title": "Watching the Geminids By Radio",
     "source": "Hackaday",
     "date": "2026-12-28",
@@ -7,11 +21,60 @@
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Radio waves reflect off of a lot of things. Sometimes that&#8217;s to our detriment, like trying to get good WiFi coverage in a big house or receive accurate GPS signals <a class=\"read-more\" href=\"https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/\">&#8230;read more</a>"
   },
   {
+    "title": "Ketibry transforms your smartphone into a mini laptop with a 64-key Bluetooth keyboard (Crowdfunding)",
+    "source": "CNX Software",
+    "date": "2026-12-28",
+    "url": "https://www.cnx-software.com/2026/12/28/ketibry-transforms-your-smartphone-into-a-mini-laptop-with-a-64-key-bluetooth-keyboard/",
+    "summary": "<div><img alt=\"Ketibry Bluetooth keyboard and foldable smartphone stand in black and white\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Ketibry-Bluetooth-keyboard-and-foldable-smartphone-stand-in-black-and-white-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Ketibry is a portable accessory for any smartphone that combines a detachable 64-key Bluetooth keyboard with a foldable magnetic aluminum alloy stand, turning an Android smartphone or iPhone into a small, laptop-like setup. The keyboard supports Bluetooth and 2.4 GHz wireless connectivity through a USB receiver, integrates a gyroscope for motion-based controls, and comes with a USB-C port for charging. It also works independently with tablets, computers, and smart TVs. Ketibry specifications: Keyboard – 64-key physical QWERTY keyboard with keyboard shortcuts Connectivity Bluetooth with a range of less than 10 meters 2.4 GHz wireless connectivity via USB receiver Sensor – Built-in gyroscope USB – 1x USB Type-C port Stand Foldable aluminum alloy construction Dual-axis metal hinges for height and viewing angle adjustments Magnetic rear support Adjustable height from 100 to 150mm 0° to 180° opening angle Support for portrait and landscape orientations Power &#8211; Built-in rechargeable battery with USB-C charging [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/28/ketibry-transforms-your-smartphone-into-a-mini-laptop-with-a-64-key-bluetooth-keyboard/\">Ketibry transforms your smartphone into a mini laptop with a 64-key Bluetooth keyboard (Crowdfunding)</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
     "title": "Congatec conga-PC300 – A Pico-ITX Wildcat Lake SBC for industrial automation, HMI, and edge computing",
     "source": "CNX Software",
     "date": "2026-12-28",
     "url": "https://www.cnx-software.com/2026/12/28/congatec-conga-pc300-a-pico-itx-wildcat-lake-sbc-for-industrial-automation-hmi-and-edge-computing/",
     "summary": "<div><img alt=\"conga-PC300 Wildcat Lake Pico ITX SBC with dual 2.5GbE ports and two M.2 sockets\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/conga-PC300-Wildcat-Lake-Pico-ITX-SBC-with-dual-2.5GbE-ports-and-two-M.2-sockets-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Congatec has introduced the conga-PC300, a Pico-ITX SBC based on Wildcat Lake processors from the five-core Intel Core 3 304 to the six-core Core 7 350, with up to 48GB of onboard LPDDR5X memory and up to 1TB of UFS 3.1 storage. The 100 x 72mm board also features dual 2.5 Gbps Ethernet, DisplayPort and USB-C video outputs, an LVDS or optional eDP interface, two USB 3.2 Type-A ports, and two M.2 sockets for NVMe storage and wireless connectivity. Additionally, it features two serial interfaces, GPIOs, and optional CAN interfaces for industrial automation, human-machine interfaces (HMIs), and edge computing applications. Congatec conga-PC300 specifications: Wildcat Lake SoC (one or the other) Intel Core 3 304 5-core CPU – 1x P-core @ 1.5/4.3 GHz (Turbo) + 4x LPE-cores @ 1.4/3.3 GHz (Turbo) GPU – 1-core Intel Xe3 Graphics @ 2.3 GHz (9 TOPS) NPU – 15 TOPS Intel Core 3 305 6-core [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/28/congatec-conga-pc300-a-pico-itx-wildcat-lake-sbc-for-industrial-automation-hmi-and-edge-computing/\">Congatec conga-PC300 – A Pico-ITX Wildcat Lake SBC for industrial automation, HMI, and edge computing</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "HBM4E moves into mass production early",
+    "source": "Electronics Weekly",
+    "date": "2026-12-28",
+    "url": "https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/",
+    "summary": "<p>SK hynix has started mass production of HBM4E earlier than expected. “By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/\">HBM4E moves into mass production early</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Trump says he won’t sign tech export bill but it will become law",
+    "source": "Electronics Weekly",
+    "date": "2026-12-28",
+    "url": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
+    "summary": "<p>President Trump has said he will not sign the tech export bill passed by Congress last week but it will still become the law. Legislation passed by Congress can become [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/\">Trump says he won’t sign tech export bill but it will become law</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "AI pushing network ICs towards chiplet architectures",
+    "source": "Electronics Weekly",
+    "date": "2026-12-28",
+    "url": "https://www.electronicsweekly.com/news/business/ai-demands-pushing-networking-ics-to-chiplet-architectures-2026-12/",
+    "summary": "<p>AI datacentres are driving demand for networking silicon that delivers higher bandwidth, lower latency, and greater power efficiency, says TrendForce. Switch ASICs have advanced from 51.2 Tbps to 102.4 Tbps [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/ai-demands-pushing-networking-ics-to-chiplet-architectures-2026-12/\">AI pushing network ICs towards chiplet architectures</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "SK Hynix  to set up $10bn tech investment fund",
+    "source": "Electronics Weekly",
+    "date": "2026-12-28",
+    "url": "https://www.electronicsweekly.com/news/business/sk-hynix-to-set-up-10bn-tech-investment-fund-2026-12/",
+    "summary": "<p>SK Hynix is putting up $10 billion to invest in AI and IC companies. The money will be paid, in $2.5 billion quarterly instalments, into a fund which will be [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/sk-hynix-to-set-up-10bn-tech-investment-fund-2026-12/\">SK Hynix  to set up $10bn tech investment fund</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Samsung to retake DRAM crown",
+    "source": "Electronics Weekly",
+    "date": "2026-12-28",
+    "url": "https://www.electronicsweekly.com/news/business/samsung-to-retake-dram-crown-2026-12/",
+    "summary": "<p>Samsung is expected to rank No. 1 in global DRAM revenue share in 2026 on an annual basis, at 38%, says Counterpoint Research. In 2025, SK hynix narrowly led Samsung [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/samsung-to-retake-dram-crown-2026-12/\">Samsung to retake DRAM crown</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Ed The Caribbean Grifter",
+    "source": "Electronics Weekly",
+    "date": "2026-12-28",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-goes-grifting-in-the-caribbean-2026-12/",
+    "summary": "<p>I am still in the Caribbean after spending Christmas at the Sandy Lane hotel in Barbados courtesy of one of HMG‘s AI software contractors &#8211; these guys have loads of [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-goes-grifting-in-the-caribbean-2026-12/\">Ed The Caribbean Grifter</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
     "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
@@ -40,20 +103,6 @@
     "date": "2026-12-27",
     "url": "https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/",
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Of all the many kinds of tape in a hacker&#8217;s tool bag, duck tape remains the most versatile. We all have a repair or two bodged together with duck tape <a class=\"read-more\" href=\"https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Emulating the Fairchild F8 processor with an AVR",
-    "source": "Hackaday",
-    "date": "2026-12-27",
-    "url": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"247\" src=\"https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme] was dismayed to discover that the memory backup battery had done what those batteries tend to do, <a class=\"read-more\" href=\"https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Portable 64 is Getting Real Hardware",
-    "source": "Hackaday",
-    "date": "2026-12-27",
-    "url": "https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/",
-    "summary": "<div><img alt=\"person carrying a portable c64\" class=\"attachment-large size-large wp-post-image\" height=\"625\" src=\"https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg?w=625\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"625\" /></div>About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since it needed <a class=\"read-more\" href=\"https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/\">&#8230;read more</a>"
   },
   {
     "title": "XIAO CH32X035 – A tiny, one-dollar USB-C RISC-V development board",
@@ -175,6 +224,34 @@
     "summary": "<p>Synaptics Inc. has introduced the SYN4780, a dual-frequency global navigation satellite system (GNSS) IC designed for wearables and other battery-powered devices. Manufactured using a 5-nm process, the device combines L1 and L5 positioning capabilities in a 2.0 × 2.2-mm package. It consumes as little as 2.5 mW during continuous L1 location tracking in very-low-power mode. [...]</p>\n<p>The post <a href=\"https://www.embedded.com/synaptics-launches-ultra-low-power-dual-frequency-gnss-ic/\">Synaptics Launches Ultra-Low-Power Dual-Frequency GNSS IC</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   },
   {
+    "title": "Fable: Lincolnshire Logic",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
+    "summary": "<p>179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/\">Fable: Lincolnshire Logic</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Merry Christmas! But the Web never sleeps…",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
+    "summary": "<p>A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. </p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/\">Merry Christmas! But the Web never sleeps&#8230;</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Renesas and Atom hook up for humanoid robot ICs",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
+    "summary": "<p>Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/\">Renesas and Atom hook up for humanoid robot ICs</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "USA confronting electricity shortages",
+    "source": "Electronics Weekly",
+    "date": "2026-12-24",
+    "url": "https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/",
+    "summary": "<p>PJM Interconnection, which is America’s largest electric grid co-ordinator, and which has been managing the electricity flow across 13 US states and 67 million users for almost 100 years, has [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/usa-confronting-electricity-shortages-2026-12/\">USA confronting electricity shortages</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
     "title": "NORAD Santa Tracker",
     "source": "Adafruit",
     "date": "2026-12-24",
@@ -236,13 +313,6 @@
     "date": "2026-12-23",
     "url": "https://www.eejournal.com/industry_news/%c2%b5pls-jointly-developed-by-infineon-and-nichia-is-used-in-koitos-adb-headlamps-for-lexus-es/",
     "summary": "Tokushima, Japan and Munich, Germany – 22 December 2026 – Nichia Corporation and Infineon Technologies AG (FSE: IFX / OTCQX: IFNNY) announce that their jointly developed micro-LED pixel light source (hereinafter “µPLS”) has been adopted as the light source for high-definition adaptive driving beam (ADB) headlamps developed by Koito Manufacturing Co., Ltd. These headlamps are [&#8230;]"
-  },
-  {
-    "title": "System76 Meerkat Core Linux mini PC gets Intel Core 3 304 Wildcat Lake processor, dual 2.5GbE, and WiFi 7",
-    "source": "CNX Software",
-    "date": "2026-12-22",
-    "url": "https://www.cnx-software.com/2026/12/22/system76-meerkat-core-linux-mini-pc-gets-intel-core-3-304-wildcat-lake-processor-dual-2-5gbe-and-wifi-7/",
-    "summary": "<div><img alt=\"System76 Meerkat Core Linux mini PC powered by the Intel Core 3 304 Wildcat Lake processor\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/System76-Meerkat-Core-Linux-mini-PC-powered-by-the-Intel-Core-3-304-Wildcat-Lake-processor-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>System76 has updated its Meerkat line with the MeerkatCore (meer11-c), a Linux mini PC with an Intel Core 3 304 “Wildcat Lake” penta-core processor. Compared to the previous-generation Meerkat, which required an optional expansion module for a second 2.5GbE port, the new model includes dual 2.5GbE ports as standard. The mini PC supports up to 48GB of DDR5 memory and 8TB of PCIe Gen4 NVMe storage, and features WiFi 7, Bluetooth 6, two HDMI 2.1 outputs, and a Thunderbolt 4 port. It ships with a choice of Pop!_OS 26.04 LTS with the COSMIC desktop environment, Ubuntu 24.04 LTS, or Ubuntu 26.04 LTS. System76 Meerkat Core (meer11-c) specifications: SoC – Intel Core 3 304 “Wildcat Lake” Penta-core CPU – 1x P-core @ 1.5/4.3 GHz (Turbo) + 4x LPE-cores @ 1.4/3.3 GHz (Turbo) Cache – 6MB Intel Smart Cache GPU – Intel Xe3 Graphics with one Xe-core @ up to 2.3 GHz [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/22/system76-meerkat-core-linux-mini-pc-gets-intel-core-3-304-wildcat-lake-processor-dual-2-5gbe-and-wifi-7/\">System76 Meerkat Core Linux mini PC gets Intel Core 3 304 Wildcat Lake processor, dual 2.5GbE, and WiFi 7</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "Case Study: LoRa-Based Search and Rescue System",
