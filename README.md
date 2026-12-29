@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2026-12-29 10:07 UTC
+Last Updated: 2026-12-29 18:20 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,16 +49,16 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2026-12-29 | A USB WiFi Driver for Android Userspace | Hackaday | [link](https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/) |
+| 2026-12-29 | A Muon was Detected to Ring This Bell | Hackaday | [link](https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/) |
 | 2026-12-29 | Windows on ARM? Try ’98 on Apple Silicon | Hackaday | [link](https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/) |
 | 2026-12-29 | DIY Drone Blaster from Microwave Oven Parts | Hackaday | [link](https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/) |
 | 2026-12-29 | Measuring 20-Nanometer Displacements with an Opto-Interrupter | Hackaday | [link](https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/) |
 | 2026-12-29 | 40c3: Liberating Distance Measurement on the ESP32-C3 | Hackaday | [link](https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/) |
+| 2026-12-29 | Hiwonder WonderDuck – A Rockchip RK3566-powered duck-like bipedal robot designed for reinforcement learning | CNX Software | [link](https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning/) |
 | 2026-12-29 | $99 16-channel USB 3.0 open-source hardware logic analyzer can work with AI agents (through an MCP server) | CNX Software | [link](https://www.cnx-software.com/2026/12/29/99-16-channel-usb-3-0-open-source-hardware-logic-analyzer-can-work-with-ai-agents-through-an-mcp-server/) |
 | 2026-12-29 | Wireless-Tag WT32S31-86S – An 86-type Smart Home control panel with ESP32-S31, 3.95-inch touchscreen, PoE, and RS485 | CNX Software | [link](https://www.cnx-software.com/2026/12/29/wireless-tag-wt32s31-86s-an-86-type-smart-home-control-panel-with-esp32-s31-3-95-inch-touchscreen-poe-and-rs485/) |
 | 2026-12-29 | Rockchip RK3588 gets additional open-source Windows 11 GPU & VPU drivers | CNX Software | [link](https://www.cnx-software.com/2026/12/29/rockchip-rk3588-gets-more-open-source-windows-11-gpu-vpu-drivers/) |
-| 2026-12-28 | Firing a Marx Generator with a Laser-Triggered Spark Gap | Hackaday | [link](https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/) |
-| 2026-12-28 | Open-Source Laser Powder Bed Fusion Machine | Hackaday | [link](https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/) |
-| 2026-12-28 | Building a Shape-Shifting VTOL Quadcopter | Hackaday | [link](https://hackaday.com/2026/12/28/building-a-shape-shifting-vtol-quadcopter/) |
 
 ## New Research Papers
 | Published | Title | PDF |
@@ -77,34 +77,35 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Hugging Face Models
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
-| 2026-12-29 | DAVIAN-Robotics/PointmapVLA-Longer-Pretrained | 0 | 11 | [link](https://huggingface.co/DAVIAN-Robotics/PointmapVLA-Longer-Pretrained) |
-| 2026-12-29 | DAVIAN-Robotics/PointmapVLA-Longer-RoboCasa | 0 | 10 | [link](https://huggingface.co/DAVIAN-Robotics/PointmapVLA-Longer-RoboCasa) |
-| 2026-12-29 | DAVIAN-Robotics/PointmapVLA-Longer-LIBERO | 0 | 18 | [link](https://huggingface.co/DAVIAN-Robotics/PointmapVLA-Longer-LIBERO) |
-| 2026-12-29 | DAVIAN-Robotics/PointmapVLA-Pretrained | 18 | 14 | [link](https://huggingface.co/DAVIAN-Robotics/PointmapVLA-Pretrained) |
-| 2026-12-29 | DAVIAN-Robotics/PointmapVLA-RoboCasa | 17 | 12 | [link](https://huggingface.co/DAVIAN-Robotics/PointmapVLA-RoboCasa) |
-| 2026-12-29 | DAVIAN-Robotics/PointmapVLA-LIBERO | 54 | 13 | [link](https://huggingface.co/DAVIAN-Robotics/PointmapVLA-LIBERO) |
-| 2026-12-29 | qj-robots/PoliWAM-preview-v0 | 94 | 0 | [link](https://huggingface.co/qj-robots/PoliWAM-preview-v0) |
+| 2026-12-29 | dardan-robotics/gasvid-local-change-v40 | 0 | 0 | [link](https://huggingface.co/dardan-robotics/gasvid-local-change-v40) |
+| 2026-12-29 | DAVIAN-Robotics/PointmapVLA-Pretrained | 22 | 14 | [link](https://huggingface.co/DAVIAN-Robotics/PointmapVLA-Pretrained) |
+| 2026-12-29 | DAVIAN-Robotics/PointmapVLA-RoboCasa | 21 | 12 | [link](https://huggingface.co/DAVIAN-Robotics/PointmapVLA-RoboCasa) |
+| 2026-12-29 | DAVIAN-Robotics/PointmapVLA-LIBERO | 57 | 13 | [link](https://huggingface.co/DAVIAN-Robotics/PointmapVLA-LIBERO) |
+| 2026-12-29 | DAVIAN-Robotics/PointmapVLA-Longer-Pretrained | 27 | 11 | [link](https://huggingface.co/DAVIAN-Robotics/PointmapVLA-Longer-Pretrained) |
+| 2026-12-29 | DAVIAN-Robotics/PointmapVLA-Longer-LIBERO | 27 | 18 | [link](https://huggingface.co/DAVIAN-Robotics/PointmapVLA-Longer-LIBERO) |
+| 2026-12-29 | DAVIAN-Robotics/PointmapVLA-Longer-RoboCasa | 7 | 10 | [link](https://huggingface.co/DAVIAN-Robotics/PointmapVLA-Longer-RoboCasa) |
 | 2026-12-29 | kakusanjain/robot-manipulation-bench | 0 | 0 | [link](https://huggingface.co/kakusanjain/robot-manipulation-bench) |
+| 2026-12-29 | qj-robots/PoliWAM-preview-v0 | 96 | 0 | [link](https://huggingface.co/qj-robots/PoliWAM-preview-v0) |
 | 2026-12-29 | anatolicvs/film-to-robot | 0 | 0 | [link](https://huggingface.co/anatolicvs/film-to-robot) |
-| 2026-12-29 | ShaoqiDong/vlal-v7-pick-basket-mixed-trim-step-005000 | 0 | 0 | [link](https://huggingface.co/ShaoqiDong/vlal-v7-pick-basket-mixed-trim-step-005000) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
-| babysor/UniversalThroat | 36843 | Rust | 14737.3 | [link](https://github.com/babysor/UniversalThroat) |
-| harvard-edge/cs249r_book | 30817 | Python | 12326.9 | [link](https://github.com/harvard-edge/cs249r_book) |
-| dimensionalOS/dimos | 4906 | Python | 1962.5 | [link](https://github.com/dimensionalOS/dimos) |
+| babysor/UniversalThroat | 36841 | Rust | 14736.5 | [link](https://github.com/babysor/UniversalThroat) |
+| harvard-edge/cs249r_book | 30830 | Python | 12332.1 | [link](https://github.com/harvard-edge/cs249r_book) |
+| rerun-io/rerun | 12066 | Rust | 4826.5 | [link](https://github.com/rerun-io/rerun) |
+| dimensionalOS/dimos | 4908 | Python | 1963.3 | [link](https://github.com/dimensionalOS/dimos) |
 | copper-project/copper-rs | 1583 | Rust | 633.3 | [link](https://github.com/copper-project/copper-rs) |
-| mosaico-labs/mosaico | 1256 | Python | 502.5 | [link](https://github.com/mosaico-labs/mosaico) |
-| commaai/openpilot | 66920 | Python | 26768.1 | [link](https://github.com/commaai/openpilot) |
-| earthtojake/text-to-cad | 29530 | Python | 11812.1 | [link](https://github.com/earthtojake/text-to-cad) |
-| google-deepmind/mujoco | 19387 | C++ | 7754.9 | [link](https://github.com/google-deepmind/mujoco) |
-| questdb/questdb | 17626 | Java | 7050.5 | [link](https://github.com/questdb/questdb) |
-| ArduPilot/ardupilot | 16696 | C++ | 6678.5 | [link](https://github.com/ArduPilot/ardupilot) |
+| mosaico-labs/mosaico | 1258 | Python | 503.3 | [link](https://github.com/mosaico-labs/mosaico) |
+| commaai/openpilot | 66940 | Python | 26776.1 | [link](https://github.com/commaai/openpilot) |
+| earthtojake/text-to-cad | 29560 | Python | 11824.1 | [link](https://github.com/earthtojake/text-to-cad) |
+| huggingface/datasets | 22297 | Python | 8918.9 | [link](https://github.com/huggingface/datasets) |
+| google-deepmind/mujoco | 19412 | C++ | 7764.9 | [link](https://github.com/google-deepmind/mujoco) |
 
 ## Startup Funding
 | Date | Company | Round | Amount | Source |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3hqdFhGZjVMQWZkN09uOVJYd2hibVI5YzdnelhsTUxiVzRaV1BVY2UyV0tRSDNRV2JVTHRqeW5HT25WYS1LZUozalU2bml1RDNXLV96Sl9CbDFpMGZmV19kWXlweVJ2M0R1OTY1QnNnZnFabXFyTGk1QlZ4UjRtODlmU1ZiYUJSSEY1eW9falN2cEFUMmJGM0FJdkxaRmw4Yy1UWGJ3?oc=5) |
 | 2026-12-23 | Figure AI |  |  | [link](https://news.google.com/rss/articles/CBMijgFBVV95cUxONnl1TnBNUHlNQXVLall4a2tLVFpZMzlsSHBnSV84M1hjWFRNeDNuaXpFdHRuQW5FQ1ZXdnlvUUpYSTN2ZzBlSlJodng0enc1THpvaFFtWld4enpyMml5ZXBwYnBXMVFCa3o3dXlScG03dE1YU1JyTWhzWVRDSDV5aGVtRXBtdlMyeGNMTGpn?oc=5) |
 | 2026-12-23 | Skild AI |  |  | [link](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMW80c1pWYmFZYURNWXZDRFhHdTFFVEpkMm5mZzg4NHdFQkZiNmFLb2FYQnh2enY4RERLMUZwMXRBVGc4a2lza0xkVTIzaHhWSTk0aHI2T2psVzNOWElkM3BNR3QzVHI3bERFVGdaZGwzRGNPd2d1MGdFRUVjRk1QMS16bndkWFBfbV9MdEhDUkVDSjFua2k0ZjI5UEcyQ0hJYjVlVmZsb2pnZ0d1LWYta2ZYbURVcU8wTE1vVndZSVhGMXc3NXA4Z2pSTlM3OW1DaEt5WXI1dElwZ9IB3wFBVV95cUxNQ21xeEktS0xFc0VNR0I0TF9rSHlIbzVTR1Z1bVdWbi0xM3Jaby1yX2hwamlhOE4tTnFLa1oxOUdQU3IyZDIyaVdXYWpOQzdHbmJqTDRYcnJ3RUVoeVVISnpDSm0xR2dWUDQzb2V3RkFSNDlXV3Z4NnBCa25UVktvRm1qODBSdEtMaVVrSEZVaW94bDJnaGFuQWdZV3pfdXA5dXNCZEtYMml3QnJsaTZHRTBCbEI5SzZOX0NGWEhQRnM5UlctZFNmMnRBR0xYMEcwUks1MUpfZGJXRDN3SV93?oc=5) |
 | 2026-12-21 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHFBS1FTVUFMOV8wZnhLWmh0akVMbjFiNTJhbUgyMG03ZDRoaUpVRW8tWFVVR3hSc3BudnM3SkxGbmExOGRIMnRWUVltMVN0ZkIxdmFsTEVkX25BLUt2R1BvWGdac1pZc3U5bUhuQjRlRWxuMTl5V0JFdlRzOUppNGc1ekFFMGJRZ3VuV1lZb3JwNGpUalFhWWpwZ1BkclR5a09XTEsxWmxoRjQ?oc=5) |
@@ -114,25 +115,25 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-12-17 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMiggFBVV95cUxOclpacEFiWHpyOGhrUVZ6VWN4NXNRZnM2bGNPWUtjWXBJNWZhM0sxSnlpd0tFMkxIeklGSmFUSnlxR2tNNGROakhOMVktWmtEUEtjamVYX0FmVEpOQmJLVUVLeVdXY3hvZTJFa1RUWGpYREpGcFV4TXFxUWNEMlI0Qmxn?oc=5) |
 | 2026-12-16 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU9CNnJqMXhya3haM1FqMnNhRGNBUERnWmFGbXc3Nm4yaXVpRWZ4cEwyeUI1WEFjVjdwT3pYaElBckViSUpUTTdZRWszUmM2U1VaVFhnN0dfLTFnVXljX0haODBGMkZQLWUwalRTcDN4ZEs1RC11QUtmMTBudDJWRkc3V1lzTERBNnNRSTZuWjNNM243YmwtOFR1OWc5RnNCUzlEOXVESmE0emt4cWthUk8tWEtENmhqSHBjOW5RblYtRHFJcTJr?oc=5) |
 | 2026-12-16 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMizAFBVV95cUxNaG04OWViZE8wcW9OVEZJUHg4cFJJQ3hwQ2E4RXFYb3EwSnQ4WUo0MEtPWHpyZzdXcnIwLVVVMDR4NERiWmNuczV5YmtqN2FDTF9iVU4wTXhEVUk4Y3p5ZDFDT05kTjU2LWpZU3RpSmJNdXRuN3N4OTljR0Z0RHM0WkNDeFlrS0ZvaDlucFJON3RHcDFKOHhwMjJlcUVBRWtobzI0ZVNRZmQ1alE1Q2FIUnhDT3FLOHhFUm1wMjlZQ2JQMURiVk9vek9sR3I?oc=5) |
-| 2026-12-16 | Physical Intelligence |  |  | [link](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGFWdGJHOFA0eGtSY0k2cFRpcVlxNWU0SF9LaXEzV196S1pyMW9JUGo0UDFseWczSmZod3B5MTBEM3NNRmY5MExYcWliWUIzZDFOa3hjUFAzajA4YXJBTkZCNzRubWI5bzVmMXlIRE5VMHlxaXU0bk9LT2p5bUV1d1duSDhnbFJxZ2pEekhPTW9XYVVXZXY0ekhWYldYUHc?oc=5) |
 
 ## New Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
+| 2026-12-29 | Where the Robotics Boom Goes in 2027, According to 9 VCs - Business Insider | physical ai startup | [link](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSm16eE9ieE5ISV9PLXZXQjFxQ3hDaV8zWW5HYUFxcFIwV0VaeE9walh0Zm02QUxzTUVxcnplT0l1dlZOOGJhWnpJUFBSX29fREpKVzFuLUNPZ3JaLVQxSHFLSURsekZVaGJzbVQyN0V0SWk2M1dzWXhRQl9xU2dvMU1GWVNWcnRuUDZVOVNTUFlRNWRXMWlVakp1Zy1idVU?oc=5) |
 | 2026-12-29 | Physical AI Safety Startup AidALL Raises USD 760,000 from MYSC for 'Visual Reflex' Robot Tech - Wowtale | physical ai startup | [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYlJVZW5NQXgwWTZxeEZMM3FHSFpxN0FXR013NGZWQmpOU1FLbnFaVlJvWkJIWEdZbkVFcHpRa2VQM2pEa3ZLSXRWNFZidUNUMlA0?oc=5) |
+| 2026-12-29 | Ant Group Spin-Off Robbyant Raises $896.2M in Funding to Develop AI Models for Robots - AI Insider | physical ai startup | [link](https://news.google.com/rss/articles/CBMivwFBVV95cUxQMTY4TGxtekdPQlo0cTFCeGN6cUw5bWZQZFVBSC1KRU9ob1QydVlWN2lMLVh0SmxYMHpRTk42T3VISk9UUEZaakMtSTdIaWNCRjhmMnpsWFFwdjBnc0Q2RWNCdlBWbnc5cEdNUWh4SDlsbTFJdjZ3ODRIZlRyVUFPdTVhOF85dVlLUTctZW42UTREdTVRNWUwR1R0WE9xZmdwQkZWY1VxYm1vYkJ1dWlzNDl5RDZVZG53WEUzMHI2TQ?oc=5) |
 | 2026-12-29 | CES 2027 Robot Innovation Award Entries Jump 74% as Physical AI Race Heats Up - Seoul Economic Daily | physical ai startup | [link](https://news.google.com/rss/articles/CBMinwFBVV95cUxOaXB3WFd4SGt5VmdxeDVjZkFyTE01ZWNUYmgxUEJDbWRLMW9lWWZqdmw0cGJWcExxT3VrQlV0Zk1KQl9qX29obTctUzZ4MXpQaWtQa2JGeEQyUlJJRl9HVTR5VTFLTWhWcVdTdm5zREREbmdoRVVLT3FQd0hMQTRJbFVoc2Z5X3d6bG9NX3VSLTBfMXl4MDZVWW81d0dNRms?oc=5) |
+| 2026-12-29 | Ant’s Embodied AI Startup Robbyant Raises USD899 Million for Native Foundation Models - Yicai Global | embodied ai startup | [link](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNWR3ektCMFljaGhQMC1NZXZkSU11OWNsU0dGdDRRT0t0ZHZMSEFRRTFZMFdPb2RPdzFPaURZSXBray1QVFJtNzhtSDBIWmxmaGJwVjUzV19MQkFXV1BqUy1keU5LZ19jMW54cTY0TzkwUE9sbDN0d0xjVmVRaVJ0WEUwSS14dDZiOENEcmZ1cFVmUVhyNVo5cA?oc=5) |
 | 2026-12-29 | Robbyant Raises RMB 6B Series A to Advance Embodied AI Models - Unite.AI | embodied ai startup | [link](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2I2MFZfcDZKaHJ0OHdnTk15VFAtVWhmdDR2aDk0UUZZV0t5YjdZVU1qMy1GSHRaX0E3eFFqSWZMOE9CanE3Mm5wUHl5OGRWNklaUnlBaktzdUhuOHZJLUdTaHpFZnZjR0hHbzZXbTZ0R3I2ZUdUOWlTMnEtMzdFWXpTQkZfc09NVnJB?oc=5) |
 | 2026-12-29 | Chinese robot AI startup Robbyant raises $840m series A - Tech in Asia | embodied ai startup | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxNX2lQa3UwT1BKOFcwNEJSSEFwSTF4azlSdFk1dlpYclpwQi1mYUtPbFdWZzd3bnNJbUEyTUlPNjVPX2kwNEVMV3pWMjJKQjN6TGt2UURWQXJrSnphUGs3QVR5elVncGwtR3lIX0s1a3RvY3poS083eUNRaTdkZHdpdEE0dE9sMHAyS3Q2Rg?oc=5) |
+| 2026-12-29 | Ant Group-Backed Robbyant Raises $840 Million in Series A Funding to Advance Embodied AI Technology - Indian Startup Times | embodied ai startup | [link](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUXI3QkY1ZXpBUjhWU3kyZ19Ga2NiTWNObnIzS2QyWGo3ZU52WnQ4T05NajhIbGtyYTE0NmZ0N0puaGlIbmowYWVHYnZsNG0zSUtrNkU4ZnhWSVdfWkRnSWhmdlRIRWVfX1JKdzhValVjZmZTbjZMQkZNdnVWYUZIcGxzQkNtZTBOQTFzbVZXSTE1S0xpN3p6dFByN1RFdmRhblZvYkFUY1M3SW1Ka1dHeDFuM1hpYXYxaW1fYl9BQjAzUU55TEpSZ2R5QjBsTlowQXVOOVln?oc=5) |
 | 2026-12-27 | Kawasaki CEO calls humanoid robots almost meaningless for mass production - Startup Fortune | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiowFBVV95cUxOd1JzaWx4aFRNekRfb050Z05QTFBtWkdMN01abVg4eDdDMkpyckQ2ZXNrNnpUeThNdGthWVJ4d1FjbFVRYzUtWnJ6NUNWcDRnaTFrMWpvTm1WOG5VQjM1NUJaYTZraGd2dVhRVXpPUnJyMTRtM2VpenFDZzQxVU9Fa3FmUm9xaU53dkU1OHlhQnFZdlplVUJScXlFNnllQ1BnWFhv?oc=5) |
 | 2026-12-25 | Sakana AI Selected for NEDO’s Physical AI Model Development Project - Unite.AI | physical ai startup | [link](https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXZjS3hkSlgwanFvdkFrWVpQaUdyVGJIaGI1ZlY0Uy1NWjZKY0FXRXF5UGgtSFBpcFI5ZU91S3NyRHBwblkxcGY0NFBBQXhTRUx2YXZTTnRyYnNvRE1NMHVpb3hDOHV2dlVWcmNja2NhWWhMdmo3RFBYWjJPLVdUMmxhWDdCS001d1F6ZmZFTWFoQQ?oc=5) |
-| 2026-12-25 | Japan puts ¥857.7 billion behind Noetra's AI model for robots and factories - Startup Fortune | physical ai startup | [link](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXNQMUpLdk5MMk5saTJSam1WWjNWQWYxeDN5QjZmZWVRZFJ5Z2wwMkdMQkhKRDduQk02VTZqMHFLQVU5RWVheHBBajZDUS1FMlZBeDZUaF9mM2tBYURNTXpCY09WLTBUeVNSMmJEVDAyVEZSLUlZbXNFcGJZM2Z6N1E2N2ZjQ0lLMjZFY3U4RzlYMVFQYjZxRUp5bXB5UGZxZGc?oc=5) |
-| 2026-12-25 | Physical AI Fellowship 2027 Offers Robotics Startups Up To $200,000 In AWS Credits - Tech Build Africa | physical ai startup | [link](https://news.google.com/rss/articles/CBMieEFVX3lxTE94azhrNWdQVm9PSndrY3liV3VIZlVZaTkzRWlDVnY2Rnk0U3liWDRWTDB4SXphbHNlcnM2NUs0MGM5TGlMaEFBVmp2d3Q5MnlrUXBGNnBxMG5fODlIZjUybVI3MUdzZzVXRkJIdXVscEtTM3hlaW5obg?oc=5) |
-| 2026-12-25 | Japan backs Sakana AI with up to $136M for physical AI research - Dealroom | physical ai startup | [link](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeDJQSWZUSmJKWkw4NDhVY0NrRC1nM2dUTjNKSzlGRkE5ZnpLb1dSam14NnBPZ2R2RkQ1SHlGM2FnUDYwbExrUmFFV3EyZHdBMVhDN2psN2xsRHF6ekltVjVmeGFjbHBmZkN2N1JibEJnY0ZBMGp4ZVdHM3k0YVc0V0o0UEhMTjduNXMxSVk1UjRXMnQ4ZVprRjFBVGs?oc=5) |
-| 2026-12-25 | Moke Robotics Funding: Angel-Plus Round of Hundreds of Millions of Yuan for Embodied AI - AI Funding Tracker | embodied ai startup | [link](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlbGlUZjZabHJaUF9jakhhbXMxUW1SdGFxWFZUQ0xQMWpJRXF6MjlQN0kzSms1aFNQYkNZRko2RmhTWmlJN24xY2RsQ3VScFRhQ0xPdEZVc3NqN3JaYUFWaw?oc=5) |
 
 ## Jobs
 | Posted | Title | Company | Location | URL |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | Senior Manager, Enterprise Accounts | Figure AI | San Jose, CA | [link](https://job-boards.greenhouse.io/figureai/jobs/4734031006) |
 | 2026-12-28 | Fleet Planning and Operations Manager | Figure AI | San Jose, CA | [link](https://job-boards.greenhouse.io/figureai/jobs/4738922006) |
 | 2026-12-22 | Warehouse Manager | Figure AI | San Jose, CA | [link](https://job-boards.greenhouse.io/figureai/jobs/4729228006) |
 | 2026-12-21 | Driver, Commercial Operations | Figure AI | San Jose, CA | [link](https://job-boards.greenhouse.io/figureai/jobs/4730030006) |
@@ -142,7 +143,6 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 | 2026-12-21 | Cost Engineer | Agility Robotics | Hybrid- Fremont, CA | [link](https://www.agilityrobotics.com/about/job-post?gh_jid=6268875004) |
 | 2026-12-21 | Director, Functional Safety Engineering | Agility Robotics | Hybrid- Fremont, CA | [link](https://www.agilityrobotics.com/about/job-post?gh_jid=6274146004) |
 | 2026-12-21 | Director of Engineering, Fleet Applications | Agility Robotics | Hybrid- Any Office (Fremont, CA, Salem, OR, or Pittsburgh, PA) | [link](https://www.agilityrobotics.com/about/job-post?gh_jid=6212071004) |
-| 2026-12-21 | Director, Operations Program Management | Agility Robotics | Hybrid- Salem, OR | [link](https://www.agilityrobotics.com/about/job-post?gh_jid=6111228004) |
 
 ## Automation
 

@@ -1,5 +1,19 @@
 [
   {
+    "title": "A USB WiFi Driver for Android Userspace",
+    "source": "Hackaday",
+    "date": "2026-12-29",
+    "url": "https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/android-usb-net-featured.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>An Android phone has a cellular modem of whatever kind for its connectivity, as well as a WiFi interface built in. If you don&#8217;t have a SIM then the Wi-Fi <a class=\"read-more\" href=\"https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/\">&#8230;read more</a>"
+  },
+  {
+    "title": "A Muon was Detected to Ring This Bell",
+    "source": "Hackaday",
+    "date": "2026-12-29",
+    "url": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
+    "summary": "<div><img alt=\"Muon bell ornament hanging in a Christmas tree\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/muon_bell.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Partaking in the awe of the enormity of the universe, this year [Sean Hodgins] wanted to decorate the Christmas tree with as close to real stars as possible. Detecting particles <a class=\"read-more\" href=\"https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/\">&#8230;read more</a>"
+  },
+  {
     "title": "Windows on ARM? Try ’98 on Apple Silicon",
     "source": "Hackaday",
     "date": "2026-12-29",
@@ -28,6 +42,13 @@
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/40c3-2680-eng-deu-fra-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3-hd-mp4-shot0004.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The 40th Chaos Communication Congress (40c3) is on, and interesting talks are starting to roll in. On day one, [Daniel von Kirschten] and [maxdos] dropped their work on the closed-source <a class=\"read-more\" href=\"https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/\">&#8230;read more</a>"
   },
   {
+    "title": "Hiwonder WonderDuck – A Rockchip RK3566-powered duck-like bipedal robot designed for reinforcement learning",
+    "source": "CNX Software",
+    "date": "2026-12-29",
+    "url": "https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning/",
+    "summary": "<div><img alt=\"Hiwonder WonderDuck bipedal robot in white, yellow, black, and blue\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Hiwonder-WonderDuck-bipedal-robot-in-white-yellow-black-and-blue-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Hiwonder WonderDuck is a 15-DOF bipedal robot duck based on a Rockchip RK3566 quad-core Cortex-A55 processor and an AT32 microcontroller, designed for reinforcement learning (RL), computer vision, and robotics education. The robot comes with 1GB of LPDDR4 memory, a 32GB microSD card, an 8MP Sony IMX219 camera, two 6-axis IMUs, a ToF distance sensor, a microphone, and a speaker. It also features an articulated beak for picking up small objects and supports self-balancing, fall recovery, object tracking, obstacle avoidance, and even playing football. Hiwonder WonderDuck specifications: SoC – Rockchip RK3566 CPU – Quad-core Cortex-A55 processor @ up to 1.8/2.0 GHz GPU – Arm Mali-G52 GPU NPU – 0.8 TOPS AI accelerator VPU 4Kp60 H.265/H.264/VP9 video decoder 1080p60 H.264/H.265 video encoder Co-processor – AT32 Cortex-M4F microcontroller for real-time servo control and IMU data fusion System Memory – 1GB LPDDR4 Storage – 32GB microSD card Camera 8MP 1/4-inch Sony IMX219 CMOS image sensor [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning/\">Hiwonder WonderDuck – A Rockchip RK3566-powered duck-like bipedal robot designed for reinforcement learning</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
     "title": "$99 16-channel USB 3.0 open-source hardware logic analyzer can work with AI agents (through an MCP server)",
     "source": "CNX Software",
     "date": "2026-12-29",
@@ -49,25 +70,144 @@
     "summary": "<div><img alt=\"Radxa ROCK 5T Windows 11 Minecraft\" class=\"attachment-medium size-medium wp-post-image\" height=\"405\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Radxa-ROCK-5T-Windows-11-Minecraft-720x405.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Last month, we wrote about Windows 10/11 Arm on Rockchip RK3576 boards using open-source drivers. However, I can now see that both the GPU and VPU drivers from Jiaxing Hu (Ga Hing Woo) have been updated to support Rockchip RK3588 and RK3566, and you&#8217;ll find his work in the woa-rockchip (video decode and other drivers) and wddm-mali (Mali GPUs) repositories on GitHub. However, today&#8217;s post is not about Jiaxing Hu&#8217;s work, but another project by &#8220;Meari&#8221;, which does something similar, but with a focus on GPU and media drivers. The solution was tested on a Radxa ROCK 5T SBC with 12GB of RAM running Windows 11 IoT Enterprise LTSC 2024 (24H2, build 26100) and supports D3D9-D3D12, Vulkan 1.4, OpenGL 4.6, and OpenCL 3.0. Highlights of the &#8220;RK3588GPU-Win&#8221; project: Custom WDDM kernel driver + Mesa 26.0.8 (panfrost / PanVK) user-mode stack + D3D12 front-end on PanVK API support D3D9, D3D10, D3D11 [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/29/rockchip-rk3588-gets-more-open-source-windows-11-gpu-vpu-drivers/\">Rockchip RK3588 gets additional open-source Windows 11 GPU &#038; VPU drivers</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
+    "title": "Microamp-Hour Positioning: A New Metric for IoT Location",
+    "source": "Embedded.com",
+    "date": "2026-12-29",
+    "url": "https://www.embedded.com/microamp-hour-positioning-a-new-metric-for-iot-location/",
+    "summary": "<p>Centimeter-level accuracy receives much of the attention in positioning. Real-time kinematic (RTK) GNSS achieves it by tracking the carrier phase of satellite signals and correcting the result with data from a nearby reference station. Surveying, precision agriculture, and autonomous vehicles depend on it. For the billions of battery-powered IoT devices now being deployed, a different [...]</p>\n<p>The post <a href=\"https://www.embedded.com/microamp-hour-positioning-a-new-metric-for-iot-location/\">Microamp-Hour Positioning: A New Metric for IoT Location</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
+  },
+  {
+    "title": "Kitchen Costs",
+    "source": "Electronics Weekly",
+    "date": "2026-12-29",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/kitchen-costs-2026-12/",
+    "summary": "<p>Over the next 12 months, rising energy prices are seen as the most important external economic factor affecting commercial kitchens. 67% of hotels and restaurants cite them. Inflation and the [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/consumer/kitchen-costs-2026-12/\">Kitchen Costs</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Pentagon takes CXMT off military list",
+    "source": "Electronics Weekly",
+    "date": "2026-12-29",
+    "url": "https://www.electronicsweekly.com/news/business/pentagon-takes-cxmt-off-military-list-2026-12/",
+    "summary": "<p>Yesterday the Pentagon took CXMT, the Chinese DRAM supplier, off its 1260H list of designated military suppliers. The main consequence is that US federal agencies and defence contractors can now [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/pentagon-takes-cxmt-off-military-list-2026-12/\">Pentagon takes CXMT off military list</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Samsung mass producing ISOCELL HPU",
+    "source": "Electronics Weekly",
+    "date": "2026-12-29",
+    "url": "https://www.electronicsweekly.com/news/business/samsung-mass-producing-isocell-hpu-2026-12/",
+    "summary": "<p>Samsung is in mass production of its largest 200MP mobile camera sensor to date &#8211; the ISOCELL HPU. Measuring nearly 1-inch, it is designed to capture substantially more light and [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/samsung-mass-producing-isocell-hpu-2026-12/\">Samsung mass producing ISOCELL HPU</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Elucidating how molecules are accommodated within disordered materials.",
+    "source": "Electronics Weekly",
+    "date": "2026-12-29",
+    "url": "https://www.electronicsweekly.com/news/business/elucidating-how-molecules-are-accommodated-within-disordered-materials-2026-12/",
+    "summary": "<p>Researchers at Keio University and Kanazawa University have found that when solvent molecules enter the amorphous regions of a polymer, a distinctive X-ray diffraction signal known as the first sharp [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/elucidating-how-molecules-are-accommodated-within-disordered-materials-2026-12/\">Elucidating how molecules are accommodated within disordered materials.</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Gartner’s Tech Trends",
+    "source": "Electronics Weekly",
+    "date": "2026-12-29",
+    "url": "https://www.electronicsweekly.com/news/business/gartners-tech-trends-for-cios-2026-12/",
+    "summary": "<p>Organisations have spent the past several years experimenting with AI, deploying agents and modernizing digital capabilities. In 2027, the conversation shifts from adoption to governance. The Gartner Top 10 Strategic [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/gartners-tech-trends-for-cios-2026-12/\">Gartner’s Tech Trends</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "New assembly option on Bourns SSD-CANbus and SSD-RS485 Series digital current sensors",
+    "source": "Electronics Weekly",
+    "date": "2026-12-29",
+    "url": "https://www.electronicsweekly.com/news/business/new-assembly-options-on-bourns-ssd-canbus-and-ssd-rs485-series-digital-current-sensors-2026-12/",
+    "summary": "<p>Bourns has announced a new assembly option for its SSD-CANbus and SSD-RS485 Series digital current sensors, for AEC-Q requirements. The SSD Series sensors are digital DC shunt‑based current sensors that [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/new-assembly-options-on-bourns-ssd-canbus-and-ssd-rs485-series-digital-current-sensors-2026-12/\">New assembly option on Bourns SSD-CANbus and SSD-RS485 Series digital current sensors</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "MO Valve to focus on solid state devices up to 6,000 Mc/s",
+    "source": "Electronics Weekly",
+    "date": "2026-12-29",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/mo-valve-to-focus-on-solid-state-devices-up-to-6000-mc-s-2026-12/",
+    "summary": "<p>THE arrival of the solid state device on the domestic market has resulted in a concentration by the MO Valve Co. on industrial devices up to a present limit of [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/mo-valve-to-focus-on-solid-state-devices-up-to-6000-mc-s-2026-12/\">MO Valve to focus on solid state devices up to 6,000 Mc/s</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Shipping Alert: Adafruit Not Shipping Orders for New Years – Friday, January 1, 2027 🪩",
+    "source": "Adafruit",
+    "date": "2026-12-29",
+    "url": "https://blog.adafruit.com/2026/12/29/shipping-alert-adafruit-not-shipping-orders-for-new-years-friday-january-1-2027-%f0%9f%aa%a9/",
+    "summary": "&#160; Adafruit will not be shipping orders on Friday January 1, 2027 for New Years. Expedited orders placed after 11am ET Thursday, December 31, will ship on Monday, January 4. Particularly around the holidays, pickup and delivery times are subject to change. Please allow extra time for your orders to process and ship. Forgot someone [&#8230;]"
+  },
+  {
+    "title": "ESPC386: an ESP32-P4 powered PC emulator",
+    "source": "Adafruit",
+    "date": "2026-12-29",
+    "url": "https://blog.adafruit.com/2026/12/29/espc386-an-esp32-p4-powered-pc-emulator/",
+    "summary": "shuveb has built ESPC386, a 386/486-class PC emulator that runs on the Olimex ESP32-P4-PC board and boots FreeDOS 1.4. The ESP32-P4 is a dual-core RISC-V chip, and one core runs the emulator while the other handles the network and the disks. The board is open source hardware and sells for less than $30. The board&#8217;s [&#8230;]"
+  },
+  {
+    "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+    "source": "Adafruit",
+    "date": "2026-12-29",
+    "url": "https://blog.adafruit.com/2026/12/29/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-29/",
+    "summary": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no [&#8230;]"
+  },
+  {
+    "title": "New NoModem software lets you run 4G on an ESP32-S3 chip",
+    "source": "Adafruit",
+    "date": "2026-12-29",
+    "url": "https://blog.adafruit.com/2026/12/29/new-nomodem-software-lets-you-run-4g-on-an-esp32-s3-chip/",
+    "summary": "HardStuckWare has released NoModem, open source software that runs a 4G connection on an Espressif ESP32-S3 using the chip&#8217;s own WiFi radio. It&#8217;s built on esp-sdr, software that turns the ESP32-S3 into a software-defined radio. Outgoing waveforms are calculated in software and sent through the transmitter tuned to 4G frequencies. A SoftSIM profile stored in [&#8230;]"
+  },
+  {
+    "title": "New art prints for your electronic music studio #ArtTuesday",
+    "source": "Adafruit",
+    "date": "2026-12-29",
+    "url": "https://blog.adafruit.com/2026/12/29/new-art-prints-for-your-electronic-music-studio-arttuesday/",
+    "summary": "Dorothy, a Manchester design studio, has released three art prints of electronic music history, synthhead reports at Synthtopia. The Electric Love Blueprint maps that history onto the circuit diagram of a theremin. Its third edition names more than 375 inventors, composers and musicians, from Leon Theremin and Bob Moog to Bjork and J Dilla. The [&#8230;]"
+  },
+  {
+    "title": "Open-source ESP32 cube enables local voice control",
+    "source": "Adafruit",
+    "date": "2026-12-29",
+    "url": "https://blog.adafruit.com/2026/12/29/open-source-esp32-cube-enables-local-voice-control/",
+    "summary": "Florian Rossmark has built Voice Cube, an open-source voice assistant and environmental sensor in a 3D-printed cube. It&#8217;s based on an ESP32-S3 and runs ESPHome, and it works with Home Assistant to control household devices by voice. Wake-word detection runs on the device, and a physical mute switch cuts the microphone. The cube uses an [&#8230;]"
+  },
+  {
+    "title": "BirdBrain, a 3D printed bird feeder with a camera that identifies visiting birds",
+    "source": "Adafruit",
+    "date": "2026-12-29",
+    "url": "https://blog.adafruit.com/2026/12/29/vogelhaus-mit-kamera-selbst-bauen-schritt-fur-schritt/",
+    "summary": "A maker in Germany has built BirdBrain, a 3D printed bird feeder with a camera that identifies visiting birds and sends a video clip to a phone. The feeder is printed from a model on MakerWorld and Printables. Inside it are a Raspberry Pi 4 and a Waveshare IMX477 IR-CUT camera, with a PoE HAT [&#8230;]"
+  },
+  {
+    "title": "Pinaffo & Pluvinage #ArtTuesday",
+    "source": "Adafruit",
+    "date": "2026-12-29",
+    "url": "https://blog.adafruit.com/2026/12/29/pinaffo-pluvinage-arttuesday/",
+    "summary": "Fanion Locomotion is an installation of seven automata that set large pieces of silk in motion, built from wood, electronics, motors and fabric. The automata respond to one another in a programmed choreography. The shapes the silk makes depend on turbulence and air currents in the room. It was commissioned by the Les 3 CHA [&#8230;]"
+  },
+  {
+    "title": "What happened to Abit motherboards",
+    "source": "Adafruit",
+    "date": "2026-12-29",
+    "url": "https://blog.adafruit.com/2026/12/29/what-happened-to-abit-motherboards/",
+    "summary": "Dave Farquhar has published a history of Abit, the Taiwanese motherboard maker that enthusiasts followed for years. The company was founded in 1989 and built boards for early Intel processors. The Abit IT5H was a jumperless Socket 7 board on the Intel 430HX chipset. A feature called CPU Softmenu set the multiplier, the voltage and [&#8230;]"
+  },
+  {
+    "title": "ICYMI: The Python on Microcontrollers Newsletter: MicroPython v1.30, CircuitPython 11.0.1, Projects and More!",
+    "source": "Adafruit",
+    "date": "2026-12-29",
+    "url": "https://blog.adafruit.com/2026/12/29/icymi-the-python-on-microcontrollers-newsletter-micropython-v1-30-circuitpython-11-0-1-projects-and-more/",
+    "summary": "If you missed this week’s Python on Microcontrollers Newsletter, here is the ICYMI (in case you missed it) version. To never miss another issue, subscribe now! – You’ll get a terrific newsletter each Monday (which is out before this post). 12,266 subscribers worldwide! The next newsletter goes out Monday morning and subscribing is the best [&#8230;]"
+  },
+  {
+    "title": "Web MiniDisc Pro, a browser app for NetMD recorders",
+    "source": "Adafruit",
+    "date": "2026-12-29",
+    "url": "https://blog.adafruit.com/2026/12/29/web-minidisc-pro-a-browser-app-for-netmd-recorders/",
+    "summary": "specialk has published a guide and user manual for Web MiniDisc Pro, a web app that copies almost any audio file onto a Sony MiniDisc. It talks to the recorder over the NetMD USB protocol from a browser. The app can also manage tracks on a disc and erase them. Web MiniDisc Pro does the [&#8230;]"
+  },
+  {
     "title": "Firing a Marx Generator with a Laser-Triggered Spark Gap",
     "source": "Hackaday",
     "date": "2026-12-28",
     "url": "https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/",
     "summary": "<div><img alt=\"Two aluminium cylinders are shown positioned close to each other, with a bright arc almost filling the space between them.\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/laser_spark_gap.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>To control the discharge of the extremely high voltages it uses to induce fusion reactions, Sandia National Laboratory’s Z machine uses laser-triggered spark gaps: a powerful laser pulse focused between <a class=\"read-more\" href=\"https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Open-Source Laser Powder Bed Fusion Machine",
-    "source": "Hackaday",
-    "date": "2026-12-28",
-    "url": "https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/metal-printer-main.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Although research teams in various labs had been building proprietary 3D printers for commercial applications since the &#8217;80s, it wasn&#8217;t until low-cost open-source 3D printing came around in the late <a class=\"read-more\" href=\"https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Building a Shape-Shifting VTOL Quadcopter",
-    "source": "Hackaday",
-    "date": "2026-12-28",
-    "url": "https://hackaday.com/2026/12/28/building-a-shape-shifting-vtol-quadcopter/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"417\" src=\"https://hackaday.com/wp-content/uploads/2026/12/shape-changing_quadcopter_ieatgrass_rc_youtube.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Combining the advantages of quadcopters and RC airplanes into a single machine would create a system capable of vertical take-off and landing that does not  have to sacrifice the forward <a class=\"read-more\" href=\"https://hackaday.com/2026/12/28/building-a-shape-shifting-vtol-quadcopter/\">&#8230;read more</a>"
   },
   {
     "title": "Raytron Ranks No. 1 Worldwide in Microbolometer Shipments for the Second Consecutive Year (Sponsored)",
@@ -112,88 +252,32 @@
     "summary": "<p>RISC-V MCUs promise greater flexibility and customization for automotive MCUs, but safety-critical applications require more than an open architecture.</p>\n<p>The post <a href=\"https://www.embedded.com/can-risc-v-mcus-meet-functional-safety-requirements-in-automotive-systems/\">Can RISC-V MCUs Meet Functional Safety Requirements in Automotive Systems?</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   },
   {
+    "title": "Where Tourists Matter",
+    "source": "Electronics Weekly",
+    "date": "2026-12-28",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/where-tourists-matter-2026-12/",
+    "summary": "<p>Travel and tourism is projected to contribute 88.7% of Macau’s GDP in 2026, according to a report from the WTTC. Macau, a special administrative region of China, is a small [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/consumer/where-tourists-matter-2026-12/\">Where Tourists Matter</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "HBM4E moves into mass production early",
+    "source": "Electronics Weekly",
+    "date": "2026-12-28",
+    "url": "https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/",
+    "summary": "<p>SK hynix has started mass production of HBM4E earlier than expected. “By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/\">HBM4E moves into mass production early</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Trump says he won’t sign tech export bill but it will become law",
+    "source": "Electronics Weekly",
+    "date": "2026-12-28",
+    "url": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
+    "summary": "<p>President Trump has said he will not sign the tech export bill passed by Congress last week but it will still become the law. Legislation passed by Congress can become [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/\">Trump says he won’t sign tech export bill but it will become law</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
     "title": "mpBASIC, a sandboxed BASIC interpreter for MicroPython",
     "source": "Adafruit",
     "date": "2026-12-28",
     "url": "https://blog.adafruit.com/2026/12/28/mpbasic-a-sandboxed-basic-interpreter-for-micropython/",
     "summary": "Tangerino has released mpBASIC, a sandboxed BASIC interpreter for MicroPython, in a discussion thread in the MicroPython repository on GitHub. It&#8217;s packaged as a native .mpy module, compiled C code that&#8217;s loaded at run time and imported like a regular Python module. The module can be copied onto a board&#8217;s filesystem and imported from Python [&#8230;]"
-  },
-  {
-    "title": "Which employer did Guido van Rossum like the most?",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/which-employer-did-guido-van-rossum-like-the-most/",
-    "summary": "CultRepo has published a 58 second video asking which employer Python creator Guido van Rossum liked the most, Google, Dropbox or Microsoft. C++ creator Bjarne Stroustrup takes the guess. The clip comes from the channel&#8217;s Friendship Quiz, where one well known language designer is asked questions about another. CultRepo also makes longer documentaries about software [&#8230;]"
-  },
-  {
-    "title": "Using e-Paper lookup tables (LUTs)",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/using-e-paper-lookup-tables-luts/",
-    "summary": "Larry Bank has published a look at e-Paper lookup tables (LUTs) on his blog. LUTs are the bit patterns stored inside display controllers that move the charged particles in a pixel. A LUT holds patterns and repeat counts that turn image data into a series of electric field pushes. Two bits set each pixel to [&#8230;]"
-  },
-  {
-    "title": "Nordic Semiconductor’s nRF54LM20B ultra-low-power wireless SoC",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/nordic-semiconductors-nrf54lm20b-ultra-low-power-wireless-soc/",
-    "summary": "Nordic Semiconductor has released the nRF54LM20B, an ultra-low-power wireless system on chip that pairs a microcontroller with a short-range radio. It&#8217;s the largest memory option in the nRF54L series, with 2 MB of non-volatile memory and 512 KB of RAM. The chip has high-speed USB and is available with up to 66 GPIO pins. An [&#8230;]"
-  },
-  {
-    "title": "34-year-old Windows 3.1 source code leaks",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/34-year-old-windows-3-1-source-code-leaks/",
-    "summary": "The source code for Windows 3.1 is now on archive.org, 34 years after Microsoft shipped the operating system, Tom&#8217;s Hardware reports. The code came from an IBM OS/2 development CD and holds a Windows 3.1 source tree from March 1992. Microsoft and IBM were partners then, and IBM licensed Windows code to run Windows applications [&#8230;]"
-  },
-  {
-    "title": "Star Trek Tricorder: a forgotten build brought back to life",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/star-trek-tricorder-a-forgotten-build-brought-back-to-life/",
-    "summary": "vishal soni has built a pocket Star Trek Tricorder with an LCARS-style screen, sensors, touch pads, lights and sound, published on Hackster. It&#8217;s based on a Seeed Studio XIAO ESP32S3 Sense, with a BME280 for temperature and pressure and an INA219 for battery voltage and current. The menu screens show pressure, estimated altitude, temperature and [&#8230;]"
-  },
-  {
-    "title": "Floptini: a USB floppy controller using a Raspberry Pi Pico 2",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/floptini-a-usb-floppy-controller-on-a-raspberry-pi-pico-2/",
-    "summary": "Andrew Lynch has released Floptini, an open source USB floppy disk controller built around a Raspberry Pi Pico 2. It connects vintage Shugart floppy drives to a modern PC over a single USB cable, and it handles 3.5-inch and 5.25-inch drives in single- and double-sided, single- and high-density forms. Floptini captures and generates raw magnetic [&#8230;]"
-  },
-  {
-    "title": "DOS64SMP: a x86-64 DOS extender",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/dos64smp-a-x86-64-dos-extender/",
-    "summary": "TheWhiteAmbit has released DOS64SMP on GitHub, an x86-64 DOS extender with symmetric multiprocessing that installs as a TSR and stays in memory after it exits. It starts a second processor in 64-bit long mode from 16-bit real mode DOS and leaves it running in the background. The code is written in assembler and built with [&#8230;]"
-  },
-  {
-    "title": "Open-source FPGA board combines three test instruments",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/open-source-fpga-board-combines-three-test-instruments/",
-    "summary": "Rootcastle Engineering &#38; Innovation has published REI-SA25, an open-source mixed-signal test board that combines an oscilloscope, a logic analyzer and a digital multimeter on one PCB. It&#8217;s built around a Lattice ECP5-25F FPGA and connects to a computer over USB-C. The oscilloscope section uses a TI ADS4225 analog-to-digital converter that samples two channels at 100 [&#8230;]"
-  },
-  {
-    "title": "A logic analyzer which runs in a browser",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/a-logic-analyzer-which-runs-in-a-browser/",
-    "summary": "The Intronix LogicPort LA1034 is a USB logic analyzer that up until now needed a Windows application to run it. A newly developed  web page controls the hardware directly from the browser. The interface is modeled after the original LogicPort software. The page also runs with simulated signals. Setting up a real LogicPort takes the [&#8230;]"
-  },
-  {
-    "title": "A 3.5mm audio line-in WLED controller",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/a-3-5mm-audio-line-in-wled-controller/",
-    "summary": "Chris Maher covers the Gledopto SonicX on his YouTube channel. It&#8217;s a WLED controller with a 3.5mm line-in jack. Sound reactive WLED setups usually listen through a small microphone, and that picks up room noise along with the music. The SonicX takes the audio signal straight from a cable. His build uses SK6812 addressable strips. [&#8230;]"
-  },
-  {
-    "title": "Metallurgical microscope with auto stage for billion pixel images",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/metallurgical-microscope-with-auto-stage-for-billion-pixel-images/",
-    "summary": "electronupdate has posted a build log for a metallurgical microscope built to photograph silicon dies. The microscope lights the sample from above, through the objective. Opaque surfaces like a chip&#8217;s metal layers need such illumination. A motorized stage moves the die in steps under the objective. He takes hundreds of photos across the surface and [&#8230;]"
   },
   {
     "title": "XIAO CH32X035 – A tiny, one-dollar USB-C RISC-V development board",
@@ -222,13 +306,6 @@
     "date": "2026-12-24",
     "url": "https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/",
     "summary": "<div><img alt=\"Open source NPU driver BeagleY AI SBC\" class=\"attachment-medium size-medium wp-post-image\" height=\"445\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Open-source-NPU-driver-BeagleY-AI-SBC-720x445.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Tomeu Vizoso has been working on open-source NPU drivers for accelerators found in the Rockchip RK3588 and Amlogic A311 for several years. His latest project, called Thames, brings an open-source NPU driver to the 4 TOPS (2x C7x DSP cores @ 2 TOPS) found in the Texas Instruments AM67A vision processor, notably found in the BeagleY-AI SBC. Thames offers a Mesa driver (userspace), Linux driver (kernel), and firmware, all open-source. The project aims to reuse the same driver stack used by previous drivers for Rockchip, NXP, and Amlogic SoCs, and a typical software implementation would rely on the existing user application in Python or C++, the LiteRT framework, and the Teflon Mesa frontend as shown in the diagram below. Tomeu selected the SSDLite MobileDet object detection model as its first model for development, and it&#8217;s already working fairly well at 15.8ms per inference on a single DSP core (2 TOPS), [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/\">BeagleY-AI TI AM67A SBC gains Thames open-source NPU driver</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
-  },
-  {
-    "title": "Creality Falcon T1C review – A dual laser (15W Diode + 5.5W IR) engraver with a high-speed galvo system",
-    "source": "CNX Software",
-    "date": "2026-12-24",
-    "url": "https://www.cnx-software.com/2026/12/24/creality-falcon-t1c-review-a-dual-laser-15w-diode-5-5w-ir-engraver-with-a-high-speed-galvo-system/",
-    "summary": "<div><img alt=\"creality falcon t1c review cover with accessories\" class=\"attachment-medium size-medium wp-post-image\" height=\"478\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/creality-falcon-t1c-review-cover-with-accessories-720x478.webp\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Creality sent us a review sample of the Falcon T1C desktop laser engraver featuring dual laser technology: a 15W blue diode laser for cutting and engraving non-metal materials such as wood, paper, leather, and acrylic, and a 5.5W infrared laser for engraving metal materials such as stainless steel, aluminum, brass, and titanium. It has a working area of 120 × 120 mm and supports workpieces up to 100 mm in height. Like the higher-end Falcon T1, the fully enclosed machine features a Galvo system, which controls the laser beam direction by adjusting the angle of reflective mirrors instead of moving the laser head along the X and Y axes like conventional laser machines. This enables engraving at a maximum speed of 6,500 mm per second. It also includes a built-in camera for workpiece positioning and an autofocus system. We tested the machine with the Falcon Design Space (FDS) software over [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/24/creality-falcon-t1c-review-a-dual-laser-15w-diode-5-5w-ir-engraver-with-a-high-speed-galvo-system/\">Creality Falcon T1C review &#8211; A dual laser (15W Diode + 5.5W IR) engraver with a high-speed galvo system</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "Making Computer Vision More Affordable, Case Study: LoRa-Based Search and Rescue System: Embedded Week Insights",
@@ -348,12 +425,5 @@
     "date": "2026-12-18",
     "url": "https://www.embedded.com/mpus-protect-safety-critical-tasks-but-struggle-with-ai-accelerators-ai-generated-code-cuts-misra-c-violations-embedded-week-insights/",
     "summary": "<p>Here's a roundup of this week's must-read articles: How Memory Protection Units Work and Where They Fall Short, AI-Generated Code Cuts MISRA C Violations, and more. Also, check News Archives - Embedded and Technical Articles Archives - Embedded for the complete list of news and articles from our website. NEWS Cadence Agentic AI Tools Accelerate [...]</p>\n<p>The post <a href=\"https://www.embedded.com/mpus-protect-safety-critical-tasks-but-struggle-with-ai-accelerators-ai-generated-code-cuts-misra-c-violations-embedded-week-insights/\">MPUs Protect Safety-Critical Tasks but Struggle With AI Accelerators, AI-Generated Code Cuts MISRA C Violations: Embedded Week Insights</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
-  },
-  {
-    "title": "Taoglas Enhances AI-Powered Antenna Recommendation Engine With Chatbot",
-    "source": "Embedded.com",
-    "date": "2026-12-18",
-    "url": "https://www.embedded.com/taoglas-enhances-ai-powered-antenna-recommendation-engine-with-chatbot/",
-    "summary": "<p>Taoglas has added an advanced conversational AI chatbot to its Antenna Product Recommendation Engine. It enables users to explore product information, technical resources, and company knowledge through a LLM-powered conversational interface. The AI companion fundamentally changes how customers and engineers interact with Taoglas, the company said. The new tool enables users to describe what they [...]</p>\n<p>The post <a href=\"https://www.embedded.com/taoglas-enhances-ai-powered-antenna-recommendation-engine-with-chatbot/\">Taoglas Enhances AI-Powered Antenna Recommendation Engine With Chatbot</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   }
 ]
