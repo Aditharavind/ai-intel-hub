@@ -1,5 +1,33 @@
 [
   {
+    "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
+    "source": "Hackaday",
+    "date": "2026-12-29",
+    "url": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/40c3-2680-eng-deu-fra-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3-hd-mp4-shot0004.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The 40th Chaos Communication Congress (40c3) is on, and interesting talks are starting to roll in. On day one, [Daniel von Kirschten] and [maxdos] dropped their work on the closed-source <a class=\"read-more\" href=\"https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/\">&#8230;read more</a>"
+  },
+  {
+    "title": "Rockchip RK3588 gets more open-source Windows 11 GPU & VPU drivers",
+    "source": "CNX Software",
+    "date": "2026-12-29",
+    "url": "https://www.cnx-software.com/2026/12/29/rockchip-rk3588-gets-more-open-source-windows-11-gpu-vpu-drivers/",
+    "summary": "<div><img alt=\"Radxa ROCK 5T Windows 11 Minecraft\" class=\"attachment-medium size-medium wp-post-image\" height=\"405\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Radxa-ROCK-5T-Windows-11-Minecraft-720x405.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Last month, we wrote about Windows 10/11 Arm on Rockchip RK3576 boards using open-source drivers. However, I can now see that both the GPU and VPU drivers from Jiaxing Hu (Ga Hing Woo) have been updated to support Rockchip RK3588 and RK3566, and you&#8217;ll find his work in the woa-rockchip (video decode and other drivers) and wddm-mali (Mali GPUs) repositories on GitHub. However, today&#8217;s post is not about Jiaxing Hu&#8217;s work, but another project by &#8220;Meari&#8221;, which does something similar, but with a focus on GPU and media drivers. The solution was tested on a Radxa ROCK 5T SBC with 12GB of RAM running Windows 11 IoT Enterprise LTSC 2024 (24H2, build 26100) and supports D3D9-D3D12, Vulkan 1.4, OpenGL 4.6, and OpenCL 3.0. Highlights of the &#8220;RK3588GPU-Win&#8221; project: Custom WDDM kernel driver + Mesa 26.0.8 (panfrost / PanVK) user-mode stack + D3D12 front-end on PanVK API support D3D9, D3D10, D3D11 [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/29/rockchip-rk3588-gets-more-open-source-windows-11-gpu-vpu-drivers/\">Rockchip RK3588 gets more open-source Windows 11 GPU &#038; VPU drivers</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "MO Valve to focus on solid state devices up to 6,000 Mc/s",
+    "source": "Electronics Weekly",
+    "date": "2026-12-29",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/mo-valve-to-focus-on-solid-state-devices-up-to-6000-mc-s-2026-12/",
+    "summary": "<p>THE arrival of the solid state device on the domestic market has resulted in a concentration by the MO Valve Co. on industrial devices up to a present limit of [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/mo-valve-to-focus-on-solid-state-devices-up-to-6000-mc-s-2026-12/\">MO Valve to focus on solid state devices up to 6,000 Mc/s</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Firing a Marx Generator with a Laser-Triggered Spark Gap",
+    "source": "Hackaday",
+    "date": "2026-12-28",
+    "url": "https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/",
+    "summary": "<div><img alt=\"Two aluminium cylinders are shown positioned close to each other, with a bright arc almost filling the space between them.\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/laser_spark_gap.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>To control the discharge of the extremely high voltages it uses to induce fusion reactions, Sandia National Laboratory’s Z machine uses laser-triggered spark gaps: a powerful laser pulse focused between <a class=\"read-more\" href=\"https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/\">&#8230;read more</a>"
+  },
+  {
     "title": "Open-Source Laser Powder Bed Fusion Machine",
     "source": "Hackaday",
     "date": "2026-12-28",
@@ -35,20 +63,6 @@
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"491\" src=\"https://hackaday.com/wp-content/uploads/2026/12/optimised_panel_voltage_meter_schematic_big_clive_youtube.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div> Although panel voltage meters do not seem like such an exciting component in general, the round, 22 mm voltage display that [Big Clive] had recently in for a teardown and <a class=\"read-more\" href=\"https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/\">&#8230;read more</a>"
   },
   {
-    "title": "Floptini: USB Floppy Controller on a Pico 2",
-    "source": "Hackaday",
-    "date": "2026-12-28",
-    "url": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/floptini.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The Floptini project by [Andrew Lynch] promises to be not just a way to connect typical 34-pin Shugart floppy disk drives via USB to PCs as a mass-storage device, but <a class=\"read-more\" href=\"https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Hackaday Links: December 27, 2026",
-    "source": "Hackaday",
-    "date": "2026-12-28",
-    "url": "https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/",
-    "summary": "<div><img alt=\"Hackaday Links Column Banner\" class=\"attachment-large size-large wp-post-image\" height=\"430\" src=\"https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>If you&#8217;ve found yourself thinking that what they&#8217;re charging for storage these days is highway robbery, you may be more right than you realized: A group of well-organized thieves has <a class=\"read-more\" href=\"https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/\">&#8230;read more</a>"
-  },
-  {
     "title": "Raytron Ranks No. 1 Worldwide in Microbolometer Shipments for the Second Consecutive Year (Sponsored)",
     "source": "CNX Software",
     "date": "2026-12-28",
@@ -75,6 +89,13 @@
     "date": "2026-12-28",
     "url": "https://www.cnx-software.com/2026/12/28/congatec-conga-pc300-a-pico-itx-wildcat-lake-sbc-for-industrial-automation-hmi-and-edge-computing/",
     "summary": "<div><img alt=\"conga-PC300 Wildcat Lake Pico ITX SBC with dual 2.5GbE ports and two M.2 sockets\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/conga-PC300-Wildcat-Lake-Pico-ITX-SBC-with-dual-2.5GbE-ports-and-two-M.2-sockets-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Congatec has introduced the conga-PC300, a Pico-ITX SBC based on Wildcat Lake processors from the five-core Intel Core 3 304 to the six-core Core 7 350, with up to 48GB of onboard LPDDR5X memory and up to 1TB of UFS 3.1 storage. The 100 x 72mm board also features dual 2.5 Gbps Ethernet, DisplayPort and USB-C video outputs, an LVDS or optional eDP interface, two USB 3.2 Type-A ports, and two M.2 sockets for NVMe storage and wireless connectivity. Additionally, it features two serial interfaces, GPIOs, and optional CAN interfaces for industrial automation, human-machine interfaces (HMIs), and edge computing applications. Congatec conga-PC300 specifications: Wildcat Lake SoC (one or the other) Intel Core 3 304 5-core CPU – 1x P-core @ 1.5/4.3 GHz (Turbo) + 4x LPE-cores @ 1.4/3.3 GHz (Turbo) GPU – 1-core Intel Xe3 Graphics @ 2.3 GHz (9 TOPS) NPU – 15 TOPS Intel Core 3 305 6-core [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/28/congatec-conga-pc300-a-pico-itx-wildcat-lake-sbc-for-industrial-automation-hmi-and-edge-computing/\">Congatec conga-PC300 – A Pico-ITX Wildcat Lake SBC for industrial automation, HMI, and edge computing</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "Aptiv, Nvidia Expand Collaboration for Physical AI",
+    "source": "Embedded.com",
+    "date": "2026-12-28",
+    "url": "https://www.embedded.com/aptiv-nvidia-expand-collaboration-for-physical-ai/",
+    "summary": "<p>Aptiv has expanded its collaboration with Nvidia to support the commercial deployment of physical AI systems, introducing new Wind River Linux board support packages (BSPs) for Nvidia Jetson platforms and a global channel program for ecosystem partners. The expanded offering combines Nvidia's accelerated computing platforms with commercial, Yocto Project-based Wind River Linux, providing long-term support [...]</p>\n<p>The post <a href=\"https://www.embedded.com/aptiv-nvidia-expand-collaboration-for-physical-ai/\">Aptiv, Nvidia Expand Collaboration for Physical AI</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   },
   {
     "title": "Can RISC-V MCUs Meet Functional Safety Requirements in Automotive Systems?",
@@ -133,88 +154,88 @@
     "summary": "<p>I am still in the Caribbean after spending Christmas at the Sandy Lane hotel in Barbados courtesy of one of HMG‘s AI software contractors &#8211; these guys have loads of [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-goes-grifting-in-the-caribbean-2026-12/\">Ed The Caribbean Grifter</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
+    "title": "mpBASIC, a sandboxed BASIC interpreter for MicroPython",
+    "source": "Adafruit",
+    "date": "2026-12-28",
+    "url": "https://blog.adafruit.com/2026/12/28/mpbasic-a-sandboxed-basic-interpreter-for-micropython/",
+    "summary": "Tangerino has released mpBASIC, a sandboxed BASIC interpreter for MicroPython, in a discussion thread in the MicroPython repository on GitHub. It&#8217;s packaged as a native .mpy module, compiled C code that&#8217;s loaded at run time and imported like a regular Python module. The module can be copied onto a board&#8217;s filesystem and imported from Python [&#8230;]"
+  },
+  {
+    "title": "Which employer did Guido van Rossum like the most?",
+    "source": "Adafruit",
+    "date": "2026-12-28",
+    "url": "https://blog.adafruit.com/2026/12/28/which-employer-did-guido-van-rossum-like-the-most/",
+    "summary": "CultRepo has published a 58 second video asking which employer Python creator Guido van Rossum liked the most, Google, Dropbox or Microsoft. C++ creator Bjarne Stroustrup takes the guess. The clip comes from the channel&#8217;s Friendship Quiz, where one well known language designer is asked questions about another. CultRepo also makes longer documentaries about software [&#8230;]"
+  },
+  {
+    "title": "Using e-Paper lookup tables (LUTs)",
+    "source": "Adafruit",
+    "date": "2026-12-28",
+    "url": "https://blog.adafruit.com/2026/12/28/using-e-paper-lookup-tables-luts/",
+    "summary": "Larry Bank has published a look at e-Paper lookup tables (LUTs) on his blog. LUTs are the bit patterns stored inside display controllers that move the charged particles in a pixel. A LUT holds patterns and repeat counts that turn image data into a series of electric field pushes. Two bits set each pixel to [&#8230;]"
+  },
+  {
+    "title": "Nordic Semiconductor’s nRF54LM20B ultra-low-power wireless SoC",
+    "source": "Adafruit",
+    "date": "2026-12-28",
+    "url": "https://blog.adafruit.com/2026/12/28/nordic-semiconductors-nrf54lm20b-ultra-low-power-wireless-soc/",
+    "summary": "Nordic Semiconductor has released the nRF54LM20B, an ultra-low-power wireless system on chip that pairs a microcontroller with a short-range radio. It&#8217;s the largest memory option in the nRF54L series, with 2 MB of non-volatile memory and 512 KB of RAM. The chip has high-speed USB and is available with up to 66 GPIO pins. An [&#8230;]"
+  },
+  {
+    "title": "34-year-old Windows 3.1 source code leaks",
+    "source": "Adafruit",
+    "date": "2026-12-28",
+    "url": "https://blog.adafruit.com/2026/12/28/34-year-old-windows-3-1-source-code-leaks/",
+    "summary": "The source code for Windows 3.1 is now on archive.org, 34 years after Microsoft shipped the operating system, Tom&#8217;s Hardware reports. The code came from an IBM OS/2 development CD and holds a Windows 3.1 source tree from March 1992. Microsoft and IBM were partners then, and IBM licensed Windows code to run Windows applications [&#8230;]"
+  },
+  {
+    "title": "Star Trek Tricorder: a forgotten build brought back to life",
+    "source": "Adafruit",
+    "date": "2026-12-28",
+    "url": "https://blog.adafruit.com/2026/12/28/star-trek-tricorder-a-forgotten-build-brought-back-to-life/",
+    "summary": "vishal soni has built a pocket Star Trek Tricorder with an LCARS-style screen, sensors, touch pads, lights and sound, published on Hackster. It&#8217;s based on a Seeed Studio XIAO ESP32S3 Sense, with a BME280 for temperature and pressure and an INA219 for battery voltage and current. The menu screens show pressure, estimated altitude, temperature and [&#8230;]"
+  },
+  {
+    "title": "Floptini: a USB floppy controller using a Raspberry Pi Pico 2",
+    "source": "Adafruit",
+    "date": "2026-12-28",
+    "url": "https://blog.adafruit.com/2026/12/28/floptini-a-usb-floppy-controller-on-a-raspberry-pi-pico-2/",
+    "summary": "Andrew Lynch has released Floptini, an open source USB floppy disk controller built around a Raspberry Pi Pico 2. It connects vintage Shugart floppy drives to a modern PC over a single USB cable, and it handles 3.5-inch and 5.25-inch drives in single- and double-sided, single- and high-density forms. Floptini captures and generates raw magnetic [&#8230;]"
+  },
+  {
+    "title": "DOS64SMP: a x86-64 DOS extender",
+    "source": "Adafruit",
+    "date": "2026-12-28",
+    "url": "https://blog.adafruit.com/2026/12/28/dos64smp-a-x86-64-dos-extender/",
+    "summary": "TheWhiteAmbit has released DOS64SMP on GitHub, an x86-64 DOS extender with symmetric multiprocessing that installs as a TSR and stays in memory after it exits. It starts a second processor in 64-bit long mode from 16-bit real mode DOS and leaves it running in the background. The code is written in assembler and built with [&#8230;]"
+  },
+  {
+    "title": "Open-source FPGA board combines three test instruments",
+    "source": "Adafruit",
+    "date": "2026-12-28",
+    "url": "https://blog.adafruit.com/2026/12/28/open-source-fpga-board-combines-three-test-instruments/",
+    "summary": "Rootcastle Engineering &#38; Innovation has published REI-SA25, an open-source mixed-signal test board that combines an oscilloscope, a logic analyzer and a digital multimeter on one PCB. It&#8217;s built around a Lattice ECP5-25F FPGA and connects to a computer over USB-C. The oscilloscope section uses a TI ADS4225 analog-to-digital converter that samples two channels at 100 [&#8230;]"
+  },
+  {
+    "title": "A logic analyzer which runs in a browser",
+    "source": "Adafruit",
+    "date": "2026-12-28",
+    "url": "https://blog.adafruit.com/2026/12/28/a-logic-analyzer-which-runs-in-a-browser/",
+    "summary": "The Intronix LogicPort LA1034 is a USB logic analyzer that up until now needed a Windows application to run it. A newly developed  web page controls the hardware directly from the browser. The interface is modeled after the original LogicPort software. The page also runs with simulated signals. Setting up a real LogicPort takes the [&#8230;]"
+  },
+  {
+    "title": "A 3.5mm audio line-in WLED controller",
+    "source": "Adafruit",
+    "date": "2026-12-28",
+    "url": "https://blog.adafruit.com/2026/12/28/a-3-5mm-audio-line-in-wled-controller/",
+    "summary": "Chris Maher covers the Gledopto SonicX on his YouTube channel. It&#8217;s a WLED controller with a 3.5mm line-in jack. Sound reactive WLED setups usually listen through a small microphone, and that picks up room noise along with the music. The SonicX takes the audio signal straight from a cable. His build uses SK6812 addressable strips. [&#8230;]"
+  },
+  {
     "title": "Metallurgical microscope with auto stage for billion pixel images",
     "source": "Adafruit",
     "date": "2026-12-28",
     "url": "https://blog.adafruit.com/2026/12/28/metallurgical-microscope-with-auto-stage-for-billion-pixel-images/",
     "summary": "electronupdate has posted a build log for a metallurgical microscope built to photograph silicon dies. The microscope lights the sample from above, through the objective. Opaque surfaces like a chip&#8217;s metal layers need such illumination. A motorized stage moves the die in steps under the objective. He takes hundreds of photos across the surface and [&#8230;]"
-  },
-  {
-    "title": "A Moon Clock Joins A Raspberry Pi Network",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/a-moon-clock-joins-a-raspberry-pi-network/",
-    "summary": "Great project from maker Vincent Campos up on Adafruit Playground: A Matrix Portal M4 moon clock (from an AdaBox) that&#8217;s now a node on my home network of Raspberry Pies. 🙂 Over MQTT it shows greenhouse readings, a node roll call, tides, rain and lightning, and turns into a blinking TAKE COVER sign for a [&#8230;]"
-  },
-  {
-    "title": "The future of the libjpeg-turbo library",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/the-future-of-the-libjpeg-turbo-library/",
-    "summary": "The libjpeg-turbo project has opened a discussion on GitHub about where the library goes from here. libjpeg-turbo is a JPEG image codec. It uses SIMD instructions, a processor feature that works on several pieces of data at once, to speed up JPEG compression and decompression. It runs on x86, Arm and other processors. The codec [&#8230;]"
-  },
-  {
-    "title": "Basic sound waveform theory",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/basic-sound-waveform-theory/",
-    "summary": "lcamtuf has written up the basics of sound synthesis on the coredump.cx blog, covering four classic waveforms. Sine, triangle, sawtooth and square each come with a few lines of C that calculate the output from a timing variable. Square waves are the easiest to make in analog hardware, using a simple relaxation oscillator. Feeding a [&#8230;]"
-  },
-  {
-    "title": "How to install an app on your Commodore 64",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/how-to-install-an-app-on-your-commodore-64/",
-    "summary": "Anil Dash has written a walkthrough on anildash.com of what it took to install a program on a Commodore 64 in 1986. New software came from magazines. The trip starts with a bike ride to the mall for a copy of COMPUTE!&#8217;s Gazette. The March 1986 issue carried two games, Survivor and Shifter. Survivor is [&#8230;]"
-  },
-  {
-    "title": "How ASML’s $400-million machine prints the world’s smallest circuits",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/how-asmls-400-million-machine-prints-the-worlds-smallest-circuits/",
-    "summary": "Eric Sullivan writes in Scientific American about ASML&#8217;s TWINSCAN EXE:5000, a machine that prints circuit patterns onto silicon wafers with extreme ultraviolet light. It draws lines eight nanometers wide. It weighs 150 metric tons. Intel started using the machines in July to make parts of its laptop processors. A laser hits droplets of molten tin [&#8230;]"
-  },
-  {
-    "title": "BDPM is bench DC power meter for the bench",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/bdpm-is-bench-dc-power-meter-for-the-bench/",
-    "summary": "fritzenlab has built BDPM, a bench DC power meter. It measures DC voltage and current, calculates power and shows the readings on a 16&#215;2 LCD. An INA219 chip does the measurement. It&#8217;s a high-side sensor, wired between the supply&#8217;s positive terminal and the load. Readings go to an ESP32-C6 Super Mini over I2C, and fritzenlab [&#8230;]"
-  },
-  {
-    "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-    "summary": "Ashley Belanger at Ars Technica reports that China may answer new US export controls with a ban on rare earth exports. The ban would also cover chip-making equipment that contains them. Congress passed the controls to stop Chinese chip smuggling. China refined 91 percent of the world&#8217;s rare earths used in magnets in 2024. The [&#8230;]"
-  },
-  {
-    "title": "An Arduino library for the VL53L9CX 3D LiDAR dToF sensor",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/an-arduino-library-for-the-vl53l9cx-3d-lidar-dtof-sensor/",
-    "summary": "STM32duino has published an Arduino library for the VL53L9CX, ST&#8217;s time-of-flight 3D LiDAR ranging sensor. The library reads the sensor over I2C or I3C. The sensor address is set in software. The library returns raw radial distances without filtering, and some pixels come back wrong. ST offers a separate middleware library which provides post-processing. A [&#8230;]"
-  },
-  {
-    "title": "figOS: an open-source OS for round ESP32-S3 devices",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/figos-an-open-source-os-for-round-esp32-s3-devices/",
-    "summary": "Lucas Couto has released figOS, an open source operating system for ESP32-S3 boards with round touchscreens, on GitHub. It gives the round screen a clock face, an app launcher and quick settings. The controls and motion follow Wear OS and Material 3. Apps are written in C using a single header. They can also be [&#8230;]"
-  },
-  {
-    "title": "NASA’s Voyager 1 returns science data to Earth again",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/nasas-voyager-1-returns-science-data-to-earth-again/",
-    "summary": "NASA reports that Voyager 1 is sending science data to Earth again. The mission team commanded the spacecraft to transmit from its science instruments on Dec. 17. The first data reached NASA&#8217;s Deep Space Network on Dec. 19. Voyager 1 stopped sending science and engineering data on Nov. 14 and kept transmitting its plain radio [&#8230;]"
-  },
-  {
-    "title": "An open-source ESP32 / ESP32-C5 toolkit to scan and analyze WiFi, BLE, and wireless networks",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/an-open-source-esp32-esp32-c5-toolkit-to-scan-and-analyze-wifi-ble-and-wireless-networks/",
-    "summary": "Open-source ESP32 / ESP32-C5 toolkit to scan, jam, spoof, and analyze WiFi, BLE, and wireless networks. &#8211; cifertech/nRFBox Complete project story, tutorials, and feature guides live in the project&#8217;s Wiki. nRFBox is an open-source 2.4 GHz wireless toolkit by CiferTech. It combines ESP32 hardware, multiple nRF24 radios, and a handheld UI for scanning, analysis, BLE/WiFi [&#8230;]"
   },
   {
     "title": "XIAO CH32X035 – A tiny, one-dollar USB-C RISC-V development board",
@@ -287,25 +308,11 @@
     "summary": "<p>A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. </p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/\">Merry Christmas! But the Web never sleeps&#8230;</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
-    "title": "Renesas and Atom hook up for humanoid robot ICs",
-    "source": "Electronics Weekly",
-    "date": "2026-12-24",
-    "url": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
-    "summary": "<p>Renesas and Japanese robotics startup Atom are to co-develop chips for humanoid robots. “Semiconductors are one of the most critical components in determining the performance of humanoid robots,” says Atom [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/\">Renesas and Atom hook up for humanoid robot ICs</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
     "title": "LILYGO T-Deck Max – A BlackBerry-like handheld with ESP32-S3, LoRa, e-paper touchscreen, and 4G LTE support",
     "source": "CNX Software",
     "date": "2026-12-23",
     "url": "https://www.cnx-software.com/2026/12/23/lilygo-t-deck-max-a-blackberry-like-handheld-with-esp32-s3-lora-e-paper-touchscreen-and-4g-lte-support/",
     "summary": "<div><img alt=\"LILYGO T Deck MAX with a transparent enclosure, E Paper display, and QWERTY keyboard\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/LILYGO-T-Deck-MAX-with-a-transparent-enclosure-E-Paper-display-and-QWERTY-keyboard-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>The LILYGO T-Deck Max is an ESP32-S3-based LoRa messenger with a 3.1-inch front-lit e-paper touchscreen, a BlackBerry-like QWERTY keyboard, and an SX1262 LoRa transceiver. The device also features a GPS module, a SIMCom A7682E 4G LTE Cat 1 modem, an ES8311 audio codec, a microphone, a speaker, an IMU, and a built-in 1,400mAh battery. LILYGO T-Deck Max specifications: SoC – Espressif Systems ESP32-S3 CPU – Dual-core Tensilica LX7 up to 240 MHz Memory – 512KB SRAM Wireless – WiFi 4 and Bluetooth LE 5 System Memory &#8211; 8MB PSRAM (APS6404L-3SQR-ZR) Storage 16 MB flash (W25Q128JVPIQ) MicroSD card slot (combined microSD and SIM card slot) Display – 3.1-inch GDEQ031T10 e-paper display with 320×240 resolution, front light, and CST3530 touch controller Audio ES8311 audio codec Built-in microphone and speaker Earphone support Software-controlled audio output selection between the 4G modem and audio codec Wireless 2.4 GHz 802.11n WiFi 4 and Bluetooth 5.0 LE [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/23/lilygo-t-deck-max-a-blackberry-like-handheld-with-esp32-s3-lora-e-paper-touchscreen-and-4g-lte-support/\">LILYGO T-Deck Max – A BlackBerry-like handheld with ESP32-S3, LoRa, e-paper touchscreen, and 4G LTE support</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
-  },
-  {
-    "title": "Waveshare ESP32-P4-WIFI6-DB board gains dual-band WiFi 6, ships with optional touch display, camera, and speaker",
-    "source": "CNX Software",
-    "date": "2026-12-23",
-    "url": "https://www.cnx-software.com/2026/12/23/waveshare-esp32-p4-wifi6-db-board-gains-dual-band-wifi-6-ships-with-optional-touch-display-camera-and-speaker/",
-    "summary": "<div><img alt=\"Waveshare ESP32-P4-WIFI6-DB\" class=\"attachment-medium size-medium wp-post-image\" height=\"516\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Waveshare-ESP32-P4-WIFI6-DB-720x516.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Waveshare ESP32-P4-WIFI6-DB is an upgrade to the earlier ESP32-P4-WIFI6 board, replacing an ESP32-C6 module with an ESP32-C5 module offering dual-band WiFi 6, Bluetooth 5.0 LE, and 802.15.4 (Zigbee/Thread) connectivity. The board also features an ESP32-P4X RISC-V microcontroller with 32MB of PSRAM in-chip, a microSD card slot, 32MB NOR flash, a USB 2.0 Type-C OTG port, a built-in microphone, a speaker connector, two 20-pin GPIO headers, and support for various MIPI displays and cameras. It targets HMI, Edge AI, and voice AI applications. Waveshare ESP32-P4-WIFI6-DB specifications: Main SoC – Espressif Systems ESP32-P4 CPU Dual-core 32-bit RISC-V HP (High-performance) CPU @ up to 400 MHz with AI instruction extension and single-precision FPU Single-RISC-V LP (Low-power) MCU core @ up to 40 MHz with 8KB of zero-wait TCM RAM Memory 768 KB HP L2MEM (for dual-core CPU), 32 KB LP SRAM, 8 KB TCM (for LP MCU core) 32MB PSRAM Storage – 128 [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/23/waveshare-esp32-p4-wifi6-db-board-gains-dual-band-wifi-6-ships-with-optional-touch-display-camera-and-speaker/\">Waveshare ESP32-P4-WIFI6-DB board gains dual-band WiFi 6, ships with optional touch display, camera, and speaker</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "Congatec Launches Secure Remote BIOS Update Platform",
@@ -418,12 +425,5 @@
     "date": "2026-12-18",
     "url": "https://www.embedded.com/taoglas-enhances-ai-powered-antenna-recommendation-engine-with-chatbot/",
     "summary": "<p>Taoglas has added an advanced conversational AI chatbot to its Antenna Product Recommendation Engine. It enables users to explore product information, technical resources, and company knowledge through a LLM-powered conversational interface. The AI companion fundamentally changes how customers and engineers interact with Taoglas, the company said. The new tool enables users to describe what they [...]</p>\n<p>The post <a href=\"https://www.embedded.com/taoglas-enhances-ai-powered-antenna-recommendation-engine-with-chatbot/\">Taoglas Enhances AI-Powered Antenna Recommendation Engine With Chatbot</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
-  },
-  {
-    "title": "Dracula Technologies Introduces LAYER Integration Accelerator",
-    "source": "Embedded.com",
-    "date": "2026-12-17",
-    "url": "https://www.embedded.com/dracula-technologies-introduces-layer-integration-accelerator/",
-    "summary": "<p>Dracula Technologies has introduced the LAYER Integration Accelerator, an engineering service that helps manufacturers evaluate and integrate organic photovoltaics (OPV) into connected products. The offering supports development activities ranging from application characterization and energy-harvesting feasibility studies to OPV sizing, functional prototyping, and experimental validation. The service targets manufacturers developing connected sensors and other low-power devices [...]</p>\n<p>The post <a href=\"https://www.embedded.com/dracula-technologies-introduces-layer-integration-accelerator/\">Dracula Technologies Introduces LAYER Integration Accelerator</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   }
 ]
