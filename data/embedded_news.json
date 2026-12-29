@@ -1,5 +1,26 @@
 [
   {
+    "title": "Windows on ARM? Try ’98 on Apple Silicon",
+    "source": "Hackaday",
+    "date": "2026-12-29",
+    "url": "https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/neo98-windows98-on-arm-feat.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Windows hasn&#8217;t always been totally stuck on x86 &#8212; both Windows CE and NT for Workstations were ported to several different architectures&#8211; but Windows 98 absolutely was. [Andreas Horvath] decided <a class=\"read-more\" href=\"https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/\">&#8230;read more</a>"
+  },
+  {
+    "title": "DIY Drone Blaster from Microwave Oven Parts",
+    "source": "Hackaday",
+    "date": "2026-12-29",
+    "url": "https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/",
+    "summary": "<div><img alt=\"person standing next to microwave dish\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>This microwave drone weapon is firmly in the &#8220;Don&#8217;t Try This At Home&#8221; category, however it is very educational. It&#8217;s not [Tech Ingredients] first venture into directive energy devices. This <a class=\"read-more\" href=\"https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/\">&#8230;read more</a>"
+  },
+  {
+    "title": "Measuring 20-Nanometer Displacements with an Opto-Interrupter",
+    "source": "Hackaday",
+    "date": "2026-12-29",
+    "url": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
+    "summary": "<div><img alt=\"A cylindrical device with a thin metal probe extending from the front face is set on a table in front of a display, which displays a noisily varying signal as a blue line.\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The hardest part of making a highly precise displacement sensor isn’t getting the raw precision – a sensitive ADC makes that easy – but eliminating enough error to make that <a class=\"read-more\" href=\"https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/\">&#8230;read more</a>"
+  },
+  {
     "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
     "source": "Hackaday",
     "date": "2026-12-29",
@@ -7,18 +28,25 @@
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/40c3-2680-eng-deu-fra-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3-hd-mp4-shot0004.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The 40th Chaos Communication Congress (40c3) is on, and interesting talks are starting to roll in. On day one, [Daniel von Kirschten] and [maxdos] dropped their work on the closed-source <a class=\"read-more\" href=\"https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/\">&#8230;read more</a>"
   },
   {
-    "title": "Rockchip RK3588 gets more open-source Windows 11 GPU & VPU drivers",
+    "title": "$99 16-channel USB 3.0 open-source hardware logic analyzer can work with AI agents (through an MCP server)",
+    "source": "CNX Software",
+    "date": "2026-12-29",
+    "url": "https://www.cnx-software.com/2026/12/29/99-16-channel-usb-3-0-open-source-hardware-logic-analyzer-can-work-with-ai-agents-through-an-mcp-server/",
+    "summary": "<div><img alt=\"Logic Boole 16 open-source hardware logic analyzer raspberry pi\" class=\"attachment-medium size-medium wp-post-image\" height=\"521\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Logic-Boole-16-open-source-hardware-logic-analyzer-raspberry-pi-720x521.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Near Field Supply&#8217;s Logic Boole 16 is a 16-channel USB 3.0 logic analyzer that offers an alternative to solutions like the Sipeed SLogic16U3 and the WeAct V2. It&#8217;s a pricier but still affordable USB 3.0 logic analyzer which adds a hardware trigger, ±25 V inputs, a threshold for each pod, and a Raspberry Pi mode.  The logic analyzer is released as a fully open-source hardware design and can integrate with AI agents through an MCP server. Logic Boole 16 specifications: FPGA &#8211; Xilinx/AMD Spartan 6 XC6SLX9 Logic cells &#8211; 9,152 Slices &#8211; 1,430 6-input LUTs &#8211; 5,720 Flip-flops &#8211; 11,440 Block RAM &#8211; 576 Kb (32 × 18 Kb) Distributed RAM &#8211; up to 90 Kb DSP48A1 slices &#8211; 16 Package &#8211; 144-pin TQFP, 0.5 mm pitch, 20 × 20 mm, Pb-free USB controller &#8211; Infineon EZ-USB FX3 16 channels at 200 MS/s, in two 8-pin connectors/pods. A second FPGA [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/29/99-16-channel-usb-3-0-open-source-hardware-logic-analyzer-can-work-with-ai-agents-through-an-mcp-server/\">$99 16-channel USB 3.0 open-source hardware logic analyzer can work with AI agents (through an MCP server)</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "Wireless-Tag WT32S31-86S – An 86-type Smart Home control panel with ESP32-S31, 3.95-inch touchscreen, PoE, and RS485",
+    "source": "CNX Software",
+    "date": "2026-12-29",
+    "url": "https://www.cnx-software.com/2026/12/29/wireless-tag-wt32s31-86s-an-86-type-smart-home-control-panel-with-esp32-s31-3-95-inch-touchscreen-poe-and-rs485/",
+    "summary": "<div><img alt=\"Wireless Tag WT32S31 86S 86 type smart home control panel with ESP32 S31, a 3.95 inch touchscreen, PoE, and RS485\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Wireless-Tag-WT32S31-86S-86-type-smart-home-control-panel-with-ESP32-S31-a-3.95-inch-touchscreen-PoE-and-RS485-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Wireless-Tag WT32S31-86S is an 86-type Smart Home control panel based on the new Espressif ESP32-S31 MCU/MPU with a 3.95-inch 480×480 IPS capacitive touchscreen display, WiFi 6, Bluetooth 5.4 LE, and 100Mbps Ethernet with PoE support. The panel features a built-in microphone and speaker for voice interaction, an ambient light sensor for automatic brightness adjustment, and a GXHT31C temperature and humidity sensor. It also offers an RS485 interface, a USB 2.0 High-Speed Type-C port, and GPIO expansion for Smart Home automation, HVAC control, hotel room management, and industrial HMI applications. Wireless-Tag WT32S31-86S specifications: Core module – Wireless-Tag WT0132S31-S1-N16R32 SoC – Espressif Systems ESP32-S31 CPU Dual-core 32-bit RISC-V HP (High-performance) CPU @ up to 320 MHz with single-precision FPU, MMU, and 128-bit SIMD instructions on one core Single-core 32-bit RISC-V LP (Low-power) CPU @ up to 40 MHz Memory – 512 KB HP SRAM, 32 KB LP SRAM, 32MB Octal PSRAM Storage [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/29/wireless-tag-wt32s31-86s-an-86-type-smart-home-control-panel-with-esp32-s31-3-95-inch-touchscreen-poe-and-rs485/\">Wireless-Tag WT32S31-86S – An 86-type Smart Home control panel with ESP32-S31, 3.95-inch touchscreen, PoE, and RS485</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "Rockchip RK3588 gets additional open-source Windows 11 GPU & VPU drivers",
     "source": "CNX Software",
     "date": "2026-12-29",
     "url": "https://www.cnx-software.com/2026/12/29/rockchip-rk3588-gets-more-open-source-windows-11-gpu-vpu-drivers/",
-    "summary": "<div><img alt=\"Radxa ROCK 5T Windows 11 Minecraft\" class=\"attachment-medium size-medium wp-post-image\" height=\"405\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Radxa-ROCK-5T-Windows-11-Minecraft-720x405.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Last month, we wrote about Windows 10/11 Arm on Rockchip RK3576 boards using open-source drivers. However, I can now see that both the GPU and VPU drivers from Jiaxing Hu (Ga Hing Woo) have been updated to support Rockchip RK3588 and RK3566, and you&#8217;ll find his work in the woa-rockchip (video decode and other drivers) and wddm-mali (Mali GPUs) repositories on GitHub. However, today&#8217;s post is not about Jiaxing Hu&#8217;s work, but another project by &#8220;Meari&#8221;, which does something similar, but with a focus on GPU and media drivers. The solution was tested on a Radxa ROCK 5T SBC with 12GB of RAM running Windows 11 IoT Enterprise LTSC 2024 (24H2, build 26100) and supports D3D9-D3D12, Vulkan 1.4, OpenGL 4.6, and OpenCL 3.0. Highlights of the &#8220;RK3588GPU-Win&#8221; project: Custom WDDM kernel driver + Mesa 26.0.8 (panfrost / PanVK) user-mode stack + D3D12 front-end on PanVK API support D3D9, D3D10, D3D11 [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/29/rockchip-rk3588-gets-more-open-source-windows-11-gpu-vpu-drivers/\">Rockchip RK3588 gets more open-source Windows 11 GPU &#038; VPU drivers</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
-  },
-  {
-    "title": "MO Valve to focus on solid state devices up to 6,000 Mc/s",
-    "source": "Electronics Weekly",
-    "date": "2026-12-29",
-    "url": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/mo-valve-to-focus-on-solid-state-devices-up-to-6000-mc-s-2026-12/",
-    "summary": "<p>THE arrival of the solid state device on the domestic market has resulted in a concentration by the MO Valve Co. on industrial devices up to a present limit of [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/mo-valve-to-focus-on-solid-state-devices-up-to-6000-mc-s-2026-12/\">MO Valve to focus on solid state devices up to 6,000 Mc/s</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+    "summary": "<div><img alt=\"Radxa ROCK 5T Windows 11 Minecraft\" class=\"attachment-medium size-medium wp-post-image\" height=\"405\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Radxa-ROCK-5T-Windows-11-Minecraft-720x405.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Last month, we wrote about Windows 10/11 Arm on Rockchip RK3576 boards using open-source drivers. However, I can now see that both the GPU and VPU drivers from Jiaxing Hu (Ga Hing Woo) have been updated to support Rockchip RK3588 and RK3566, and you&#8217;ll find his work in the woa-rockchip (video decode and other drivers) and wddm-mali (Mali GPUs) repositories on GitHub. However, today&#8217;s post is not about Jiaxing Hu&#8217;s work, but another project by &#8220;Meari&#8221;, which does something similar, but with a focus on GPU and media drivers. The solution was tested on a Radxa ROCK 5T SBC with 12GB of RAM running Windows 11 IoT Enterprise LTSC 2024 (24H2, build 26100) and supports D3D9-D3D12, Vulkan 1.4, OpenGL 4.6, and OpenCL 3.0. Highlights of the &#8220;RK3588GPU-Win&#8221; project: Custom WDDM kernel driver + Mesa 26.0.8 (panfrost / PanVK) user-mode stack + D3D12 front-end on PanVK API support D3D9, D3D10, D3D11 [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/29/rockchip-rk3588-gets-more-open-source-windows-11-gpu-vpu-drivers/\">Rockchip RK3588 gets additional open-source Windows 11 GPU &#038; VPU drivers</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "Firing a Marx Generator with a Laser-Triggered Spark Gap",
@@ -40,27 +68,6 @@
     "date": "2026-12-28",
     "url": "https://hackaday.com/2026/12/28/building-a-shape-shifting-vtol-quadcopter/",
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"417\" src=\"https://hackaday.com/wp-content/uploads/2026/12/shape-changing_quadcopter_ieatgrass_rc_youtube.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Combining the advantages of quadcopters and RC airplanes into a single machine would create a system capable of vertical take-off and landing that does not  have to sacrifice the forward <a class=\"read-more\" href=\"https://hackaday.com/2026/12/28/building-a-shape-shifting-vtol-quadcopter/\">&#8230;read more</a>"
-  },
-  {
-    "title": "The Noise-Reduction Systems that Addressed Audio Tape’s Flaws",
-    "source": "Hackaday",
-    "date": "2026-12-28",
-    "url": "https://hackaday.com/2026/12/28/the-noise-reduction-systems-that-addressed-audio-tapes-flaws/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"484\" src=\"https://hackaday.com/wp-content/uploads/2021/06/Audio.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>Analog audio tapes work by magnetizing iron granules to reproduce a recorded voltage waveform. Subsequently, a read head can pick up this pattern and recreate the signal, which in an <a class=\"read-more\" href=\"https://hackaday.com/2026/12/28/the-noise-reduction-systems-that-addressed-audio-tapes-flaws/\">&#8230;read more</a>"
-  },
-  {
-    "title": "The Cube Collective Is Listening",
-    "source": "Hackaday",
-    "date": "2026-12-28",
-    "url": "https://hackaday.com/2026/12/28/the-cube-collective-is-listening/",
-    "summary": "<div><img alt=\"Cube with irregular tiled surface and red interior illumination.\" class=\"attachment-large size-large wp-post-image\" height=\"451\" src=\"https://hackaday.com/wp-content/uploads/2026/12/voice-cube-red-1.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>A cube with a complex, glowing surface, sits in the corner of the room. Listening, thinking, patiently analysing. It powers up its mmWave radar, detects a human &#8211; and turns <a class=\"read-more\" href=\"https://hackaday.com/2026/12/28/the-cube-collective-is-listening/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
-    "source": "Hackaday",
-    "date": "2026-12-28",
-    "url": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"491\" src=\"https://hackaday.com/wp-content/uploads/2026/12/optimised_panel_voltage_meter_schematic_big_clive_youtube.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div> Although panel voltage meters do not seem like such an exciting component in general, the round, 22 mm voltage display that [Big Clive] had recently in for a teardown and <a class=\"read-more\" href=\"https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/\">&#8230;read more</a>"
   },
   {
     "title": "Raytron Ranks No. 1 Worldwide in Microbolometer Shipments for the Second Consecutive Year (Sponsored)",
@@ -103,55 +110,6 @@
     "date": "2026-12-28",
     "url": "https://www.embedded.com/can-risc-v-mcus-meet-functional-safety-requirements-in-automotive-systems/",
     "summary": "<p>RISC-V MCUs promise greater flexibility and customization for automotive MCUs, but safety-critical applications require more than an open architecture.</p>\n<p>The post <a href=\"https://www.embedded.com/can-risc-v-mcus-meet-functional-safety-requirements-in-automotive-systems/\">Can RISC-V MCUs Meet Functional Safety Requirements in Automotive Systems?</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
-  },
-  {
-    "title": "Where Tourists Matter",
-    "source": "Electronics Weekly",
-    "date": "2026-12-28",
-    "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/where-tourists-matter-2026-12/",
-    "summary": "<p>Travel and tourism is projected to contribute 88.7% of Macau’s GDP in 2026, according to a report from the WTTC. Macau, a special administrative region of China, is a small [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/consumer/where-tourists-matter-2026-12/\">Where Tourists Matter</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "HBM4E moves into mass production early",
-    "source": "Electronics Weekly",
-    "date": "2026-12-28",
-    "url": "https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/",
-    "summary": "<p>SK hynix has started mass production of HBM4E earlier than expected. “By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/hbm4e-moves-into-mass-production-early-2026-12/\">HBM4E moves into mass production early</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Trump says he won’t sign tech export bill but it will become law",
-    "source": "Electronics Weekly",
-    "date": "2026-12-28",
-    "url": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
-    "summary": "<p>President Trump has said he will not sign the tech export bill passed by Congress last week but it will still become the law. Legislation passed by Congress can become [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/\">Trump says he won’t sign tech export bill but it will become law</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "AI pushing network ICs towards chiplet architectures",
-    "source": "Electronics Weekly",
-    "date": "2026-12-28",
-    "url": "https://www.electronicsweekly.com/news/business/ai-demands-pushing-networking-ics-to-chiplet-architectures-2026-12/",
-    "summary": "<p>AI datacentres are driving demand for networking silicon that delivers higher bandwidth, lower latency, and greater power efficiency, says TrendForce. Switch ASICs have advanced from 51.2 Tbps to 102.4 Tbps [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/ai-demands-pushing-networking-ics-to-chiplet-architectures-2026-12/\">AI pushing network ICs towards chiplet architectures</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "SK Hynix  to set up $10bn tech investment fund",
-    "source": "Electronics Weekly",
-    "date": "2026-12-28",
-    "url": "https://www.electronicsweekly.com/news/business/sk-hynix-to-set-up-10bn-tech-investment-fund-2026-12/",
-    "summary": "<p>SK Hynix is putting up $10 billion to invest in AI and IC companies. The money will be paid, in $2.5 billion quarterly instalments, into a fund which will be [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/sk-hynix-to-set-up-10bn-tech-investment-fund-2026-12/\">SK Hynix  to set up $10bn tech investment fund</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Samsung to retake DRAM crown",
-    "source": "Electronics Weekly",
-    "date": "2026-12-28",
-    "url": "https://www.electronicsweekly.com/news/business/samsung-to-retake-dram-crown-2026-12/",
-    "summary": "<p>Samsung is expected to rank No. 1 in global DRAM revenue share in 2026 on an annual basis, at 38%, says Counterpoint Research. In 2025, SK hynix narrowly led Samsung [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/samsung-to-retake-dram-crown-2026-12/\">Samsung to retake DRAM crown</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Ed The Caribbean Grifter",
-    "source": "Electronics Weekly",
-    "date": "2026-12-28",
-    "url": "https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-goes-grifting-in-the-caribbean-2026-12/",
-    "summary": "<p>I am still in the Caribbean after spending Christmas at the Sandy Lane hotel in Barbados courtesy of one of HMG‘s AI software contractors &#8211; these guys have loads of [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-goes-grifting-in-the-caribbean-2026-12/\">Ed The Caribbean Grifter</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
     "title": "mpBASIC, a sandboxed BASIC interpreter for MicroPython",
@@ -273,13 +231,6 @@
     "summary": "<div><img alt=\"creality falcon t1c review cover with accessories\" class=\"attachment-medium size-medium wp-post-image\" height=\"478\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/creality-falcon-t1c-review-cover-with-accessories-720x478.webp\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Creality sent us a review sample of the Falcon T1C desktop laser engraver featuring dual laser technology: a 15W blue diode laser for cutting and engraving non-metal materials such as wood, paper, leather, and acrylic, and a 5.5W infrared laser for engraving metal materials such as stainless steel, aluminum, brass, and titanium. It has a working area of 120 × 120 mm and supports workpieces up to 100 mm in height. Like the higher-end Falcon T1, the fully enclosed machine features a Galvo system, which controls the laser beam direction by adjusting the angle of reflective mirrors instead of moving the laser head along the X and Y axes like conventional laser machines. This enables engraving at a maximum speed of 6,500 mm per second. It also includes a built-in camera for workpiece positioning and an autofocus system. We tested the machine with the Falcon Design Space (FDS) software over [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/24/creality-falcon-t1c-review-a-dual-laser-15w-diode-5-5w-ir-engraver-with-a-high-speed-galvo-system/\">Creality Falcon T1C review &#8211; A dual laser (15W Diode + 5.5W IR) engraver with a high-speed galvo system</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
-    "title": "CIX P1 SoC gets faster LLM inference, improved hardware video decoding/encoding performance",
-    "source": "CNX Software",
-    "date": "2026-12-24",
-    "url": "https://www.cnx-software.com/2026/12/24/cix-p1-soc-gets-faster-llm-inference-improved-hardware-video-decoding-encoding-performance/",
-    "summary": "<div><img alt=\"CIX P1 LLM acceleration\" class=\"attachment-medium size-medium wp-post-image\" height=\"367\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/CIX-P1-LLM-acceleration-720x367.webp\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Two separate projects have optimized LLM performance on the CIX P1 12-core Armv9 processor found in products such as the Orion O6/O6N boards, Orange Pi 6/6+ SBCs, and Minisforum MS-R1 mini PC. One of the projects also worked on the VPU and further improved hardware video decoding and encoding performance. I thought the CIX P1 was more or less abandoned, with people often commenting on overhyped software support and high idle power consumption, but it looks like I was wrong. Some developers are still working to improve hardware platforms based on the 12-core Cortex-A720/A520 AI processor, as these are some of the most powerful (non-server) Arm boards around. Let&#8217;s have a closer look at both projects. Masta10&#8217;s orion-o6n-linux &#8211; Faster LLM inference and hardware video decoding/encoding Masta10 spent some time getting the Radxa Orion O6N closer to mainline Linux and tested a Linux 7.3.6 image with 86 CIX and 15 [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/24/cix-p1-soc-gets-faster-llm-inference-improved-hardware-video-decoding-encoding-performance/\">CIX P1 SoC gets faster LLM inference, improved hardware video decoding/encoding performance</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
-  },
-  {
     "title": "Making Computer Vision More Affordable, Case Study: LoRa-Based Search and Rescue System: Embedded Week Insights",
     "source": "Embedded.com",
     "date": "2026-12-24",
@@ -292,27 +243,6 @@
     "date": "2026-12-24",
     "url": "https://www.embedded.com/synaptics-launches-ultra-low-power-dual-frequency-gnss-ic/",
     "summary": "<p>Synaptics Inc. has introduced the SYN4780, a dual-frequency global navigation satellite system (GNSS) IC designed for wearables and other battery-powered devices. Manufactured using a 5-nm process, the device combines L1 and L5 positioning capabilities in a 2.0 × 2.2-mm package. It consumes as little as 2.5 mW during continuous L1 location tracking in very-low-power mode. [...]</p>\n<p>The post <a href=\"https://www.embedded.com/synaptics-launches-ultra-low-power-dual-frequency-gnss-ic/\">Synaptics Launches Ultra-Low-Power Dual-Frequency GNSS IC</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
-  },
-  {
-    "title": "Fable: Lincolnshire Logic",
-    "source": "Electronics Weekly",
-    "date": "2026-12-24",
-    "url": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/",
-    "summary": "<p>179 years ago, the son of a Lincolnshire shoemaker laid the foundations of IC design with a concept which reduced all logical statements to two discrete states. A stained glass [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-lincolnshire-logic-2026-12/\">Fable: Lincolnshire Logic</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Merry Christmas! But the Web never sleeps…",
-    "source": "Electronics Weekly",
-    "date": "2026-12-24",
-    "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/",
-    "summary": "<p>A quick post to wish all our readers a Merry Christmas and a Happy New Year! Note, however, that ElectronicsWeekly.com is not taking a break. </p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/electro-ramblings/digital-life/merry-christmas-but-the-web-never-sleeps-2026-12/\">Merry Christmas! But the Web never sleeps&#8230;</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "LILYGO T-Deck Max – A BlackBerry-like handheld with ESP32-S3, LoRa, e-paper touchscreen, and 4G LTE support",
-    "source": "CNX Software",
-    "date": "2026-12-23",
-    "url": "https://www.cnx-software.com/2026/12/23/lilygo-t-deck-max-a-blackberry-like-handheld-with-esp32-s3-lora-e-paper-touchscreen-and-4g-lte-support/",
-    "summary": "<div><img alt=\"LILYGO T Deck MAX with a transparent enclosure, E Paper display, and QWERTY keyboard\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/LILYGO-T-Deck-MAX-with-a-transparent-enclosure-E-Paper-display-and-QWERTY-keyboard-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>The LILYGO T-Deck Max is an ESP32-S3-based LoRa messenger with a 3.1-inch front-lit e-paper touchscreen, a BlackBerry-like QWERTY keyboard, and an SX1262 LoRa transceiver. The device also features a GPS module, a SIMCom A7682E 4G LTE Cat 1 modem, an ES8311 audio codec, a microphone, a speaker, an IMU, and a built-in 1,400mAh battery. LILYGO T-Deck Max specifications: SoC – Espressif Systems ESP32-S3 CPU – Dual-core Tensilica LX7 up to 240 MHz Memory – 512KB SRAM Wireless – WiFi 4 and Bluetooth LE 5 System Memory &#8211; 8MB PSRAM (APS6404L-3SQR-ZR) Storage 16 MB flash (W25Q128JVPIQ) MicroSD card slot (combined microSD and SIM card slot) Display – 3.1-inch GDEQ031T10 e-paper display with 320×240 resolution, front light, and CST3530 touch controller Audio ES8311 audio codec Built-in microphone and speaker Earphone support Software-controlled audio output selection between the 4G modem and audio codec Wireless 2.4 GHz 802.11n WiFi 4 and Bluetooth 5.0 LE [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/23/lilygo-t-deck-max-a-blackberry-like-handheld-with-esp32-s3-lora-e-paper-touchscreen-and-4g-lte-support/\">LILYGO T-Deck Max – A BlackBerry-like handheld with ESP32-S3, LoRa, e-paper touchscreen, and 4G LTE support</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "Congatec Launches Secure Remote BIOS Update Platform",

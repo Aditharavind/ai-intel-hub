@@ -1,32 +1,32 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-29 02:38 UTC
+Generated: 2026-12-29 10:07 UTC
 
 ## Top Papers
 | Published | Title | PDF |
 | --- | --- | --- |
-| 2026-12-25 | Inverse Propensity Weighting for In-Context Treatment Effect Estimation | [link](https://arxiv.org/pdf/2612.41970v1) |
-| 2026-12-25 | Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents | [link](https://arxiv.org/pdf/2612.41960v1) |
-| 2026-12-25 | ImiAgent: Geometry-Grounded Agentic Imitation for Robotic Manipulation | [link](https://arxiv.org/pdf/2612.41945v1) |
-| 2026-12-25 | DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement | [link](https://arxiv.org/pdf/2612.41909v1) |
-| 2026-12-25 | Scaling Physical Intelligence through Verifiable Experience | [link](https://arxiv.org/pdf/2612.41881v1) |
+| 2026-12-28 | Reelvolve: Recursively Self-Evolving Code-Video Agents | [link](https://arxiv.org/pdf/2612.45391v1) |
+| 2026-12-28 | Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation | [link](https://arxiv.org/pdf/2612.45387v1) |
+| 2026-12-28 | Beyond Invariance: Learning Typed Multiview Representations | [link](https://arxiv.org/pdf/2612.45388v1) |
+| 2026-12-28 | PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents | [link](https://arxiv.org/pdf/2612.45377v1) |
+| 2026-12-28 | Inferring Purpose from Visual Gaze | [link](https://arxiv.org/pdf/2612.45369v1) |
 
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
 | Developer-Y/cs-video-courses | 85282 | 34112.9 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66908 | 26763.3 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44877 | 17950.9 | [link](https://github.com/NaiboWang/EasySpider) |
-| babysor/UniversalThroat | 36836 | 14734.5 | [link](https://github.com/babysor/UniversalThroat) |
-| AtsushiSakai/PythonRobotics | 31244 | 12497.7 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| commaai/openpilot | 66920 | 26768.1 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44875 | 17950.1 | [link](https://github.com/NaiboWang/EasySpider) |
+| babysor/UniversalThroat | 36843 | 14737.3 | [link](https://github.com/babysor/UniversalThroat) |
+| AtsushiSakai/PythonRobotics | 31249 | 12499.7 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
 | MYJ-World/myj-assistant-models | 960 | 288.1 | [link](https://huggingface.co/MYJ-World/myj-assistant-models) |
-| mradermacher/VLAA-Thinker-Qwen2.5VL-3B-GGUF | 496 | 148.9 | [link](https://huggingface.co/mradermacher/VLAA-Thinker-Qwen2.5VL-3B-GGUF) |
 | ambitionmagician/drbrentallenjensen-marine-navigation | 295 | 88.6 | [link](https://huggingface.co/ambitionmagician/drbrentallenjensen-marine-navigation) |
 | kenantabak/yolo26s-traffic-sign-navigation-tr | 205 | 61.6 | [link](https://huggingface.co/kenantabak/yolo26s-traffic-sign-navigation-tr) |
+| qj-robots/PoliWAM-preview-v0 | 94 | 28.3 | [link](https://huggingface.co/qj-robots/PoliWAM-preview-v0) |
 | fansunqi/IntentLoc-Embodied-3B | 91 | 27.4 | [link](https://huggingface.co/fansunqi/IntentLoc-Embodied-3B) |
 
 ## Top Funding Rounds
@@ -41,8 +41,8 @@ Generated: 2026-12-29 02:38 UTC
 ## Most Active Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
-| 2026-12-29 | CES 2027 Robot Innovation Award Entries Jump 74% as Physical AI Race Heats Up - Seoul Economic Daily | physical ai startup | [link](https://news.google.com/rss/articles/CBMiogFBVV95cUxOWTBNaktzWE1XdUdjVnJVdXc0UkJ0Q3UtNS1XRy1DMWZoVmJ6NmI5VmRsUTMyVVZyakxfX0t5aGJ4OTlidW1xcWFGVExNYTNjMlBlOEV3dmh1Nlp0cWs0ZXdfajFGS28wSTVZV2xZcDVpeXk2N1RDekZPYXQ3YkhzTFdlSmRSSXdxOXBhQ2VWODRXbFlHWlRyWVNwZkM4WlR1cVE?oc=5) |
+| 2026-12-29 | Physical AI Safety Startup AidALL Raises USD 760,000 from MYSC for 'Visual Reflex' Robot Tech - Wowtale | physical ai startup | [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYlJVZW5NQXgwWTZxeEZMM3FHSFpxN0FXR013NGZWQmpOU1FLbnFaVlJvWkJIWEdZbkVFcHpRa2VQM2pEa3ZLSXRWNFZidUNUMlA0?oc=5) |
+| 2026-12-29 | CES 2027 Robot Innovation Award Entries Jump 74% as Physical AI Race Heats Up - Seoul Economic Daily | physical ai startup | [link](https://news.google.com/rss/articles/CBMinwFBVV95cUxOaXB3WFd4SGt5VmdxeDVjZkFyTE01ZWNUYmgxUEJDbWRLMW9lWWZqdmw0cGJWcExxT3VrQlV0Zk1KQl9qX29obTctUzZ4MXpQaWtQa2JGeEQyUlJJRl9HVTR5VTFLTWhWcVdTdm5zREREbmdoRVVLT3FQd0hMQTRJbFVoc2Z5X3d6bG9NX3VSLTBfMXl4MDZVWW81d0dNRms?oc=5) |
+| 2026-12-29 | Robbyant Raises RMB 6B Series A to Advance Embodied AI Models - Unite.AI | embodied ai startup | [link](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2I2MFZfcDZKaHJ0OHdnTk15VFAtVWhmdDR2aDk0UUZZV0t5YjdZVU1qMy1GSHRaX0E3eFFqSWZMOE9CanE3Mm5wUHl5OGRWNklaUnlBaktzdUhuOHZJLUdTaHpFZnZjR0hHbzZXbTZ0R3I2ZUdUOWlTMnEtMzdFWXpTQkZfc09NVnJB?oc=5) |
+| 2026-12-29 | Chinese robot AI startup Robbyant raises $840m series A - Tech in Asia | embodied ai startup | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxNX2lQa3UwT1BKOFcwNEJSSEFwSTF4azlSdFk1dlpYclpwQi1mYUtPbFdWZzd3bnNJbUEyTUlPNjVPX2kwNEVMV3pWMjJKQjN6TGt2UURWQXJrSnphUGs3QVR5elVncGwtR3lIX0s1a3RvY3poS083eUNRaTdkZHdpdEE0dE9sMHAyS3Q2Rg?oc=5) |
 | 2026-12-27 | Kawasaki CEO calls humanoid robots almost meaningless for mass production - Startup Fortune | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMiowFBVV95cUxOd1JzaWx4aFRNekRfb050Z05QTFBtWkdMN01abVg4eDdDMkpyckQ2ZXNrNnpUeThNdGthWVJ4d1FjbFVRYzUtWnJ6NUNWcDRnaTFrMWpvTm1WOG5VQjM1NUJaYTZraGd2dVhRVXpPUnJyMTRtM2VpenFDZzQxVU9Fa3FmUm9xaU53dkU1OHlhQnFZdlplVUJScXlFNnllQ1BnWFhv?oc=5) |
-| 2026-12-25 | Sakana AI Selected for NEDO’s Physical AI Model Development Project - Unite.AI | physical ai startup | [link](https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXZjS3hkSlgwanFvdkFrWVpQaUdyVGJIaGI1ZlY0Uy1NWjZKY0FXRXF5UGgtSFBpcFI5ZU91S3NyRHBwblkxcGY0NFBBQXhTRUx2YXZTTnRyYnNvRE1NMHVpb3hDOHV2dlVWcmNja2NhWWhMdmo3RFBYWjJPLVdUMmxhWDdCS001d1F6ZmZFTWFoQQ?oc=5) |
-| 2026-12-25 | Japan puts ¥857.7 billion behind Noetra's AI model for robots and factories - Startup Fortune | physical ai startup | [link](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXNQMUpLdk5MMk5saTJSam1WWjNWQWYxeDN5QjZmZWVRZFJ5Z2wwMkdMQkhKRDduQk02VTZqMHFLQVU5RWVheHBBajZDUS1FMlZBeDZUaF9mM2tBYURNTXpCY09WLTBUeVNSMmJEVDAyVEZSLUlZbXNFcGJZM2Z6N1E2N2ZjQ0lLMjZFY3U4RzlYMVFQYjZxRUp5bXB5UGZxZGc?oc=5) |
-| 2026-12-25 | Japan backs Sakana AI with up to $136M for physical AI research - Dealroom | physical ai startup | [link](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeDJQSWZUSmJKWkw4NDhVY0NrRC1nM2dUTjNKSzlGRkE5ZnpLb1dSam14NnBPZ2R2RkQ1SHlGM2FnUDYwbExrUmFFV3EyZHdBMVhDN2psN2xsRHF6ekltVjVmeGFjbHBmZkN2N1JibEJnY0ZBMGp4ZVdHM3k0YVc0V0o0UEhMTjduNXMxSVk1UjRXMnQ4ZVprRjFBVGs?oc=5) |
