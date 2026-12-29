@@ -1,5 +1,19 @@
 [
   {
+    "title": "How To Detect Microwave Popcorn Pops Reliably",
+    "source": "Hackaday",
+    "date": "2026-12-29",
+    "url": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The key to an ideal batch of microwave popcorn is knowing when to stop; the idea is to get the process as complete as possible without a risk of overheating. <a class=\"read-more\" href=\"https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/\">&#8230;read more</a>"
+  },
+  {
+    "title": "Software Upgrades for DIY GOES Stations",
+    "source": "Hackaday",
+    "date": "2026-12-29",
+    "url": "https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The GOES satellites sit in geostationary orbits and continuously send weather imagery down to anyone with an antenna that can listen to it, without complicated tracking or specialized and expensive <a class=\"read-more\" href=\"https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/\">&#8230;read more</a>"
+  },
+  {
     "title": "A USB WiFi Driver for Android Userspace",
     "source": "Hackaday",
     "date": "2026-12-29",
@@ -35,13 +49,6 @@
     "summary": "<div><img alt=\"A cylindrical device with a thin metal probe extending from the front face is set on a table in front of a display, which displays a noisily varying signal as a blue line.\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The hardest part of making a highly precise displacement sensor isn’t getting the raw precision – a sensitive ADC makes that easy – but eliminating enough error to make that <a class=\"read-more\" href=\"https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/\">&#8230;read more</a>"
   },
   {
-    "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
-    "source": "Hackaday",
-    "date": "2026-12-29",
-    "url": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/40c3-2680-eng-deu-fra-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3-hd-mp4-shot0004.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The 40th Chaos Communication Congress (40c3) is on, and interesting talks are starting to roll in. On day one, [Daniel von Kirschten] and [maxdos] dropped their work on the closed-source <a class=\"read-more\" href=\"https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/\">&#8230;read more</a>"
-  },
-  {
     "title": "Hiwonder WonderDuck – A Rockchip RK3566-powered duck-like bipedal robot designed for reinforcement learning",
     "source": "CNX Software",
     "date": "2026-12-29",
@@ -68,6 +75,13 @@
     "date": "2026-12-29",
     "url": "https://www.cnx-software.com/2026/12/29/rockchip-rk3588-gets-more-open-source-windows-11-gpu-vpu-drivers/",
     "summary": "<div><img alt=\"Radxa ROCK 5T Windows 11 Minecraft\" class=\"attachment-medium size-medium wp-post-image\" height=\"405\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Radxa-ROCK-5T-Windows-11-Minecraft-720x405.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Last month, we wrote about Windows 10/11 Arm on Rockchip RK3576 boards using open-source drivers. However, I can now see that both the GPU and VPU drivers from Jiaxing Hu (Ga Hing Woo) have been updated to support Rockchip RK3588 and RK3566, and you&#8217;ll find his work in the woa-rockchip (video decode and other drivers) and wddm-mali (Mali GPUs) repositories on GitHub. However, today&#8217;s post is not about Jiaxing Hu&#8217;s work, but another project by &#8220;Meari&#8221;, which does something similar, but with a focus on GPU and media drivers. The solution was tested on a Radxa ROCK 5T SBC with 12GB of RAM running Windows 11 IoT Enterprise LTSC 2024 (24H2, build 26100) and supports D3D9-D3D12, Vulkan 1.4, OpenGL 4.6, and OpenCL 3.0. Highlights of the &#8220;RK3588GPU-Win&#8221; project: Custom WDDM kernel driver + Mesa 26.0.8 (panfrost / PanVK) user-mode stack + D3D12 front-end on PanVK API support D3D9, D3D10, D3D11 [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/29/rockchip-rk3588-gets-more-open-source-windows-11-gpu-vpu-drivers/\">Rockchip RK3588 gets additional open-source Windows 11 GPU &#038; VPU drivers</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "ST Unveils 50-W GaN Flyback Reference Design for LED SMPS",
+    "source": "Embedded.com",
+    "date": "2026-12-29",
+    "url": "https://www.embedded.com/st-unveils-50-w-gan-flyback-reference-design-for-led-smps/",
+    "summary": "<p>STMicroelectronics has introduced the EVL101G50FLT, a 50-W LED SMPS reference design built around the HVLED101 flyback controller. The design combines current shaping, GaN switching with lossless current sensing, and a planar transformer to address stringent power-factor and efficiency regulations, targeting lighting and consumer electronics applications. Typical applications include single-stage and two-stage LED drivers, AC/DC adapters, [...]</p>\n<p>The post <a href=\"https://www.embedded.com/st-unveils-50-w-gan-flyback-reference-design-for-led-smps/\">ST Unveils 50-W GaN Flyback Reference Design for LED SMPS</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   },
   {
     "title": "Microamp-Hour Positioning: A New Metric for IoT Location",
@@ -126,88 +140,95 @@
     "summary": "<p>THE arrival of the solid state device on the domestic market has resulted in a concentration by the MO Valve Co. on industrial devices up to a present limit of [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/mo-valve-to-focus-on-solid-state-devices-up-to-6000-mc-s-2026-12/\">MO Valve to focus on solid state devices up to 6,000 Mc/s</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
-    "title": "Shipping Alert: Adafruit Not Shipping Orders for New Years – Friday, January 1, 2027 🪩",
+    "title": "A SpaceX odyssey: hacking the Starlink User Terminal",
     "source": "Adafruit",
     "date": "2026-12-29",
-    "url": "https://blog.adafruit.com/2026/12/29/shipping-alert-adafruit-not-shipping-orders-for-new-years-friday-january-1-2027-%f0%9f%aa%a9/",
-    "summary": "&#160; Adafruit will not be shipping orders on Friday January 1, 2027 for New Years. Expedited orders placed after 11am ET Thursday, December 31, will ship on Monday, January 4. Particularly around the holidays, pickup and delivery times are subject to change. Please allow extra time for your orders to process and ship. Forgot someone [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/29/a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+    "summary": "A team of security researchers has built a full-chain remote exploit for the Starlink User Terminal, the dish that connects a customer to the satellite network, presented in a talk at the 40th Chaos Communication Congress. The exploit runs over the dish&#8217;s local network. The terminal is protected with Secure Boot and mTLS using hardware-backed [&#8230;]"
   },
   {
-    "title": "ESPC386: an ESP32-P4 powered PC emulator",
+    "title": "Classics, But: games you know, with one rule changed",
     "source": "Adafruit",
     "date": "2026-12-29",
-    "url": "https://blog.adafruit.com/2026/12/29/espc386-an-esp32-p4-powered-pc-emulator/",
-    "summary": "shuveb has built ESPC386, a 386/486-class PC emulator that runs on the Olimex ESP32-P4-PC board and boots FreeDOS 1.4. The ESP32-P4 is a dual-core RISC-V chip, and one core runs the emulator while the other handles the network and the disks. The board is open source hardware and sells for less than $30. The board&#8217;s [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/29/classics-but-games-you-know-with-one-rule-changed/",
+    "summary": "Hired Hands Games has released Classics, But, a collection of browser games that take familiar arcade and puzzle titles and change a single rule. Some of them swap the roles around, and others play close to the way people remember. The lineup includes Snake, Minesweeper, the Chrome dinosaur game, Flap, Road Crossing, Alien Invasion, Whack-a-Mole [&#8230;]"
   },
   {
-    "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+    "title": "Claude Code designed a PCB, and it worked right away",
     "source": "Adafruit",
     "date": "2026-12-29",
-    "url": "https://blog.adafruit.com/2026/12/29/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-29/",
-    "summary": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/29/claude-code-designed-my-pcb-and-it-worked-right-away/",
+    "summary": "Martin has built an e-paper Zigbee sensor designed almost entirely by Claude Code, and the first assembled boards worked right away. He supplied the idea and the requirements, and the agent produced the schematic, the layout, the routing and a bill of materials with parts that JLCPCB stocks. A 2.9 inch e-paper display is paired [&#8230;]"
   },
   {
-    "title": "New NoModem software lets you run 4G on an ESP32-S3 chip",
+    "title": "Building a tiny GTA-style Open City game for ESP32",
     "source": "Adafruit",
     "date": "2026-12-29",
-    "url": "https://blog.adafruit.com/2026/12/29/new-nomodem-software-lets-you-run-4g-on-an-esp32-s3-chip/",
-    "summary": "HardStuckWare has released NoModem, open source software that runs a 4G connection on an Espressif ESP32-S3 using the chip&#8217;s own WiFi radio. It&#8217;s built on esp-sdr, software that turns the ESP32-S3 into a software-defined radio. Outgoing waveforms are calculated in software and sent through the transmitter tuned to 4G frequencies. A SoftSIM profile stored in [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/29/building-a-tiny-gta-style-open-city-game-for-esp32/",
+    "summary": "Reddit user u/DataScientist_py has built a small open-world driving game for the ESP32-C3, with a round 240&#215;240 SPI display and a rotary encoder for steering. The car drives freely around an island with traffic, pedestrians, coins, weather and a day and night cycle. Hitting another car adds a wanted star, and five stars end the [&#8230;]"
   },
   {
-    "title": "New art prints for your electronic music studio #ArtTuesday",
+    "title": "Allwinner ThunderWorkbench: embedded hardware debugging workbench & MCP bridge for AI agents",
     "source": "Adafruit",
     "date": "2026-12-29",
-    "url": "https://blog.adafruit.com/2026/12/29/new-art-prints-for-your-electronic-music-studio-arttuesday/",
-    "summary": "Dorothy, a Manchester design studio, has released three art prints of electronic music history, synthhead reports at Synthtopia. The Electric Love Blueprint maps that history onto the circuit diagram of a theremin. Its third edition names more than 375 inventors, composers and musicians, from Leon Theremin and Bob Moog to Bjork and J Dilla. The [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/29/allwinner-thunderworkbench-embedded-hardware-debugging-workbench-mcp-bridge-for-ai-agents/",
+    "summary": "ThunderWorkbench is a cross-platform embedded debugging workbench for Windows and Linux that gives AI agents access to development boards. It brings serial consoles, ADB, firmware flashing and power control together in one interface. A built-in assistant called Nexus can drive hardware from the web interface. The tools read serial logs, run shell commands over serial, [&#8230;]"
   },
   {
-    "title": "Open-source ESP32 cube enables local voice control",
+    "title": "Building a programmable 3D Christmas tree",
     "source": "Adafruit",
     "date": "2026-12-29",
-    "url": "https://blog.adafruit.com/2026/12/29/open-source-esp32-cube-enables-local-voice-control/",
-    "summary": "Florian Rossmark has built Voice Cube, an open-source voice assistant and environmental sensor in a 3D-printed cube. It&#8217;s based on an ESP32-S3 and runs ESPHome, and it works with Home Assistant to control household devices by voice. Wake-word detection runs on the device, and a physical mute switch cuts the microphone. The cube uses an [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/29/building-a-programmable-3d-christmas-tree/",
+    "summary": "The Programming Club at the Faculty of Mathematics and Physics, University of Ljubljana, has built a programmable Christmas tree, a 3D display made up of 1000 addressable NeoPixel (WS2811) LED lights. Each light shows its ID in binary, and patterns were recorded from eight angles to calculate the 3D position of every light on the [&#8230;]"
   },
   {
-    "title": "BirdBrain, a 3D printed bird feeder with a camera that identifies visiting birds",
+    "title": "DIY split-flap display with games and multilingual word clock",
     "source": "Adafruit",
     "date": "2026-12-29",
-    "url": "https://blog.adafruit.com/2026/12/29/vogelhaus-mit-kamera-selbst-bauen-schritt-fur-schritt/",
-    "summary": "A maker in Germany has built BirdBrain, a 3D printed bird feeder with a camera that identifies visiting birds and sends a video clip to a phone. The feeder is printed from a model on MakerWorld and Printables. Inside it are a Raspberry Pi 4 and a Waveshare IMX477 IR-CUT camera, with a PoE HAT [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/29/diy-split-flap-display-with-games-and-multilingual-word-clock/",
+    "summary": "Erich Styger has built a 64-unit split-flap display, written up on MCU on Eclipse. The flaps carry letters, digits, accented characters and solid colors in black, red, blue and yellow. There are 3328 of them in all. Flaps are cut from PVC cards, with the letters cut from vinyl on a CNC machine and applied [&#8230;]"
   },
   {
-    "title": "Pinaffo & Pluvinage #ArtTuesday",
+    "title": "The original Unreal Tournament is back, rebuilt in Unreal Engine 5 and free to play",
     "source": "Adafruit",
     "date": "2026-12-29",
-    "url": "https://blog.adafruit.com/2026/12/29/pinaffo-pluvinage-arttuesday/",
-    "summary": "Fanion Locomotion is an installation of seven automata that set large pieces of silk in motion, built from wood, electronics, motors and fabric. The automata respond to one another in a programmed choreography. The shapes the silk makes depend on turbulence and air currents in the room. It was commissioned by the Les 3 CHA [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/29/the-original-unreal-tournament-is-back-rebuilt-in-unreal-engine-5-and-free-to-play/",
+    "summary": "Two former Bethesda developers have built Project Tournament, a fan-made remake of the original Unreal Tournament in Unreal Engine 5, Daniel Sims reports at TechSpot. They made it with help from AI coding tools. The free beta has 31 classic maps, dedicated servers and three game modes: deathmatch, capture-the-flag and instagib. The game stays close [&#8230;]"
   },
   {
-    "title": "What happened to Abit motherboards",
+    "title": "Zeo Zhang’s Fugue turns visitors’ typed feelings into falling, crystallizing light   #ArtTuesday",
     "source": "Adafruit",
     "date": "2026-12-29",
-    "url": "https://blog.adafruit.com/2026/12/29/what-happened-to-abit-motherboards/",
-    "summary": "Dave Farquhar has published a history of Abit, the Taiwanese motherboard maker that enthusiasts followed for years. The company was founded in 1989 and built boards for early Intel processors. The Abit IT5H was a jumperless Socket 7 board on the Intel 430HX chipset. A feature called CPU Softmenu set the multiplier, the voltage and [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/29/zeo-zhangs-fugue-turns-visitors-typed-feelings-into-falling-crystallizing-light-arttuesday/",
+    "summary": "Zeo Zhang has created Fugue: On the Weight of Words, an interactive installation shown at 2N1T3 in Los Angeles and published on designboom. Visitors in a darkened room type how they feel into a simple prompt. The words break apart into loose letters that fall, pile up, crystallize into branching graphs and then dissolve into [&#8230;]"
   },
   {
-    "title": "ICYMI: The Python on Microcontrollers Newsletter: MicroPython v1.30, CircuitPython 11.0.1, Projects and More!",
+    "title": "How to save on extra parts using five built-in ESP32 tools",
     "source": "Adafruit",
     "date": "2026-12-29",
-    "url": "https://blog.adafruit.com/2026/12/29/icymi-the-python-on-microcontrollers-newsletter-micropython-v1-30-circuitpython-11-0-1-projects-and-more/",
-    "summary": "If you missed this week’s Python on Microcontrollers Newsletter, here is the ICYMI (in case you missed it) version. To never miss another issue, subscribe now! – You’ll get a terrific newsletter each Monday (which is out before this post). 12,266 subscribers worldwide! The next newsletter goes out Monday morning and subscribing is the best [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/29/how-to-save-on-extra-parts-using-five-built-in-esp32-tools/",
+    "summary": "The ESP32 can take on five jobs in code alone, from WiFi to USB and Bluetooth, Julian Horsey reports at geeky-gadgets.com from a video by Tech Talkies. An ESP32 can run as a WiFi access point, so a phone or laptop connects to it directly. The board can also open a web page automatically when [&#8230;]"
   },
   {
-    "title": "Web MiniDisc Pro, a browser app for NetMD recorders",
+    "title": "MPEG-1 video player for Raspberry Pi Pico 2 (RP2350) over HDMI",
     "source": "Adafruit",
     "date": "2026-12-29",
-    "url": "https://blog.adafruit.com/2026/12/29/web-minidisc-pro-a-browser-app-for-netmd-recorders/",
-    "summary": "specialk has published a guide and user manual for Web MiniDisc Pro, a web app that copies almost any audio file onto a Sony MiniDisc. It talks to the recorder over the NetMD USB protocol from a browser. The app can also manage tracks on a disc and erase them. Web MiniDisc Pro does the [&#8230;]"
+    "url": "https://blog.adafruit.com/2026/12/29/mpeg-1-video-player-for-raspberry-pi-pico-2-rp2350-over-hdmi/",
+    "summary": "rh1tech has released frank-video v2.03, an MPEG-1 video player for the Raspberry Pi Pico 2 and other RP2350 boards. Video goes out over HDMI, and the files are read from an SD card. A PS/2 or USB keyboard works as the control. The release has a separate UF2 firmware file for each board and video [&#8230;]"
   },
   {
-    "title": "Firing a Marx Generator with a Laser-Triggered Spark Gap",
-    "source": "Hackaday",
-    "date": "2026-12-28",
-    "url": "https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/",
-    "summary": "<div><img alt=\"Two aluminium cylinders are shown positioned close to each other, with a bright arc almost filling the space between them.\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/laser_spark_gap.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>To control the discharge of the extremely high voltages it uses to induce fusion reactions, Sandia National Laboratory’s Z machine uses laser-triggered spark gaps: a powerful laser pulse focused between <a class=\"read-more\" href=\"https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/\">&#8230;read more</a>"
+    "title": "Linux staging area’s future unknown with running out of low-hanging fruit",
+    "source": "Adafruit",
+    "date": "2026-12-29",
+    "url": "https://blog.adafruit.com/2026/12/29/linux-staging-areas-future-unknown-with-running-out-of-low-hanging-fruit/",
+    "summary": "The Linux kernel&#8217;s staging area holds drivers and filesystems that are still being cleaned up for the mainline kernel, Michael Larabel reports at Phoronix. Code in staging is tidied up over time and then either moved into the mainline tree or dropped from the kernel. Larabel finds the staging area&#8217;s future unclear around the Linux [&#8230;]"
+  },
+  {
+    "title": "Three AIs Trapped in a Time Loop on a Sinking Ship",
+    "source": "EE Journal",
+    "date": "2026-12-29",
+    "url": "https://www.eejournal.com/article/three-ais-trapped-in-a-time-loop-on-a-sinking-ship/",
+    "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"167\" src=\"https://www.eejournal.com/wp-content/uploads/2026/12/max-0540-image-for-home-page-ai-on-sinking-ship-300x167.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"300\" />Can you imagine reliving the same day repeatedly, with everyone else oblivious to what’s happening, while you retain all your memories from previous iterations of that day? O-M-Goodness gracious me. I just realized that this describes my typical workday, but it’s not all about me (it should be, but it’s not). A classic tale of [&#8230;]"
   },
   {
     "title": "Raytron Ranks No. 1 Worldwide in Microbolometer Shipments for the Second Consecutive Year (Sponsored)",
@@ -271,13 +292,6 @@
     "date": "2026-12-28",
     "url": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
     "summary": "<p>President Trump has said he will not sign the tech export bill passed by Congress last week but it will still become the law. Legislation passed by Congress can become [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/\">Trump says he won’t sign tech export bill but it will become law</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "mpBASIC, a sandboxed BASIC interpreter for MicroPython",
-    "source": "Adafruit",
-    "date": "2026-12-28",
-    "url": "https://blog.adafruit.com/2026/12/28/mpbasic-a-sandboxed-basic-interpreter-for-micropython/",
-    "summary": "Tangerino has released mpBASIC, a sandboxed BASIC interpreter for MicroPython, in a discussion thread in the MicroPython repository on GitHub. It&#8217;s packaged as a native .mpy module, compiled C code that&#8217;s loaded at run time and imported like a regular Python module. The module can be copied onto a board&#8217;s filesystem and imported from Python [&#8230;]"
   },
   {
     "title": "XIAO CH32X035 – A tiny, one-dollar USB-C RISC-V development board",
@@ -411,19 +425,5 @@
     "date": "2026-12-21",
     "url": "https://www.eejournal.com/industry_news/mousers-communications-resource-center-helps-engineers-enhance-connected-systems/",
     "summary": "December 21, 2026 – Mouser Electronics, Inc., the New Product Introduction (NPI) leader™ empowering innovation, is showcasing its Communications resource center, providing engineers with the latest products and technologies to support connected, intelligent, and reliable systems. This hub supports engineers developing the technologies that power real-world communication systems across IoT, smart infrastructure, and more. Readers will find in-depth guides [&#8230;]"
-  },
-  {
-    "title": "Lumotive Introduces Evaluation Kit for Long-Range, High-Resolution 3D Sensing in Autonomous Robots",
-    "source": "EE Journal",
-    "date": "2026-12-21",
-    "url": "https://www.eejournal.com/industry_news/lumotive-introduces-evaluation-kit-for-long-range-high-resolution-3d-sensing-in-autonomous-robots/",
-    "summary": "REDMOND, Wash. — December 21, 2026 — Lumotive today announced a 3D sensing evaluation kit, developed in collaboration with onsemi, that combines Lumotive&#8217;s Light Control Metasurface (LCM™) with onsemi&#8217;s Hyperlux™ ID AF0130 sensor. The kit enables developers of warehouse robots, humanoids and other autonomous robots to evaluate navigation, localization, mapping and ground plane detection using a single [&#8230;]"
-  },
-  {
-    "title": "MPUs Protect Safety-Critical Tasks but Struggle With AI Accelerators, AI-Generated Code Cuts MISRA C Violations: Embedded Week Insights",
-    "source": "Embedded.com",
-    "date": "2026-12-18",
-    "url": "https://www.embedded.com/mpus-protect-safety-critical-tasks-but-struggle-with-ai-accelerators-ai-generated-code-cuts-misra-c-violations-embedded-week-insights/",
-    "summary": "<p>Here's a roundup of this week's must-read articles: How Memory Protection Units Work and Where They Fall Short, AI-Generated Code Cuts MISRA C Violations, and more. Also, check News Archives - Embedded and Technical Articles Archives - Embedded for the complete list of news and articles from our website. NEWS Cadence Agentic AI Tools Accelerate [...]</p>\n<p>The post <a href=\"https://www.embedded.com/mpus-protect-safety-critical-tasks-but-struggle-with-ai-accelerators-ai-generated-code-cuts-misra-c-violations-embedded-week-insights/\">MPUs Protect Safety-Critical Tasks but Struggle With AI Accelerators, AI-Generated Code Cuts MISRA C Violations: Embedded Week Insights</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   }
 ]
