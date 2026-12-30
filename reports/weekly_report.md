@@ -1,24 +1,18 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-29 23:58 UTC
+Generated: 2026-12-30 04:30 UTC
 
 ## Top Papers
-| Published | Title | PDF |
-| --- | --- | --- |
-| 2026-12-28 | Reelvolve: Recursively Self-Evolving Code-Video Agents | [link](https://arxiv.org/pdf/2612.45391v1) |
-| 2026-12-28 | Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation | [link](https://arxiv.org/pdf/2612.45387v1) |
-| 2026-12-28 | Beyond Invariance: Learning Typed Multiview Representations | [link](https://arxiv.org/pdf/2612.45388v1) |
-| 2026-12-28 | PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents | [link](https://arxiv.org/pdf/2612.45377v1) |
-| 2026-12-28 | Inferring Purpose from Visual Gaze | [link](https://arxiv.org/pdf/2612.45369v1) |
+_No items collected yet._
 
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85290 | 34116.1 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66939 | 26775.7 | [link](https://github.com/commaai/openpilot) |
-| NaiboWang/EasySpider | 44872 | 17948.9 | [link](https://github.com/NaiboWang/EasySpider) |
-| babysor/UniversalThroat | 36842 | 14736.9 | [link](https://github.com/babysor/UniversalThroat) |
-| AtsushiSakai/PythonRobotics | 31254 | 12501.7 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| Developer-Y/cs-video-courses | 85293 | 34117.3 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 66944 | 26777.7 | [link](https://github.com/commaai/openpilot) |
+| NaiboWang/EasySpider | 44873 | 17949.3 | [link](https://github.com/NaiboWang/EasySpider) |
+| babysor/UniversalThroat | 36843 | 14737.3 | [link](https://github.com/babysor/UniversalThroat) |
+| AtsushiSakai/PythonRobotics | 31255 | 12502.1 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
@@ -41,8 +35,8 @@ Generated: 2026-12-29 23:58 UTC
 ## Most Active Companies
 | Date | Signal | Category | Source |
 | --- | --- | --- | --- |
+| 2026-12-30 | NAVER Corporation Invests in Physical AI Data Startup OpenGraph Labs - TradingView | physical ai startup | [link](https://news.google.com/rss/articles/CBMiygFBVV95cUxNT3gwemNrRU10dzBtSzNjcnpQSWFKQ2pITlJSSWltVVNfNWhndVBIUnM2OHhiTGtHMTlPdlRoS0lhcnVlOGdLbnRsMFpOWUd3TjBTMEhHdV9weDJ0Nmk0NjA2VWNfelZ1YV9IYTV2dGg2UzVFSFRLWEliMHhQLU1OejYzNW03NmRTMUlBajVyT3gtZUkzVHZ0T1JZNjJYaThYOUJTVFFCX1p5T1pKbWczT3JtSWY3ZE9JbjFTelJWQjhsN3NzYXBXNmJB?oc=5) |
+| 2026-12-30 | NAVER D2SF Invests in OpenGraph Labs, a Physical AI Data Startup - The Manila Times | physical ai startup | [link](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTUJ5eTFieDZGWXZrV1FRX3AwMUlSUGd6N3FIeDh3aUp2cXhoaVBjMGdKNWpmM0ptd2NVNnFxVU9GS0Q0ckNPcDB2a1l5TjJqeWpOd0ZNVEE0V0NfeEFiRDhDMHFiV250by1sekFyUnMwU011aV9wcnRsV3ZaT2ZIR1c2MHloZE05Z1VMTmtRTlZ3eEZZamh5dnJmRnIta3h2X0NteXZMR19UVDNQQjhZNEw0U1ljMW55c2tsN2xPQjZTV3p0TlY2eDRvbnFDeDFs0gHWAUFVX3lxTE44T3hJb1ZLaVlaUC1fS3J0cjNFbkwwb1NYbDhwWmpNUkJ2eUVJUUNSaHRVcG0xZ2JFaElqR29BTEo1cWFYbGFJTGpBaldqNWJFN09KNTBSeXZYU0pCQ3I1TlNDZ0J4N0ppbnRjZXJ5cl9PaFNyeTJWeWt6VGxUVnRhdno0b3FWcDBaMlY0cGlYempLYzE5QklGWjlaVEUzaURWV3ZwUTRsMnUyNFQ4cE94ZlhOR1gxYUNTWEg2VWtQT29xTWNzaURORDd6ekFWY3N2cUF5ckE?oc=5) |
+| 2026-12-30 | Korea Startup Forum Chair Says AI Leadership Hinges on Startup Strength as Regulatory Push Accelerates - BigGo Finance | physical ai startup | [link](https://news.google.com/rss/articles/CBMidkFVX3lxTE9JTVBzcy1KaWpuZmJWZjBITWpPQ3pfMGZsVkc1WVJQVFNBWjYwRkJ4bkJLamNaMjBjTno3aEZxMlpscEVOcUhlTGN0U0NhZGpfbjFCNS1aNlhyRU5EcjZQX0t5M1NQZEExZFN4SGphVlFZWnhjblE?oc=5) |
+| 2026-12-30 | XPeng Says Its IRON Humanoid Robot Could Out-Earn Its Cars Within Four Years - Startup Fortune | humanoid robot startup | [link](https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHBoZllIUXB0d08xZlVDTTRFZTZaMlgtMmRRVU5hQk9GYlBUanVDSWhyWkI0S29xdHNhTmk1ZkU4LTFsMzJUT05xYTRuQVM2MmxBdGRvOWVrOXdHR1JLTFMzQ09sR2djZlFYVjhTRHB5RnM3QjRNZG5BMWh0ZmZfcF9aaVZhS0pidzhEV3lGR0JNM2w2RUYxUlNuTVBpb3BnaHE2bXBsdw?oc=5) |
 | 2026-12-29 | Where the Robotics Boom Goes in 2027, According to 9 VCs - Business Insider | physical ai startup | [link](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSm16eE9ieE5ISV9PLXZXQjFxQ3hDaV8zWW5HYUFxcFIwV0VaeE9walh0Zm02QUxzTUVxcnplT0l1dlZOOGJhWnpJUFBSX29fREpKVzFuLUNPZ3JaLVQxSHFLSURsekZVaGJzbVQyN0V0SWk2M1dzWXhRQl9xU2dvMU1GWVNWcnRuUDZVOVNTUFlRNWRXMWlVakp1Zy1idVU?oc=5) |
-| 2026-12-29 | Physical AI Safety Startup AidALL Raises USD 760,000 from MYSC for 'Visual Reflex' Robot Tech - Wowtale | physical ai startup | [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYlJVZW5NQXgwWTZxeEZMM3FHSFpxN0FXR013NGZWQmpOU1FLbnFaVlJvWkJIWEdZbkVFcHpRa2VQM2pEa3ZLSXRWNFZidUNUMlA0?oc=5) |
-| 2026-12-29 | Ant Group Spin-Off Robbyant Raises $896.2M in Funding to Develop AI Models for Robots - AI Insider | physical ai startup | [link](https://news.google.com/rss/articles/CBMivwFBVV95cUxQMTY4TGxtekdPQlo0cTFCeGN6cUw5bWZQZFVBSC1KRU9ob1QydVlWN2lMLVh0SmxYMHpRTk42T3VISk9UUEZaakMtSTdIaWNCRjhmMnpsWFFwdjBnc0Q2RWNCdlBWbnc5cEdNUWh4SDlsbTFJdjZ3ODRIZlRyVUFPdTVhOF85dVlLUTctZW42UTREdTVRNWUwR1R0WE9xZmdwQkZWY1VxYm1vYkJ1dWlzNDl5RDZVZG53WEUzMHI2TQ?oc=5) |
-| 2026-12-29 | Ant’s Embodied AI Startup Robbyant Raises USD899 Million for Native Foundation Models - Yicai Global | embodied ai startup | [link](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNWR3ektCMFljaGhQMC1NZXZkSU11OWNsU0dGdDRRT0t0ZHZMSEFRRTFZMFdPb2RPdzFPaURZSXBray1QVFJtNzhtSDBIWmxmaGJwVjUzV19MQkFXV1BqUy1keU5LZ19jMW54cTY0TzkwUE9sbDN0d0xjVmVRaVJ0WEUwSS14dDZiOENEcmZ1cFVmUVhyNVo5cA?oc=5) |
-| 2026-12-29 | Robbyant Raises RMB 6B Series A to Advance Embodied AI Models - Unite.AI | embodied ai startup | [link](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2I2MFZfcDZKaHJ0OHdnTk15VFAtVWhmdDR2aDk0UUZZV0t5YjdZVU1qMy1GSHRaX0E3eFFqSWZMOE9CanE3Mm5wUHl5OGRWNklaUnlBaktzdUhuOHZJLUdTaHpFZnZjR0hHbzZXbTZ0R3I2ZUdUOWlTMnEtMzdFWXpTQkZfc09NVnJB?oc=5) |
