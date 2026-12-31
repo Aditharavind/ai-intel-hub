@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-31 15:49 UTC
+Generated: 2026-12-31 21:36 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,29 +14,29 @@ Generated: 2026-12-31 15:49 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85301 | 34120.5 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| Developer-Y/cs-video-courses | 85302 | 34120.9 | [link](https://github.com/Developer-Y/cs-video-courses) |
 | commaai/openpilot | 66987 | 26794.9 | [link](https://github.com/commaai/openpilot) |
 | NaiboWang/EasySpider | 44872 | 17948.9 | [link](https://github.com/NaiboWang/EasySpider) |
-| babysor/UniversalThroat | 36845 | 14738.1 | [link](https://github.com/babysor/UniversalThroat) |
-| AtsushiSakai/PythonRobotics | 31283 | 12513.3 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| babysor/UniversalThroat | 36844 | 14737.7 | [link](https://github.com/babysor/UniversalThroat) |
+| AtsushiSakai/PythonRobotics | 31284 | 12513.7 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
-| MYJ-World/myj-assistant-models | 973 | 292.0 | [link](https://huggingface.co/MYJ-World/myj-assistant-models) |
-| ambitionmagician/drbrentallenjensen-robotics-automation | 373 | 112.0 | [link](https://huggingface.co/ambitionmagician/drbrentallenjensen-robotics-automation) |
-| ambitionmagician/drbrentallenjensen-marine-navigation | 308 | 92.5 | [link](https://huggingface.co/ambitionmagician/drbrentallenjensen-marine-navigation) |
-| unileon-robotics/neutts-mini-1 | 225 | 67.8 | [link](https://huggingface.co/unileon-robotics/neutts-mini-1) |
-| kenantabak/yolo26s-traffic-sign-navigation-tr | 205 | 61.6 | [link](https://huggingface.co/kenantabak/yolo26s-traffic-sign-navigation-tr) |
+| MYJ-World/myj-assistant-models | 974 | 292.3 | [link](https://huggingface.co/MYJ-World/myj-assistant-models) |
+| inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1 | 768 | 231.3 | [link](https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1) |
+| unileon-robotics/neutts-mini-1 | 699 | 210.0 | [link](https://huggingface.co/unileon-robotics/neutts-mini-1) |
+| ambitionmagician/drbrentallenjensen-robotics-automation | 375 | 112.6 | [link](https://huggingface.co/ambitionmagician/drbrentallenjensen-robotics-automation) |
+| ambitionmagician/drbrentallenjensen-marine-navigation | 322 | 96.7 | [link](https://huggingface.co/ambitionmagician/drbrentallenjensen-marine-navigation) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |
 | --- | --- | --- | --- |
+| 2026-12-31 | Apptronik |  | [link](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzlXUXZhX2tCNHNRQXNycXVYRk5SMS12ZjMtbi12UUdFTlVPcm1OZ3U5VFJqdkI2QnY2TlBES25PdmR1YU5DQ2FpV3BWNVR0TXZNT24xSTBYeHVJdkRLVlJ1U183ektENVlNMTZDRVpCRFFuQUdjZG9UT0g0akZzWWZ4UXpucHVUNnktQVhKcC1nNnpnY243MGROaVVJV1Q4Y0t0SGVMSzRuUDNpZThHVGNfbXMtUWpIM2c?oc=5) |
 | 2026-12-31 | LeRobot |  | [link](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoeVc0MmlhQTdJUVNjaTM0UmMtRU1jSmJqZTVhc0VoRWNUZURmOEVYbHVzSllrQnpUdldhTmdnM2F3S2NHanZFd2VFZkpKRXVlRDdZ?oc=5) |
 | 2026-12-30 | Boston Dynamics |  | [link](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbWZXZmJZUkgwcDNXTDA1V3U2S2hkNTNWRDdaTngybU5hMF9kRkNoOXdnLXVJRmEwSUtNbDd4VnpUNlhOTWVRbVBrNm1QaFhMNFZUT3ZSQmF6X0U3QUJwRW13el9lTWVYMDJSak92azNSSWxyeEN2WDZOSC1ka212c3ZEeGJvNlctTGtSVWhtMjVVdUg4QzdLZTc5aGh5T05BcmdVS2FWTEluUnRveWFIT1Znd3UtMWhtN19CQ2g1LVd4cHdhTFFFWQ?oc=5) |
 | 2026-12-29 | Physical Intelligence |  | [link](https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3hqdFhGZjVMQWZkN09uOVJYd2hibVI5YzdnelhsTUxiVzRaV1BVY2UyV0tRSDNRV2JVTHRqeW5HT25WYS1LZUozalU2bml1RDNXLV96Sl9CbDFpMGZmV19kWXlweVJ2M0R1OTY1QnNnZnFabXFyTGk1QlZ4UjRtODlmU1ZiYUJSSEY1eW9falN2cEFUMmJGM0FJdkxaRmw4Yy1UWGJ3?oc=5) |
 | 2026-12-29 | Figure AI |  | [link](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkF0ME5YVzJ5Q3o1d0x5TE83aFZsZEZ6Q1FIcERDdW1wU05XbzVyUVVDUUF0ZnFHeTBISkJvRjZLM3lkVi1OTVpBNm9XQV9TaEg0TnY3bUtZYXRjbEJFM25WbThWM2VmLUpJTUU1TzhlUHlaemJVZkt1eG5GT05RdEU4czFSRktLYzRvWnRGZnExRXBr?oc=5) |
-| 2026-12-24 | Skild AI |  | [link](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMW80c1pWYmFZYURNWXZDRFhHdTFFVEpkMm5mZzg4NHdFQkZiNmFLb2FYQnh2enY4RERLMUZwMXRBVGc4a2lza0xkVTIzaHhWSTk0aHI2T2psVzNOWElkM3BNR3QzVHI3bERFVGdaZGwzRGNPd2d1MGdFRUVjRk1QMS16bndkWFBfbV9MdEhDUkVDSjFua2k0ZjI5UEcyQ0hJYjVlVmZsb2pnZ0d1LWYta2ZYbURVcU8wTE1vVndZSVhGMXc3NXA4Z2pSTlM3OW1DaEt5WXI1dElwZ9IB3wFBVV95cUxNQ21xeEktS0xFc0VNR0I0TF9rSHlIbzVTR1Z1bVdWbi0xM3Jaby1yX2hwamlhOE4tTnFLa1oxOUdQU3IyZDIyaVdXYWpOQzdHbmJqTDRYcnJ3RUVoeVVISnpDSm0xR2dWUDQzb2V3RkFSNDlXV3Z4NnBCa25UVktvRm1qODBSdEtMaVVrSEZVaW94bDJnaGFuQWdZV3pfdXA5dXNCZEtYMml3QnJsaTZHRTBCbEI5SzZOX0NGWEhQRnM5UlctZFNmMnRBR0xYMEcwUks1MUpfZGJXRDN3SV93?oc=5) |
 
 ## Most Active Companies
 | Date | Signal | Category | Source |
