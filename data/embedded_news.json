@@ -1,5 +1,19 @@
 [
   {
+    "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983",
+    "source": "Hackaday",
+    "date": "2026-12-31",
+    "url": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>[Tech Tangents] has a real treat: a close look at the DOT personal computer by Computer Devices, Inc (CDI), including unboxing and booting up a completely unused one from 1983, <a class=\"read-more\" href=\"https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/\">&#8230;read more</a>"
+  },
+  {
+    "title": "FLOSS Weekly Episode 887: The Fractured Whiteboard",
+    "source": "Hackaday",
+    "date": "2026-12-31",
+    "url": "https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"484\" src=\"https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>This week Jonathan chats with Lukas Niessen about ArchUnitTS, ArchUnitPython, and what unit testing does for a codebase. And why is a security company developing a set of Unit Testing <a class=\"read-more\" href=\"https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/\">&#8230;read more</a>"
+  },
+  {
     "title": "FPGA Tetris Does It All Without a CPU",
     "source": "Hackaday",
     "date": "2026-12-31",
@@ -7,11 +21,67 @@
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"405\" src=\"https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png?w=720\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"720\" /></div>Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]&#8217;s Tetris on a field-programmable gate array <a class=\"read-more\" href=\"https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/\">&#8230;read more</a>"
   },
   {
+    "title": "Compact ESP32-C5 1-channel DIN rail relay combines dual-band Wi-Fi 6 and RS485",
+    "source": "CNX Software",
+    "date": "2026-12-31",
+    "url": "https://www.cnx-software.com/2026/12/31/compact-esp32-c5-1-channel-din-rail-relay-combines-dual-band-wi-fi-6-and-rs485/",
+    "summary": "<div><img alt=\"Waveshare ESP32-C5-Relay-1CH-U\" class=\"attachment-medium size-medium wp-post-image\" height=\"495\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Waveshare-ESP32-C5-Relay-1CH-720x495.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Waveshare ESP32-C5-Relay-1CH-U is an industrial-grade ESP32-C5-based 1-channel DIN rail relay with an RS485 interface and dual-band WiFi 6 + Bluetooth LE (BLE) connectivity. The device is based on an ESP32-C5-WROOM-1U-N32R8 module with 8MB PSRAM and 32MB flash, and features terminal blocks for RS485, relay, and power (5-36V DC), an SMA antenna connector, an RTC with backup battery support, and a USB-C port for programming. Waveshare ESP32-C5-Relay-1CH-U specifications: Wireless module – Espressif Systems ESP32-C5-WROOM-1U-N32R8 SoC – ESP32-C5HR8 CPU Single-core 32-bit RISC-V processor @ up to 240 MHz Low-power RISC-V core @ 48 MHz acting as the main processor for power-sensitive applications Memory – 384 KB SRAM on-chip, 8MB PSRAM Storage – 320 KB ROM Wireless Connectivity Dual-band (2.4GHz/5 GHz) 802.11ax WiFi 6, with 802.11a/b/g/n WiFi 4 standard fallback Bluetooth 5.0 Low Energy (LE) 802.15.4 radio for Zigbee 3.0 and Thread 1.3 Storage – 32MB flash Antenna – IPEX antenna connector USB [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/31/compact-esp32-c5-1-channel-din-rail-relay-combines-dual-band-wi-fi-6-and-rs485/\">Compact ESP32-C5 1-channel DIN rail relay combines dual-band Wi-Fi 6 and RS485</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
     "title": "CamThink EK410 – A fully integrated ESP32-C61-based 7.09-inch color e-paper display",
     "source": "CNX Software",
     "date": "2026-12-31",
     "url": "https://www.cnx-software.com/2026/12/31/camthink-ek410-a-fully-integrated-esp32-c61-based-7-09-inch-color-e-paper-display/",
-    "summary": "<div><img alt=\"Camthink EK410\" class=\"attachment-medium size-medium wp-post-image\" height=\"423\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Camthink-EK410-720x423.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>CamThink is better known for its NeoEyes Edge AI cameras, but the company has now launched the EK410, a fully integrated 7.09-inch six-color e-paper display that offers WiFi 6 and Bluetooth 5.0 LE connectivity through an ESP32-C61 wireless MCU. The indoor wireless display comes with on-chip 2MB PSRAM, just enough to store a 1600&#215;1200 image, 16MB flash for the firmware, a microSD card for data storage, various buttons for control, and an RGB LED for status. It is powered by a 5,000 mAh Li-polymer battery, rechargeable over USBC, and good for up to 6 months per charge (for one daily update). CamThink EK410 specifications: Wireless SoC &#8211; Espressif Systems ESP32-C61HR2 CPU – Single 32-bit RISC-V core clocked up to 160MHz Memory – 320KB SRAM, 1MB PSRAM Storage –  256KB flash Wireless WiFi 6 (802.11ax) Bluetooth LE 5.0 for provisioning through NeoLinker software Storage 16 MB NOR flash MicroSD card slot [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/31/camthink-ek410-a-fully-integrated-esp32-c61-based-7-09-inch-color-e-paper-display/\">CamThink EK410 &#8211; A fully integrated ESP32-C61-based 7.09-inch color e-paper display</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+    "summary": "<div><img alt=\"Camthink EK410\" class=\"attachment-medium size-medium wp-post-image\" height=\"423\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Camthink-EK410-720x423.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>CamThink is better known for its NeoEyes Edge AI cameras, but the company has now launched the EK410, a fully integrated 7.09-inch six-color e-paper display that offers WiFi 6 and Bluetooth 5.0 LE connectivity through an ESP32-C61 wireless MCU. The indoor wireless display comes with on-chip 2MB PSRAM, just enough to store a 1600&#215;1200 image, 16MB flash for the firmware, a microSD card for data storage, various buttons for control, and an RGB LED for status. It is powered by a 5,000 mAh Li-polymer battery, rechargeable over USBC, and good for up to 6 months per charge (for one daily update). CamThink EK410 specifications: Wireless SoC &#8211; Espressif Systems ESP32-C61HR2 CPU – Single 32-bit RISC-V core clocked up to 160MHz Memory – 320KB SRAM, 2MB PSRAM Storage –  256KB flash Wireless WiFi 6 (802.11ax) Bluetooth LE 5.0 for provisioning through NeoLinker software Storage 16 MB NOR flash MicroSD card slot [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/31/camthink-ek410-a-fully-integrated-esp32-c61-based-7-09-inch-color-e-paper-display/\">CamThink EK410 &#8211; A fully integrated ESP32-C61-based 7.09-inch color e-paper display</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
+  },
+  {
+    "title": "Intel said to be looking at buying CPU startup Rosaic Labs",
+    "source": "Electronics Weekly",
+    "date": "2026-12-31",
+    "url": "https://www.electronicsweekly.com/news/business/intel-said-to-be-looking-at-buying-cpu-startup-rosaic-2026-12/",
+    "summary": "<p>Six month-old Rosaic Labs is said to be in the acquisition sights of Intel, reports The Information. Its CEO is Amarjit Gill who has co-invested with Intel CEO Lip-Bu Tan. [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/intel-said-to-be-looking-at-buying-cpu-startup-rosaic-2026-12/\">Intel said to be looking at buying CPU startup Rosaic Labs</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Huawei revenues hit $150bn",
+    "source": "Electronics Weekly",
+    "date": "2026-12-31",
+    "url": "https://www.electronicsweekly.com/news/business/huawei-revenues-hit-150bn-2026-12/",
+    "summary": "<p>Huawei had sales of $150 billion in 2026 and is &#8220;off to a good start&#8221; on AI, according to Rotating Chairman Eric Xu (pictured), “Geopolitical uncertainty will keep the supply [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/huawei-revenues-hit-150bn-2026-12/\">Huawei revenues hit $150bn</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "TSMC bags up $9 of every $10 of 2026 foundry market growth",
+    "source": "Electronics Weekly",
+    "date": "2026-12-31",
+    "url": "https://www.electronicsweekly.com/news/business/tsmc-bags-up-9-of-every-10-of-2026-foundry-market-growth-2026-12/",
+    "summary": "<p>Of every $10 added to Q4 foundry market sales, this year, almost $9 will go to TSMC, says Counterpoint Research. 2026 foundry sales are estimated at $236 billion and TSMC’s [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/tsmc-bags-up-9-of-every-10-of-2026-foundry-market-growth-2026-12/\">TSMC bags up $9 of every $10 of 2026 foundry market growth</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Diamond interposers route heat away from processor  hot spots",
+    "source": "Electronics Weekly",
+    "date": "2026-12-31",
+    "url": "https://www.electronicsweekly.com/news/business/diamond-interposers-2026-12/",
+    "summary": "<p>Diamond Quanta, developer of the Adamantine Platform, will demonstrate its Adamantine Thermal diamond-glass interposer at CES 2027. The interposer is designed to route heat away from hot spots that can [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/diamond-interposers-2026-12/\">Diamond interposers route heat away from processor  hot spots</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "OWC preps innovations for CES",
+    "source": "Electronics Weekly",
+    "date": "2026-12-31",
+    "url": "https://www.electronicsweekly.com/news/owc-preps-innovations-for-ces-2026-12/",
+    "summary": "<p>Other World Computing (OWC) will present various innovations at the Pepcom Digital Experience! and/or ShowStoppers @CES events. OWC Atlas Dual Reader for CFexpress Type A &#038; SD Card (pictured ) [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/owc-preps-innovations-for-ces-2026-12/\">OWC preps innovations for CES</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "A Kiss At Midnight",
+    "source": "Electronics Weekly",
+    "date": "2026-12-31",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/a-kiss-at-midnight-2026-12/",
+    "summary": "<p>Thanks to Statista Consumer Insights, we have a pretty good idea of what Americans have planned for New Year’s Eve. Wishing friends and family a Happy New Year is the [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/consumer/a-kiss-at-midnight-2026-12/\">A Kiss At Midnight</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "From the mail bag…",
+    "source": "Adafruit",
+    "date": "2026-12-31",
+    "url": "https://blog.adafruit.com/2026/12/31/from-the-mail-bag-820/",
+    "summary": "From the mail bag! I wanted to thank Adafruit because your company represents the type of learning that helped me grow in high school. I’ve always liked projects where I could connect code to something physical, test an idea, and learn by fixing what did not work the first time. Adafruit made electronics feel more [&#8230;]"
   },
   {
     "title": "Can You Imagine a More Exciting PS2 Game Than Windows NT?",
@@ -40,20 +110,6 @@
     "date": "2026-12-30",
     "url": "https://hackaday.com/2026/12/30/make-a-mini-mechanic-manikin/",
     "summary": "<div><img alt=\"Black and white toy android aganst a screen with the Hackaday logo\" class=\"attachment-large size-large wp-post-image\" height=\"600\" src=\"https://hackaday.com/wp-content/uploads/2026/12/IMG_20261227_110614.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>It&#8217;s the morning after the day before, a new 3D printer appeared under the tree, and everything looks like a 3D printer project. If you have younglings who like robots <a class=\"read-more\" href=\"https://hackaday.com/2026/12/30/make-a-mini-mechanic-manikin/\">&#8230;read more</a>"
-  },
-  {
-    "title": "NES/SNES Controllers Can Work on Apple II, No Hardware Mods Needed",
-    "source": "Hackaday",
-    "date": "2026-12-30",
-    "url": "https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>The Apple II design was very flexible, and people with a deeper knowledge of what happens under the hood can pull off some surprising tricks. For example, making unmodified Nintendo <a class=\"read-more\" href=\"https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/\">&#8230;read more</a>"
-  },
-  {
-    "title": "Read Hackaday on RetroCampus BBS",
-    "source": "Hackaday",
-    "date": "2026-12-30",
-    "url": "https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/",
-    "summary": "<div><img alt=\"hackaday site menu page on retrocampus bbs\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>This isn&#8217;t new but possibly overlooked and just plain retro fun &#8212; Hackaday appears as one of the options under the &#8220;International News&#8221; section of the RetroCampus BBS. You can <a class=\"read-more\" href=\"https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/\">&#8230;read more</a>"
   },
   {
     "title": "Firefly Rockchip RK3572 hardware: 38×38 mm SoM with carrier board, and compact Edge AI SBC",
@@ -117,27 +173,6 @@
     "date": "2026-12-30",
     "url": "https://www.electronicsweekly.com/news/business/italy-passes-on-ai-2026-12/",
     "summary": "<p>Italy will not bid for EU funding to build a datacentre because the consortium involved is not convinced there will be enough demand to make it profitable. The consortium involved, [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/italy-passes-on-ai-2026-12/\">Italy passes on AI</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Nvidia’s new sales strategy",
-    "source": "Electronics Weekly",
-    "date": "2026-12-30",
-    "url": "https://www.electronicsweekly.com/news/business/nvidias-new-sales-strategy-2026-12/",
-    "summary": "<p>Nvidia is shifting from selling ICs outright to supplying complete computer systems while retaining ownership of them for their useful lifetime. This moves Nvidia towards a rental/lease model for certain [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/nvidias-new-sales-strategy-2026-12/\">Nvidia’s new sales strategy</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Q1  contract price price up 3-8% for DRAM  down 3-8% for Flash",
-    "source": "Electronics Weekly",
-    "date": "2026-12-30",
-    "url": "https://www.electronicsweekly.com/news/business/dram-contract-price-2026-12/",
-    "summary": "<p>Conventional DRAM contract prices are projected to rise by 3–8% QoQ in 1Q27, while overall NAND Flash contract prices are expected to decline by 3–8%, says TrendForce, Enterprise SSDs will [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/dram-contract-price-2026-12/\">Q1  contract price price up 3-8% for DRAM  down 3-8% for Flash</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Top Ten CEOs 2026",
-    "source": "Electronics Weekly",
-    "date": "2026-12-30",
-    "url": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-ceos-2026-12/",
-    "summary": "<p>The top ten semiconductor CEOs in 2026 were: C. C. Wei Jensen Huang Lisa Su Hock Tan Rick Tsai Jochen Hanebeck Matt Murphy Rene Haas Haijun Zhao Jean-Marc Chery</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-ceos-2026-12/\">Top Ten CEOs 2026</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
   },
   {
     "title": "Apple macOS 27 runs natively on ARM PCs via custom builds",
@@ -217,13 +252,6 @@
     "summary": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no [&#8230;]"
   },
   {
-    "title": "Save Endangered Pond Turtles in Pond Patrol",
-    "source": "Adafruit",
-    "date": "2026-12-30",
-    "url": "https://blog.adafruit.com/2026/12/30/save-endangered-pond-turtles-in-pond-patrol/",
-    "summary": "Cheers to product designer Kritika Sony for letting us know about Pond Patrol, a game they created in 12 weeks with Jamie Fong, Judy Hu and Aarushi Sharma: Pond Patrol is a two-player, walk-up arcade game about saving western pond turtles, which are endangered in Washington State. One player moves around the pond with a [&#8230;]"
-  },
-  {
     "title": "Hiwonder WonderDuck – A Rockchip RK3566-powered duck-like bipedal robot designed for reinforcement learning",
     "source": "CNX Software",
     "date": "2026-12-29",
@@ -266,27 +294,6 @@
     "summary": "<p>Centimeter-level accuracy receives much of the attention in positioning. Real-time kinematic (RTK) GNSS achieves it by tracking the carrier phase of satellite signals and correcting the result with data from a nearby reference station. Surveying, precision agriculture, and autonomous vehicles depend on it. For the billions of battery-powered IoT devices now being deployed, a different [...]</p>\n<p>The post <a href=\"https://www.embedded.com/microamp-hour-positioning-a-new-metric-for-iot-location/\">Microamp-Hour Positioning: A New Metric for IoT Location</a> appeared first on <a href=\"https://www.embedded.com\">Embedded</a>.</p>"
   },
   {
-    "title": "Kitchen Costs",
-    "source": "Electronics Weekly",
-    "date": "2026-12-29",
-    "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/kitchen-costs-2026-12/",
-    "summary": "<p>Over the next 12 months, rising energy prices are seen as the most important external economic factor affecting commercial kitchens. 67% of hotels and restaurants cite them. Inflation and the [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/consumer/kitchen-costs-2026-12/\">Kitchen Costs</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Pentagon takes CXMT off military list",
-    "source": "Electronics Weekly",
-    "date": "2026-12-29",
-    "url": "https://www.electronicsweekly.com/news/business/pentagon-takes-cxmt-off-military-list-2026-12/",
-    "summary": "<p>Yesterday the Pentagon took CXMT, the Chinese DRAM supplier, off its 1260H list of designated military suppliers. The main consequence is that US federal agencies and defence contractors can now [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/pentagon-takes-cxmt-off-military-list-2026-12/\">Pentagon takes CXMT off military list</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
-    "title": "Samsung mass producing ISOCELL HPU",
-    "source": "Electronics Weekly",
-    "date": "2026-12-29",
-    "url": "https://www.electronicsweekly.com/news/business/samsung-mass-producing-isocell-hpu-2026-12/",
-    "summary": "<p>Samsung is in mass production of its largest 200MP mobile camera sensor to date &#8211; the ISOCELL HPU. Measuring nearly 1-inch, it is designed to capture substantially more light and [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/news/business/samsung-mass-producing-isocell-hpu-2026-12/\">Samsung mass producing ISOCELL HPU</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
-  },
-  {
     "title": "Three AIs Trapped in a Time Loop on a Sinking Ship",
     "source": "EE Journal",
     "date": "2026-12-29",
@@ -313,13 +320,6 @@
     "date": "2026-12-28",
     "url": "https://www.cnx-software.com/2026/12/28/ketibry-transforms-your-smartphone-into-a-mini-laptop-with-a-64-key-bluetooth-keyboard/",
     "summary": "<div><img alt=\"Ketibry Bluetooth keyboard and foldable smartphone stand in black and white\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Ketibry-Bluetooth-keyboard-and-foldable-smartphone-stand-in-black-and-white-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Ketibry is a portable accessory for any smartphone that combines a detachable 64-key Bluetooth keyboard with a foldable magnetic aluminum alloy stand, turning an Android smartphone or iPhone into a small, laptop-like setup. The keyboard supports Bluetooth and 2.4 GHz wireless connectivity through a USB receiver, integrates a gyroscope for motion-based controls, and comes with a USB-C port for charging. It also works independently with tablets, computers, and smart TVs. Ketibry specifications: Keyboard – 64-key physical QWERTY keyboard with keyboard shortcuts Connectivity Bluetooth with a range of less than 10 meters 2.4 GHz wireless connectivity via USB receiver Sensor – Built-in gyroscope USB – 1x USB Type-C port Stand Foldable aluminum alloy construction Dual-axis metal hinges for height and viewing angle adjustments Magnetic rear support Adjustable height from 100 to 150mm 0° to 180° opening angle Support for portrait and landscape orientations Power &#8211; Built-in rechargeable battery with USB-C charging [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/28/ketibry-transforms-your-smartphone-into-a-mini-laptop-with-a-64-key-bluetooth-keyboard/\">Ketibry transforms your smartphone into a mini laptop with a 64-key Bluetooth keyboard (Crowdfunding)</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
-  },
-  {
-    "title": "Congatec conga-PC300 – A Pico-ITX Wildcat Lake SBC for industrial automation, HMI, and edge computing",
-    "source": "CNX Software",
-    "date": "2026-12-28",
-    "url": "https://www.cnx-software.com/2026/12/28/congatec-conga-pc300-a-pico-itx-wildcat-lake-sbc-for-industrial-automation-hmi-and-edge-computing/",
-    "summary": "<div><img alt=\"conga-PC300 Wildcat Lake Pico ITX SBC with dual 2.5GbE ports and two M.2 sockets\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/conga-PC300-Wildcat-Lake-Pico-ITX-SBC-with-dual-2.5GbE-ports-and-two-M.2-sockets-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Congatec has introduced the conga-PC300, a Pico-ITX SBC based on Wildcat Lake processors from the five-core Intel Core 3 304 to the six-core Core 7 350, with up to 48GB of onboard LPDDR5X memory and up to 1TB of UFS 3.1 storage. The 100 x 72mm board also features dual 2.5 Gbps Ethernet, DisplayPort and USB-C video outputs, an LVDS or optional eDP interface, two USB 3.2 Type-A ports, and two M.2 sockets for NVMe storage and wireless connectivity. Additionally, it features two serial interfaces, GPIOs, and optional CAN interfaces for industrial automation, human-machine interfaces (HMIs), and edge computing applications. Congatec conga-PC300 specifications: Wildcat Lake SoC (one or the other) Intel Core 3 304 5-core CPU – 1x P-core @ 1.5/4.3 GHz (Turbo) + 4x LPE-cores @ 1.4/3.3 GHz (Turbo) GPU – 1-core Intel Xe3 Graphics @ 2.3 GHz (9 TOPS) NPU – 15 TOPS Intel Core 3 305 6-core [...]</p>\n<p>The post <a href=\"https://www.cnx-software.com/2026/12/28/congatec-conga-pc300-a-pico-itx-wildcat-lake-sbc-for-industrial-automation-hmi-and-edge-computing/\">Congatec conga-PC300 – A Pico-ITX Wildcat Lake SBC for industrial automation, HMI, and edge computing</a> appeared first on <a href=\"https://www.cnx-software.com\">CNX Software - Embedded Systems News</a>.</p>"
   },
   {
     "title": "Aptiv, Nvidia Expand Collaboration for Physical AI",
