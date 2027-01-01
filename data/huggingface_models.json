@@ -1,9 +1,153 @@
 [
   {
+    "model": "robotrainer/sonic-g1-reach-finetuned",
+    "downloads": 0,
+    "likes": 1,
+    "url": "https://huggingface.co/robotrainer/sonic-g1-reach-finetuned",
+    "date": "2027-01-01",
+    "keyword": "robot",
+    "score": 0.3
+  },
+  {
+    "model": "stein-robotics/prefix-assembly-languages",
+    "downloads": 0,
+    "likes": 1,
+    "url": "https://huggingface.co/stein-robotics/prefix-assembly-languages",
+    "date": "2027-01-01",
+    "keyword": "robotics",
+    "score": 0.3
+  },
+  {
+    "model": "neoneo2345/gemma4-e2b-robot-omni-v6-mlx4bit",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/neoneo2345/gemma4-e2b-robot-omni-v6-mlx4bit",
+    "date": "2027-01-01",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "AI2Robotics-XLab/AlphaBrain-2.0-RoboTwin-preview",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/AI2Robotics-XLab/AlphaBrain-2.0-RoboTwin-preview",
+    "date": "2027-01-01",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "Fascetta/robotwin2-pi05-lora-experts-from-general",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Fascetta/robotwin2-pi05-lora-experts-from-general",
+    "date": "2027-01-01",
+    "keyword": "robot",
+    "score": 0.1
+  },
+  {
+    "model": "Vlaus/MiniCPM-VL",
+    "downloads": 0,
+    "likes": 1,
+    "url": "https://huggingface.co/Vlaus/MiniCPM-VL",
+    "date": "2027-01-01",
+    "keyword": "vla",
+    "score": 0.3
+  },
+  {
+    "model": "changh95/nat-vla-base-p150",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/changh95/nat-vla-base-p150",
+    "date": "2027-01-01",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "changh95/nat-vla-450m-libero-spatial",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/changh95/nat-vla-450m-libero-spatial",
+    "date": "2027-01-01",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "changh95/fineart-vla-base-p150",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/changh95/fineart-vla-base-p150",
+    "date": "2027-01-01",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "changh95/lingbot-vla-v2-base-p150",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/changh95/lingbot-vla-v2-base-p150",
+    "date": "2027-01-01",
+    "keyword": "vla",
+    "score": 0.1
+  },
+  {
+    "model": "mofomo/living-ocean-world-model",
+    "downloads": 0,
+    "likes": 1,
+    "url": "https://huggingface.co/mofomo/living-ocean-world-model",
+    "date": "2027-01-01",
+    "keyword": "world model",
+    "score": 0.3
+  },
+  {
+    "model": "mark000071/World_model_ship_traj_pred_Framework",
+    "downloads": 0,
+    "likes": 1,
+    "url": "https://huggingface.co/mark000071/World_model_ship_traj_pred_Framework",
+    "date": "2027-01-01",
+    "keyword": "world model",
+    "score": 0.3
+  },
+  {
+    "model": "punyajain/robolang-embodied-wam-general",
+    "downloads": 6,
+    "likes": 0,
+    "url": "https://huggingface.co/punyajain/robolang-embodied-wam-general",
+    "date": "2027-01-01",
+    "keyword": "embodied",
+    "score": 1.9
+  },
+  {
     "model": "xuefeng0578/ODE-POLICY",
     "downloads": 0,
     "likes": 0,
     "url": "https://huggingface.co/xuefeng0578/ODE-POLICY",
+    "date": "2027-01-01",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "Eurong2/cosmos3-policy-edge-openarm-render-current-rgb-fixed-slow07",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Eurong2/cosmos3-policy-edge-openarm-render-current-rgb-fixed-slow07",
+    "date": "2027-01-01",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "Eurong2/cosmos3-policy-edge-openarm-render-current-rgb-fixed",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Eurong2/cosmos3-policy-edge-openarm-render-current-rgb-fixed",
+    "date": "2027-01-01",
+    "keyword": "policy",
+    "score": 0.1
+  },
+  {
+    "model": "Eurong2/cosmos3-policy-edge-openarm-render-only-fixed",
+    "downloads": 0,
+    "likes": 0,
+    "url": "https://huggingface.co/Eurong2/cosmos3-policy-edge-openarm-render-only-fixed",
     "date": "2027-01-01",
     "keyword": "policy",
     "score": 0.1
@@ -72,51 +216,6 @@
     "score": 0.1
   },
   {
-    "model": "Noctis12138/turbovla-rokae-3task-robot-only",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Noctis12138/turbovla-rokae-3task-robot-only",
-    "date": "2026-12-31",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "DirghaAI/robot-arm-01-act",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/DirghaAI/robot-arm-01-act",
-    "date": "2026-12-31",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "robotrainer/sonic-g1-reach-finetuned",
-    "downloads": 0,
-    "likes": 1,
-    "url": "https://huggingface.co/robotrainer/sonic-g1-reach-finetuned",
-    "date": "2026-12-31",
-    "keyword": "robot",
-    "score": 0.3
-  },
-  {
-    "model": "SFAgen/robotwin_lift_pot_recorded_1_sfagen_49_3cam_headtrue_smolvla_b32",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/SFAgen/robotwin_lift_pot_recorded_1_sfagen_49_3cam_headtrue_smolvla_b32",
-    "date": "2026-12-31",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
-    "model": "SFAgen/robotwin_dump_bin_bigbin_recorded_1_sfagen_49_3cam_setB_smolvla_b32",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/SFAgen/robotwin_dump_bin_bigbin_recorded_1_sfagen_49_3cam_setB_smolvla_b32",
-    "date": "2026-12-31",
-    "keyword": "robot",
-    "score": 0.1
-  },
-  {
     "model": "beiyurobotics/stu-vla-baselines-h20-20261229",
     "downloads": 0,
     "likes": 1,
@@ -177,69 +276,6 @@
     "url": "https://huggingface.co/Dexverse-CSI/DexVerse_single_XL-VLA_smolvla_few-shot_cotrain_10shot",
     "date": "2026-12-31",
     "keyword": "vla",
-    "score": 0.3
-  },
-  {
-    "model": "Fantasyyy/SDUF-Team-Lingbot-vla-2-competition-29500-fp32",
-    "downloads": 9,
-    "likes": 0,
-    "url": "https://huggingface.co/Fantasyyy/SDUF-Team-Lingbot-vla-2-competition-29500-fp32",
-    "date": "2026-12-31",
-    "keyword": "vla",
-    "score": 2.8
-  },
-  {
-    "model": "VladShash/ape-warm-start-3ep",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/VladShash/ape-warm-start-3ep",
-    "date": "2026-12-31",
-    "keyword": "vla",
-    "score": 0.1
-  },
-  {
-    "model": "ShaoqiDong/vlal-v7-pick-basket-few10-step-002500",
-    "downloads": 0,
-    "likes": 1,
-    "url": "https://huggingface.co/ShaoqiDong/vlal-v7-pick-basket-few10-step-002500",
-    "date": "2026-12-31",
-    "keyword": "vla",
-    "score": 0.3
-  },
-  {
-    "model": "Dexverse-CSI/DexVerse_single_XL-VLA_smolvla_few-shot_cotrain_20shot",
-    "downloads": 2,
-    "likes": 1,
-    "url": "https://huggingface.co/Dexverse-CSI/DexVerse_single_XL-VLA_smolvla_few-shot_cotrain_20shot",
-    "date": "2026-12-31",
-    "keyword": "vla",
-    "score": 0.9
-  },
-  {
-    "model": "Dexverse-CSI/DexVerse_single_XL-VLA_smolvla_few-shot_warm-start_20shot",
-    "downloads": 13,
-    "likes": 1,
-    "url": "https://huggingface.co/Dexverse-CSI/DexVerse_single_XL-VLA_smolvla_few-shot_warm-start_20shot",
-    "date": "2026-12-31",
-    "keyword": "vla",
-    "score": 4.2
-  },
-  {
-    "model": "mofomo/living-ocean-world-model",
-    "downloads": 0,
-    "likes": 1,
-    "url": "https://huggingface.co/mofomo/living-ocean-world-model",
-    "date": "2026-12-31",
-    "keyword": "world model",
-    "score": 0.3
-  },
-  {
-    "model": "mark000071/World_model_ship_traj_pred_Framework",
-    "downloads": 0,
-    "likes": 1,
-    "url": "https://huggingface.co/mark000071/World_model_ship_traj_pred_Framework",
-    "date": "2026-12-31",
-    "keyword": "world model",
     "score": 0.3
   },
   {
@@ -369,33 +405,6 @@
     "score": 0.1
   },
   {
-    "model": "jrubiosainz/microduck-roller-d99-own-policy-d479f191",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/jrubiosainz/microduck-roller-d99-own-policy-d479f191",
-    "date": "2026-12-31",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "Eurong2/cosmos3-policy-edge-openarm-real-retrain-1231",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/Eurong2/cosmos3-policy-edge-openarm-real-retrain-1231",
-    "date": "2026-12-31",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
-    "model": "1c99/cosmos3-edge-policy-p150",
-    "downloads": 0,
-    "likes": 0,
-    "url": "https://huggingface.co/1c99/cosmos3-edge-policy-p150",
-    "date": "2026-12-31",
-    "keyword": "policy",
-    "score": 0.1
-  },
-  {
     "model": "C-TOWN-ALL-STAR/Xiaomi-Robotics-U1",
     "downloads": 0,
     "likes": 0,
@@ -472,15 +481,6 @@
     "downloads": 0,
     "likes": 1,
     "url": "https://huggingface.co/xpeng-robotics/GRAM",
-    "date": "2026-12-30",
-    "keyword": "robotics",
-    "score": 0.3
-  },
-  {
-    "model": "stein-robotics/prefix-assembly-languages",
-    "downloads": 0,
-    "likes": 1,
-    "url": "https://huggingface.co/stein-robotics/prefix-assembly-languages",
     "date": "2026-12-30",
     "keyword": "robotics",
     "score": 0.3
@@ -763,15 +763,6 @@
     "date": "2026-12-16",
     "keyword": "embodied",
     "score": 8.2
-  },
-  {
-    "model": "IsabellaJonesna/reading-embodied-ai",
-    "downloads": 31,
-    "likes": 0,
-    "url": "https://huggingface.co/IsabellaJonesna/reading-embodied-ai",
-    "date": "2026-12-16",
-    "keyword": "embodied",
-    "score": 9.4
   },
   {
     "model": "shun1968/roller-kiln-world-model",
