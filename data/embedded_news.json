@@ -1,5 +1,19 @@
 [
   {
+    "title": "A Look Inside the ESP32-S3’s Multi-Die Package",
+    "source": "Hackaday",
+    "date": "2027-01-01",
+    "url": "https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/",
+    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"362\" src=\"https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>With Espressif&#8217;s ESP32-S3 MCU being one of the most cost-effective ways to add significant processing power as well as Wi-Fi and Bluetooth LE functionality to a project, it&#8217;s little wonder <a class=\"read-more\" href=\"https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/\">&#8230;read more</a>"
+  },
+  {
+    "title": "Raspberry Pi Zero/W, 2 Snap-Fit Case – PETG for Heat Resistance #3DThursday #3DPrinting",
+    "source": "Adafruit",
+    "date": "2027-01-01",
+    "url": "https://blog.adafruit.com/2026/12/31/raspberry-pi-zero-w-2-snap-fit-case-petg-for-heat-resistance-3dthursday-3dprinting/",
+    "summary": "Shared by Stamatis Sarlis on Maker World: Raspberry Pi Zero, Zero W, Zero 2/W case. Print with PETG for heat resistance. Download the files and learn more Every Thursday is #3dthursday here at Adafruit! The DIY 3D printing community has passion and dedication for making solid objects from digital models. Recently, we have noticed electronics [&#8230;]"
+  },
+  {
     "title": "Hey Claude, Make This Abandoned Hardware Useful Again",
     "source": "Hackaday",
     "date": "2026-12-31",
@@ -40,13 +54,6 @@
     "date": "2026-12-31",
     "url": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
     "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"450\" src=\"https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>[Tech Tangents] has a real treat: a close look at the DOT personal computer by Computer Devices, Inc (CDI), including unboxing and booting up a completely unused one from 1983, <a class=\"read-more\" href=\"https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/\">&#8230;read more</a>"
-  },
-  {
-    "title": "FLOSS Weekly Episode 887: The Fractured Whiteboard",
-    "source": "Hackaday",
-    "date": "2026-12-31",
-    "url": "https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/",
-    "summary": "<div><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"484\" src=\"https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg?w=800\" style=\"margin: 0 auto; margin-bottom: 15px;\" width=\"800\" /></div>This week Jonathan chats with Lukas Niessen about ArchUnitTS, ArchUnitPython, and what unit testing does for a codebase. And why is a security company developing a set of Unit Testing <a class=\"read-more\" href=\"https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/\">&#8230;read more</a>"
   },
   {
     "title": "Year 2026 in review, CNX Software stats, and what to expect in 2027",
@@ -138,6 +145,13 @@
     "date": "2026-12-31",
     "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/a-kiss-at-midnight-2026-12/",
     "summary": "<p>Thanks to Statista Consumer Insights, we have a pretty good idea of what Americans have planned for New Year’s Eve. Wishing friends and family a Happy New Year is the [&#8230;]</p>\n<p>The post <a href=\"https://www.electronicsweekly.com/blogs/mannerisms/consumer/a-kiss-at-midnight-2026-12/\">A Kiss At Midnight</a> appeared first on <a href=\"https://www.electronicsweekly.com\">Electronics Weekly</a>.</p>"
+  },
+  {
+    "title": "Feather RP2040 USB Host Case – jfedor’s 2-Piece Snap Case #3DThursday #3DPrinting",
+    "source": "Adafruit",
+    "date": "2026-12-31",
+    "url": "https://blog.adafruit.com/2026/12/31/feather-rp2040-usb-host-case-jfedors-2-piece-snap-case-3dthursday-3dprinting/",
+    "summary": "Shared by jfedor on Printables: This is a case for Adafruit&#8217;s Feather RP2040 USB Host board. https://www.adafruit.com/product/5723 It uses M2x4 screws for attaching the board to the case and M2x8 flat head screws for keeping the top and bottom of the case together. Download the files and learn more Every Thursday is #3dthursday here at [&#8230;]"
   },
   {
     "title": "John Park’s Workshop returns next week",
@@ -257,20 +271,6 @@
     "date": "2026-12-30",
     "url": "https://blog.adafruit.com/2026/12/30/zspot-a-spotify-connect-player-based-on-the-zephyr-rtos/",
     "summary": "M. Waleed Badar has released ZSpot on GitHub, a Spotify Connect player built on the Zephyr RTOS. The Spotify protocol is packaged as a Zephyr module, and the protocol core comes from cspot. Playback needs a Spotify Premium account. The player has screens for Now Playing, lyrics and playlists from Your Library, along with a [&#8230;]"
-  },
-  {
-    "title": "Windows 3.1 ported to WebAssembly, no emulator or VM needed",
-    "source": "Adafruit",
-    "date": "2026-12-30",
-    "url": "https://blog.adafruit.com/2026/12/30/windows-3-1-ported-to-webassembly-no-emulator-or-vm-needed/",
-    "summary": "John Douglas Leitch has ported Windows 3.1 to WebAssembly. It runs directly in a web browser, without an emulator or virtual machine. A settings bar above the desktop sets the screen resolution and 16 or 256 colors. Screen effects include scanlines, a curved CRT and green, amber or white monochrome. The speed can be left [&#8230;]"
-  },
-  {
-    "title": "picolinux: Linux 6.12 running natively on a stock Raspberry Pi Pico 2 W: 520 KB of RAM, no PSRAM, no SD card",
-    "source": "Adafruit",
-    "date": "2026-12-30",
-    "url": "https://blog.adafruit.com/2026/12/30/picolinux-linux-6-12-running-natively-on-a-stock-raspberry-pi-pico-2-w-520-kb-of-ram-no-psram-no-sd-card/",
-    "summary": "Andrei-Alexandru Staicu has released PicoLinux, Linux 6.12 running natively on a stock Raspberry Pi Pico 2 W. The kernel is ordinary ARM code executed in place from flash on the RP2350&#8217;s Cortex-M33. All the hardware it needs is the board. It behaves like a small distribution, with a shell and more than 200 of the [&#8230;]"
   },
   {
     "title": "Hiwonder WonderDuck – A Rockchip RK3566-powered duck-like bipedal robot designed for reinforcement learning",

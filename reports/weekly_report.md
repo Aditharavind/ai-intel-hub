@@ -1,24 +1,24 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2026-12-31 21:36 UTC
+Generated: 2027-01-01 02:15 UTC
 
 ## Top Papers
 | Published | Title | PDF |
 | --- | --- | --- |
-| 2026-12-30 | AnthroVLA: Towards Human-Like Whole-Body Intelligence | [link](https://arxiv.org/pdf/2612.49157v1) |
-| 2026-12-30 | Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation | [link](https://arxiv.org/pdf/2612.49133v1) |
-| 2026-12-30 | Dispatch Early, Keep Reviewing: Persistent False Alarms in Drone Search and Rescue | [link](https://arxiv.org/pdf/2612.49120v1) |
-| 2026-12-30 | GraphSim: A Library for GNN-based Rigid-Body Physics Prediction | [link](https://arxiv.org/pdf/2612.49119v1) |
-| 2026-12-30 | Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception | [link](https://arxiv.org/pdf/2612.49116v1) |
+| 2026-12-31 | RoGE: Benchmarking Robot Adaptation in a Changing World | [link](https://arxiv.org/pdf/2612.49708v1) |
+| 2026-12-31 | From Reaction to Participation: Designing Embodied Social Participation in Human-Humanoid Co-viewing | [link](https://arxiv.org/pdf/2612.49688v1) |
+| 2026-12-31 | A Coupled-Graph Theory of Foundation-Model Post-Training: Composition, Self-Training, and Inference | [link](https://arxiv.org/pdf/2612.49660v1) |
+| 2026-12-31 | A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision | [link](https://arxiv.org/pdf/2612.49644v1) |
+| 2026-12-31 | FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning | [link](https://arxiv.org/pdf/2612.49636v1) |
 
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85302 | 34120.9 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 66987 | 26794.9 | [link](https://github.com/commaai/openpilot) |
+| Developer-Y/cs-video-courses | 85303 | 34121.3 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 66994 | 26797.7 | [link](https://github.com/commaai/openpilot) |
 | NaiboWang/EasySpider | 44872 | 17948.9 | [link](https://github.com/NaiboWang/EasySpider) |
-| babysor/UniversalThroat | 36844 | 14737.7 | [link](https://github.com/babysor/UniversalThroat) |
-| AtsushiSakai/PythonRobotics | 31284 | 12513.7 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| babysor/UniversalThroat | 36846 | 14738.5 | [link](https://github.com/babysor/UniversalThroat) |
+| AtsushiSakai/PythonRobotics | 31285 | 12514.1 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
