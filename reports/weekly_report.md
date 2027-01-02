@@ -1,6 +1,6 @@
 # Weekly Physical AI Intelligence Report
 
-Generated: 2027-01-02 00:18 UTC
+Generated: 2027-01-02 07:16 UTC
 
 ## Top Papers
 | Published | Title | PDF |
@@ -14,20 +14,20 @@ Generated: 2027-01-02 00:18 UTC
 ## Top Repos
 | Repo | Stars | Score | URL |
 | --- | --- | --- | --- |
-| Developer-Y/cs-video-courses | 85308 | 34123.3 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| commaai/openpilot | 67020 | 26808.1 | [link](https://github.com/commaai/openpilot) |
+| Developer-Y/cs-video-courses | 85312 | 34124.9 | [link](https://github.com/Developer-Y/cs-video-courses) |
+| commaai/openpilot | 67025 | 26810.1 | [link](https://github.com/commaai/openpilot) |
 | NaiboWang/EasySpider | 44872 | 17948.9 | [link](https://github.com/NaiboWang/EasySpider) |
-| babysor/UniThroat | 36849 | 14739.7 | [link](https://github.com/babysor/UniThroat) |
-| AtsushiSakai/PythonRobotics | 31294 | 12517.7 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| babysor/UniThroat | 36852 | 14740.9 | [link](https://github.com/babysor/UniThroat) |
+| AtsushiSakai/PythonRobotics | 31301 | 12520.5 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
 
 ## Top Models
 | Model | Downloads | Score | URL |
 | --- | --- | --- | --- |
-| inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1 | 1213 | 364.8 | [link](https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1) |
+| inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1 | 1213 | 365.0 | [link](https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1) |
 | mradermacher/Uni-Merge-Qwen3.5-9B-Embodied-9in1-i1-GGUF | 1131 | 339.6 | [link](https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-Embodied-9in1-i1-GGUF) |
 | MYJ-World/myj-assistant-models | 975 | 292.6 | [link](https://huggingface.co/MYJ-World/myj-assistant-models) |
 | unileon-robotics/neutts-mini-1 | 723 | 217.2 | [link](https://huggingface.co/unileon-robotics/neutts-mini-1) |
-| mradermacher/Uni-Merge-Qwen3.5-9B-Embodied-9in1-GGUF | 433 | 130.0 | [link](https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-Embodied-9in1-GGUF) |
+| litert-community/LFM2.5-Encoder-350M-Policy-Linter | 505 | 151.6 | [link](https://huggingface.co/litert-community/LFM2.5-Encoder-350M-Policy-Linter) |
 
 ## Top Funding Rounds
 | Date | Company | Amount | Source |

@@ -1,6 +1,6 @@
 # Physical AI Intelligence Hub
 
-Last Updated: 2027-01-02 00:18 UTC
+Last Updated: 2027-01-02 07:16 UTC
 
 A continuously updating intelligence feed for AI, physical AI, robotics, VLA models, world models, startups, funding, jobs, GitHub repositories, Hugging Face models, and research papers.
 
@@ -49,16 +49,16 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## Embedded & Chips News
 | Date | Title | Source | URL |
 | --- | --- | --- | --- |
+| 2027-01-02 | Eight Bits, Eight CPUs, One Mini-Mainframe | Hackaday | [link](https://hackaday.com/2027/01/01/eight-bits-eight-cpus-one-mini-mainframe/) |
+| 2027-01-02 | Passively Detecting Airplanes with Weather Radar | Hackaday | [link](https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar/) |
 | 2027-01-02 | Old School No Code Animated LED Sign | Hackaday | [link](https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign/) |
+| 2027-01-02 | NUCODE NU-54V DK nRF54L15 board is supported by an open-source Zephyr-based Arduino Core | CNX Software | [link](https://www.cnx-software.com/2027/01/02/nucode-nu-54v-dk-nrf54l15-board-is-supported-by-an-open-source-zephyr-based-arduino-core/) |
 | 2027-01-01 | HENON – A CubeSat In Harm’s Way | Hackaday | [link](https://hackaday.com/2027/01/01/henon-a-cubesat-in-harms-way/) |
 | 2027-01-01 | [Usagi Electric] Explains How SCISAT-1 Does Spectroscopy in Space | Hackaday | [link](https://hackaday.com/2027/01/01/usagi-electric-explains-how-scisat-1-does-spectroscopy-in-space/) |
 | 2027-01-01 | This Week In Security: Anacron Backdoor, Ansible Galaxy Breach, German Root Shells, MrBeast Spies | Hackaday | [link](https://hackaday.com/2027/01/01/this-week-in-security-anacron-backdoor-ansible-galaxy-breach-german-root-shells-mrbeast-spies/) |
 | 2027-01-01 | Nanopositioner Precisely Slides to the Right, Slides to the Left | Hackaday | [link](https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/) |
-| 2027-01-01 | Blendy, CAD for Android | Hackaday | [link](https://hackaday.com/2027/01/01/blendy-cad-for-android/) |
-| 2027-01-01 | DIY E-Paper Clamshell Typer | Hackaday | [link](https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/) |
 | 2027-01-01 | Top 10 Products of 2026, AI's Impact on Embedded Development Costs, RISC-V MCUs and Automotive Safety: Embedded Week Insights | Embedded.com | [link](https://www.embedded.com/top-10-products-of-2026-ais-impact-on-embedded-development-costs-risc-v-mcus-and-automotive-safety-embedded-week-insights/) |
 | 2027-01-01 | Embedded.com: Top 10 articles of 2026 | Embedded.com | [link](https://www.embedded.com/embedded-com-top-10-articles-of-2026/) |
-| 2027-01-01 | Opto shortages driving 1.6T transceiver prices higher | Electronics Weekly | [link](https://www.electronicsweekly.com/news/business/opto-shortages-driving-1-6t-transceiver-prices-higher-2027-01/) |
 
 ## New Research Papers
 | Published | Title | PDF |
@@ -77,30 +77,30 @@ A continuously updating intelligence feed for AI, physical AI, robotics, VLA mod
 ## New Hugging Face Models
 | Date | Model | Downloads | Likes | URL |
 | --- | --- | --- | --- | --- |
-| 2027-01-02 | 0xemkey/mujoco-vla-grpo | 0 | 0 | [link](https://huggingface.co/0xemkey/mujoco-vla-grpo) |
-| 2027-01-01 | roboticslaburjc/cav_followlane_benchmark | 0 | 0 | [link](https://huggingface.co/roboticslaburjc/cav_followlane_benchmark) |
-| 2027-01-01 | Fascetta/robotwin2-pi05-lora-split28 | 0 | 0 | [link](https://huggingface.co/Fascetta/robotwin2-pi05-lora-split28) |
-| 2027-01-01 | robotrainer/sonic-g1-reach-finetuned | 0 | 1 | [link](https://huggingface.co/robotrainer/sonic-g1-reach-finetuned) |
-| 2027-01-01 | stein-robotics/prefix-assembly-languages | 0 | 1 | [link](https://huggingface.co/stein-robotics/prefix-assembly-languages) |
-| 2027-01-01 | neoneo2345/gemma4-e2b-robot-omni-v6-mlx4bit | 0 | 0 | [link](https://huggingface.co/neoneo2345/gemma4-e2b-robot-omni-v6-mlx4bit) |
-| 2027-01-01 | AI2Robotics-XLab/AlphaBrain-2.0-RoboTwin-preview | 0 | 0 | [link](https://huggingface.co/AI2Robotics-XLab/AlphaBrain-2.0-RoboTwin-preview) |
-| 2027-01-01 | Fascetta/robotwin2-pi05-lora-experts-from-general | 0 | 0 | [link](https://huggingface.co/Fascetta/robotwin2-pi05-lora-experts-from-general) |
-| 2027-01-01 | beiyurobotics/stu-vla-baselines-h20-20261229 | 0 | 1 | [link](https://huggingface.co/beiyurobotics/stu-vla-baselines-h20-20261229) |
-| 2027-01-01 | Vlaus/MiniCPM-VL | 0 | 1 | [link](https://huggingface.co/Vlaus/MiniCPM-VL) |
+| 2027-01-02 | Dhanushkumaramk/food-delivery-robot-rl | 0 | 0 | [link](https://huggingface.co/Dhanushkumaramk/food-delivery-robot-rl) |
+| 2027-01-02 | jaeikkim/robotwin2-lightwam-paired-20261225 | 0 | 0 | [link](https://huggingface.co/jaeikkim/robotwin2-lightwam-paired-20261225) |
+| 2027-01-02 | jaeikkim/robotwin2-vlanext-paired-20261224 | 0 | 0 | [link](https://huggingface.co/jaeikkim/robotwin2-vlanext-paired-20261224) |
+| 2027-01-02 | VladShash/ape-first-step | 0 | 0 | [link](https://huggingface.co/VladShash/ape-first-step) |
+| 2027-01-02 | Vlaus/MiniCPM-VL | 0 | 1 | [link](https://huggingface.co/Vlaus/MiniCPM-VL) |
+| 2027-01-02 | xusheng-guo/vla-quarry-smolvla | 0 | 2 | [link](https://huggingface.co/xusheng-guo/vla-quarry-smolvla) |
+| 2027-01-02 | 0xemkey/mujoco-vla-grpo | 0 | 1 | [link](https://huggingface.co/0xemkey/mujoco-vla-grpo) |
+| 2027-01-02 | mark000071/World_model_ship_traj_pred_Framework | 0 | 1 | [link](https://huggingface.co/mark000071/World_model_ship_traj_pred_Framework) |
+| 2027-01-02 | raosaiwrong/sheaf-embodied | 0 | 0 | [link](https://huggingface.co/raosaiwrong/sheaf-embodied) |
+| 2027-01-02 | mradermacher/Uni-Merge-Qwen3.5-9B-Embodied-9in1-i1-GGUF | 1131 | 1 | [link](https://huggingface.co/mradermacher/Uni-Merge-Qwen3.5-9B-Embodied-9in1-i1-GGUF) |
 
 ## Trending GitHub Repositories
 | Repo | Stars | Language | Score | URL |
 | --- | --- | --- | --- | --- |
-| commaai/openpilot | 67020 | Python | 26808.1 | [link](https://github.com/commaai/openpilot) |
-| babysor/UniThroat | 36849 | Rust | 14739.7 | [link](https://github.com/babysor/UniThroat) |
 | harvard-edge/cs249r_book | 30865 | Python | 12346.1 | [link](https://github.com/harvard-edge/cs249r_book) |
-| rerun-io/rerun | 12075 | Rust | 4830.1 | [link](https://github.com/rerun-io/rerun) |
-| dimensionalOS/dimos | 4914 | Python | 1965.7 | [link](https://github.com/dimensionalOS/dimos) |
-| copper-project/copper-rs | 1583 | Rust | 633.3 | [link](https://github.com/copper-project/copper-rs) |
-| mosaico-labs/mosaico | 1263 | Python | 505.3 | [link](https://github.com/mosaico-labs/mosaico) |
-| robocurve/inspect-robots | 819 | Python | 327.7 | [link](https://github.com/robocurve/inspect-robots) |
-| Developer-Y/cs-video-courses | 85308 |  | 34123.3 | [link](https://github.com/Developer-Y/cs-video-courses) |
-| NaiboWang/EasySpider | 44872 | JavaScript | 17948.9 | [link](https://github.com/NaiboWang/EasySpider) |
+| dimensionalOS/dimos | 4916 | Python | 1966.5 | [link](https://github.com/dimensionalOS/dimos) |
+| commaai/openpilot | 67025 | Python | 26810.1 | [link](https://github.com/commaai/openpilot) |
+| AtsushiSakai/PythonRobotics | 31301 | Python | 12520.5 | [link](https://github.com/AtsushiSakai/PythonRobotics) |
+| questdb/questdb | 17630 | Java | 7052.1 | [link](https://github.com/questdb/questdb) |
+| RLinf/RLinf | 5894 | Python | 2357.7 | [link](https://github.com/RLinf/RLinf) |
+| dora-rs/dora | 4161 | Rust | 1664.5 | [link](https://github.com/dora-rs/dora) |
+| sou350121/VLA-Handbook | 837 | HTML | 334.9 | [link](https://github.com/sou350121/VLA-Handbook) |
+| vllm-project/vllm-omni | 8788 | Python | 3515.3 | [link](https://github.com/vllm-project/vllm-omni) |
+| deeplethe/utopia | 8511 | Rust | 3404.5 | [link](https://github.com/deeplethe/utopia) |
 
 ## Startup Funding
 | Date | Company | Round | Amount | Source |
